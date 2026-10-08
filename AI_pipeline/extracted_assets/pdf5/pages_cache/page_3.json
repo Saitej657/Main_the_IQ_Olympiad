@@ -1,0 +1,252 @@
+{
+  "page_number": 3,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_3.png",
+  "page_type": "questions",
+  "raw_text": "Solved Paper | 2026\n5\n\n15. Question Figures\nX X X ?\nAnswer Figures\nX X X X\n(a) (b) (c) (d)\n\n16. Question Figures\n% % % ?\nAnswer Figures\n% % % %\n(a) (b) (c) (d)\n\nPart - 5\nDirections (Q. Nos. 17-20) There are two sets of two question figures each. The second set has an interrogation mark (?). There exists a relationship between the first two question figures. Similar relationship should exist between the third and the fourth question figure. Select one of the answer figures which replaces the mark of interrogation. Darken the circle in the OMR answer sheet against the number corresponding to the question.\n\n17. Question Figures\n△ : 🛆 :: 🔲 : ?\nAnswer Figures\n(a) (b) (c) (d)\n\n18. Question Figures\n|||| : ≡ :: △ : ?\nAnswer Figures\n(a) (b) (c) (d)\n\n19. Question Figures\nI : Y :: 𝛪 : ?\nAnswer Figures\n(a) (b) (c) (d)\n\n20. Question Figures\n◐ : ◑ :: ▀ : ?\nAnswer Figures\n(a) (b) (c) (d)\n\nPart - 6\nDirections (Q. Nos. 21-24) One part of a geometrical figure (Triangle, Square, Circle) is on the left hand side as question figure and the other one is among the four answer figures (a), (b), (c) and (d) on the right hand side. Find the figure on the right hand side that completes the geometrical figure and darken the circle in the OMR answer sheet against the number corresponding to the question.\n\n21. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n22. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p3_d15",
+      "bounding_box_norm": [
+        88,
+        104,
+        240,
+        482
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures and Answer Figures for Question 15 showing square boxes with intersecting diagonal lines and '?' mark."
+    },
+    {
+      "diagram_id": "p3_d16",
+      "bounding_box_norm": [
+        89,
+        574,
+        243,
+        878
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures and Answer Figures for Question 16 showing square boxes with circles, lines, and '?' mark."
+    },
+    {
+      "diagram_id": "p3_d17",
+      "bounding_box_norm": [
+        353,
+        107,
+        492,
+        423
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy question showing a triangle with an inscribed circle, a circle with an inscribed triangle, a square with an inscribed circle, and a question mark; below are four shaded circle answer options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p3_d18",
+      "bounding_box_norm": [
+        512,
+        104,
+        665,
+        421
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy question showing 4 vertical lines, 4 horizontal lines, a triangle with two dots, and a question mark; below are four triangular answer options with dots."
+    },
+    {
+      "diagram_id": "p3_d19",
+      "bounding_box_norm": [
+        354,
+        571,
+        494,
+        888
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy question showing a vertical line with horizontal caps and a triangle, an inverted version, a circle on a vertical stem with arrow, and a question mark; below are four arrow/stem answer options."
+    },
+    {
+      "diagram_id": "p3_d20",
+      "bounding_box_norm": [
+        510,
+        571,
+        666,
+        889
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy question showing half-black half-white circle figures, half-shaded square figures, and a question mark; below are four square answer options."
+    },
+    {
+      "diagram_id": "p3_d21",
+      "bounding_box_norm": [
+        778,
+        102,
+        866,
+        477
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing an incomplete square geometry shape and four answer figures (a), (b), (c), (d) containing complementary puzzle pieces."
+    },
+    {
+      "diagram_id": "p3_d22",
+      "bounding_box_norm": [
+        780,
+        570,
+        867,
+        943
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing an incomplete triangle geometry shape and four answer figures (a), (b), (c), (d) with missing triangular segments."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "15. Question Figures\nSelect the answer figure that replaces the question mark (?).",
+      "options": {
+        "a": "First answer figure containing diagonal lines",
+        "b": "Second answer figure containing diagonal lines",
+        "c": "Third answer figure containing diagonal lines",
+        "d": "Fourth answer figure containing diagonal lines"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "16. Question Figures\nSelect the answer figure that replaces the question mark (?).",
+      "options": {
+        "a": "First answer figure with circles and cross",
+        "b": "Second answer figure with circles and cross",
+        "c": "Third answer figure with circles and cross",
+        "d": "Fourth answer figure with circles and cross"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Part - 5",
+      "question_text": "Directions (Q. Nos. 17-20) There are two sets of two question figures each. The second set has an interrogation mark (?). There exists a relationship between the first two question figures. Similar relationship should exist between the third and the fourth question figure. Select one of the answer figures which replaces the mark of interrogation.\n17. Question Figures",
+      "options": {
+        "a": "Circle with diagonal hatch lines",
+        "b": "Circle with opposite diagonal hatch lines",
+        "c": "Circle with dense diagonal hatch lines",
+        "d": "Circle with cross hatch lines"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Part - 5",
+      "question_text": "18. Question Figures",
+      "options": {
+        "a": "Inverted triangle with two black dots inside",
+        "b": "Right-angled triangle pointing right",
+        "c": "Inverted triangle with one black dot inside",
+        "d": "Right-angled triangle with black dot"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Part - 5",
+      "question_text": "19. Question Figures",
+      "options": {
+        "a": "Horizontal line with circle on left",
+        "b": "Vertical line with circle on top and arrow pointing down",
+        "c": "Vertical line with circle on top and arrow pointing up",
+        "d": "Horizontal line with circle on right"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Part - 5",
+      "question_text": "20. Question Figures",
+      "options": {
+        "a": "Square with bottom half filled black",
+        "b": "Square with top-right half filled black",
+        "c": "Square with left half filled black",
+        "d": "Square with right half filled black"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Part - 6",
+      "question_text": "Directions (Q. Nos. 21-24) One part of a geometrical figure (Triangle, Square, Circle) is on the left hand side as question figure and the other one is among the four answer figures (a), (b), (c) and (d) on the right hand side. Find the figure on the right hand side that completes the geometrical figure.\n21. Que. Fig. Ans. Fig.",
+      "options": {
+        "a": "Complementary shape (a)",
+        "b": "Complementary shape (b)",
+        "c": "Complementary shape (c)",
+        "d": "Complementary shape (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d21"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Part - 6",
+      "question_text": "22. Que. Fig. Ans. Fig.",
+      "options": {
+        "a": "Complementary shape (a)",
+        "b": "Complementary shape (b)",
+        "c": "Complementary shape (c)",
+        "d": "Complementary shape (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d22"
+      ],
+      "math_latex": []
+    }
+  ]
+}

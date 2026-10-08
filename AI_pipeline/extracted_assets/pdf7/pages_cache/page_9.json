@@ -1,0 +1,246 @@
+{
+  "page_number": 9,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_9.png",
+  "page_type": "mixed",
+  "raw_text": "JNV PYQs Section\n\n1. A cricketer has an average of 28 runs in 24 innings. How many runs must he score in the 25th inning to make his average 29? JNV 2021\n(a) 1 (b) 24 (c) 35 (d) 53\n\n2. The average of 20 observations was found to be 65 but later on it was found that 69 was misread as 96. Find the correct average. JNV 2017\n(a) 63.65 (b) 12.37 (c) 69.50 (d) 65.95\n\n3. Find the average of the following set of scores 567, 434, 323, 290, 401 JNV 2017\n(a) 398 (b) 412 (c) 407 (d) 403\n\n4. The average of 20 values is 18. If 3 is subtracted from each of the values, then the new average will be JNV 2009\n(a) 21 (b) 15 (c) 16 (d) 17\n\n5. The average of 4 numbers is 7. If the sum of first 3 numbers is 20, find the fourth number. JNV 2012\n(a) 7 (b) 10 (c) 9 (d) 8\n\n6. Find the average of the following numbers. 6, 0, 12, 14, 13 JNV 2012\n(a) 9 (b) 7 (c) 12 (d) 11\n\n7. The average of the height of 5 students having height 30, 40, 50, 60, 70 is JNV 2011\n(a) 40 (b) 50 (c) 55 (d) 45\n\n8. The average score of a cricketer in 2 matches is 27 and in 3 other matches is 32. Then, his average score in all the 5 matches is JNV 2011\n(a) 28 (b) 29 (c) 30 (d) 31\n\n9. The average age of 4 children is 11yr. If the ages of 3 children are 9 yr, 12 yr and 10 yr, find the age of the fourth child. JNV 2001\n(a) 12 yr (b) 24 yr (c) 13 yr (d) None of these\n\n10. The average of the first 5 even-numbers is JNV 2001\n(a) 4 (b) 5 (c) 6 (d) 7\n\n11. Find the average of 3, 5, 7, 8, 9. JNV 2000\n(a) 6 (b) 6.4 (c) 7.4 (d) 8.4\n\n12. The average of 3 numbers is 10. If the average of first 2 numbers is 9, find the third number. JNV 2000\n(a) 12 (b) 13 (c) 14 (d) 15\n\nCorrect Options\n1. (d) 2. (a) 3. (d) 4. (b) 5. (d) 6. (a) 7. (b) 8. (c) 9. (c) 10. (c) 11. (b) 12. (a)\n\nHints & Solutions\nPractice Exercise\n1. (c) Average = (10 + 9 + 8 + 7 + 6) / 5 = 40 / 5 = 8\n2. (c) Required average = (140 + 135 + 142 + 138 + 140) / 5 = 695 / 5 = 139\n3. (d) Average marks = (23 + 25 + 37 + 36 + 27 + 28 + 29 + 34 + 36 + 38) / 10 = 313 / 10 = 31.3\n4. (a) Average = (8 + 6 + 0 + 9 + 7) / 5 = 30 / 5 = 6",
+  "math_latex": [
+    "\\text{Average} = \\frac{10 + 9 + 8 + 7 + 6}{5} = \\frac{40}{5} = 8",
+    "\\text{Required average} = \\frac{140 + 135 + 142 + 138 + 140}{5} = \\frac{695}{5} = 139",
+    "\\text{Average marks} = \\frac{23 + 25 + 37 + 36 + 27 + 28 + 29 + 34 + 36 + 38}{10} = \\frac{313}{10} = 31.3",
+    "\\text{Average} = \\frac{8 + 6 + 0 + 9 + 7}{5} = \\frac{30}{5} = 6"
+  ],
+  "tables": [
+    {
+      "table_id": "correct_options_table",
+      "headers": [
+        "Q.No.",
+        "Option",
+        "Q.No.",
+        "Option",
+        "Q.No.",
+        "Option",
+        "Q.No.",
+        "Option",
+        "Q.No.",
+        "Option",
+        "Q.No.",
+        "Option"
+      ],
+      "rows": [
+        [
+          "1.",
+          "(d)",
+          "2.",
+          "(a)",
+          "3.",
+          "(d)",
+          "4.",
+          "(b)",
+          "5.",
+          "(d)",
+          "6.",
+          "(a)"
+        ],
+        [
+          "7.",
+          "(b)",
+          "8.",
+          "(c)",
+          "9.",
+          "(c)",
+          "10.",
+          "(c)",
+          "11.",
+          "(b)",
+          "12.",
+          "(a)"
+        ]
+      ],
+      "markdown": "| 1. | (d) | 2. | (a) | 3. | (d) | 4. | (b) | 5. | (d) | 6. | (a) |\n| 7. | (b) | 8. | (c) | 9. | (c) | 10. | (c) | 11. | (b) | 12. | (a) |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "A cricketer has an average of 28 runs in 24 innings. How many runs must he score in the 25th inning to make his average 29?",
+      "options": {
+        "a": "1",
+        "b": "24",
+        "c": "35",
+        "d": "53"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of 20 observations was found to be 65 but later on it was found that 69 was misread as 96. Find the correct average.",
+      "options": {
+        "a": "63.65",
+        "b": "12.37",
+        "c": "69.50",
+        "d": "65.95"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the average of the following set of scores 567, 434, 323, 290, 401",
+      "options": {
+        "a": "398",
+        "b": "412",
+        "c": "407",
+        "d": "403"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of 20 values is 18. If 3 is subtracted from each of the values, then the new average will be",
+      "options": {
+        "a": "21",
+        "b": "15",
+        "c": "16",
+        "d": "17"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of 4 numbers is 7. If the sum of first 3 numbers is 20, find the fourth number.",
+      "options": {
+        "a": "7",
+        "b": "10",
+        "c": "9",
+        "d": "8"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the average of the following numbers. 6, 0, 12, 14, 13",
+      "options": {
+        "a": "9",
+        "b": "7",
+        "c": "12",
+        "d": "11"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of the height of 5 students having height 30, 40, 50, 60, 70 is",
+      "options": {
+        "a": "40",
+        "b": "50",
+        "c": "55",
+        "d": "45"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average score of a cricketer in 2 matches is 27 and in 3 other matches is 32. Then, his average score in all the 5 matches is",
+      "options": {
+        "a": "28",
+        "b": "29",
+        "c": "30",
+        "d": "31"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average age of 4 children is 11yr. If the ages of 3 children are 9 yr, 12 yr and 10 yr, find the age of the fourth child.",
+      "options": {
+        "a": "12 yr",
+        "b": "24 yr",
+        "c": "13 yr",
+        "d": "None of these"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of the first 5 even-numbers is",
+      "options": {
+        "a": "4",
+        "b": "5",
+        "c": "6",
+        "d": "7"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the average of 3, 5, 7, 8, 9.",
+      "options": {
+        "a": "6",
+        "b": "6.4",
+        "c": "7.4",
+        "d": "8.4"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of 3 numbers is 10. If the average of first 2 numbers is 9, find the third number.",
+      "options": {
+        "a": "12",
+        "b": "13",
+        "c": "14",
+        "d": "15"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

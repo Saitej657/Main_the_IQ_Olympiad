@@ -1,0 +1,342 @@
+{
+  "page_number": 55,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_55.png",
+  "page_type": "questions",
+  "raw_text": "Exam Style MCQs\n\nAnalogy\nDirections (Q. Nos. 1-4) In the following questions, choose the figure which will replace the question mark (?).\n\n1. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n2. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n3. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n4. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\nClassification\nDirections (Q. Nos. 5-8) In the following questions, select the figure, which is different from others.\n\n5. A F N W\n(a) (b) (c) (d)\n\n6.\n(a) (b) (c) (d)\n\n7.\n(a) (b) (c) (d)\n\n8.\n(a) (b) (c) (d)\n\nSeries\nDirections (Q. Nos. 9-12) In each of the questions given below which one from the four answer figures should come at the right of the problem figure to complete the series logically.\n\n9. Question Figures\n?\nAnswer Figures\n(a) (b) (c) (d)\n\n10. Question Figures\n1 2 3 4 ?\nAnswer Figures\n(a) (b) (c) (d)\n\n11. Question Figures\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p55_d1",
+      "bounding_box_norm": [
+        179,
+        87,
+        290,
+        344
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy problem figure pair showing a vertical string of circles with an arrow head transformed into double triangles with circles, followed by another string of circles and a question mark. Below are four answer choice figures (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p55_d2",
+      "bounding_box_norm": [
+        323,
+        85,
+        437,
+        344
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy problem figures showing geometric shape containment: a inverted triangle inside a square relates to a square inside a triangle; followed by a hexagon inside a diamond related to a question mark. Four options (a, b, c, d) follow."
+    },
+    {
+      "diagram_id": "p55_d3",
+      "bounding_box_norm": [
+        471,
+        80,
+        574,
+        332
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy visual puzzle consisting of divided circles with shaded sectors. Answer options (a, b, c, d) show various circle sector patterns."
+    },
+    {
+      "diagram_id": "p55_d4",
+      "bounding_box_norm": [
+        609,
+        78,
+        712,
+        331
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy question featuring geometric shapes with small circles at corners/vertices. Four options (a, b, c, d) are provided."
+    },
+    {
+      "diagram_id": "p55_d5",
+      "bounding_box_norm": [
+        788,
+        75,
+        836,
+        327
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Classification question showing four capital letters in boxes: 'A', 'F', 'N', 'W' labeled (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p55_d6",
+      "bounding_box_norm": [
+        121,
+        563,
+        172,
+        797
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Odd one out figure comparison showing combinations of arrows and straight lines across options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p55_d7",
+      "bounding_box_norm": [
+        188,
+        561,
+        237,
+        788
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Classification visual question containing arrow patterns and straight lines for options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p55_d8",
+      "bounding_box_norm": [
+        258,
+        561,
+        298,
+        792
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Classification problem depicting polygons containing inner shapes or dots for options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p55_d9",
+      "bounding_box_norm": [
+        419,
+        552,
+        532,
+        800
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Series completion problem showing sequence of zigzag/triangular wave patterns in three steps ending in a question mark, with options (a), (b), (c), (d) below."
+    },
+    {
+      "diagram_id": "p55_d10",
+      "bounding_box_norm": [
+        571,
+        549,
+        695,
+        795
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Series completion puzzle showing squares divided diagonally with shaded triangles progressing from steps 1 to 3 to ?, followed by four choices (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p55_d11",
+      "bounding_box_norm": [
+        731,
+        543,
+        839,
+        794
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Pattern series matrix showing arrangements of small diamonds and circles across problem figures and four candidate answer figures (a, b, c, d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Analogy",
+      "question_text": "In the following question, choose the figure which will replace the question mark (?).",
+      "options": {
+        "a": "Answer figure (a)",
+        "b": "Answer figure (b)",
+        "c": "Answer figure (c)",
+        "d": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Analogy",
+      "question_text": "In the following question, choose the figure which will replace the question mark (?).",
+      "options": {
+        "a": "Answer figure (a)",
+        "b": "Answer figure (b)",
+        "c": "Answer figure (c)",
+        "d": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Analogy",
+      "question_text": "In the following question, choose the figure which will replace the question mark (?).",
+      "options": {
+        "a": "Answer figure (a)",
+        "b": "Answer figure (b)",
+        "c": "Answer figure (c)",
+        "d": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Analogy",
+      "question_text": "In the following question, choose the figure which will replace the question mark (?).",
+      "options": {
+        "a": "Answer figure (a)",
+        "b": "Answer figure (b)",
+        "c": "Answer figure (c)",
+        "d": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Classification",
+      "question_text": "Select the figure, which is different from others.",
+      "options": {
+        "a": "A",
+        "b": "F",
+        "c": "N",
+        "d": "W"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Classification",
+      "question_text": "Select the figure, which is different from others.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Classification",
+      "question_text": "Select the figure, which is different from others.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Classification",
+      "question_text": "Select the figure, which is different from others.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Series",
+      "question_text": "In the question given below, which one from the four answer figures should come at the right of the problem figure to complete the series logically.",
+      "options": {
+        "a": "Answer figure (a)",
+        "b": "Answer figure (b)",
+        "c": "Answer figure (c)",
+        "d": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Series",
+      "question_text": "In the question given below, which one from the four answer figures should come at the right of the problem figure to complete the series logically.",
+      "options": {
+        "a": "Answer figure (a)",
+        "b": "Answer figure (b)",
+        "c": "Answer figure (c)",
+        "d": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Series",
+      "question_text": "In the question given below, which one from the four answer figures should come at the right of the problem figure to complete the series logically.",
+      "options": {
+        "a": "Answer figure (a)",
+        "b": "Answer figure (b)",
+        "c": "Answer figure (c)",
+        "d": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p55_d11"
+      ],
+      "math_latex": []
+    }
+  ]
+}

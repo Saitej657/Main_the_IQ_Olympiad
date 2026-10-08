@@ -1,0 +1,421 @@
+{
+  "page_number": 66,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_66.png",
+  "page_type": "solutions",
+  "raw_text": "Non-Verbal Reasoning / 111\n\nSingle triangles = \\Delta ABC, \\Delta BDE, \\Delta BCE, \\Delta ACE, \\Delta DGH, \\Delta ADHE, \\Delta HEI, \\Delta EIF, \\Delta AGIK, \\Delta AGLH, \\Delta ALHM, \\Delta AHMI, \\Delta AMIN, \\Delta AINJ, \\Delta ANJO = 16\nTriangles formed with four triangles\n= \\Delta ADE, \\Delta ABGI, \\Delta ACHJ, \\Delta ADKM, \\Delta ALEN, \\Delta AMFO, \\Delta ADFM = 7\nTriangles formed with 9 triangles\n= \\Delta AAGJ, \\Delta ABKN, \\Delta ACLO = 3\nLargest triangle = \\Delta AAKO = 1\nSo, total number of triangles\n= 16 + 7 + 3 + 1 = 27\n\n50. (c) Given figure can be labelled as follows,\nSingle triangles = \\Delta ABL, \\Delta ABCJ, \\Delta ACDJ, \\Delta ADEH, \\Delta AEFH, \\Delta AGHF, \\Delta AHID, \\Delta AIJD, \\Delta AJKB, \\Delta AKLB = 10\nTriangles formed with two triangles\n= \\Delta ALJB (\\Delta ALBK + \\Delta ABKJ), \\Delta AJHD (\\Delta AJDI + \\Delta ADIH), \\Delta AFDH (\\Delta AFEH + \\Delta ADEH), \\Delta ADBJ (\\Delta ADJC + \\Delta ACBJ)\n\\therefore Total number of triangles\n= 10 + 4 = 14\n\n51. (b) Clearly, option (b) figure will be complete the pattern of the figure.\n\n52. (b) The correct mirror image of the question figure is,\nMALAYALAM | MAJAYAJAM\n\n53. (d) Clearly, option (d) figure will be complete the pattern of the figure.\n\n54. (c) Naming of the figure,\nThere are total 10 triangles,\n\\Delta ABC, \\Delta ACD, \\Delta ADE, \\Delta AEF, \\Delta ABD, \\Delta ACE, \\Delta AADF, \\Delta AABE, \\Delta AACF and \\Delta AABF\n\n55. (a) Option that the problem figure is embedded in figure (a), as shown below.\n\n56. (d) If figure shown in option (d), is placed in the missing portion of the original figure, it completes the original figure, as shown below.\n\n57. (c) We find that the problem figure is embedded in figure (c), as shown below.\n\n58. (c) If figure shown in option (c), is placed in the missing portion of the original figure, it completes the original figure, as shown below.\n\n59. (d) We find the problem figure is embedded in figure (d), as shown below.\n\n60. (b) If figure shown in option (b), is placed in the missing portion of the original figure, it completes the original figure, as shown below.\n\n61. (d) The bottom of the transparent sheet is folded along the dotted line and is placed on the upper side of the figure. The figure, thus obtained resembles the figure, as shown in option (d).\n\n62. (d) According to the question,\n(2-1)\\times 2 = 2\n(5-1)\\times 5 = 20\n(7-1)\\times 7 = 42\n(8-1)\\times 8 = 56\n(9-1)\\times 9 = 72\n(1-1)\\times 1 = 0\nHence, the correct answer is 9.\n\n63. (a) When the mirror is placed at right hand side, then option (a) show the correct mirror image of the given figure.\n\n64. (c) We find that the problem figure is embedded in option figure (c), as shown below.\n\n65. (c) First design of first pair of problem figure is rotated 180^\\circ in clockwise direction and shaded portion shift towards opposite sides and cut into half part. Similar concept is used in second pair and option figure (c) will option the question mark.\n\n66. (a) The bottom half of the transparent sheet is folded along the dotted line and is placed on the upper half.\nThe figure, thus obtained resembles the figure as shown in option (a).\n\n67. (c) Except option (c), in all other options, two shaded and two unshaded figure is given. While in option (c), three shaded and three unshaded figure are given.",
+  "math_latex": [
+    "16 + 7 + 3 + 1 = 27",
+    "10 + 4 = 14",
+    "(2-1)\\times 2 = 2",
+    "(5-1)\\times 5 = 20",
+    "(7-1)\\times 7 = 42",
+    "(8-1)\\times 8 = 56",
+    "(9-1)\\times 9 = 72",
+    "(1-1)\\times 1 = 0",
+    "180^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p66_d1",
+      "bounding_box_norm": [
+        87,
+        161,
+        185,
+        271
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "A labeled geometric figure consisting of nested triangles with points labeled A, B, C, D, E, F, G, H, I, J, K, L, M, N, O."
+    },
+    {
+      "diagram_id": "p66_d2",
+      "bounding_box_norm": [
+        428,
+        77,
+        481,
+        348
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "50",
+      "diagram_type": "geometry",
+      "visual_description": "A labeled rectangle split into triangles with vertices A, B, C, D, E, F, G, H, I, J, K, L."
+    },
+    {
+      "diagram_id": "p66_d3",
+      "bounding_box_norm": [
+        683,
+        203,
+        735,
+        273
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "51",
+      "diagram_type": "illustration",
+      "visual_description": "A circle divided into quadrants with a shaded pattern in three sections."
+    },
+    {
+      "diagram_id": "p66_d4",
+      "bounding_box_norm": [
+        151,
+        510,
+        209,
+        583
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "54",
+      "diagram_type": "geometry",
+      "visual_description": "A triangle divided into sub-triangles by vertical lines originating from the apex A to base points B, C, D, E, F."
+    },
+    {
+      "diagram_id": "p66_d5",
+      "bounding_box_norm": [
+        335,
+        513,
+        377,
+        576
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "55",
+      "diagram_type": "geometry",
+      "visual_description": "A square containing embedded geometric line figures."
+    },
+    {
+      "diagram_id": "p66_d6",
+      "bounding_box_norm": [
+        453,
+        512,
+        500,
+        582
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "56",
+      "diagram_type": "geometry",
+      "visual_description": "A square pattern complete with inner diagonal lines and concentric square boundaries."
+    },
+    {
+      "diagram_id": "p66_d7",
+      "bounding_box_norm": [
+        568,
+        516,
+        616,
+        587
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "57",
+      "diagram_type": "geometry",
+      "visual_description": "A square divided into inner geometric triangles and diamond shapes."
+    },
+    {
+      "diagram_id": "p66_d8",
+      "bounding_box_norm": [
+        691,
+        516,
+        735,
+        581
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "58",
+      "diagram_type": "geometry",
+      "visual_description": "A square with internal lines intersecting to form central triangles."
+    },
+    {
+      "diagram_id": "p66_d9",
+      "bounding_box_norm": [
+        794,
+        521,
+        836,
+        579
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "59",
+      "diagram_type": "geometry",
+      "visual_description": "A square containing nested polygonal structures."
+    },
+    {
+      "diagram_id": "p66_d10",
+      "bounding_box_norm": [
+        138,
+        822,
+        180,
+        881
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "60",
+      "diagram_type": "geometry",
+      "visual_description": "A square with small shaded and unshaded triangles inside."
+    },
+    {
+      "diagram_id": "p66_d11",
+      "bounding_box_norm": [
+        262,
+        823,
+        298,
+        882
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "61",
+      "diagram_type": "geometry",
+      "visual_description": "A folded transparent sheet illustration with directional arrows inside a square."
+    },
+    {
+      "diagram_id": "p66_d12",
+      "bounding_box_norm": [
+        445,
+        788,
+        483,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "63",
+      "diagram_type": "illustration",
+      "visual_description": "Two triangles shown across a vertical mirror line."
+    },
+    {
+      "diagram_id": "p66_d13",
+      "bounding_box_norm": [
+        538,
+        828,
+        568,
+        885
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "64",
+      "diagram_type": "geometry",
+      "visual_description": "A square figure with a zigzag 'W' shape embedded inside."
+    },
+    {
+      "diagram_id": "p66_d14",
+      "bounding_box_norm": [
+        753,
+        831,
+        792,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "66",
+      "diagram_type": "geometry",
+      "visual_description": "A folded transparent sheet result showing combined top and bottom geometric lines."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "50",
+      "section_or_subject": null,
+      "question_text": "Given figure can be labelled as follows,",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Single triangles = \\Delta ABL, \\Delta BCJ, \\Delta CDJ, \\Delta DEH, \\Delta AGHF, \\Delta HID, \\Delta IJD, \\Delta JKB, \\Delta KLB = 10\nTriangles formed with two triangles = \\Delta ALJB (\\Delta ALBK + \\Delta ABKJ), \\Delta AJHD (\\Delta AJDI + \\Delta ADIH), \\Delta AFDH (\\Delta AFEH + \\Delta ADEH), \\Delta ADBJ (\\Delta ADJC + \\Delta ACBJ)\n\\therefore Total number of triangles = 10 + 4 = 14",
+      "associated_diagram_ids": [
+        "p66_d2"
+      ],
+      "math_latex": [
+        "10 + 4 = 14"
+      ]
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": null,
+      "question_text": "Clearly, option (b) figure will be complete the pattern of the figure.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": null,
+      "question_text": "The correct mirror image of the question figure is,",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "MALAYALAM | MAJAYAJAM",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": null,
+      "question_text": "Clearly, option (d) figure will be complete the pattern of the figure.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": null,
+      "question_text": "Naming of the figure,",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "There are total 10 triangles, \\Delta ABC, \\Delta ACD, \\Delta ADE, \\Delta AEF, \\Delta ABD, \\Delta ACE, \\Delta AADF, \\Delta AABE, \\Delta AACF and \\Delta AABF",
+      "associated_diagram_ids": [
+        "p66_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": null,
+      "question_text": "Option that the problem figure is embedded in figure (a), as shown below.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": null,
+      "question_text": "If figure shown in option (d), is placed in the missing portion of the original figure, it completes the original figure, as shown below.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": null,
+      "question_text": "We find that the problem figure is embedded in figure (c), as shown below.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": null,
+      "question_text": "If figure shown in option (c), is placed in the missing portion of the original figure, it completes the original figure, as shown below.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": null,
+      "question_text": "We find the problem figure is embedded in figure (d), as shown below.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": null,
+      "question_text": "If figure shown in option (b), is placed in the missing portion of the original figure, it completes the original figure, as shown below.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": null,
+      "question_text": "The bottom of the transparent sheet is folded along the dotted line and is placed on the upper side of the figure. The figure, thus obtained resembles the figure, as shown in option (d).",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": null,
+      "question_text": "According to the question,",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "(2-1)\\times 2 = 2\n(5-1)\\times 5 = 20\n(7-1)\\times 7 = 42\n(8-1)\\times 8 = 56\n(9-1)\\times 9 = 72\n(1-1)\\times 1 = 0\nHence, the correct answer is 9.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(2-1)\\times 2 = 2",
+        "(5-1)\\times 5 = 20",
+        "(7-1)\\times 7 = 42",
+        "(8-1)\\times 8 = 56",
+        "(9-1)\\times 9 = 72",
+        "(1-1)\\times 1 = 0"
+      ]
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": null,
+      "question_text": "When the mirror is placed at right hand side, then option (a) show the correct mirror image of the given figure.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": null,
+      "question_text": "We find that the problem figure is embedded in option figure (c), as shown below.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "65",
+      "section_or_subject": null,
+      "question_text": "First design of first pair of problem figure is rotated 180° in clockwise direction and shaded portion shift towards opposite sides and cut into half part. Similar concept is used in second pair and option figure (c) will option the question mark.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "180^\\circ"
+      ]
+    },
+    {
+      "item_number": "66",
+      "section_or_subject": null,
+      "question_text": "The bottom half of the transparent sheet is folded along the dotted line and is placed on the upper half. The figure, thus obtained resembles the figure as shown in option (a).",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p66_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "67",
+      "section_or_subject": null,
+      "question_text": "Except option (c), in all other options, two shaded and two unshaded figure is given. While in option (c), three shaded and three unshaded figure are given.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

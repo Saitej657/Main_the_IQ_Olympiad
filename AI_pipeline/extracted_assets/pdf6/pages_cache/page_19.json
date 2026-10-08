@@ -1,0 +1,295 @@
+{
+  "page_number": 19,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_19.png",
+  "page_type": "mixed",
+  "raw_text": "Mirror Image and Water Image 45\n\nimage. Here, the top and bottom of an object interchange their places, while LHS and RHS remains constant. Horizontal mirror image is obtained by vertical inversion of the object.\n\nRemember This !\n• Unchanged image of capital letters are C, D, E, H, I, O and X.\n• Unchanged image of small letters are c, l, o and x.\n• Unchanged image of numbers are 0, 3 and 8.\n\nEx. 4 Find the mirror image of the figure given in the question figure, out of the answer choice figures, when mirror is placed on the line XY.\nQues. Fig. Ans. Fig.\nX Y (a) (b) (c) (d)\nSol. (b) Answer figure (b) is the exact mirror image of question figure.\n\nWater Image\nClean water acts like a mirror. Naturally, the image formation in water is similar to that of a horizontal mirror. The image formed in water is called a water image. In a water image, the upper and lower parts of a letter, word, or number are interchanged (vertically inverted), while the left and right sides remain unchanged.\nUpper Part\nLeft Right\nLower Part\n(Water)\nUpper Part\nLeft Right\n(Unchanged)\nLower Part\n\nEx. 5 Find the water image of the figure given in the question figure.\nQues. Fig. Ans. Fig.\nX Y (a) (b) (c) (d)\nSol. (d) Answer figure (d) is the exact water image of question figure.\n\nPractice Exercise\nDirections (Q. Nos. 1-35) In the given questions, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.\n\n1. Ques. Fig. Ans. Fig.\nFIX X Y\nXIF XI7 XIℲ FIX\n(a) (b) (c) (d)\n\n2. Ques. Fig. Ans. Fig.\n1869 X Y\n6981 1968 e981 1988\n(a) (b) (c) (d)\n\n3. Ques. Fig. Ans. Fig.\nBUZZER X Y\nR3SSUB RUZZEB REZZNB REZZBU\n(a) (b) (c) (d)\n\n4. Ques. Fig. Ans. Fig.\n2475 X Y\n5742 ƨT4S 2457 GS7Z\n(a) (b) (c) (d)\n\n5. Ques. Fig. Ans. Fig.\nSTROKE X Y\nESTROK ETROKS EROKTS EKORTS\n(a) (b) (c) (d)\n\n6. Ques. Fig. Ans. Fig.\nVINAY X Y\nINVAY YANIV YAИIV NIVYA\n(a) (b) (c) (d)\n\n7. Ques. Fig. Ans. Fig.\nMALA X Y\nALAM AJAM LAMA MALA\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p19_d_ex4",
+      "bounding_box_norm": [
+        298,
+        107,
+        381,
+        492
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 4",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a square with a small right triangle pointing to the right and vertical line XY on the right side. Options (a), (b), (c), (d) show different mirrored/flipped versions."
+    },
+    {
+      "diagram_id": "p19_d_water_explanation",
+      "bounding_box_norm": [
+        138,
+        574,
+        321,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Diagram illustrating water image reflection showing how upper and lower parts interchange while left and right remain unchanged."
+    },
+    {
+      "diagram_id": "p19_d_ex5",
+      "bounding_box_norm": [
+        378,
+        582,
+        442,
+        928
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 5",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a square divided with letters A and P, with horizontal line XY at the bottom. Options (a), (b), (c), (d) show vertically inverted variations."
+    },
+    {
+      "diagram_id": "p19_d_q1",
+      "bounding_box_norm": [
+        650,
+        101,
+        718,
+        448
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains 'FIX' with mirror line XY on the right. Options (a), (b), (c), (d) show different letter flips."
+    },
+    {
+      "diagram_id": "p19_d_q2",
+      "bounding_box_norm": [
+        719,
+        101,
+        786,
+        452
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains '1869' with mirror line XY on the right. Options (a), (b), (c), (d) show variations of mirrored/reversed numbers."
+    },
+    {
+      "diagram_id": "p19_d_q3",
+      "bounding_box_norm": [
+        780,
+        100,
+        847,
+        454
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains 'BUZZER' with mirror line XY on the right. Options (a), (b), (c), (d) show various mirrored options."
+    },
+    {
+      "diagram_id": "p19_d_q4",
+      "bounding_box_norm": [
+        593,
+        568,
+        661,
+        922
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains '2475' with vertical mirror line XY. Options (a), (b), (c), (d) show different mirror images."
+    },
+    {
+      "diagram_id": "p19_d_q5",
+      "bounding_box_norm": [
+        659,
+        568,
+        725,
+        922
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains 'STROKE' with vertical mirror line XY. Options (a), (b), (c), (d) show mirrored/flipped letter choices."
+    },
+    {
+      "diagram_id": "p19_d_q6",
+      "bounding_box_norm": [
+        723,
+        570,
+        790,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains 'VINAY' with vertical mirror line XY. Options (a), (b), (c), (d) show mirrored variations."
+    },
+    {
+      "diagram_id": "p19_d_q7",
+      "bounding_box_norm": [
+        784,
+        570,
+        852,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains 'MALA' with vertical mirror line XY. Options (a), (b), (c), (d) show mirrored variations."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the mirror image of the figure given in the question figure, out of the answer choice figures, when mirror is placed on the line XY.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Answer figure (b) is the exact mirror image of question figure.",
+      "associated_diagram_ids": [
+        "p19_d_ex4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the water image of the figure given in the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Answer figure (d) is the exact water image of question figure.",
+      "associated_diagram_ids": [
+        "p19_d_ex5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Directions (Q. Nos. 1-35) In the given questions, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.\nQuestion figure: FIX",
+      "options": {
+        "a": "XIF",
+        "b": "XI7",
+        "c": "XIℲ",
+        "d": "FIX"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d_q1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Question figure: 1869",
+      "options": {
+        "a": "6981",
+        "b": "1968",
+        "c": "e981",
+        "d": "1988"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d_q2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Question figure: BUZZER",
+      "options": {
+        "a": "R3SSUB",
+        "b": "RUZZEB",
+        "c": "REZZNB",
+        "d": "REZZBU"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d_q3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Question figure: 2475",
+      "options": {
+        "a": "5742",
+        "b": "ƨT4S",
+        "c": "2457",
+        "d": "GS7Z"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d_q4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Question figure: STROKE",
+      "options": {
+        "a": "ESTROK",
+        "b": "ETROKS",
+        "c": "EROKTS",
+        "d": "EKORTS (inverted)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d_q5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Question figure: VINAY",
+      "options": {
+        "a": "INVAY",
+        "b": "YANIV",
+        "c": "YAИIV",
+        "d": "NIVYA"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d_q6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Question figure: MALA",
+      "options": {
+        "a": "ALAM",
+        "b": "AJAM",
+        "c": "LAMA",
+        "d": "MALA"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d_q7"
+      ],
+      "math_latex": []
+    }
+  ]
+}

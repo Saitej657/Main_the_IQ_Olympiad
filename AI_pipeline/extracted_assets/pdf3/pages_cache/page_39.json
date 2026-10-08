@@ -1,0 +1,371 @@
+{
+  "page_number": 39,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_39.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 84\n\nRMS PYQs =\n\nDirections (Q. Nos. 17 and 18) Each of the questions given below contains three elements. RMS 2022\nThese elements may or may not have some intense linkage. Each group of elements may fit into one of the diagrams lettered (a), (b), (c) or (d). You have to indicate the diagram in which the group of elements fit correctly.\n\n(a) (b) (c) (d)\n\n17. Teachers, Pilots, Human beings\n18. Sweets, Oranges, Fruits\n\n19. Identify the diagram that best represents the relationship among the given classes. Computer hardware, Monitor, Keyboard, Operating system. RMS 2021\n(a) (b) (c) (d)\n\n20. Which of the answer figures illustrate the relationship between : Sister, Mother, Brother. RMS 2021\n(a) (b) (c) (d)\n\nDirections (Q. Nos. 21-24) Each question is based on the given figure below. Observe the figure and answer the questions. RMS 2019\n\n1\n3 7 5 4\n6 2\n\n[Rectangle] -> Trained nurses\n[Circle] -> Married population\n[Triangle] -> Nurses in hospitals\n\n21. If hospital management requires only married trained nurses for operation theaters. Which part of the diagram should be chosen by him?\n(a) 7 (b) 4\n(c) 5 (d) 6\n\n22. By which number, the trained unmarried nurses in the hospital are represented?\n(a) 6 (b) 7\n(c) 7 (d) 4\n\n23. What is represented by the number 7?\n(a) Married nurses in the hospital\n(b) Trained nurses\n(c) Unmarried trained nurses\n(d) Married trained nurses\n\n24. By which number, married, but untrained nurses in the hospital are represented?\n(a) 6 (b) 5\n(c) 7 (d) 4\n\nRight Answers\n1 (c) 2 (d) 3 (c) 4 (b) 5 (a) 6 (d) 7 (b) 8 (c) 9 (d) 10 (d)\n11 (a) 12 (d) 13 (b) 14 (c) 15 (b) 16 (b) 17 (d) 18 (c) 19 (a) 20 (b)\n21 (c) 22 (d) 23 (a) 24 (c)\n\nHints & Solutions\n\n1. (c) The venn diagram would be as follows\nVehicle -> Car, Motorbike\n\n2. (d) The venn diagram would be as follows\nGalaxy -> Earth, Moon\n\n3. (c) The venn diagram would be as follows\nIndia -> Delhi, Assam (Guwahati)",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "right_answers_table",
+      "headers": [
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1",
+          "(c)",
+          "2",
+          "(d)",
+          "3",
+          "(c)",
+          "4",
+          "(b)",
+          "5",
+          "(a)",
+          "6",
+          "(d)",
+          "7",
+          "(b)",
+          "8",
+          "(c)",
+          "9",
+          "(d)",
+          "10",
+          "(d)"
+        ],
+        [
+          "11",
+          "(a)",
+          "12",
+          "(d)",
+          "13",
+          "(b)",
+          "14",
+          "(c)",
+          "15",
+          "(b)",
+          "16",
+          "(b)",
+          "17",
+          "(d)",
+          "18",
+          "(c)",
+          "19",
+          "(a)",
+          "20",
+          "(b)"
+        ],
+        [
+          "21",
+          "(c)",
+          "22",
+          "(d)",
+          "23",
+          "(a)",
+          "24",
+          "(c)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | (c) | 2 | (d) | 3 | (c) | 4 | (b) | 5 | (a) | 6 | (d) | 7 | (b) | 8 | (c) | 9 | (d) | 10 | (d) |\n| 11 | (a) | 12 | (d) | 13 | (b) | 14 | (c) | 15 | (b) | 16 | (b) | 17 | (d) | 18 | (c) | 19 | (a) | 20 | (b) |\n| 21 | (c) | 22 | (d) | 23 | (a) | 24 | (c) | | | | | | | | | | | | |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p39_d1",
+      "bounding_box_norm": [
+        195,
+        90,
+        255,
+        435
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Four Venn diagram options labeled (a), (b), (c), and (d). (a) shows two overlapping squares and one separate square. (b) shows three overlapping squares arranged horizontally. (c) shows two concentric squares and one separate square. (d) shows one large outer square containing two separate inner squares."
+    },
+    {
+      "diagram_id": "p39_d2",
+      "bounding_box_norm": [
+        355,
+        95,
+        425,
+        410
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "Four Venn diagram options labeled (a), (b), (c), and (d) inside outer bounding squares. (a) contains a large circle enclosing two smaller disjoint circles, plus one separate disjoint circle inside the bounding square. (b) contains concentric circles. (c) contains three non-overlapping circles. (d) contains three mutually overlapping circles."
+    },
+    {
+      "diagram_id": "p39_d3",
+      "bounding_box_norm": [
+        465,
+        95,
+        535,
+        400
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "illustration",
+      "visual_description": "Four Venn diagram options labeled (a), (b), (c), and (d). (a) shows three disjoint circles. (b) shows two overlapping circles and one separate circle. (c) shows three mutually intersecting circles. (d) shows two concentric circles and one separate circle."
+    },
+    {
+      "diagram_id": "p39_d4",
+      "bounding_box_norm": [
+        125,
+        560,
+        225,
+        920
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram consisting of a triangle ('Nurses in hospitals'), a circle ('Married population'), and a rectangle ('Trained nurses'). The intersecting regions are numbered: 1 in top triangle area, 3 in circle outside triangle/rectangle, 7 in triangle-circle intersection outside rectangle, 5 in intersection of all three shapes, 4 in triangle-rectangle intersection outside circle, 6 in circle-rectangle intersection outside triangle, and 2 in rectangle outside circle and triangle."
+    },
+    {
+      "diagram_id": "p39_d5",
+      "bounding_box_norm": [
+        750,
+        80,
+        840,
+        310
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing a large circle labeled 'Vehicle' containing two smaller non-overlapping circles labeled 'Car' and 'Motorbike'."
+    },
+    {
+      "diagram_id": "p39_d6",
+      "bounding_box_norm": [
+        750,
+        420,
+        840,
+        580
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing a large circle labeled 'Galaxy' containing two smaller non-overlapping circles labeled 'Earth' and 'Moon'."
+    },
+    {
+      "diagram_id": "p39_d7",
+      "bounding_box_norm": [
+        750,
+        680,
+        840,
+        920
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing a large circle labeled 'India' containing two circles: one separate labeled 'Delhi' and another labeled 'Assam', which itself contains a smaller circle labeled 'Guwahati'."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "17",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Teachers, Pilots, Human beings",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Sweets, Oranges, Fruits",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Identify the diagram that best represents the relationship among the given classes. Computer hardware, Monitor, Keyboard, Operating system.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Which of the answer figures illustrate the relationship between : Sister, Mother, Brother.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "General Intelligence",
+      "question_text": "If hospital management requires only married trained nurses for operation theaters. Which part of the diagram should be chosen by him?",
+      "options": {
+        "a": "7",
+        "b": "4",
+        "c": "5",
+        "d": "6"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "General Intelligence",
+      "question_text": "By which number, the trained unmarried nurses in the hospital are represented?",
+      "options": {
+        "a": "6",
+        "b": "7",
+        "c": "7",
+        "d": "4"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "General Intelligence",
+      "question_text": "What is represented by the number 7?",
+      "options": {
+        "a": "Married nurses in the hospital",
+        "b": "Trained nurses",
+        "c": "Unmarried trained nurses",
+        "d": "Married trained nurses"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "General Intelligence",
+      "question_text": "By which number, married, but untrained nurses in the hospital are represented?",
+      "options": {
+        "a": "6",
+        "b": "5",
+        "c": "7",
+        "d": "4"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) The venn diagram would be as follows: Vehicle contains Car and Motorbike.",
+      "associated_diagram_ids": [
+        "p39_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) The venn diagram would be as follows: Galaxy contains Earth and Moon.",
+      "associated_diagram_ids": [
+        "p39_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) The venn diagram would be as follows: India contains Delhi and Assam, and Assam contains Guwahati.",
+      "associated_diagram_ids": [
+        "p39_d7"
+      ],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "page_number": 68,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_68.png",
+  "page_type": "questions",
+  "raw_text": "10 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n21. Find the differences between 5 digits greater and 5 digits smaller number with different digits.\nJNV 2018\n(a) 41976\n(b) 88531\n(c) 98531\n(d) 108999\n\n22. Using the different digits, find the smallest number of 4 digits in which 9 is in tens place.\nJNV 2018\n(a) 1290\n(b) 1092\n(c) 2091\n(d) 2190\n\n23. Which is the smallest 5-digit number formed by digits 5,1,6 when two digits can be used twice?\nJNV 2018\n(a) 11565\n(b) 51156\n(c) 11556\n(d) 11655\n\n24. In which of the following numbers only one prime number lie?\nJNV 2018\n(a) 40 and 50\n(b) 60 and 70\n(c) 80 and 90\n(d) 90 and 100\n\n25. Which one is the smallest number?\nJNV 2016\n(a) 7413\n(b) 7130\n(c) 7985\n(d) 7545\n\n26. The difference between the smallest number of six-digits and the largest number of four-digits is\nJNV 2016\n(a) 90001\n(b) 91000\n(c) 90100\n(d) 90010\n\n27. Which one of the following is the correct statement for the numbers 56 and 84?\nJNV 2016\n(a) Both the numbers are prime\n(b) Both the numbers are co-prime\n(c) Both the numbers are multiple of 14\n(d) Both the numbers are odd\n\n28. Five digits greatest number to be formed with the help of 7, 2, 4, 8 and 0 is (each digit using once time)\nJNV 2015\n(a) 80742\n(b) 87042\n(c) 87420\n(d) 87402\n\n29. Which statement is true for 11 and 21?\nJNV 2015\n(a) Both are divisible numbers\n(b) Both are even numbers\n(c) Both are co-prime numbers\n(d) Both are multiple of 3\n\n30. Five digits greatest odd number to be formed with the help of 3, 5, 7, 9 and 0 is\nJNV 2014\n(a) 90573\n(b) 97530\n(c) 97503\n(d) 97053\n\n31. Highest two digits prime number is\nJNV 2013\n(a) 93\n(b) 97\n(c) 91\n(d) 99\n\n32. Find the greatest five digit even number using the 0, 5, 7 and 8 digits.\nJNV 2013\n(a) 83570\n(b) 85703\n(c) 87530\n(d) 87350\n\n33. Find the greatest five digit number using the 9, 6, 3 and 0 digits (any one digit repeated twice.)\nJNV 2012\n(a) 96630\n(b) 96300\n(c) 99630\n(d) 90963\n\n34. The difference between the place values of two 7s in 27307 is\nJNV 2011\n(a) 6993\n(b) 7300\n(c) 307\n(d) 40\n\n35. Which one of the following is a prime number?\nJNV 2011\n(a) 81\n(b) 83\n(c) 85\n(d) 87\n\n36. Eighty thousand nine hundred and five is represented in number form as\nJNV 2011\n(a) 8095\n(b) 80905\n(c) 809005\n(d) 8009005\n\n37. Sixteen lakh eight hundred and thirteen may be written in digit as\nJNV 2010\n(a) 16813\n(b) 160830\n(c) 1600813\n(d) 160813\n\n38. The place value of 5 in 214.56 is\nJNV 2010\n(a) 5 × 1\n(b) 5 × 10\n(c) 5 × 0.1\n(d) 5 × 0.01\n\n39. Find a prime even number out of the following numbers.\nJNV 2008\n(a) 4\n(b) 6\n(c) 2\n(d) 13\n\nCorrect Options\n1. (c) 2. (a) 3. (c) 4. (b) 5. (c) 6. (c) 7. (a) 8. (c) 9. (c) 10. (d)\n11. (d) 12. (b) 13. (d) 14. (c) 15. (c) 16. (d) 17. (d) 18. (d) 19. (d) 20. (c)\n21. (b) 22. (b) 23. (c) 24. (d) 25. (b) 26. (a) 27. (c) 28. (c) 29. (c) 30. (c)\n31. (b) 32. (c) 33. (c) 34. (a) 35. (b) 36. (b) 37. (c) 38. (c) 39. (c)",
+  "math_latex": [
+    "5 \\times 1",
+    "5 \\times 10",
+    "5 \\times 0.1",
+    "5 \\times 0.01"
+  ],
+  "tables": [
+    {
+      "table_id": "correct_options_table",
+      "headers": [
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1.",
+          "(c)",
+          "2.",
+          "(a)",
+          "3.",
+          "(c)",
+          "4.",
+          "(b)",
+          "5.",
+          "(c)",
+          "6.",
+          "(c)",
+          "7.",
+          "(a)",
+          "8.",
+          "(c)",
+          "9.",
+          "(c)",
+          "10.",
+          "(d)"
+        ],
+        [
+          "11.",
+          "(d)",
+          "12.",
+          "(b)",
+          "13.",
+          "(d)",
+          "14.",
+          "(c)",
+          "15.",
+          "(c)",
+          "16.",
+          "(d)",
+          "17.",
+          "(d)",
+          "18.",
+          "(d)",
+          "19.",
+          "(d)",
+          "20.",
+          "(c)"
+        ],
+        [
+          "21.",
+          "(b)",
+          "22.",
+          "(b)",
+          "23.",
+          "(c)",
+          "24.",
+          "(d)",
+          "25.",
+          "(b)",
+          "26.",
+          "(a)",
+          "27.",
+          "(c)",
+          "28.",
+          "(c)",
+          "29.",
+          "(c)",
+          "30.",
+          "(c)"
+        ],
+        [
+          "31.",
+          "(b)",
+          "32.",
+          "(c)",
+          "33.",
+          "(c)",
+          "34.",
+          "(a)",
+          "35.",
+          "(b)",
+          "36.",
+          "(b)",
+          "37.",
+          "(c)",
+          "38.",
+          "(c)",
+          "39.",
+          "(c)",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 1. | (c) | 2. | (a) | 3. | (c) | 4. | (b) | 5. | (c) | 6. | (c) | 7. | (a) | 8. | (c) | 9. | (c) | 10. | (d) |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 11. | (d) | 12. | (b) | 13. | (d) | 14. | (c) | 15. | (c) | 16. | (d) | 17. | (d) | 18. | (d) | 19. | (d) | 20. | (c) |\n| 21. | (b) | 22. | (b) | 23. | (c) | 24. | (d) | 25. | (b) | 26. | (a) | 27. | (c) | 28. | (c) | 29. | (c) | 30. | (c) |\n| 31. | (b) | 32. | (c) | 33. | (c) | 34. | (a) | 35. | (b) | 36. | (b) | 37. | (c) | 38. | (c) | 39. | (c) | | |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the differences between 5 digits greater and 5 digits smaller number with different digits.",
+      "options": {
+        "a": "41976",
+        "b": "88531",
+        "c": "98531",
+        "d": "108999"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "Using the different digits, find the smallest number of 4 digits in which 9 is in tens place.",
+      "options": {
+        "a": "1290",
+        "b": "1092",
+        "c": "2091",
+        "d": "2190"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which is the smallest 5-digit number formed by digits 5,1,6 when two digits can be used twice?",
+      "options": {
+        "a": "11565",
+        "b": "51156",
+        "c": "11556",
+        "d": "11655"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "In which of the following numbers only one prime number lie?",
+      "options": {
+        "a": "40 and 50",
+        "b": "60 and 70",
+        "c": "80 and 90",
+        "d": "90 and 100"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which one is the smallest number?",
+      "options": {
+        "a": "7413",
+        "b": "7130",
+        "c": "7985",
+        "d": "7545"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "The difference between the smallest number of six-digits and the largest number of four-digits is",
+      "options": {
+        "a": "90001",
+        "b": "91000",
+        "c": "90100",
+        "d": "90010"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which one of the following is the correct statement for the numbers 56 and 84?",
+      "options": {
+        "a": "Both the numbers are prime",
+        "b": "Both the numbers are co-prime",
+        "c": "Both the numbers are multiple of 14",
+        "d": "Both the numbers are odd"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "Five digits greatest number to be formed with the help of 7, 2, 4, 8 and 0 is (each digit using once time)",
+      "options": {
+        "a": "80742",
+        "b": "87042",
+        "c": "87420",
+        "d": "87402"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which statement is true for 11 and 21?",
+      "options": {
+        "a": "Both are divisible numbers",
+        "b": "Both are even numbers",
+        "c": "Both are co-prime numbers",
+        "d": "Both are multiple of 3"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "Five digits greatest odd number to be formed with the help of 3, 5, 7, 9 and 0 is",
+      "options": {
+        "a": "90573",
+        "b": "97530",
+        "c": "97503",
+        "d": "97053"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "Highest two digits prime number is",
+      "options": {
+        "a": "93",
+        "b": "97",
+        "c": "91",
+        "d": "99"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the greatest five digit even number using the 0, 5, 7 and 8 digits.",
+      "options": {
+        "a": "83570",
+        "b": "85703",
+        "c": "87530",
+        "d": "87350"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the greatest five digit number using the 9, 6, 3 and 0 digits (any one digit repeated twice.)",
+      "options": {
+        "a": "96630",
+        "b": "96300",
+        "c": "99630",
+        "d": "90963"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "The difference between the place values of two 7s in 27307 is",
+      "options": {
+        "a": "6993",
+        "b": "7300",
+        "c": "307",
+        "d": "40"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which one of the following is a prime number?",
+      "options": {
+        "a": "81",
+        "b": "83",
+        "c": "85",
+        "d": "87"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Mathematics",
+      "question_text": "Eighty thousand nine hundred and five is represented in number form as",
+      "options": {
+        "a": "8095",
+        "b": "80905",
+        "c": "809005",
+        "d": "8009005"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Mathematics",
+      "question_text": "Sixteen lakh eight hundred and thirteen may be written in digit as",
+      "options": {
+        "a": "16813",
+        "b": "160830",
+        "c": "1600813",
+        "d": "160813"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Mathematics",
+      "question_text": "The place value of 5 in 214.56 is",
+      "options": {
+        "a": "$5 \\times 1$",
+        "b": "$5 \\times 10$",
+        "c": "$5 \\times 0.1$",
+        "d": "$5 \\times 0.01$"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\times 1",
+        "5 \\times 10",
+        "5 \\times 0.1",
+        "5 \\times 0.01"
+      ]
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find a prime even number out of the following numbers.",
+      "options": {
+        "a": "4",
+        "b": "6",
+        "c": "2",
+        "d": "13"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

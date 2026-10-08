@@ -1,0 +1,191 @@
+{
+  "page_number": 33,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_33.png",
+  "page_type": "questions",
+  "raw_text": "JNV PYQs Section\n\n1. The bar graph shows the number of cars sold.\nJNV 2025 II\nFrom the given bar graph, total number of cars sold in the months of January, March and May is\n(a) 35000\n(b) 40000\n(c) 45000\n(d) 50000\n\n2. The bar graph shows the number of questions solved by P, Q, R and S.\nJNV 2025 I\nFrom the above bar graph, find how many more questions Q and R solved together than P and S together did.\n(a) 4\n(b) 2\n(c) 16\n(d) 12\n\n3. The given bar graph shows the number of matches played by cricket teams of different countries in a year.\nHow many more matches were played by Australia than Pakistan?\nJNV 2024 II\n(a) 8\n(b) 2\n(c) 4\n(d) 6\n\n4. The expenditure of a family per month is as follows:\nKitchen = ₹ 9378\nEducation = ₹ 3780\nConveyance = ₹ 2817\nSundry Expenses = ₹ 4388\nJNV 2024 I\nRounded off total monthly expenditure of the family to the nearest thousand is\n(a) ₹ 21000\n(b) ₹ 24000\n(c) ₹ 20000\n(d) ₹ 23000\n\n5. The given bar chart shows the marks obtained by a student in four subjects. The average marks scored by the student is\nJNV 2024 (I)\n(a) 80\n(b) 75\n(c) 70\n(d) 60\n\n6. The following bar diagram shows the sale (number of burgers) of a burger saler during 5 days.\nIf total sale of burger was 320. Then number of burger sold on Sunday?\nJNV 2018\n(a) 85\n(b) 80\n(c) 75\n(d) 90",
+  "math_latex": [
+    "\\text{Kitchen} = ₹ 9378",
+    "\\text{Education} = ₹ 3780",
+    "\\text{Conveyance} = ₹ 2817",
+    "\\text{Sundry Expenses} = ₹ 4388",
+    "₹ 21000",
+    "₹ 24000",
+    "₹ 20000",
+    "₹ 23000"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p33_d1",
+      "bounding_box_norm": [
+        180,
+        125,
+        330,
+        395
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar graph showing 'No. of cars sold' on y-axis (0, 5000, 10000, 15000, 20000, 25000, 30000) vs 'Months Total' on x-axis (Jan., Feb., Mar., Apr., May). Jan is 20000, Feb is 26000, Mar is 15000, Apr is 10000, May is 10000."
+    },
+    {
+      "diagram_id": "p33_d2",
+      "bounding_box_norm": [
+        428,
+        185,
+        545,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar graph showing 'Questions' on y-axis (0, 4, 6, 8, 10) vs student labels (P, Q, R, S) on x-axis. P is at 3, Q is at 6, R is at 8, S is at 9."
+    },
+    {
+      "diagram_id": "p33_d3",
+      "bounding_box_norm": [
+        715,
+        180,
+        830,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar graph showing 'No. of Matches' on y-axis (0, 4, 8, 12, 16, 20, 24, 28, 32) vs country names on x-axis ('World': India, Pakistan, England, Australia). India is at 32, Pakistan is at 24, England is at 28, Australia is at 28."
+    },
+    {
+      "diagram_id": "p33_d4",
+      "bounding_box_norm": [
+        390,
+        630,
+        490,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar chart showing 'Marks obtained' on y-axis (0, 20, 40, 60, 80, 100) vs 'Subjects' on x-axis (ENGLISH, HINDI, MATHEMATICS, SCIENCE). English is 80, Hindi is 60, Mathematics is 90, Science is 50."
+    },
+    {
+      "diagram_id": "p33_d5",
+      "bounding_box_norm": [
+        575,
+        595,
+        760,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar diagram showing 'Number of burgers' on y-axis (0, 10, 20, 30, 40, 50, 55, 60, 70, 80, 90) vs 'Day' on x-axis (Wednesday, Thursday, Friday, Saturday, Sunday). Wednesday is 40, Thursday is 60, Friday is 80, Saturday is 55, Sunday is unlabelled."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "The bar graph shows the number of cars sold. From the given bar graph, total number of cars sold in the months of January, March and May is",
+      "options": {
+        "a": "35000",
+        "b": "40000",
+        "c": "45000",
+        "d": "50000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "The bar graph shows the number of questions solved by P, Q, R and S. From the above bar graph, find how many more questions Q and R solved together than P and S together did.",
+      "options": {
+        "a": "4",
+        "b": "2",
+        "c": "16",
+        "d": "12"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "The given bar graph shows the number of matches played by cricket teams of different countries in a year. How many more matches were played by Australia than Pakistan?",
+      "options": {
+        "a": "8",
+        "b": "2",
+        "c": "4",
+        "d": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "The expenditure of a family per month is as follows:\nKitchen = ₹ 9378\nEducation = ₹ 3780\nConveyance = ₹ 2817\nSundry Expenses = ₹ 4388\n\nRounded off total monthly expenditure of the family to the nearest thousand is",
+      "options": {
+        "a": "₹ 21000",
+        "b": "₹ 24000",
+        "c": "₹ 20000",
+        "d": "₹ 23000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Kitchen} = ₹ 9378",
+        "\\text{Education} = ₹ 3780",
+        "\\text{Conveyance} = ₹ 2817",
+        "\\text{Sundry Expenses} = ₹ 4388"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "The given bar chart shows the marks obtained by a student in four subjects. The average marks scored by the student is",
+      "options": {
+        "a": "80",
+        "b": "75",
+        "c": "70",
+        "d": "60"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "The following bar diagram shows the sale (number of burgers) of a burger saler during 5 days. If total sale of burger was 320. Then number of burger sold on Sunday?",
+      "options": {
+        "a": "85",
+        "b": "80",
+        "c": "75",
+        "d": "90"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d5"
+      ],
+      "math_latex": []
+    }
+  ]
+}

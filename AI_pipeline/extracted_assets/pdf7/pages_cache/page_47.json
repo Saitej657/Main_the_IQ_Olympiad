@@ -1,0 +1,219 @@
+{
+  "page_number": 47,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_47.png",
+  "page_type": "solutions",
+  "raw_text": "LCM and HCF of Numbers 57\n\n4. (d) ∵ 25 = 5 × 5 = 5²,\n45 = 3 × 3 × 5 = 3² × 5\nand 75 = 3 × 5 × 5 = 3 × 5²\n∴ LCM of 25, 45 and 75 = 3² × 5²\n= 9 × 25 = 225\n\n5. (c) ∵ 4 = 2 × 2, 8 = 2 × 2 × 2 and 6 = 2 × 3\nLCM of 4, 8 and 6 = 2 × 2 × 2 × 3 = 24\n∴ Required number = n × LCM\n[Here, n is a positive integer]\n= 29 × 24 = 696\n\n6. (c) Prime factors of 45, 60 and 75\n45 = 3 × 3 × 5; 60 = 2 × 2 × 3 × 5 and 75 = 3 × 5 × 5\n∴ HCF = 3 × 5 [To take common factors]\n= 15\nLCM = 2 × 2 × 3 × 3 × 5 × 5\n[To take the highest power of prime factors]\n= 900\n∴ Sum of HCF and LCM = 15 + 900 = 915\n\n7. (d) ∵ LCM of 3 and 5 = 15\nThe numbers which are multiples of both 3 and 5\n= 15 × 1, 15 × 2, 15 × 3, 15 × 4, 15 × 5, 15 × 6\n= 15, 30, 45, 60, 75, 90\nTotal numbers is 6.\n\n8. (a) We know that,\nProduct of two numbers = HCF × LCM\n⇒ 14 × 28 = 14 × LCM\n⇒ LCM = (14 × 28) / 14 = 28\n\n9. (c) LCM of 2, 3, 8, 10\n2 | 2, 3, 8, 10\n3 | 1, 3, 4, 5\n4 | 1, 1, 4, 5\n5 | 1, 1, 1, 5\n  | 1, 1, 1, 1\n∴ LCM = 2 × 3 × 4 × 5 = 120\n4-digit smallest number = 1000\nNow, 120) 1000 (8\n            960\n            ---\n             40\n∴ Required number = 1000 + (120 - 40)\n= 1000 + 80 = 1080\n\n10. (b) Other number = (HCF × LCM) / First number\n= (38 × 98154) / 1558 = 2394\n\n11. (c) ∵ 128 = 2 × 2 × 2 × 2 × 2 × 2 × 2,\n288 = 2 × 2 × 2 × 2 × 2 × 3 × 3\nand 160 = 2 × 2 × 2 × 2 × 2 × 5\nSo, the required HCF = Common factor between given numbers = 2 × 2 × 2 × 2 × 2 = 32\n\n12. (d) ∵ We know that, the HCF of two co-prime numbers is 1.\n∴ Product of two numbers = LCM × HCF\n⇒ 117 = 1 × LCM\n⇒ LCM = 117\n\n13. (c) Required greatest number\n= HCF of (1277 - 3) and (1368 - 3)\n= HCF of 1274 and 1365\n1274) 1365 (1\n      1274\n      ----\n        91) 1274 (14\n            91\n            ---\n            364\n            364\n            ---\n             X\n∴ Greatest number = 91\n\n14. (a) LCM of 114, 95\n2 | 114, 95\n3 | 57, 95\n5 | 19, 95\n19 | 19, 19\n   | 1, 1\n∴ Required LCM = 2 × 3 × 5 × 19 = 570\n\n15. (c)\n2 | 12, 15, 18\n2 | 6, 15, 9\n3 | 3, 15, 9\n  | 1, 5, 3\nThe LCM of 12, 15 and 18\n= 2 × 2 × 3 × 5 × 3 = 180 min = 180 / 60 = 3 h\nHence, bells would rung after 3 h at 12:00 pm.\n\n16. (a) Required number = HCF of (280 - 4) and (1245 - 3)\n= HCF of 276 and 1242\n276) 1242 (4\n     1104\n     ----\n      138) 276 (2\n           276\n           ---\n            X\n∴ Required greatest number = 138",
+  "math_latex": [
+    "25 = 5 \\times 5 = 5^2",
+    "45 = 3 \\times 3 \\times 5 = 3^2 \\times 5",
+    "75 = 3 \\times 5 \\times 5 = 3 \\times 5^2",
+    "\\text{LCM of 25, 45 and 75} = 3^2 \\times 5^2 = 9 \\times 25 = 225",
+    "4 = 2 \\times 2",
+    "8 = 2 \\times 2 \\times 2",
+    "6 = 2 \\times 3",
+    "\\text{LCM of 4, 8 and 6} = 2 \\times 2 \\times 2 \\times 3 = 24",
+    "\\text{Required number} = n \\times \\text{LCM} = 29 \\times 24 = 696",
+    "45 = 3 \\times 3 \\times 5",
+    "60 = 2 \\times 2 \\times 3 \\times 5",
+    "75 = 3 \\times 5 \\times 5",
+    "\\text{HCF} = 3 \\times 5 = 15",
+    "\\text{LCM} = 2 \\times 2 \\times 3 \\times 3 \\times 5 \\times 5 = 900",
+    "\\text{Sum of HCF and LCM} = 15 + 900 = 915",
+    "\\text{LCM of 3 and 5} = 15",
+    "15 \\times 1, 15 \\times 2, 15 \\times 3, 15 \\times 4, 15 \\times 5, 15 \\times 6",
+    "\\text{Product of two numbers} = \\text{HCF} \\times \\text{LCM}",
+    "14 \\times 28 = 14 \\times \\text{LCM}",
+    "\\text{LCM} = \\frac{14 \\times 28}{14} = 28",
+    "\\text{LCM} = 2 \\times 3 \\times 4 \\times 5 = 120",
+    "\\text{Required number} = 1000 + (120 - 40) = 1000 + 80 = 1080",
+    "\\text{Other number} = \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{38 \\times 98154}{1558} = 2394",
+    "128 = 2^7",
+    "288 = 2^5 \\times 3^2",
+    "160 = 2^5 \\times 5",
+    "\\text{Common factor} = 2^5 = 32",
+    "\\text{Product of two numbers} = \\text{LCM} \\times \\text{HCF}",
+    "117 = 1 \\times \\text{LCM} \\Rightarrow \\text{LCM} = 117",
+    "\\text{HCF of } (1277 - 3) \\text{ and } (1368 - 3) = \\text{HCF of 1274 and 1365} = 91",
+    "\\text{Required LCM} = 2 \\times 3 \\times 5 \\times 19 = 570",
+    "\\text{LCM of 12, 15 and 18} = 2 \\times 2 \\times 3 \\times 5 \\times 3 = 180 \\text{ min} = \\frac{180}{60} = 3 \\text{ h}",
+    "\\text{Required number} = \\text{HCF of } (280 - 4) \\text{ and } (1245 - 3) = \\text{HCF of 276 and 1242} = 138"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of 25, 45, and 75.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "∵ 25 = 5 × 5 = 5²,\n45 = 3 × 3 × 5 = 3² × 5\nand 75 = 3 × 5 × 5 = 3 × 5²\n∴ LCM of 25, 45 and 75 = 3² × 5² = 9 × 25 = 225",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "25 = 5 \\times 5 = 5^2",
+        "45 = 3 \\times 3 \\times 5 = 3^2 \\times 5",
+        "75 = 3 \\times 5 \\times 5 = 3 \\times 5^2",
+        "\\text{LCM of 25, 45 and 75} = 3^2 \\times 5^2 = 9 \\times 25 = 225"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the required number given factors.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "∵ 4 = 2 × 2, 8 = 2 × 2 × 2 and 6 = 2 × 3\nLCM of 4, 8 and 6 = 2 × 2 × 2 × 3 = 24\n∴ Required number = n × LCM [Here, n is a positive integer]\n= 29 × 24 = 696",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 = 2 \\times 2, 8 = 2 \\times 2 \\times 2, 6 = 2 \\times 3",
+        "\\text{LCM of 4, 8 and 6} = 2 \\times 2 \\times 2 \\times 3 = 24",
+        "\\text{Required number} = n \\times \\text{LCM} = 29 \\times 24 = 696"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the sum of HCF and LCM of 45, 60 and 75.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Prime factors of 45, 60 and 75:\n45 = 3 × 3 × 5; 60 = 2 × 2 × 3 × 5 and 75 = 3 × 5 × 5\n∴ HCF = 3 × 5 = 15 [To take common factors]\nLCM = 2 × 2 × 3 × 3 × 5 × 5 = 900 [To take the highest power of prime factors]\n∴ Sum of HCF and LCM = 15 + 900 = 915",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45 = 3 \\times 3 \\times 5",
+        "60 = 2 \\times 2 \\times 3 \\times 5",
+        "75 = 3 \\times 5 \\times 5",
+        "\\text{HCF} = 3 \\times 5 = 15",
+        "\\text{LCM} = 2 \\times 2 \\times 3 \\times 3 \\times 5 \\times 5 = 900",
+        "\\text{Sum of HCF and LCM} = 15 + 900 = 915"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find total numbers that are multiples of both 3 and 5 up to 100.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "∵ LCM of 3 and 5 = 15\nThe numbers which are multiples of both 3 and 5\n= 15 × 1, 15 × 2, 15 × 3, 15 × 4, 15 × 5, 15 × 6\n= 15, 30, 45, 60, 75, 90\nTotal numbers is 6.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of 3 and 5} = 15",
+        "15 \\times 1, 15 \\times 2, 15 \\times 3, 15 \\times 4, 15 \\times 5, 15 \\times 6 = 15, 30, 45, 60, 75, 90"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM given product of two numbers and HCF.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "We know that,\nProduct of two numbers = HCF × LCM\n⇒ 14 × 28 = 14 × LCM\n⇒ LCM = (14 × 28) / 14 = 28",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Product of two numbers} = \\text{HCF} \\times \\text{LCM}",
+        "14 \\times 28 = 14 \\times \\text{LCM}",
+        "\\text{LCM} = \\frac{14 \\times 28}{14} = 28"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the smallest 4-digit number divisible by 2, 3, 8, 10.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "LCM of 2, 3, 8, 10:\n2 | 2, 3, 8, 10\n3 | 1, 3, 4, 5\n4 | 1, 1, 4, 5\n5 | 1, 1, 1, 5\n  | 1, 1, 1, 1\n∴ LCM = 2 × 3 × 4 × 5 = 120\n4-digit smallest number = 1000\n1000 ÷ 120 gives quotient 8 and remainder 40.\n∴ Required number = 1000 + (120 - 40) = 1000 + 80 = 1080",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = 2 \\times 3 \\times 4 \\times 5 = 120",
+        "\\text{Required number} = 1000 + (120 - 40) = 1080"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the other number given HCF, LCM, and first number.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Other number = (HCF × LCM) / First number\n= (38 × 98154) / 1558 = 2394",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Other number} = \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{38 \\times 98154}{1558} = 2394"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the HCF of 128, 288, and 160.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "∵ 128 = 2^7,\n288 = 2^5 × 3²\nand 160 = 2^5 × 5\nSo, the required HCF = Common factor between given numbers = 2^5 = 32",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "128 = 2^7",
+        "288 = 2^5 \\times 3^2",
+        "160 = 2^5 \\times 5",
+        "\\text{HCF} = 2^5 = 32"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of two co-prime numbers if their product is 117.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "∵ We know that, the HCF of two co-prime numbers is 1.\n∴ Product of two numbers = LCM × HCF\n⇒ 117 = 1 × LCM\n⇒ LCM = 117",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Product of two numbers} = \\text{LCM} \\times \\text{HCF}",
+        "117 = 1 \\times \\text{LCM} \\Rightarrow \\text{LCM} = 117"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the greatest number that divides 1277 and 1368 leaving remainder 3 in each case.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Required greatest number\n= HCF of (1277 - 3) and (1368 - 3)\n= HCF of 1274 and 1365\nBy long division method:\n1274) 1365 (1 → rem 91\n91) 1274 (14 → rem 0\n∴ Greatest number = 91",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF of } (1277 - 3) \\text{ and } (1368 - 3) = \\text{HCF of 1274 and 1365} = 91"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of 114 and 95.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "LCM of 114, 95:\n2 | 114, 95\n3 | 57, 95\n5 | 19, 95\n19 | 19, 19\n   | 1, 1\n∴ Required LCM = 2 × 3 × 5 × 19 = 570",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required LCM} = 2 \\times 3 \\times 5 \\times 19 = 570"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find when bells will ring together given intervals of 12, 15, and 18 minutes, starting at 12:00 pm.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "2 | 12, 15, 18\n2 | 6, 15, 9\n3 | 3, 15, 9\n  | 1, 5, 3\nThe LCM of 12, 15 and 18 = 2 × 2 × 3 × 5 × 3 = 180 min = 180 / 60 = 3 h\nHence, bells would rung after 3 h at 12:00 pm.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of 12, 15 and 18} = 2 \\times 2 \\times 3 \\times 5 \\times 3 = 180 \\text{ min} = 3 \\text{ h}"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the greatest number that divides 280 and 1245 leaving remainders 4 and 3 respectively.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Required number = HCF of (280 - 4) and (1245 - 3)\n= HCF of 276 and 1242\n276) 1242 (4 → rem 138\n138) 276 (2 → rem 0\n∴ Required greatest number = 138",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required number} = \\text{HCF of } (280 - 4) \\text{ and } (1245 - 3) = \\text{HCF of 276 and 1242} = 138"
+      ]
+    }
+  ]
+}

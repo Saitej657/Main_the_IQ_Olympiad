@@ -1,0 +1,252 @@
+{
+  "page_number": 18,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_18.png",
+  "page_type": "questions",
+  "raw_text": "Solved Paper| 2026\n05 |\n\nPart - 5\n\nDirections : In Question Nos. 17 to 20, there are two sets of two question figures each. The second set has an interrogation mark (?). There exists a relationship between the first two question figures. Similar relationship should exist between the third and the fourth question figure. Select one of the answer figures which replaces the mark of interrogation. Darken the circle in the OMR Answer Sheet against the number corresponding to the question.\n\n17. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n18. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n19. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n20. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\nPart - 6\n\nDirections : In Question Nos. 21 to 24, one part of a geometrical figure (Triangle, Square, Circle) is on the left side as question figure and the other one is among the four answer figures (a), (b), (c) and (d) on the right side. Find the figure on the right side that completes the geometrical figure and darken the circle in the OMR Answer Sheet against the number corresponding to the question.\n\n21. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n22. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n23. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n24. Que Fig. Ans. Fig.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p18_d17",
+      "bounding_box_norm": [
+        200,
+        95,
+        360,
+        415
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Visual analogy problem consisting of question figures showing intersecting lines with symbols (circles, squares, arrowheads) transformed, and four answer choices (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p18_d18",
+      "bounding_box_norm": [
+        375,
+        95,
+        520,
+        415
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Visual analogy puzzle showing shaded polygonal shapes within square frames, with four options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p18_d19",
+      "bounding_box_norm": [
+        205,
+        540,
+        350,
+        880
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "Visual analogy problem with line symbols, double arrows, curved arcs, and horizontal lines, along with four answer choices (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p18_d20",
+      "bounding_box_norm": [
+        360,
+        555,
+        520,
+        880
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "illustration",
+      "visual_description": "Visual analogy puzzle with nested geometric figures (triangle in a square, circle in a triangle, square in a circle, etc.) with four options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p18_d21",
+      "bounding_box_norm": [
+        660,
+        100,
+        745,
+        480
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "geometry",
+      "visual_description": "Geometrical figure completion problem showing an incomplete shape on the left and four candidate completing pieces (a, b, c, d) on the right."
+    },
+    {
+      "diagram_id": "p18_d22",
+      "bounding_box_norm": [
+        760,
+        100,
+        845,
+        480
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "geometry",
+      "visual_description": "Geometrical figure completion problem showing a curved line section on the left and four options (a, b, c, d) on the right."
+    },
+    {
+      "diagram_id": "p18_d23",
+      "bounding_box_norm": [
+        670,
+        560,
+        745,
+        945
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "geometry",
+      "visual_description": "Geometrical figure completion problem showing an incomplete polygonal outline on the left and four options (a, b, c, d) on the right."
+    },
+    {
+      "diagram_id": "p18_d24",
+      "bounding_box_norm": [
+        755,
+        560,
+        835,
+        945
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "geometry",
+      "visual_description": "Geometrical figure completion puzzle with a circular segment on the left and four matching options (a, b, c, d) on the right."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "17",
+      "section_or_subject": "Part - 5",
+      "question_text": "Directions : In Question Nos. 17 to 20, there are two sets of two question figures each. The second set has an interrogation mark (?). There exists a relationship between the first two question figures. Similar relationship should exist between the third and the fourth question figure. Select one of the answer figures which replaces the mark of interrogation.\n17. Question Figures\nAnswer Figures",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p18_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Part - 5",
+      "question_text": "18. Question Figures\nAnswer Figures",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p18_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Part - 5",
+      "question_text": "19. Question Figures\nAnswer Figures",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p18_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Part - 5",
+      "question_text": "20. Question Figures\nAnswer Figures",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p18_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Part - 6",
+      "question_text": "Directions : In Question Nos. 21 to 24, one part of a geometrical figure (Triangle, Square, Circle) is on the left side as question figure and the other one is among the four answer figures (a), (b), (c) and (d) on the right side. Find the figure on the right side that completes the geometrical figure.\n\n21. Que Fig. Ans. Fig.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p18_d21"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Part - 6",
+      "question_text": "22. Que Fig. Ans. Fig.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p18_d22"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Part - 6",
+      "question_text": "23. Que Fig. Ans. Fig.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p18_d23"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Part - 6",
+      "question_text": "24. Que Fig. Ans. Fig.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p18_d24"
+      ],
+      "math_latex": []
+    }
+  ]
+}

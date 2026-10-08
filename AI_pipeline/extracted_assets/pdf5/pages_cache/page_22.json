@@ -1,0 +1,622 @@
+{
+  "page_number": 22,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_22.png",
+  "page_type": "questions",
+  "raw_text": "Pattern Completion\n5\n\n15. Ques. Fig. Ans. Fig.\n| Δ | O | X |\n| O | Δ | X |\n| Δ | X | ? |\n(a) ⊗  (b) X  (c) O  (d) Δ\n\n16. Ques. Fig. Ans. Fig.\n| (X) | (X) |\n| (X) |  ?  |\n(a) ⊖  (b) ⊕  (c) ⊗  (d) ⊕\n\n17. Ques. Fig. Ans. Fig.\n| xy/z | xy/z |\n| xy/z |  ?   |\n(a) xz/y  (b) yz/x  (c) xx/x  (d) xy/z\n\n18. Ques. Fig. Ans. Fig.\n| P | P |\n| P | ? |\n(a) 9  (b) P  (c) P  (d) 4\n\n19. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n20. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n21. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n22. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n23. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n24. Ques. Fig. Ans. Fig.\n| Δ | Δ |\n| Δ | ? |\n(a) O  (b) □  (c) Δ  (d) ⬟\n\n25. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n26. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n27. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n28. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n29. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n30. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n31. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n32. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n33. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)\n\n34. Ques. Fig. Ans. Fig.\n(a)  (b)  (c)  (d)",
+  "math_latex": [
+    "\\frac{xy}{z}",
+    "\\frac{xz}{y}",
+    "\\frac{yz}{x}",
+    "\\frac{xx}{x}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p22_d15",
+      "bounding_box_norm": [
+        80,
+        105,
+        165,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "grid",
+      "visual_description": "3x3 grid problem figure containing geometric symbols (Triangles, Circles, Crosses) with missing cell marked by '?', alongside 4 answer options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p22_d16",
+      "bounding_box_norm": [
+        170,
+        105,
+        240,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid question figure with circled 'X' symbols and a missing fourth cell '?', alongside 4 answer options containing variations of circled lines/symbols."
+    },
+    {
+      "diagram_id": "p22_d17",
+      "bounding_box_norm": [
+        245,
+        105,
+        315,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid question figure with algebraic fractions xy/z in three cells and '?' in the fourth, with 4 answer options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p22_d18",
+      "bounding_box_norm": [
+        320,
+        105,
+        390,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid matrix with letter 'P' in three cells and '?' in the lower right, with options (a) 9, (b) P, (c) P mirrored, (d) 4."
+    },
+    {
+      "diagram_id": "p22_d19",
+      "bounding_box_norm": [
+        395,
+        105,
+        465,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "geometry",
+      "visual_description": "Pattern completion square missing its bottom-right quadrant '?', with 4 candidate geometric completion figures (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p22_d20",
+      "bounding_box_norm": [
+        470,
+        105,
+        535,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "grid",
+      "visual_description": "Square figure divided into 4 quadrants containing small circles, with top-right quadrant missing marked by '?', and options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p22_d21",
+      "bounding_box_norm": [
+        540,
+        105,
+        610,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "geometry",
+      "visual_description": "Square divided into 4 sections with concentric arcs/shapes, missing the top-left section '?', alongside 4 answer options."
+    },
+    {
+      "diagram_id": "p22_d22",
+      "bounding_box_norm": [
+        615,
+        105,
+        685,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "geometry",
+      "visual_description": "Pattern completion figure with triangular folds/lines missing top-right corner '?', with 4 completion choices."
+    },
+    {
+      "diagram_id": "p22_d23",
+      "bounding_box_norm": [
+        690,
+        105,
+        760,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "geometry",
+      "visual_description": "Concentric square line pattern missing top-right quadrant '?', with 4 option boxes."
+    },
+    {
+      "diagram_id": "p22_d24",
+      "bounding_box_norm": [
+        765,
+        105,
+        835,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "grid",
+      "visual_description": "2x2 matrix with triangles in 3 cells and '?' in the bottom-right, with 4 shape options: circle, square, triangle, pentagon."
+    },
+    {
+      "diagram_id": "p22_d25",
+      "bounding_box_norm": [
+        80,
+        575,
+        165,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "geometry",
+      "visual_description": "Pattern completion with small squares in corners, missing bottom-right corner '?', with 4 answer choices."
+    },
+    {
+      "diagram_id": "p22_d26",
+      "bounding_box_norm": [
+        175,
+        575,
+        245,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid containing stylized 'Z' letter patterns, missing bottom-right quadrant '?', alongside 4 arrow/letter option boxes."
+    },
+    {
+      "diagram_id": "p22_d27",
+      "bounding_box_norm": [
+        250,
+        575,
+        320,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "geometry",
+      "visual_description": "Grid with diagonal and horizontal lines, missing bottom-right quadrant '?', with 4 options."
+    },
+    {
+      "diagram_id": "p22_d28",
+      "bounding_box_norm": [
+        325,
+        575,
+        395,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "geometry",
+      "visual_description": "Square with diagonal lines pattern, missing bottom-right corner '?', with 4 answer options."
+    },
+    {
+      "diagram_id": "p22_d29",
+      "bounding_box_norm": [
+        400,
+        575,
+        470,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "geometry",
+      "visual_description": "Square pattern with dots and zig-zag lines, missing bottom section '?', with 4 completion choices."
+    },
+    {
+      "diagram_id": "p22_d30",
+      "bounding_box_norm": [
+        475,
+        575,
+        540,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "geometry",
+      "visual_description": "Symmetrical line puzzle square, missing bottom-right section '?', with 4 line-based options."
+    },
+    {
+      "diagram_id": "p22_d31",
+      "bounding_box_norm": [
+        545,
+        575,
+        615,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid containing directional arrows, missing bottom-right arrow '?', with 4 arrow options."
+    },
+    {
+      "diagram_id": "p22_d32",
+      "bounding_box_norm": [
+        620,
+        575,
+        690,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "geometry",
+      "visual_description": "4-quadrant grid pattern with diagonal crosses, missing top-right quadrant '?', with options."
+    },
+    {
+      "diagram_id": "p22_d33",
+      "bounding_box_norm": [
+        695,
+        575,
+        765,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "geometry",
+      "visual_description": "Grid with dots and inner square boundaries, missing top-right corner '?', with options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p22_d34",
+      "bounding_box_norm": [
+        770,
+        575,
+        840,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "grid",
+      "visual_description": "2x2 matrix with circle, ?, square, and shaded circle, with options (a) shaded square, (b) plain square, (c) triangle, (d) circle."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "15",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to complete the given pattern in the question figure.",
+      "options": {
+        "a": "⊗",
+        "b": "X",
+        "c": "O",
+        "d": "Δ"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to complete the given matrix in the question figure.",
+      "options": {
+        "a": "(⊖)",
+        "b": "(Ф)",
+        "c": "(X)",
+        "d": "(⊕)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to complete the pattern in the question figure.",
+      "options": {
+        "a": "\\frac{xz}{y}",
+        "b": "\\frac{yz}{x}",
+        "c": "\\frac{xx}{x}",
+        "d": "\\frac{xy}{z}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d17"
+      ],
+      "math_latex": [
+        "\\frac{xz}{y}",
+        "\\frac{yz}{x}",
+        "\\frac{xx}{x}",
+        "\\frac{xy}{z}"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to complete the pattern in the question figure.",
+      "options": {
+        "a": "9",
+        "b": "P",
+        "c": "P (mirrored)",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to replace the question mark (?) and complete the pattern.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to complete the pattern.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to complete the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d21"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to complete the pattern.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d22"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to replace the question mark (?).",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d23"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the option that completes the matrix.",
+      "options": {
+        "a": "Circle",
+        "b": "Square",
+        "c": "Triangle",
+        "d": "Pentagon"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d24"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to complete the pattern.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d25"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures to complete the pattern in the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d26"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the figure that completes the matrix pattern.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d27"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct answer figure to replace the question mark (?).",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d28"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the figure that will complete the pattern.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d29"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct answer figure to complete the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d30"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct arrow pattern to complete the grid.",
+      "options": {
+        "a": "Arrow pointing down-left",
+        "b": "Arrow pointing down",
+        "c": "Arrow pointing up",
+        "d": "Arrow pointing up-right"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the option that will correctly replace the question mark (?).",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d32"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the figure from the answer figures that completes the pattern.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d33"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct shape to complete the 2x2 matrix.",
+      "options": {
+        "a": "Shaded square",
+        "b": "Empty square",
+        "c": "Triangle",
+        "d": "Circle"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d34"
+      ],
+      "math_latex": []
+    }
+  ]
+}

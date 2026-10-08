@@ -1,0 +1,203 @@
+{
+  "page_number": 26,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_26.png",
+  "page_type": "mixed",
+  "raw_text": "Clock and Calendar / 71\n\nOrdinary Year\nAn ordinary year is a year, which has 365 days (52 weeks +1 day). Such years are not divisible by 4. e.g. 2001, 2002, 2003, 2005, etc.\nOrdinary years in the form of century are not exactly divisible by 400. e.g. 100, 200, 500, etc.\nIn any two consecutive ordinary years, date of the next year will be one day ahead of the same date of previous year. e.g. If 2nd March, 2010 is Tuesday, then 2nd March, 2011 will be Wednesday.\n\nLeap Year\nA leap year is a year which has 366 days (52 weeks +2 days). Such years are exactly divisible by 4. e.g. 2004, 2008, 2012, etc.\nLeap year in the form of a century are exactly divisible by 400. e.g. 400, 1200, etc.\n\nToppers Tips\n■ Both hands of a clock occurs at right angle twice in one hour, 22 times in 12 h and 44 times in 24 h.\n■ Both hands of a clock occurs in a straight line or are opposite once in one hour, 11 times in 12 h and 22 times in 24 h.\n■ The first day of century cannot be Wednesday, Friday or Sunday.\n■ The last day of century cannot be Tuesday, Thursday or Saturday.\n\nEx. 1 What is the angle between the two hands of the clock at 6:24 pm?\n(a) 0°\n(b) 50°\n(c) 30°\n(d) 158°\nSol. (d) We know that angle between the hands = 30 H - 11/2 M\nWhere, H = hour, M = minute\nAngle = 30 × 6 - 11/2 × 24 = 180° - 22° = 158°\n\nEx. 2 The priest told the devotees, \"The bell rings at regular intervals of 45 min. The last bell was rung 5 min ago. The next bell is due to be rung at 7:45 am\". At what time did the priest give the information to the devotees?\n(a) 6:55 am\n(b) 7:00 am\n(c) 7:05 am\n(d) 7:40 am\nSol. (c) Time of ringing last bell = (7:45 - 0:45) = 7:00 am.\nBut it happened 5 min before the priest gave the information to the devotees.\n∴ Time of giving information = 7:00 + 0:05 = 7:05 am\n\nEx. 3 Which of the following is not a leap year?\n(a) 2000\n(b) 2600\n(c) 1600\n(d) 1996\nSol. (b) The century year divisible by 400 is a leap year. So, 2000 and 1600 are leap years. Also, 1996 is a leap year. Only 2600 is not a leap year.\n\nEx. 4 If the day after tomorrow is a Sunday, what was the day before yesterday?\n(a) Wednesday\n(b) Thursday\n(c) Friday\n(d) Saturday\nSol. (a) Today → Friday.\nSo, the day before yesteday → Wednesday.\n\nEx. 5 If 1st January, 2001 was Monday, then what day of the week was it on 31st December, 2001?\n(a) Wednesday\n(b) Friday\n(c) Monday\n(d) Saturday\nSol. (c) Year 2001 was an ordinary year and in an ordinary year 1st day is same as last day (remember)\ni.e. Day on 1st January is same as day on 31st December.\nAs, given that, 1st January = Monday\nHence, 31st December = Monday\n\nCheck Points\nRead and answer the questions given below\n1. How much time has passed between the clocks?\n2. Find the time in mirror image of given clock?\n3. Find the reflex angle of clock, when actual time is 3 O' clock.\n4. If the first Monday of a 30 days month is on the 5th, how many weeks exactly have 7 days?\n5. Find the number of days from 26th January, 2011 to 23rd September, 2011 (both days are included).\n6. I am the shortest month in the year. What is my name?\n\nAnswers\n1. 9 : 15 hours\n2. 2 : 30 am\n3. 270°\n4. 3 weeks\n5. 241 days\n6. February",
+  "math_latex": [
+    "30\\text{H} - \\frac{11}{2}\\text{M}",
+    "30 \\times 6 - \\frac{11}{2} \\times 24 = 180^\\circ - 22^\\circ = 158^\\circ",
+    "7:45 - 0:45 = 7:00\\text{ am}",
+    "7:00 + 0:05 = 7:05\\text{ am}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p26_d1",
+      "bounding_box_norm": [
+        413,
+        568,
+        501,
+        931
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Two clock diagrams for question 1. The first clock labelled 'am' shows 6:00 with the hour hand at 6 and minute hand at 12. The second clock labelled 'pm' shows 3:15 with the hour hand past 3 and minute hand at 3."
+    },
+    {
+      "diagram_id": "p26_d2",
+      "bounding_box_norm": [
+        516,
+        563,
+        608,
+        869
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Diagram for question 2 showing an 'Actual clock' displaying time 9:30 am with a vertical line AB representing a mirror, next to a box labelled 'Mirror Image'."
+    },
+    {
+      "diagram_id": "p26_d3",
+      "bounding_box_norm": [
+        648,
+        696,
+        725,
+        818
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Clock diagram for question 3 displaying 3 O'clock, with the minute hand pointing to 12 and the hour hand pointing to 3."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": null,
+      "question_text": "What is the angle between the two hands of the clock at 6:24 pm?",
+      "options": {
+        "a": "0°",
+        "b": "50°",
+        "c": "30°",
+        "d": "158°"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) We know that angle between the hands = $30\\text{H} - \\frac{11}{2}\\text{M}$\nWhere, $\\text{H} = \\text{hour}, \\text{M} = \\text{minute}$\n$\\text{Angle} = 30 \\times 6 - \\frac{11}{2} \\times 24 = 180^\\circ - 22^\\circ = 158^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "30\\text{H} - \\frac{11}{2}\\text{M}",
+        "30 \\times 6 - \\frac{11}{2} \\times 24 = 180^\\circ - 22^\\circ = 158^\\circ"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": null,
+      "question_text": "The priest told the devotees, \"The bell rings at regular intervals of 45 min. The last bell was rung 5 min ago. The next bell is due to be rung at 7:45 am\". At what time did the priest give the information to the devotees?",
+      "options": {
+        "a": "6:55 am",
+        "b": "7:00 am",
+        "c": "7:05 am",
+        "d": "7:40 am"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) Time of ringing last bell = $(7:45 - 0:45) = 7:00\\text{ am}$.\nBut it happened 5 min before the priest gave the information to the devotees.\n$\\therefore \\text{Time of giving information} = 7:00 + 0:05 = 7:05\\text{ am}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7:45 - 0:45 = 7:00\\text{ am}",
+        "7:00 + 0:05 = 7:05\\text{ am}"
+      ]
+    },
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": null,
+      "question_text": "Which of the following is not a leap year?",
+      "options": {
+        "a": "2000",
+        "b": "2600",
+        "c": "1600",
+        "d": "1996"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) The century year divisible by 400 is a leap year. So, 2000 and 1600 are leap years. Also, 1996 is a leap year. Only 2600 is not a leap year.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": null,
+      "question_text": "If the day after tomorrow is a Sunday, what was the day before yesterday?",
+      "options": {
+        "a": "Wednesday",
+        "b": "Thursday",
+        "c": "Friday",
+        "d": "Saturday"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) Today → Friday.\nSo, the day before yesteday → Wednesday.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": null,
+      "question_text": "If 1st January, 2001 was Monday, then what day of the week was it on 31st December, 2001?",
+      "options": {
+        "a": "Wednesday",
+        "b": "Friday",
+        "c": "Monday",
+        "d": "Saturday"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) Year 2001 was an ordinary year and in an ordinary year 1st day is same as last day (remember)\ni.e. Day on 1st January is same as day on 31st December.\nAs, given that, 1st January = Monday\nHence, 31st December = Monday",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "How much time has passed between the clocks?",
+      "options": {},
+      "correct_answer": "9 : 15 hours",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "Find the time in mirror image of given clock?",
+      "options": {},
+      "correct_answer": "2 : 30 am",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Check Points",
+      "question_text": "Find the reflex angle of clock, when actual time is 3 O' clock.",
+      "options": {},
+      "correct_answer": "270°",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Check Points",
+      "question_text": "If the first Monday of a 30 days month is on the 5th, how many weeks exactly have 7 days?",
+      "options": {},
+      "correct_answer": "3 weeks",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Check Points",
+      "question_text": "Find the number of days from 26th January, 2011 to 23rd September, 2011 (both days are included).",
+      "options": {},
+      "correct_answer": "241 days",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Check Points",
+      "question_text": "I am the shortest month in the year. What is my name?",
+      "options": {},
+      "correct_answer": "February",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

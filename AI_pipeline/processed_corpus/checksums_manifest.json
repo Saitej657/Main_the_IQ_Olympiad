@@ -1,0 +1,199 @@
+{
+  "verified_at": "2026-09-23T07:26:10.730110+00:00",
+  "total_canonical_files": 7,
+  "total_diagram_files": 1484,
+  "all_checksums_matched": true,
+  "canonical_checksums": [
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\canonical_pdf1.json",
+      "file_type": "canonical_json",
+      "sha256_pre": "22de155a203944ddffa589a090f2d7c27841f543b832687812cd383436f4d80c",
+      "sha256_post": "22de155a203944ddffa589a090f2d7c27841f543b832687812cd383436f4d80c",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\canonical_pdf2.json",
+      "file_type": "canonical_json",
+      "sha256_pre": "114f84237880ba146ece82488b5b409153e4f0336d9ce8ae13c1dd7b59e914b7",
+      "sha256_post": "114f84237880ba146ece82488b5b409153e4f0336d9ce8ae13c1dd7b59e914b7",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\canonical_pdf3.json",
+      "file_type": "canonical_json",
+      "sha256_pre": "6e8e49c600c44ea8b7be351f28aa3e5c3e1520044874d7912d4025b7f39410c4",
+      "sha256_post": "6e8e49c600c44ea8b7be351f28aa3e5c3e1520044874d7912d4025b7f39410c4",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf4\\canonical_pdf4.json",
+      "file_type": "canonical_json",
+      "sha256_pre": "92b895053f13706e875b7f45bd8db2766356b86536e00ab8a558fd06268b138d",
+      "sha256_post": "92b895053f13706e875b7f45bd8db2766356b86536e00ab8a558fd06268b138d",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\canonical_pdf5.json",
+      "file_type": "canonical_json",
+      "sha256_pre": "c433a6427b952b4a5c1457507ddb2353b53858c8411afc1b504436c27be9630c",
+      "sha256_post": "c433a6427b952b4a5c1457507ddb2353b53858c8411afc1b504436c27be9630c",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\canonical_pdf6.json",
+      "file_type": "canonical_json",
+      "sha256_pre": "2b4b6d953e071f7da37694e16e2988b4fd463b55f76806a3bfb7a143746f28c2",
+      "sha256_post": "2b4b6d953e071f7da37694e16e2988b4fd463b55f76806a3bfb7a143746f28c2",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\canonical_pdf7.json",
+      "file_type": "canonical_json",
+      "sha256_pre": "e33a9004a43e250866225c8af863dee1bb0e4816630011d300ba7fef35972e06",
+      "sha256_post": "e33a9004a43e250866225c8af863dee1bb0e4816630011d300ba7fef35972e06",
+      "is_identical": true
+    }
+  ],
+  "diagram_checksums_sample": [
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\diagrams\\p14_p14_d1.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "cefbed4f61bcb91feed40910b532918b784945f2cee4338955288f26618db0be",
+      "sha256_post": "cefbed4f61bcb91feed40910b532918b784945f2cee4338955288f26618db0be",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\diagrams\\p14_p14_d2.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "d98c841447020b328eaa66b4a803c931b39445b7517f7337ee3b95eab16a3115",
+      "sha256_post": "d98c841447020b328eaa66b4a803c931b39445b7517f7337ee3b95eab16a3115",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\diagrams\\p14_p14_d3.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "378c6d82fb6d4acb9bdb5cea97da091fb4ea6fde294f85ad6c710da25921a21b",
+      "sha256_post": "378c6d82fb6d4acb9bdb5cea97da091fb4ea6fde294f85ad6c710da25921a21b",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\diagrams\\p1_p1_d1.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "df0f45f2db70f26a1f9656b9fe6f51fc8a1a22102ffd75deec6fb65dc7e4c1df",
+      "sha256_post": "df0f45f2db70f26a1f9656b9fe6f51fc8a1a22102ffd75deec6fb65dc7e4c1df",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\diagrams\\p23_p23_d1.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "b781acbf4be51b2295d9f87caa71ba6b2f6ece50abf51189d17d1be077383460",
+      "sha256_post": "b781acbf4be51b2295d9f87caa71ba6b2f6ece50abf51189d17d1be077383460",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\diagrams\\p24_p24_d1.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "8e82b5ae702a184767cd8e7e25b02fba0fe695e136698358602846baffc2d4cf",
+      "sha256_post": "8e82b5ae702a184767cd8e7e25b02fba0fe695e136698358602846baffc2d4cf",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\diagrams\\p26_p26_d1.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "7386280876050a6027c9c2ec4d4bfb6ad68466273f8f3bc58225e05889359892",
+      "sha256_post": "7386280876050a6027c9c2ec4d4bfb6ad68466273f8f3bc58225e05889359892",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\diagrams\\p26_p26_d2.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "08f83be870d2b0323b1fa17e30b53239ed41711e5eefbdf81c266d24c663d4e1",
+      "sha256_post": "08f83be870d2b0323b1fa17e30b53239ed41711e5eefbdf81c266d24c663d4e1",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\diagrams\\p26_p26_d3.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "ebc5c4ca927b5a4e330da62365dbc7425f5cd3c289027421ab6e7b982e4ddf6d",
+      "sha256_post": "ebc5c4ca927b5a4e330da62365dbc7425f5cd3c289027421ab6e7b982e4ddf6d",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\diagrams\\p26_p26_d4.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "c09c1e3d3ed81b506652b5b227f6e0e3b6427e781b2a8992c05da38eed8928d6",
+      "sha256_post": "c09c1e3d3ed81b506652b5b227f6e0e3b6427e781b2a8992c05da38eed8928d6",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\diagrams\\p13_p13_d1.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "4500137acf9b5188e3e08eb2c6aca539545bd52d95db0174d1a9a00eb9262180",
+      "sha256_post": "4500137acf9b5188e3e08eb2c6aca539545bd52d95db0174d1a9a00eb9262180",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\diagrams\\p22_p22_d1.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "0209f1ec8bd227168a8df1528d07f6741f66273fd722cd68ba461d1295f8c031",
+      "sha256_post": "0209f1ec8bd227168a8df1528d07f6741f66273fd722cd68ba461d1295f8c031",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\diagrams\\p22_p22_d2.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "1f35193460ad50a1d3db68620d03a5b1a01d1d570795df1860aef2c61e197984",
+      "sha256_post": "1f35193460ad50a1d3db68620d03a5b1a01d1d570795df1860aef2c61e197984",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\diagrams\\p22_p22_d3.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "a597e11c0bf9c7acfd508f721c888f220c6e4e7c24bae4f0f55e01e270f89563",
+      "sha256_post": "a597e11c0bf9c7acfd508f721c888f220c6e4e7c24bae4f0f55e01e270f89563",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\diagrams\\p35_p35_d1.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "6e1d383cb95c5a44a0920ec122a07c74f3168a25f410ed8d841937e34a38d229",
+      "sha256_post": "6e1d383cb95c5a44a0920ec122a07c74f3168a25f410ed8d841937e34a38d229",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\diagrams\\p40_p40_d1.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "014a8959143a64bc02fbb469dff60ce191533342e6f442d12d9502edff2b7e52",
+      "sha256_post": "014a8959143a64bc02fbb469dff60ce191533342e6f442d12d9502edff2b7e52",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\diagrams\\p43_p43_d1.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "2663d6439275f340fb15c12da0b2359479812debfdcc0eb31d844c31ed570f1c",
+      "sha256_post": "2663d6439275f340fb15c12da0b2359479812debfdcc0eb31d844c31ed570f1c",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\diagrams\\p43_p43_d2.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "5d8e4cd3f72715f6f441955d66768e5456c83303fc0653a6910746cd65a49371",
+      "sha256_post": "5d8e4cd3f72715f6f441955d66768e5456c83303fc0653a6910746cd65a49371",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\diagrams\\p43_p43_d3.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "d81b6b42e51f490e86d14191e4eb58d802bb356bf8f559a5133a1e9641b92e86",
+      "sha256_post": "d81b6b42e51f490e86d14191e4eb58d802bb356bf8f559a5133a1e9641b92e86",
+      "is_identical": true
+    },
+    {
+      "file_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\diagrams\\p43_p43_d4.png",
+      "file_type": "diagram_image",
+      "sha256_pre": "07034cc00de0a86b67d4588538d1a1ba057ecfe9ebd8713bd93b507661dcd8e1",
+      "sha256_post": "07034cc00de0a86b67d4588538d1a1ba057ecfe9ebd8713bd93b507661dcd8e1",
+      "is_identical": true
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "page_number": 16,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_16.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 /14\n\ne.g., LCM of 15, 24 and 32\n2 | 15, 24, 32\n2 | 15, 12, 16\n2 | 15, 6, 8\n2 | 15, 3, 4\n3 | 15, 3, 2\n  | 5, 1, 2\n∴ Required LCM = 2 × 2 × 2 × 2 × 2 × 3 × 5 = 480\n\nEx. 3 The LCM of 36, 90 and 24 is\n(a) 810 (b) 360 (c) 450 (d) 90\nSol. (b) Using division method,\n2 | 36, 90, 24\n2 | 18, 45, 12\n2 | 9, 45, 6\n3 | 9, 45, 3\n5 | 1, 5, 1\n  | 1, 1, 1\nHence, LCM of 36, 90 and 24 = 2 × 2 × 2 × 3 × 3 × 5 = 360\n\nLCM and HCF of Fractions\nBy converting the given fractions into their simplest form, we can find their HCF and LCM using the following formulas.\n(i) LCM of fractions = (LCM of numerator) / (HCF of denominator)\n(ii) HCF of fractions = (HCF of numerator) / (LCM of denominator)\n• The HCF of fractions is always a fraction but this is not true in case of LCM.\n• The LCM and HCF of decimals can also be obtained from the above formulae (by converting the decimal into fraction).\n\nEx. 4 The LCM of 4 6/9, 1 3/4, 9 3/5 and 3 3/4.\n(a) 4368 (b) 4598 (c) 4366 (d) 4359\nSol. (a) 4 6/9 = 4 2/3 = 14/3, 9 3/5 = 48/5, 3 1/4 = 13/4 and 3/4\nLCM = (LCM of numerators) / (HCF of denominators)\n∴ Required LCM = LCM(14, 48, 13, 3) / HCF(3, 5, 4, 4) = 4368 / 1\n∴ Required LCM = 4368\n\nEx. 5 Find the HCF of 3 24/46 and 4 18/92\n(a) 2/45 (b) 1/46 (c) 5/36 (d) 1/35\nSol. (b) 3 24/46 = 3 12/23 = 81/23\n4 18/92 = 4 9/46 = 193/46\n∴ HCF = (HCF of numerators) / (LCM of denominators)\n∴ Required HCF = HCF(81, 193) / LCM(23, 46) = 1 / 46\n∴ Required HCF = 1 / 46\n\nEx. 6 The LCM of 0.6, 9.6 and 0.12.\n(a) 8.6 (b) 9.6 (c) 9 (d) 10\nSol. (b) Firstly, we convert the decimal into fraction,\n0.6 = 6/10 = 3/5, 9.6 = 96/10 = 48/5\nand 0.12 = 12/100 = 3/25\nNow, we have to find the LCM of 3/5, 48/5 and 3/25\nLCM of fractions = (LCM of numerators) / (HCF of denominators)\n= (LCM of 3, 48 and 3) / (HCF of 5, 5 and 25)\n= 48/5 = 9.6\n\nRelation between HCF, LCM and Two Numbers\nProduct of two numbers = HCF of numbers × LCM of numbers\n\nEx. 7 The product of two numbers is 144 and the HCF of two numbers is 8. Find the LCM of the numbers.\n(a) 18 (b) 15 (c) 19 (d) 12\nSol. (a) Product of numbers = LCM × HCF\n⇒ LCM = (Product of numbers) / HCF\n⇒ LCM = 144 / 8 = 18\n\nImportant Formulae\n■ The greatest number that will divide x, y, z ... leaving the same remainder in each case, is given by HCF of |x - y|, |y - z|, |z - x|, ...\n■ The least number which when divided by x, y and z leaves the same remainder in each case, is given by LCM of (x, y, z) + k.",
+  "math_latex": [
+    "2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 5 = 480",
+    "2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5 = 360",
+    "\\text{LCM of fractions} = \\frac{\\text{LCM of numerator}}{\\text{HCF of denominator}}",
+    "\\text{HCF of fractions} = \\frac{\\text{HCF of numerator}}{\\text{LCM of denominator}}",
+    "4\\frac{6}{9} = 4\\frac{2}{3} = \\frac{14}{3}",
+    "9\\frac{3}{5} = \\frac{48}{5}",
+    "3\\frac{1}{4} = \\frac{13}{4}",
+    "\\frac{3}{4}",
+    "\\text{LCM} = \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}}",
+    "\\frac{\\text{LCM}(14, 48, 13, 3)}{\\text{HCF}(3, 5, 4, 4)} = \\frac{4368}{1}",
+    "3\\frac{24}{46} = 3\\frac{12}{23} = \\frac{81}{23}",
+    "4\\frac{18}{92} = 4\\frac{9}{46} = \\frac{193}{46}",
+    "\\text{HCF} = \\frac{\\text{HCF of numerators}}{\\text{LCM of denominators}}",
+    "\\frac{\\text{HCF}(81, 193)}{\\text{LCM}(23, 46)} = \\frac{1}{46}",
+    "0.6 = \\frac{6}{10} = \\frac{3}{5}",
+    "9.6 = \\frac{96}{10} = \\frac{48}{5}",
+    "0.12 = \\frac{12}{100} = \\frac{3}{25}",
+    "\\frac{\\text{LCM of 3, 48 and 3}}{\\text{HCF of 5, 5 and 25}} = \\frac{48}{5} = 9.6",
+    "\\text{Product of two numbers} = \\text{HCF of numbers} \\times \\text{LCM of numbers}",
+    "\\text{LCM} = \\frac{\\text{Product of numbers}}{\\text{HCF}}",
+    "\\text{LCM} = \\frac{144}{8} = 18",
+    "\\text{HCF of } |x - y|, |y - z|, |z - x|, \\dots",
+    "\\text{LCM of } (x, y, z) + k"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 36, 90 and 24 is",
+      "options": {
+        "a": "810",
+        "b": "360",
+        "c": "450",
+        "d": "90"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Using division method,\n2 | 36, 90, 24\n2 | 18, 45, 12\n2 | 9, 45, 6\n3 | 9, 45, 3\n5 | 1, 5, 1\n  | 1, 1, 1\nHence, LCM of 36, 90 and 24 = $2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5 = 360$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5 = 360"
+      ]
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of $4\\frac{6}{9}$, $1\\frac{3}{4}$, $9\\frac{3}{5}$ and $3\\frac{3}{4}$.",
+      "options": {
+        "a": "4368",
+        "b": "4598",
+        "c": "4366",
+        "d": "4359"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "$4\\frac{6}{9} = 4\\frac{2}{3} = \\frac{14}{3}$, $9\\frac{3}{5} = \\frac{48}{5}$, $3\\frac{1}{4} = \\frac{13}{4}$ and $\\frac{3}{4}$\n$\\text{LCM} = \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}}$\n$\\therefore \\text{Required LCM} = \\frac{\\text{LCM}(14, 48, 13, 3)}{\\text{HCF}(3, 5, 4, 4)} = \\frac{4368}{1}$\n$\\therefore \\text{Required LCM} = 4368$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4\\frac{6}{9} = 4\\frac{2}{3} = \\frac{14}{3}",
+        "9\\frac{3}{5} = \\frac{48}{5}",
+        "3\\frac{1}{4} = \\frac{13}{4}",
+        "\\frac{3}{4}",
+        "\\text{LCM} = \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}}",
+        "\\frac{\\text{LCM}(14, 48, 13, 3)}{\\text{HCF}(3, 5, 4, 4)} = \\frac{4368}{1}"
+      ]
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the HCF of $3\\frac{24}{46}$ and $4\\frac{18}{92}$",
+      "options": {
+        "a": "\\frac{2}{45}",
+        "b": "\\frac{1}{46}",
+        "c": "\\frac{5}{36}",
+        "d": "\\frac{1}{35}"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "$3\\frac{24}{46} = 3\\frac{12}{23} = \\frac{81}{23}$\n$4\\frac{18}{92} = 4\\frac{9}{46} = \\frac{193}{46}$\n$\\therefore \\text{HCF} = \\frac{\\text{HCF of numerators}}{\\text{LCM of denominators}}$\n$\\therefore \\text{Required HCF} = \\frac{\\text{HCF}(81, 193)}{\\text{LCM}(23, 46)} = \\frac{1}{46}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3\\frac{24}{46} = 3\\frac{12}{23} = \\frac{81}{23}",
+        "4\\frac{18}{92} = 4\\frac{9}{46} = \\frac{193}{46}",
+        "\\text{HCF} = \\frac{\\text{HCF of numerators}}{\\text{LCM of denominators}}",
+        "\\frac{\\text{HCF}(81, 193)}{\\text{LCM}(23, 46)} = \\frac{1}{46}"
+      ]
+    },
+    {
+      "item_number": "Ex. 6",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 0.6, 9.6 and 0.12.",
+      "options": {
+        "a": "8.6",
+        "b": "9.6",
+        "c": "9",
+        "d": "10"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Firstly, we convert the decimal into fraction,\n$0.6 = \\frac{6}{10} = \\frac{3}{5}$, $9.6 = \\frac{96}{10} = \\frac{48}{5}$\nand $0.12 = \\frac{12}{100} = \\frac{3}{25}$\nNow, we have to find the LCM of $\\frac{3}{5}$, $\\frac{48}{5}$ and $\\frac{3}{25}$\n$\\text{LCM of fractions} = \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}}$\n$= \\frac{\\text{LCM of 3, 48 and 3}}{\\text{HCF of 5, 5 and 25}} = \\frac{48}{5} = 9.6$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0.6 = \\frac{6}{10} = \\frac{3}{5}",
+        "9.6 = \\frac{96}{10} = \\frac{48}{5}",
+        "0.12 = \\frac{12}{100} = \\frac{3}{25}",
+        "\\frac{\\text{LCM of 3, 48 and 3}}{\\text{HCF of 5, 5 and 25}} = \\frac{48}{5} = 9.6"
+      ]
+    },
+    {
+      "item_number": "Ex. 7",
+      "section_or_subject": "Mathematics",
+      "question_text": "The product of two numbers is 144 and the HCF of two numbers is 8. Find the LCM of the numbers.",
+      "options": {
+        "a": "18",
+        "b": "15",
+        "c": "19",
+        "d": "12"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Product of numbers = $\\text{LCM} \\times \\text{HCF}$\n$\\Rightarrow \\text{LCM} = \\frac{\\text{Product of numbers}}{\\text{HCF}}$\n$\\Rightarrow \\text{LCM} = \\frac{144}{8} = 18$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = \\frac{\\text{Product of numbers}}{\\text{HCF}}",
+        "\\text{LCM} = \\frac{144}{8} = 18"
+      ]
+    }
+  ]
+}

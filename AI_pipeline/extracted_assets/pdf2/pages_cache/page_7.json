@@ -1,0 +1,315 @@
+{
+  "page_number": 7,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_7.png",
+  "page_type": "solutions",
+  "raw_text": "Hints & Solutions\n\n1. (b) (15)^2 + (8)^2 + 2 = 225 + 64 + 2 = 291\n2. (d) (0.5)^2 = 0.5 × 0.5 = 0.25\n3. (a)\n2 | 5 29 (23)\n+2 | 4\n43 | 129\n129\n×\n∴ √529 = 23\n\n4. (c)\n8 | 79 21 (89)\n+8 | 64\n169 | 1521\n+9 | 1521\n×\n∴ √7921 = 89\n\n5. (c) By division method,\n3 | 15 21 (39)\n+3 | 9\n69 | 621\n+9 | 621\n×\n∴ √1521 = 39\n\n6. (d) √(324 / 81) = √((2 × 2 × 3 × 3 × 3 × 3) / (3 × 3 × 3 × 3)) = √((2^2 × 3^4) / 3^4) = √(2^2) = 2\n\n7. (b) √(11 9/81) = √((11 × 81 + 9) / 81) = √(900 / 81) = 30/9 = 10/3\n\n8. (c) First remove the decimal.\n0.4 / 0.9 = 4/9\nNow, √(4/9) = 2/3\n∴ Required answer = 2/3\n\n9. (b) (301)^2 - (300)^2 = (301 + 300)(301 - 300)\n[∵ a^2 - b^2 = (a + b)(a - b)]\n= (601) × 1 = 601\n\n10. (d) We have, √(16/36 + 1/4) = √((16 + 9) / 36) = √(25/36) = 5/6\n\n11. (d) Given, 52 / x = √(169 / 289)\n⇒ x = (52 × 17) / 13 = 68\n\n12. (c) √(16 97/144) × √36 = √((16 × 144 + 97) / 144) × √36 = √(2401 / 144) × √36 = (49 / 12) × 6 = 49/2 = 24.5\n\n13. (a) x = √900 + √0.09 - √0.000009 = 30 + 3/10 - 3/1000 = 30 + 0.3 - 0.003 = 30.297\n\n14. (c) √(625/144) + 11/12 = 25/12 + 11/12 = 36/12 = 3\n\n15. (d) √(0.289 / 0.00121) = √((289 / 121) × (100000 / 1000)) = (17 × 10) / 11 = 170/11\n\n16. (a) √((12^2 + 14^2) / 10000) = (144 + 196) / 100 = 340/100 = 34/10 = 17/5\n\n17. (c) (√225 / 16) × (√256 / 15) × (324 / 18) = (15 / 16) × (16 / 15) × (324 / 18) = 18\n\n18. (c) √(0.49 / 0.25) + √(0.81 / 0.36) = √(49 / 25) + √(81 / 36) = 7/5 + 9/6 = (42 + 45) / 30 = 87/30 = 29/10 = 2 9/10\n\n19. (c) By division method,\n4 | 22 03 (47)\n+4 | 16\n87 | 603\n+7 | 609\n6\n∴ It is clear that 6 is to be added to 2203, to make it a perfect square.\n\n20. (b) By division method,\n1 | 1 32 18 (114)\n+1 | 1\n21 | 32\n+1 | 21\n224 | 1118\n896\n222\nHence, the required number is 222.\n\n21. (c) By prime factorisation method,\n294 = 3 × 2 × 7 × 7\n∴ It is clear that 294 should be multiplied by 3 × 2 = 6, to make the pairs of 2 and 3 and hence to make the resultant number a perfect square.\n\n22. (b) Least number of 4-digits = 1000\nIn finding the square root, we find that\n(31)^2 < 1000 < (32)^2\n∴ Required number = (32)^2 = 1024\n\n23. (b) We have, √(1 - 9/16) = √((1 × 16 + 9) / 16) = √(25 / 16) = √((5 × 5) / (4 × 4)) = 5/4 = 1 1/4",
+  "math_latex": [
+    "(15)^2 + (8)^2 + 2 = 225 + 64 + 2 = 291",
+    "(0.5)^2 = 0.5 \\times 0.5 = 0.25",
+    "\\sqrt{529} = 23",
+    "\\sqrt{7921} = 89",
+    "\\sqrt{1521} = 39",
+    "\\sqrt{\\frac{324}{81}} = \\sqrt{\\frac{2 \\times 2 \\times 3 \\times 3 \\times 3 \\times 3}{3 \\times 3 \\times 3 \\times 3}} = \\sqrt{\\frac{2^2 \\times 3^4}{3^4}} = \\sqrt{2^2} = 2",
+    "\\sqrt{11 \\frac{9}{81}} = \\sqrt{\\frac{11 \\times 81 + 9}{81}} = \\sqrt{\\frac{900}{81}} = \\frac{30}{9} = \\frac{10}{3}",
+    "\\frac{0.4}{0.9} = \\frac{4}{9}",
+    "\\sqrt{\\frac{4}{9}} = \\frac{2}{3}",
+    "(301)^2 - (300)^2 = (301 + 300)(301 - 300)",
+    "a^2 - b^2 = (a + b)(a - b)",
+    "(601) \\times 1 = 601",
+    "\\sqrt{\\frac{16}{36} + \\frac{1}{4}} = \\sqrt{\\frac{16 + 9}{36}} = \\sqrt{\\frac{25}{36}} = \\frac{5}{6}",
+    "\\frac{52}{x} = \\sqrt{\\frac{169}{289}} \\Rightarrow x = \\frac{52 \\times 17}{13} = 68",
+    "\\sqrt{16 \\frac{97}{144}} \\times \\sqrt{36} = \\sqrt{\\frac{16 \\times 144 + 97}{144}} \\times \\sqrt{36} = \\sqrt{\\frac{2401}{144}} \\times \\sqrt{36} = \\frac{49}{12} \\times 6 = \\frac{49}{2} = 24.5",
+    "x = \\sqrt{900} + \\sqrt{0.09} - \\sqrt{0.000009} = 30 + \\frac{3}{10} - \\frac{3}{1000} = 30 + 0.3 - 0.003 = 30.297",
+    "\\sqrt{\\frac{625}{144}} + \\frac{11}{12} = \\frac{25}{12} + \\frac{11}{12} = \\frac{36}{12} = 3",
+    "\\sqrt{\\frac{0.289}{0.00121}} = \\sqrt{\\frac{289}{121} \\times \\frac{100000}{1000}} = \\frac{17 \\times 10}{11} = \\frac{170}{11}",
+    "\\sqrt{\\frac{12^2 + 14^2}{10000}} = \\frac{144 + 196}{100} = \\frac{340}{100} = \\frac{34}{10} = \\frac{17}{5}",
+    "\\frac{\\sqrt{225}}{16} \\times \\frac{\\sqrt{256}}{15} \\times \\frac{324}{18} = \\frac{15}{16} \\times \\frac{16}{15} \\times \\frac{324}{18} = 18",
+    "\\sqrt{\\frac{0.49}{0.25}} + \\sqrt{\\frac{0.81}{0.36}} = \\sqrt{\\frac{49}{25}} + \\sqrt{\\frac{81}{36}} = \\frac{7}{5} + \\frac{9}{6} = \\frac{42 + 45}{30} = \\frac{87}{30} = \\frac{29}{10} = 2 \\frac{9}{10}",
+    "294 = 3 \\times 2 \\times 7 \\times 7",
+    "3 \\times 2 = 6",
+    "(31)^2 < 1000 < (32)^2",
+    "(32)^2 = 1024",
+    "\\sqrt{1 - \\frac{9}{16}} = \\sqrt{\\frac{1 \\times 16 + 9}{16}} = \\sqrt{\\frac{25}{16}} = \\sqrt{\\frac{5 \\times 5}{4 \\times 4}} = \\frac{5}{4} = 1 \\frac{1}{4}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "(15)^2 + (8)^2 + 2 = 225 + 64 + 2 = 291",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(15)^2 + (8)^2 + 2 = 225 + 64 + 2 = 291"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "(0.5)^2 = 0.5 \\times 0.5 = 0.25",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(0.5)^2 = 0.5 \\times 0.5 = 0.25"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "By long division method:\n\\begin{array}{r|l} 2 & 5\\ 29 \\quad (23) \\\\ +2 & 4 \\\\ \\hline 43 & 129 \\\\ & 129 \\\\ \\hline & \\times \\end{array}\n\\therefore \\sqrt{529} = 23",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{529} = 23"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "By long division method:\n\\begin{array}{r|l} 8 & 79\\ 21 \\quad (89) \\\\ +8 & 64 \\\\ \\hline 169 & 1521 \\\\ +9 & 1521 \\\\ \\hline & \\times \\end{array}\n\\therefore \\sqrt{7921} = 89",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{7921} = 89"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "By division method,\n\\begin{array}{r|l} 3 & 15\\ 21 \\quad (39) \\\\ +3 & 9 \\\\ \\hline 69 & 621 \\\\ +9 & 621 \\\\ \\hline & \\times \\end{array}\n\\therefore \\sqrt{1521} = 39",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{1521} = 39"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "\\sqrt{\\frac{324}{81}} = \\sqrt{\\frac{2 \\times 2 \\times 3 \\times 3 \\times 3 \\times 3}{3 \\times 3 \\times 3 \\times 3}} = \\sqrt{\\frac{2^2 \\times 3^4}{3^4}} = \\sqrt{2^2} = 2",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{324}{81}} = \\sqrt{\\frac{2 \\times 2 \\times 3 \\times 3 \\times 3 \\times 3}{3 \\times 3 \\times 3 \\times 3}} = \\sqrt{\\frac{2^2 \\times 3^4}{3^4}} = \\sqrt{2^2} = 2"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "\\sqrt{11\\frac{9}{81}} = \\sqrt{\\frac{11 \\times 81 + 9}{81}} = \\sqrt{\\frac{900}{81}} = \\frac{30}{9} = \\frac{10}{3}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{11\\frac{9}{81}} = \\sqrt{\\frac{11 \\times 81 + 9}{81}} = \\sqrt{\\frac{900}{81}} = \\frac{30}{9} = \\frac{10}{3}"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "First remove the decimal.\n\\frac{0.4}{0.9} = \\frac{4}{9}\nNow, \\sqrt{\\frac{4}{9}} = \\frac{2}{3}\n\\therefore \\text{Required answer} = \\frac{2}{3}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{0.4}{0.9} = \\frac{4}{9}",
+        "\\sqrt{\\frac{4}{9}} = \\frac{2}{3}"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "(301)^2 - (300)^2 = (301 + 300)(301 - 300)\n[\\because a^2 - b^2 = (a+b)(a-b)]\n= (601) \\times 1 = 601",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(301)^2 - (300)^2 = (301 + 300)(301 - 300)",
+        "a^2 - b^2 = (a+b)(a-b)",
+        "(601) \\times 1 = 601"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "We have, \\sqrt{\\frac{16}{36} + \\frac{1}{4}} = \\sqrt{\\frac{16 + 9}{36}} = \\sqrt{\\frac{25}{36}} = \\frac{5}{6}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{16}{36} + \\frac{1}{4}} = \\sqrt{\\frac{16 + 9}{36}} = \\sqrt{\\frac{25}{36}} = \\frac{5}{6}"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Given, \\frac{52}{x} = \\sqrt{\\frac{169}{289}} \\Rightarrow x = \\frac{52 \\times 17}{13} = 68",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{52}{x} = \\sqrt{\\frac{169}{289}} \\Rightarrow x = \\frac{52 \\times 17}{13} = 68"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "\\sqrt{16\\frac{97}{144}} \\times \\sqrt{36} = \\sqrt{\\frac{16 \\times 144 + 97}{144}} \\times \\sqrt{36} = \\sqrt{\\frac{2401}{144}} \\times \\sqrt{36} = \\frac{49}{12} \\times 6 = \\frac{49}{2} = 24.5",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{16\\frac{97}{144}} \\times \\sqrt{36} = \\sqrt{\\frac{16 \\times 144 + 97}{144}} \\times \\sqrt{36} = \\sqrt{\\frac{2401}{144}} \\times \\sqrt{36} = \\frac{49}{12} \\times 6 = \\frac{49}{2} = 24.5"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "x = \\sqrt{900} + \\sqrt{0.09} - \\sqrt{0.000009} = 30 + \\frac{3}{10} - \\frac{3}{1000} = 30 + 0.3 - 0.003 = 30.297",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x = \\sqrt{900} + \\sqrt{0.09} - \\sqrt{0.000009} = 30 + \\frac{3}{10} - \\frac{3}{1000} = 30 + 0.3 - 0.003 = 30.297"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "\\sqrt{\\frac{625}{144}} + \\frac{11}{12} = \\frac{25}{12} + \\frac{11}{12} = \\frac{36}{12} = 3",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{625}{144}} + \\frac{11}{12} = \\frac{25}{12} + \\frac{11}{12} = \\frac{36}{12} = 3"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "\\sqrt{\\frac{0.289}{0.00121}} = \\sqrt{\\frac{289}{121} \\times \\frac{100000}{1000}} = \\frac{17 \\times 10}{11} = \\frac{170}{11}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{0.289}{0.00121}} = \\sqrt{\\frac{289}{121} \\times \\frac{100000}{1000}} = \\frac{17 \\times 10}{11} = \\frac{170}{11}"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "\\sqrt{\\frac{12^2 + 14^2}{10000}} = \\frac{144 + 196}{100} = \\frac{340}{100} = \\frac{34}{10} = \\frac{17}{5}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{12^2 + 14^2}{10000}} = \\frac{144 + 196}{100} = \\frac{340}{100} = \\frac{34}{10} = \\frac{17}{5}"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "\\frac{\\sqrt{225}}{16} \\times \\frac{\\sqrt{256}}{15} \\times \\frac{324}{18} = \\frac{15}{16} \\times \\frac{16}{15} \\times \\frac{324}{18} = 18",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{\\sqrt{225}}{16} \\times \\frac{\\sqrt{256}}{15} \\times \\frac{324}{18} = \\frac{15}{16} \\times \\frac{16}{15} \\times \\frac{324}{18} = 18"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "\\sqrt{\\frac{0.49}{0.25}} + \\sqrt{\\frac{0.81}{0.36}} = \\sqrt{\\frac{49}{25}} + \\sqrt{\\frac{81}{36}} = \\frac{7}{5} + \\frac{9}{6} = \\frac{42 + 45}{30} = \\frac{87}{30} = \\frac{29}{10} = 2\\frac{9}{10}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{0.49}{0.25}} + \\sqrt{\\frac{0.81}{0.36}} = \\sqrt{\\frac{49}{25}} + \\sqrt{\\frac{81}{36}} = \\frac{7}{5} + \\frac{9}{6} = \\frac{42 + 45}{30} = \\frac{87}{30} = \\frac{29}{10} = 2\\frac{9}{10}"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "By division method,\n\\begin{array}{r|l} 4 & 22\\ 03 \\quad (47) \\\\ +4 & 16 \\\\ \\hline 87 & 603 \\\\ +7 & 609 \\\\ \\hline & 6 \\end{array}\n\\therefore \\text{It is clear that 6 is to be added to 2203, to make it a perfect square.}",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "By division method,\n\\begin{array}{r|l} 1 & 1\\ 32\\ 18 \\quad (114) \\\\ +1 & 1 \\\\ \\hline 21 & 32 \\\\ +1 & 21 \\\\ \\hline 224 & 1118 \\\\ & 896 \\\\ \\hline & 222 \\end{array}\nHence, the required number is 222.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "By prime factorisation method,\n294 = 3 \\times 2 \\times 7 \\times 7\n\\therefore \\text{It is clear that 294 should be multiplied by } 3 \\times 2 = 6, \\text{ to make the pairs of 2 and 3 and hence to make the resultant number a perfect square.}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "294 = 3 \\times 2 \\times 7 \\times 7",
+        "3 \\times 2 = 6"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Least number of 4-digits = 1000\nIn finding the square root, we find that\n(31)^2 < 1000 < (32)^2\n\\therefore \\text{Required number} = (32)^2 = 1024",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(31)^2 < 1000 < (32)^2",
+        "(32)^2 = 1024"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "We have, \\sqrt{1 - \\frac{9}{16}} = \\sqrt{\\frac{1 \\times 16 + 9}{16}} = \\sqrt{\\frac{25}{16}} = \\sqrt{\\frac{5 \\times 5}{4 \\times 4}} = \\frac{5}{4} = 1\\frac{1}{4}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{1 - \\frac{9}{16}} = \\sqrt{\\frac{1 \\times 16 + 9}{16}} = \\sqrt{\\frac{25}{16}} = \\sqrt{\\frac{5 \\times 5}{4 \\times 4}} = \\frac{5}{4} = 1\\frac{1}{4}"
+      ]
+    }
+  ]
+}

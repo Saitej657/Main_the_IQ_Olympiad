@@ -1,0 +1,380 @@
+{
+  "page_number": 77,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_77.png",
+  "page_type": "mixed",
+  "raw_text": "Four Fundamental Operations on Whole Numbers 19\n\n23. A number is less than 50, multiple of 7 and have 3 factors. Then the number is JNV 2010\n(a) 14 (b) 42 (c) 49 (d) 70\n\n24. What should be added to 65° to make it a right angle? JNV 2008\n(a) 35° (b) 45° (c) 40° (d) 25°\n\n25. In a well water level was 18 m below. Due to rains water level increased by 3.5 m. What is the water level in the well now? JNV 2008\n(a) 14.5 m (b) 15.6 m (c) 21.5 m (d) 3.5 m\n\n26. What is the greatest four digits number in which all the digits are different? JNV 2007\n(a) 9876 (b) 9768 (c) 9867 (d) 9786\n\n27. 2408 × 200 is equal to JNV 2007\n(a) 480160 (b) 480016 (c) 481600 (d) 461600\n\n28. The product of three numbers is 7980. In which the product of two numbers is 228, then what is the third number? JNV 2007\n(a) 25 (b) 15 (c) 16 (d) 35\n\n29. The sum of the greatest and the smallest 4-digit numbers is JNV 2004\n(a) 8999 (b) 10999 (c) 11110 (d) 111111\n\n30. The product of two numbers is 8192. One of the number is two times the second number, the smaller number is JNV 2004\n(a) 8 (b) 16 (c) 32 (d) 64\n\n31. The smallest odd number formed by the digits 1, 0, 3, 4 and 5 will be JNV 2004\n(a) 10345 (b) 10453 (c) 10543 (d) 10534\n\n32. The number 13013 is divisible by 13. The smallest 5 digit number beginning with 14 and exactly divisible by 13 is JNV 2003\n(a) 14040 (b) 14001 (c) 14014 (d) 14027\n\n33. In a question of division if divisor is 51, quotient 16 and remainder 27, then the dividend will be JNV 2003\n(a) 843 (b) 483 (c) 9 (d) 1393\n\nCorrect Options\n1. (a) 2. (d) 3. (d) 4. (d) 5. (b) 6. (c) 7. (b) 8. (b) 9. (d) 10. (c)\n11. (d) 12. (b) 13. (a) 14. (d) 15. (d) 16. (c) 17. (c) 18. (a) 19. (c) 20. (b)\n21. (d) 22. (a) 23. (b) 24. (d) 25. (a) 26. (a) 27. (c) 28. (d) 29. (b) 30. (d)\n31. (a) 32. (b) 33. (a)\n\nHints & Solutions\nPractice Exercise\n1. (a) 6400 + 3296 + 2448 + 3248\n= (6400 + 3296) + (2448 + 3248)\n= 9696 + 5696 = 15392\n\n2. (a) 847 + 306 + 453 = 847 + (306 + 453)\n= 847 + 759 = 1606\n\n3. (a) 16 × 6 + 16 × 4 = 16 × (6 + 4) = 16 × 10 = 160\n\n4. (b) Given, price of a bucket of 7 mangoes = ₹ 42\nand price of a single mango = ₹ 7\n∴ 108 mangoes = 7 × 15 + 3\n= ₹ (15 × 42 + 3 × 7) = ₹ (630 + 21) = ₹ 651\nHence, Anjali have to pay ₹ 651 to buy 108 mangoes.\n\n5. (c) Let marks obtained by Mohit = x\n∴ Marks obtained by Vikas = x + 5\nMarks obtained by Abhishek = x - 20\nAccording to the question,\nx + x + 5 + x - 20 = 405\n⇒ 3x - 15 = 405\n⇒ 3x = 405 + 15 = 420\n∴ x = 420 / 3 = 140\nHence, marks obtained by Vikas = 140 + 5 = 145",
+  "math_latex": [
+    "65^\\circ",
+    "35^\\circ",
+    "45^\\circ",
+    "40^\\circ",
+    "25^\\circ",
+    "2408 \\times 200",
+    "6400 + 3296 + 2448 + 3248",
+    "= (6400 + 3296) + (2448 + 3248)",
+    "= 9696 + 5696 = 15392",
+    "847 + 306 + 453 = 847 + (306 + 453)",
+    "= 847 + 759 = 1606",
+    "16 \\times 6 + 16 \\times 4 = 16 \\times (6 + 4) = 16 \\times 10 = 160",
+    "\\text{price of a bucket of 7 mangoes} = \\text{₹ } 42",
+    "\\text{price of a single mango} = \\text{₹ } 7",
+    "108 = 7 \\times 15 + 3",
+    "= \\text{₹ } (15 \\times 42 + 3 \\times 7) = \\text{₹ } (630 + 21) = \\text{₹ } 651",
+    "\\text{Mohit} = x",
+    "\\text{Vikas} = x + 5",
+    "\\text{Abhishek} = x - 20",
+    "x + x + 5 + x - 20 = 405",
+    "\\Rightarrow 3x - 15 = 405",
+    "\\Rightarrow 3x = 405 + 15 = 420",
+    "\\therefore x = \\frac{420}{3} = 140",
+    "140 + 5 = 145"
+  ],
+  "tables": [
+    {
+      "table_id": "table_correct_options",
+      "headers": [
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1.",
+          "(a)",
+          "2.",
+          "(d)",
+          "3.",
+          "(d)",
+          "4.",
+          "(d)",
+          "5.",
+          "(b)"
+        ],
+        [
+          "6.",
+          "(c)",
+          "7.",
+          "(b)",
+          "8.",
+          "(b)",
+          "9.",
+          "(d)",
+          "10.",
+          "(c)"
+        ],
+        [
+          "11.",
+          "(d)",
+          "12.",
+          "(b)",
+          "13.",
+          "(a)",
+          "14.",
+          "(d)",
+          "15.",
+          "(d)"
+        ],
+        [
+          "16.",
+          "(c)",
+          "17.",
+          "(c)",
+          "18.",
+          "(a)",
+          "19.",
+          "(c)",
+          "20.",
+          "(b)"
+        ],
+        [
+          "21.",
+          "(d)",
+          "22.",
+          "(a)",
+          "23.",
+          "(b)",
+          "24.",
+          "(d)",
+          "25.",
+          "(a)"
+        ],
+        [
+          "26.",
+          "(a)",
+          "27.",
+          "(c)",
+          "28.",
+          "(d)",
+          "29.",
+          "(b)",
+          "30.",
+          "(d)"
+        ],
+        [
+          "31.",
+          "(a)",
+          "32.",
+          "(b)",
+          "33.",
+          "(a)",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans |\n|---|---|---|---|---|---|---|---|---|---|\n| 1. | (a) | 2. | (d) | 3. | (d) | 4. | (d) | 5. | (b) |\n| 6. | (c) | 7. | (b) | 8. | (b) | 9. | (d) | 10. | (c) |\n| 11. | (d) | 12. | (b) | 13. | (a) | 14. | (d) | 15. | (d) |\n| 16. | (c) | 17. | (c) | 18. | (a) | 19. | (c) | 20. | (b) |\n| 21. | (d) | 22. | (a) | 23. | (b) | 24. | (d) | 25. | (a) |\n| 26. | (a) | 27. | (c) | 28. | (d) | 29. | (b) | 30. | (d) |\n| 31. | (a) | 32. | (b) | 33. | (a) | | | | |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "A number is less than 50, multiple of 7 and have 3 factors. Then the number is",
+      "options": {
+        "(a)": "14",
+        "(b)": "42",
+        "(c)": "49",
+        "(d)": "70"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "What should be added to $65^\\circ$ to make it a right angle?",
+      "options": {
+        "(a)": "35°",
+        "(b)": "45°",
+        "(c)": "40°",
+        "(d)": "25°"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "65^\\circ"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "In a well water level was 18 m below. Due to rains water level increased by 3.5 m. What is the water level in the well now?",
+      "options": {
+        "(a)": "14.5 m",
+        "(b)": "15.6 m",
+        "(c)": "21.5 m",
+        "(d)": "3.5 m"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the greatest four digits number in which all the digits are different?",
+      "options": {
+        "(a)": "9876",
+        "(b)": "9768",
+        "(c)": "9867",
+        "(d)": "9786"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "$2408 \\times 200$ is equal to",
+      "options": {
+        "(a)": "480160",
+        "(b)": "480016",
+        "(c)": "481600",
+        "(d)": "461600"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2408 \\times 200"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "The product of three numbers is 7980. In which the product of two numbers is 228, then what is the third number?",
+      "options": {
+        "(a)": "25",
+        "(b)": "15",
+        "(c)": "16",
+        "(d)": "35"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of the greatest and the smallest 4-digit numbers is",
+      "options": {
+        "(a)": "8999",
+        "(b)": "10999",
+        "(c)": "11110",
+        "(d)": "111111"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "The product of two numbers is 8192. One of the number is two times the second number, the smaller number is",
+      "options": {
+        "(a)": "8",
+        "(b)": "16",
+        "(c)": "32",
+        "(d)": "64"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "The smallest odd number formed by the digits 1, 0, 3, 4 and 5 will be",
+      "options": {
+        "(a)": "10345",
+        "(b)": "10453",
+        "(c)": "10543",
+        "(d)": "10534"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "The number 13013 is divisible by 13. The smallest 5 digit number beginning with 14 and exactly divisible by 13 is",
+      "options": {
+        "(a)": "14040",
+        "(b)": "14001",
+        "(c)": "14014",
+        "(d)": "14027"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "In a question of division if divisor is 51, quotient 16 and remainder 27, then the dividend will be",
+      "options": {
+        "(a)": "843",
+        "(b)": "483",
+        "(c)": "9",
+        "(d)": "1393"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) $6400 + 3296 + 2448 + 3248$\n$= (6400 + 3296) + (2448 + 3248)$\n$= 9696 + 5696 = 15392$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6400 + 3296 + 2448 + 3248",
+        "= (6400 + 3296) + (2448 + 3248)",
+        "= 9696 + 5696 = 15392"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) $847 + 306 + 453 = 847 + (306 + 453)$\n$= 847 + 759 = 1606$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "847 + 306 + 453 = 847 + (306 + 453)",
+        "= 847 + 759 = 1606"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) $16 \\times 6 + 16 \\times 4 = 16 \\times (6 + 4) = 16 \\times 10 = 160$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "16 \\times 6 + 16 \\times 4 = 16 \\times (6 + 4) = 16 \\times 10 = 160"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Given, price of a bucket of 7 mangoes = ₹ 42\nand price of a single mango = ₹ 7\n$\\therefore 108 \\text{ mangoes} = 7 \\times 15 + 3$\n$= \\text{₹ } (15 \\times 42 + 3 \\times 7) = \\text{₹ } (630 + 21) = \\text{₹ } 651$\nHence, Anjali have to pay ₹ 651 to buy 108 mangoes.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "108 = 7 \\times 15 + 3",
+        "= \\text{₹ } (15 \\times 42 + 3 \\times 7) = \\text{₹ } (630 + 21) = \\text{₹ } 651"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) Let marks obtained by Mohit = $x$\n$\\therefore$ Marks obtained by Vikas = $x + 5$\nMarks obtained by Abhishek = $x - 20$\nAccording to the question,\n$x + x + 5 + x - 20 = 405$\n$\\Rightarrow 3x - 15 = 405$\n$\\Rightarrow 3x = 405 + 15 = 420$\n$\\text{x} = \\frac{420}{3} = 140$\nHence, marks obtained by Vikas = $140 + 5 = 145$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "x + 5",
+        "x - 20",
+        "x + x + 5 + x - 20 = 405",
+        "\\Rightarrow 3x - 15 = 405",
+        "\\Rightarrow 3x = 405 + 15 = 420",
+        "\\therefore x = \\frac{420}{3} = 140",
+        "140 + 5 = 145"
+      ]
+    }
+  ]
+}

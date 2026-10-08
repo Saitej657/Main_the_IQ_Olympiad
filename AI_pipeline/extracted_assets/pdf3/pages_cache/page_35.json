@@ -1,0 +1,424 @@
+{
+  "page_number": 35,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_35.png",
+  "page_type": "solutions",
+  "raw_text": "Rashtriya Military School - Class 6 / 80\n\n15. (d) Clearly, P is sitting in front of R.\n16. (c) Clearly, T is to the immediate right of R.\n17. (a) Clearly, M and V are sitting in front of each other.\n18. (d) Following sitting arrangement is formed from the given information,\nArvind\nHemant\nSuman\nAjay\nSanjay\nManoj\nClearly, Hemant is sitting second to the right of Manoj.\n\n19. (a) Following sitting arrangement is formed from the given information,\nAsha\nChitra\nPankaj\nBabita\nNarendra\nParikh\nClearly, Parikh is to the immediate right of Babita.\n\nSol. (Q. Nos. 20 and 21) On the basis of given information, the correct position of persons sitting around the circular table is as follows,\nA\nC\nG\nB\nD\nE\nH\nF\n20. (a) Clearly, F is third to the left of D.\n21. (c) E is sitting between H and D. Hence, statement (c) is not correct.\n\nSol. (Q. Nos. 22-24) On the basis of given information, sitting arrangement is as shown below,\nSonia\nKamini\nDeepti\nMonika\nPoonam\nRadhika\n22. (a) Radhika is opposite to Sonia.\n23. (d) Poonam is sitting left of Deepti.\n24. (d) Sonia is sitting left of Kamini.\n\nSol. (Q. Nos. 25-27) On the basis of given information, sitting arrangement is as shown below,\nP\nU\nS\nT\nR\nQ\n25. (b) R is sitting to the left of S.\n26. (a) U is sitting to opposite to R.\n27. (d) Q is sitting to the left of R.\n\nSol. (Q. Nos. 28 and 29) According to the given information, seating arrangement of the persons is shown below\nC E D B A\n↓ ↓ ↓ ↓ ↓\n↑ ↑ ↑ ↑ ↑\nM O P Q N\nN\nW ← → E\nS\n28. (b) N is sitting third to the right of O.\n29. (d) A and M are diagonally opposite to each other.\n\nSol. (Q. Nos. 30-34) According to the given information, seating arrangement of the persons is shown below\nH\nE\nA\nC\nF\nD\nG\nB\n30. (b) Clearly, A is on the immediate right of F.\n31. (b) Clearly, D is sitting on the immediate left of B.\n32. (a) Clearly, E is on the immediate right of H.\n33. (c) Clearly, B is third to the left of A.\n34. (b) Clearly, the immediate neighbour of E is H and C.\n\nSol. (Q. Nos. 35-38) According to the information given in the question, the arrangement is as follows\nC E D B A\n↓ ↓ ↓ ↓ ↓ ↓ South\n↑ ↑ ↑ ↑ ↑ ↑ North\nM O P Q N\n35. (a) N is sitting to third to the right of O.\n36. (d) In the original arrangement, 'A' is sitting just opposite to 'N'.\n37. (a) According to the question, the new arrangement is as follows\nC B D Q A\n↓ ↓ ↓ ↓ ↓ ↓ South\n↑ ↑ ↑ ↑ ↑ ↑ North\nM O P E N\nThe person opposite to 'O' is 'B' and 'Q' is second to the left of B.\n38. (b) According to the question, the new arrangement is as follows\nC A D Q E\n↓ ↓ ↓ ↓ ↓ ↓ South\n↑ ↑ ↑ ↑ ↑ ↑ North\nM P O B N\nSecond to the right of 'P' is 'B', 'Q' is opposite to 'B' and the person who is second to the right of 'Q' is 'A'.",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p35_d1",
+      "bounding_box_norm": [
+        197,
+        107,
+        295,
+        305
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "A circular seating diagram with 6 people facing inward: Hemant (top), Sanjay (right), Manoj (bottom-right), Ajay (bottom), Suman (left), Arvind (top-left)."
+    },
+    {
+      "diagram_id": "p35_d2",
+      "bounding_box_norm": [
+        367,
+        126,
+        442,
+        283
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "A circular seating diagram with 6 people facing inward: Asha (top), Pankaj (top-right), Narendra (bottom-right), Parikh (bottom), Babita (bottom-left), Chitra (top-left)."
+    },
+    {
+      "diagram_id": "p35_d3",
+      "bounding_box_norm": [
+        528,
+        128,
+        626,
+        269
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "illustration",
+      "visual_description": "A circular seating diagram with 8 positions labeled counter-clockwise/clockwise: A (top), C (top-right), G (right), B (bottom-right), D (bottom), E (bottom-left), H (left), F (top-left)."
+    },
+    {
+      "diagram_id": "p35_d4",
+      "bounding_box_norm": [
+        78,
+        451,
+        142,
+        617
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "illustration",
+      "visual_description": "A circular seating arrangement showing Sonia (top), Deepti (top-right), Poonam (right), Radhika (bottom), Monika (left), Kamini (top-left)."
+    },
+    {
+      "diagram_id": "p35_d5",
+      "bounding_box_norm": [
+        241,
+        471,
+        311,
+        558
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "illustration",
+      "visual_description": "A circular seating diagram with 6 positions labeled P (top), S (top-right), R (right), Q (bottom), T (left), U (top-left) with arrows pointing inward."
+    },
+    {
+      "diagram_id": "p35_d6",
+      "bounding_box_norm": [
+        433,
+        401,
+        497,
+        655
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "illustration",
+      "visual_description": "Two parallel rows of 5 persons each: top row C, E, D, B, A facing South (down arrows); bottom row M, O, P, Q, N facing North (up arrows). A compass directions diagram (N, S, W, E) is on the right."
+    },
+    {
+      "diagram_id": "p35_d7",
+      "bounding_box_norm": [
+        627,
+        448,
+        737,
+        608
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "illustration",
+      "visual_description": "An 8-person circular seating diagram with letters H (top), A (top-right), F (right), G (bottom-right), B (bottom), D (bottom-left), C (left), E (top-left)."
+    },
+    {
+      "diagram_id": "p35_d8",
+      "bounding_box_norm": [
+        278,
+        725,
+        349,
+        948
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "illustration",
+      "visual_description": "Two parallel rows of 5 persons facing opposite directions: top row C, E, D, B, A facing South; bottom row M, O, P, Q, N facing North."
+    },
+    {
+      "diagram_id": "p35_d9",
+      "bounding_box_norm": [
+        454,
+        725,
+        532,
+        946
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "Two parallel rows facing South and North: top row C, B, D, Q, A facing South; bottom row M, O, P, E, N facing North."
+    },
+    {
+      "diagram_id": "p35_d10",
+      "bounding_box_norm": [
+        601,
+        723,
+        674,
+        945
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Two parallel rows facing South and North: top row C, A, D, Q, E facing South; bottom row M, P, O, B, N facing North."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Clearly, P is sitting in front of R.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Clearly, T is to the immediate right of R.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Clearly, M and V are sitting in front of each other.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Following sitting arrangement is formed from the given information,\n[Diagram]\nClearly, Hemant is sitting second to the right of Manoj.",
+      "associated_diagram_ids": [
+        "p35_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Following sitting arrangement is formed from the given information,\n[Diagram]\nClearly, Parikh is to the immediate right of Babita.",
+      "associated_diagram_ids": [
+        "p35_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (Q. Nos. 20 and 21) On the basis of given information, the correct position of persons sitting around the circular table is as follows,\n[Diagram]\nClearly, F is third to the left of D.",
+      "associated_diagram_ids": [
+        "p35_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "E is sitting between H and D. Hence, statement (c) is not correct.",
+      "associated_diagram_ids": [
+        "p35_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (Q. Nos. 22-24) On the basis of given information, sitting arrangement is as shown below,\n[Diagram]\nRadhika is opposite to Sonia.",
+      "associated_diagram_ids": [
+        "p35_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Poonam is sitting left of Deepti.",
+      "associated_diagram_ids": [
+        "p35_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Sonia is sitting left of Kamini.",
+      "associated_diagram_ids": [
+        "p35_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (Q. Nos. 25-27) On the basis of given information, sitting arrangement is as shown below,\n[Diagram]\nR is sitting to the left of S.",
+      "associated_diagram_ids": [
+        "p35_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "U is sitting to opposite to R.",
+      "associated_diagram_ids": [
+        "p35_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Q is sitting to the left of R.",
+      "associated_diagram_ids": [
+        "p35_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (Q. Nos. 28 and 29) According to the given information, seating arrangement of the persons is shown below\n[Diagram]\nN is sitting third to the right of O.",
+      "associated_diagram_ids": [
+        "p35_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "A and M are diagonally opposite to each other.",
+      "associated_diagram_ids": [
+        "p35_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (Q. Nos. 30-34) According to the given information, seating arrangement of the persons is shown below\n[Diagram]\nClearly, A is on the immediate right of F.",
+      "associated_diagram_ids": [
+        "p35_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Clearly, D is sitting on the immediate left of B.",
+      "associated_diagram_ids": [
+        "p35_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Clearly, E is on the immediate right of H.",
+      "associated_diagram_ids": [
+        "p35_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Clearly, B is third to the left of A.",
+      "associated_diagram_ids": [
+        "p35_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Clearly, the immediate neighbour of E is H and C.",
+      "associated_diagram_ids": [
+        "p35_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (Q. Nos. 35-38) According to the information given in the question, the arrangement is as follows\n[Diagram]\nN is sitting to third to the right of O.",
+      "associated_diagram_ids": [
+        "p35_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "In the original arrangement, 'A' is sitting just opposite to 'N'.",
+      "associated_diagram_ids": [
+        "p35_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question, the new arrangement is as follows\n[Diagram]\nThe person opposite to 'O' is 'B' and 'Q' is second to the left of B.",
+      "associated_diagram_ids": [
+        "p35_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "According to the question, the new arrangement is as follows\n[Diagram]\nSecond to the right of 'P' is 'B', 'Q' is opposite to 'B' and the person who is second to the right of 'Q' is 'A'.",
+      "associated_diagram_ids": [
+        "p35_d10"
+      ],
+      "math_latex": []
+    }
+  ]
+}

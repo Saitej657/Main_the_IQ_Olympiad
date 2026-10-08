@@ -1,0 +1,254 @@
+{
+  "page_number": 36,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_36.png",
+  "page_type": "mixed",
+  "raw_text": "122\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n19. To study the graph say that, what per cent of the student in English has passed?\n\nIn different subjects, the number of passed students in a class of 40 students. JNV 2007\n(a) 36.5\n(b) 37.5\n(c) 36\n(d) 37\n\n20. From the graph, calculate how many questions do C and D solve more than A, B and E? JNV 2004\n(a) 3\n(b) 4\n(c) 10\n(d) 14\n\nCorrect Options\n1. (c)\n2. (a)\n3. (a)\n4. (c)\n5. (b)\n6. (a)\n7. (d)\n8. (b)\n9. (d)\n10. (b)\n11. (d)\n12. (b)\n13. (c)\n14. (c)\n15. (c)\n16. (a)\n17. (b)\n18. (b)\n19. (b)\n20. (b)\n\nHints & Solutions\nPractice Exercise\n\n1. (a) Sale of articles in February = 4 × 3 = 12 dozen\nSale of February in rupees = 12 × 150 = ₹ 1800\nSale of articles in April = 2 × 3 = 6 dozen\nSale of April in rupees = 6 × 150 = ₹ 900\nTotal sale of February and April = 1800 + 900 = ₹ 2700\n\n2. (b) Pages typed by the typist on Monday = 3 × 10 = 30 pages\nPages typed by typist on Thursday = 5 × 10 = 50 pages\nPages typed by typist on Sunday = 1 × 10 = 10 pages\nTotal number of typed pages = 30 + 50 + 10 = 90 pages\n∴ Required average = Number of typed pages / Number of days\n= 90 / 3 = 30 pages\n\n3. (c) Speed of car at Delhi = 120 km/h\nSpeed of car at Goa = 160 km/h\n∴ Required difference = 160 - 120 = 40 km/h\n\n4. (d) Speed of car at Agra = 60 km/h\nSpeed of car at Meerut = 100 km/h\nSum of speed = 60 + 100 = 160 km/h\nClearly, sum of speed is equal to the speed at Goa city.\n\n5. (b) Production of tea in year 2001 = 20 tonne\nProduction of tea in year 2002 = 30 tonne\nTotal production = 20 + 30 = 50 tonne\nClearly, production of year 2001 and 2002 is equal to the production of year 2003.\n\n6. (d) Sale of a day by Ramdas\n= Sale of Fan + TV + CD + DVD + Iron\n= 30 + 60 + 45 + 15 + 75 = 225 items\n∴ Number of days in month July = 31 days\n∴ Required sale = 225 × 31 = 6975 items\n\n7. (d) Jogging by Ayush in a day = 500 m\nJogging by Ayush in 15 days = 500 × 15 = 7500 m\n= 7500 / 1000 = 7.5 km [∵ 1000 m = 1 km]",
+  "math_latex": [
+    "4 \\times 3 = 12",
+    "12 \\times 150 = \\text{₹}1800",
+    "2 \\times 3 = 6",
+    "6 \\times 150 = \\text{₹}900",
+    "1800 + 900 = \\text{₹}2700",
+    "3 \\times 10 = 30",
+    "5 \\times 10 = 50",
+    "1 \\times 10 = 10",
+    "30 + 50 + 10 = 90",
+    "\\text{Required average} = \\frac{\\text{Number of typed pages}}{\\text{Number of days}} = \\frac{90}{3} = 30",
+    "160 - 120 = 40\\text{ km/h}",
+    "60 + 100 = 160\\text{ km/h}",
+    "20 + 30 = 50\\text{ tonne}",
+    "30 + 60 + 45 + 15 + 75 = 225",
+    "225 \\times 31 = 6975",
+    "500 \\times 15 = 7500\\text{ m}",
+    "\\frac{7500}{1000} = 7.5\\text{ km}",
+    "1000\\text{ m} = 1\\text{ km}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q. No.",
+        "Option",
+        "Q. No.",
+        "Option",
+        "Q. No.",
+        "Option",
+        "Q. No.",
+        "Option",
+        "Q. No.",
+        "Option"
+      ],
+      "rows": [
+        [
+          "1.",
+          "(c)",
+          "2.",
+          "(a)",
+          "3.",
+          "(a)",
+          "4.",
+          "(c)",
+          "5.",
+          "(b)"
+        ],
+        [
+          "6.",
+          "(a)",
+          "7.",
+          "(d)",
+          "8.",
+          "(b)",
+          "9.",
+          "(d)",
+          "10.",
+          "(b)"
+        ],
+        [
+          "11.",
+          "(d)",
+          "12.",
+          "(b)",
+          "13.",
+          "(c)",
+          "14.",
+          "(c)",
+          "15.",
+          "(c)"
+        ],
+        [
+          "16.",
+          "(a)",
+          "17.",
+          "(b)",
+          "18.",
+          "(b)",
+          "19.",
+          "(b)",
+          "20.",
+          "(b)"
+        ]
+      ],
+      "markdown": "| 1. | (c) | 2. | (a) | 3. | (a) | 4. | (c) | 5. | (b) |\n|---|---|---|---|---|---|---|---|---|---|\n| 6. | (a) | 7. | (d) | 8. | (b) | 9. | (d) | 10. | (b) |\n| 11. | (d) | 12. | (b) | 13. | (c) | 14. | (c) | 15. | (c) |\n| 16. | (a) | 17. | (b) | 18. | (b) | 19. | (b) | 20. | (b) |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p36_d1",
+      "bounding_box_norm": [
+        112,
+        160,
+        287,
+        420
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "chart",
+      "visual_description": "A bar chart showing passed students across five subjects: Sanskrit, Maths, Science, English, Social Science. Y-axis ranges from 0 to 40 in steps of 10. English has a height of 15."
+    },
+    {
+      "diagram_id": "p36_d2",
+      "bounding_box_norm": [
+        112,
+        650,
+        255,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "chart",
+      "visual_description": "A bar chart showing number of questions solved by students A, B, C, D, E. Y-axis represents Number of Questions Solved (2, 4, 6, 8, 10, 12, 14). Heights are: A=4, B=10, C=14, D=12, E=8."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "To study the graph say that, what per cent of the student in English has passed?\nIn different subjects, the number of passed students in a class of 40 students.",
+      "options": {
+        "a": "36.5",
+        "b": "37.5",
+        "c": "36",
+        "d": "37"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "From the graph, calculate how many questions do C and D solve more than A, B and E?",
+      "options": {
+        "a": "3",
+        "b": "4",
+        "c": "10",
+        "d": "14"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Sale of articles in February = 4 × 3 = 12 dozen\nSale of February in rupees = 12 × 150 = ₹ 1800\nSale of articles in April = 2 × 3 = 6 dozen\nSale of April in rupees = 6 × 150 = ₹ 900\nTotal sale of February and April = 1800 + 900 = ₹ 2700",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 \\times 3 = 12",
+        "12 \\times 150 = \\text{₹}1800",
+        "2 \\times 3 = 6",
+        "6 \\times 150 = \\text{₹}900",
+        "1800 + 900 = \\text{₹}2700"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Pages typed by the typist on Monday = 3 × 10 = 30 pages\nPages typed by typist on Thursday = 5 × 10 = 50 pages\nPages typed by typist on Sunday = 1 × 10 = 10 pages\nTotal number of typed pages = 30 + 50 + 10 = 90 pages\n∴ Required average = \\frac{\\text{Number of typed pages}}{\\text{Number of days}} = \\frac{90}{3} = 30\\text{ pages}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 \\times 10 = 30",
+        "5 \\times 10 = 50",
+        "1 \\times 10 = 10",
+        "30 + 50 + 10 = 90",
+        "\\text{Required average} = \\frac{\\text{Number of typed pages}}{\\text{Number of days}} = \\frac{90}{3} = 30"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Speed of car at Delhi = 120 km/h\nSpeed of car at Goa = 160 km/h\n∴ Required difference = 160 - 120 = 40 km/h",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "160 - 120 = 40\\text{ km/h}"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Speed of car at Agra = 60 km/h\nSpeed of car at Meerut = 100 km/h\nSum of speed = 60 + 100 = 160 km/h\nClearly, sum of speed is equal to the speed at Goa city.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "60 + 100 = 160\\text{ km/h}"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Production of tea in year 2001 = 20 tonne\nProduction of tea in year 2002 = 30 tonne\nTotal production = 20 + 30 = 50 tonne\nClearly, production of year 2001 and 2002 is equal to the production of year 2003.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20 + 30 = 50\\text{ tonne}"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Sale of a day by Ramdas = Sale of Fan + TV + CD + DVD + Iron = 30 + 60 + 45 + 15 + 75 = 225 items\n∴ Number of days in month July = 31 days\n∴ Required sale = 225 × 31 = 6975 items",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "30 + 60 + 45 + 15 + 75 = 225",
+        "225 \\times 31 = 6975"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Jogging by Ayush in a day = 500 m\nJogging by Ayush in 15 days = 500 × 15 = 7500 m = \\frac{7500}{1000} = 7.5\\text{ km} [\\because 1000\\text{ m} = 1\\text{ km}]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "500 \\times 15 = 7500\\text{ m}",
+        "\\frac{7500}{1000} = 7.5\\text{ km}",
+        "1000\\text{ m} = 1\\text{ km}"
+      ]
+    }
+  ]
+}

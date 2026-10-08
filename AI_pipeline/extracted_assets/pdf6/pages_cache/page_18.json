@@ -1,0 +1,128 @@
+{
+  "page_number": 18,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_18.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 04 Mirror Image and Water Image\n\nThe reflection of an object into the mirror is called mirror image or we can say that the figure obtained by putting a mirror in front of the real figure is called mirror image.\nThe questions based on mirror image are divided in two parts, i.e. first part which is known as question figure and in second part there are four answer figures. The student is required to find out the correct mirror image of the given problem figure.\nGenerally in examination, two types of questions are asked based on Mirror Image.\n\n1. Based on Vertical Mirror\nIn such questions, a vertical mirror is placed to the left or right side of an object and standard form of mirror image is formed.\nHere, the Left Hand Side (LHS) and Right Hand Side (RHS) of an object interchange their places, while top and bottom remains constant. Vertical mirror image is obtained by lateral inversion of the object.\n\nObject | Mirror | Mirror Image\nInterchange LHS <---> RHS\nTop / Bottom Unchanged\n\nNote If position of mirror is not clear in the question, then use the mirror at the right side of an object.\n\nRemember This !\nWhen mirror placed left or right of object, then\n• Unchanged image of capital letters are A, H, I, M, O, T, U, V, W, X and Y.\n• Unchanged image of small letters are i, l, o, v, w and x.\n• Unchanged image of numbers are 0 and 8.\n\nDirections (Ex. Nos. 1-3) In these questions, there is a question figure on the left side and four answer figure marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.\n\nEx 1 Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (c) Answer figure (c) is the correct mirror image of the question figure.\n\nEx 2 Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (d) Answer figure (d) is the correct mirror image of the question figure.\n\nEx 3 Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (d) Answer figure (d) is the correct mirror image of the question figure.\n\n2. Based on Horizontal Mirror\nIn such questions, a horizontal mirror is placed at the top or bottom of the object and the image, so obtained is like the water mirror.",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p18_d1",
+      "bounding_box_norm": [
+        611,
+        107,
+        715,
+        492
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Diagram illustrating lateral inversion by a vertical mirror: An object (a stick figure with a circle head and arms) facing a vertical mirror line, and its mirror image. Annotation shows 'Interchange LHS <---> RHS' horizontally and 'Top Unchanged', 'Bottom Unchanged' vertically."
+    },
+    {
+      "diagram_id": "p18_d2",
+      "bounding_box_norm": [
+        409,
+        542,
+        490,
+        936
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex 1",
+      "diagram_type": "grid",
+      "visual_description": "Ex 1 Question Figure shows a box with symbols (arrows, heart, vertical lines) next to vertical mirror line XY. Answer figures (a), (b), (c), (d) show different mirrored orientations of the box and symbols."
+    },
+    {
+      "diagram_id": "p18_d3",
+      "bounding_box_norm": [
+        533,
+        542,
+        614,
+        955
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex 2",
+      "diagram_type": "grid",
+      "visual_description": "Ex 2 Question Figure shows a 2x3 grid of digits (3 8, 9 6, 8 3) next to vertical mirror XY. Answer figures (a), (b), (c), (d) display various combinations of laterally inverted grid numbers."
+    },
+    {
+      "diagram_id": "p18_d4",
+      "bounding_box_norm": [
+        655,
+        542,
+        738,
+        966
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex 3",
+      "diagram_type": "illustration",
+      "visual_description": "Ex 3 Question Figure shows a circle divided horizontally with text 'FDN4' inside, next to mirror XY. Answer figures (a), (b), (c), (d) show different mirror image variations of the letters and number inside the circle."
+    },
+    {
+      "diagram_id": "p18_d5",
+      "bounding_box_norm": [
+        774,
+        889,
+        866,
+        988
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Diagram demonstrating horizontal mirror image (water image): Object stick figure above a horizontal mirror line, and its upside-down inverted mirror image below."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex 1",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Directions (Ex. Nos. 1-3) In these questions, there is a question figure on the left side and four answer figure marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.\nEx 1 Ques. Fig. Ans. Fig.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Sol. (c) Answer figure (c) is the correct mirror image of the question figure.",
+      "associated_diagram_ids": [
+        "p18_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex 2",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Ex 2 Ques. Fig. Ans. Fig.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Sol. (d) Answer figure (d) is the correct mirror image of the question figure.",
+      "associated_diagram_ids": [
+        "p18_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex 3",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Ex 3 Ques. Fig. Ans. Fig.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Sol. (d) Answer figure (d) is the correct mirror image of the question figure.",
+      "associated_diagram_ids": [
+        "p18_d4"
+      ],
+      "math_latex": []
+    }
+  ]
+}

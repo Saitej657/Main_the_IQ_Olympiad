@@ -1,0 +1,277 @@
+{
+  "page_number": 79,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_79.png",
+  "page_type": "solutions",
+  "raw_text": "Four Fundamental Operations on Whole Numbers | 21\n\n27. (a) 18) 15763 (875\n144\n---\n136\n126\n---\n103\n90\n---\n13\n∴ The least number that should be added = (18 - 13) = 5\n\n28. (b) Let the number be N.\nN = 225Q + 32, where Q is the quotient can have the values 1, 2, 3, etc.\nN = 15 × 15Q + (15 × 2) + 2\nDivided N by 15, we can see that the remainder is 2.\n\n29. (b) Let the number = N\n(i) When the number divided by 5 gives remainder of 3.\n∴ N = 5P + 3\n(ii) When the number divided by 7 gives remainder of 4.\n∴ N = 7q + 4\nHere, in successive division the quotient from 1st division is divided by second number.\n∴ the number can be written as\nN = 5(7q + 4) + 3\n= 35q + 20 + 3 = 35q + 23\nHence, if the number is divided by 35, Remainder = 23.\n\n30. (a) Product of unit's digit = 6 × 1 = 6\n∴ Required digit = 6\n\n31. (d) Unit's digit of (2467)^153 × (341)^72\n= unit's digit of (7)^153 × (1)^72\n= unit's digit of (7)^(38 × 4 + 1) × 1\n= 7 × 1 = 7\n\n32. (b) (163 × 87 × * × 239\nThe unit digit in product of 3, *, 9 should be 3.\n∴ The required number of * should be 3.\n∵ 3 × 3 × 9 = 81\n\n33. (c) Unit's digit in (337)^337 = unit's digit in (7)^337\n= unit's digit in (7)^(84 × 4 + 1)\n= unit digit in (7)^1 = 7\n\nJNV PYQs Section\n\n1. (a) According to the question,\nDividend = Divisor × Quotient + Remainder\n= 51 × 16 + 27\n= 816 + 27 = 843\n\n2. (d) A number with 4 or more digits is divisible by 8 if the last three digits of number are divisible by 8.\n\n3. (d) If the sum of digits of a number is subtracted from the number, then the resulting number is always divisible by 9.\ne.g. Let 10x + y is a two digit number.\nThen, 10x + y - (x + y) = 9x, it is divisible by 9 and let 100x + 10y + z is a three digit number, then\n100x + 10y + z - (x + y + z) = 99x + 9y or 9(11x + y), it is divisible by 9.\n\n4. (d) Option (a), 50 - (100 ÷ 4) = 50 - 25 = 25,\nOption (b), 20 + (20 ÷ 4) = 20 + 5 = 25,\nOption (c), 10 + (5 × 2) + (10 - 5) = 10 + 10 + 5 = 25,\nOption (d), 24 + (2 × 1) = 24 + 2 = 26 ≠ 25\nHence, option (d) is the correct answer.\n\n5. (b) According to the question,\n∴ Required answer = (-1) × (-1)^100 = (-1)^101 = -1\n\n6. (c) Price of packet of 5 apples is ₹ 25.\nPrice of a single apple = ₹ 6\nNow, 27 apples = 5 packet + 2 apples\n= 5 × 25 + 2 × 6 = 125 + 12 = ₹ 137\n∴ Price of 27 apples = ₹ 137\n\n7. (b) Let marks obtained by Kaku = x\nMarks obtained by Raman = x + 3\nMarks obtained by Bakshi = x + 7\nAccording to the question,\nx + x + 3 + x + 7 = 76\n3x + 10 = 76\n⇒ 3x = 66 ⇒ x = 22\n∴ Marks obtains by Raman = x + 3 = 22 + 3 = 25\n\n8. (b) Let the marks obtained by Shyam be x.\nThen, marks obtained by Ram = x + 8\nand marks obtained by Anil = x + 8 + 4 = x + 12\nAccording to the question,\nx + x + 8 + x + 12 = 128\n⇒ 3x + 20 = 128\n⇒ 3x = 108 ⇒ x = 36\nSo, marks obtained by Ram = x + 8 = 36 + 8 = 44\n\n9. (d) Suppose Ram's weight = x kg\nThen, Rajesh's weight = (x - 5) kg\nand Neha's weight = (x + 3) kg\nThen, x + (x - 5) + (x + 3) = 103\n⇒ 3x - 2 = 103\n⇒ 3x = 105\n∴ x = 105 / 3 = 35 kg\nSo, the weight of Ram is 35 kg.",
+  "math_latex": [
+    "18 - 13 = 5",
+    "N = 225Q + 32",
+    "N = 15 \\times 15Q + (15 \\times 2) + 2",
+    "N = 5P + 3",
+    "N = 7q + 4",
+    "N = 5(7q + 4) + 3",
+    "= 35q + 20 + 3 = 35q + 23",
+    "6 \\times 1 = 6",
+    "(2467)^{153} \\times (341)^{72}",
+    "(7)^{153} \\times (1)^{72}",
+    "(7)^{38 \\times 4 + 1} \\times 1",
+    "7 \\times 1 = 7",
+    "163 \\times 87 \\times * \\times 239",
+    "3 \\times 3 \\times 9 = 81",
+    "(337)^{337} = (7)^{337}",
+    "(7)^{84 \\times 4 + 1}",
+    "(7)^1 = 7",
+    "\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}",
+    "= 51 \\times 16 + 27",
+    "= 816 + 27 = 843",
+    "10x + y",
+    "10x + y - (x + y) = 9x",
+    "100x + 10y + z",
+    "100x + 10y + z - (x + y + z) = 99x + 9y",
+    "9(11x + y)",
+    "50 - (100 \\div 4) = 50 - 25 = 25",
+    "20 + (20 \\div 4) = 20 + 5 = 25",
+    "10 + (5 \\times 2) + (10 - 5) = 10 + 10 + 5 = 25",
+    "24 + (2 \\times 1) = 24 + 2 = 26 \\neq 25",
+    "(-1) \\times (-1)^{100} = (-1)^{101} = -1",
+    "5 \\times 25 + 2 \\times 6 = 125 + 12 = 137",
+    "x + x + 3 + x + 7 = 76",
+    "3x + 10 = 76",
+    "3x = 66",
+    "x = 22",
+    "x + 3 = 22 + 3 = 25",
+    "x + x + 8 + x + 12 = 128",
+    "3x + 20 = 128",
+    "3x = 108",
+    "x = 36",
+    "x + 8 = 36 + 8 = 44",
+    "x + (x - 5) + (x + 3) = 103",
+    "3x - 2 = 103",
+    "3x = 105",
+    "x = \\frac{105}{3} = 35"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "27",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "18) 15763 (875\n    144\n    ---\n    136\n    126\n    ---\n    103\n     90\n    ---\n     13\n∴ The least number that should be added = $(18 - 13) = 5$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "18 - 13 = 5"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Let the number be $N$.\n$N = 225Q + 32$, where $Q$ is the quotient can have the values 1, 2, 3, etc.\n$N = 15 \\times 15Q + (15 \\times 2) + 2$\nDivided $N$ by 15, we can see that the remainder is 2.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "N = 225Q + 32",
+        "N = 15 \\times 15Q + (15 \\times 2) + 2"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Let the number $= N$\n(i) When the number divided by 5 gives remainder of 3.\n∴ $N = 5P + 3$\n(ii) When the number divided by 7 gives remainder of 4.\n∴ $N = 7q + 4$\nHere, in successive division the quotient from 1st division is divided by second number.\n∴ the number can be written as\n$N = 5(7q + 4) + 3$\n$= 35q + 20 + 3 = 35q + 23$\nHence, if the number is divided by 35, Remainder $= 23$.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "N = 5P + 3",
+        "N = 7q + 4",
+        "N = 5(7q + 4) + 3",
+        "= 35q + 20 + 3 = 35q + 23"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Product of unit's digit $= 6 \\times 1 = 6$\n∴ Required digit $= 6$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 \\times 1 = 6"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Unit's digit of $(2467)^{153} \\times (341)^{72}$\n$= \\text{unit's digit of } (7)^{153} \\times (1)^{72}$\n$= \\text{unit's digit of } (7)^{38 \\times 4 + 1} \\times 1$\n$= 7 \\times 1 = 7$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(2467)^{153} \\times (341)^{72}",
+        "(7)^{153} \\times (1)^{72}",
+        "(7)^{38 \\times 4 + 1} \\times 1",
+        "7 \\times 1 = 7"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "$(163 \\times 87 \\times * \\times 239$\nThe unit digit in product of 3, *, 9 should be 3.\n∴ The required number of * should be 3.\n∵ $3 \\times 3 \\times 9 = 81$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "163 \\times 87 \\times * \\times 239",
+        "3 \\times 3 \\times 9 = 81"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Unit's digit in $(337)^{337} = \\text{unit's digit in } (7)^{337}$\n$= \\text{unit's digit in } (7)^{84 \\times 4 + 1}$\n$= \\text{unit digit in } (7)^1 = 7$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(337)^{337} = (7)^{337}",
+        "(7)^{84 \\times 4 + 1}",
+        "(7)^1 = 7"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question,\n$\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}$\n$= 51 \\times 16 + 27$\n$= 816 + 27 = 843$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}",
+        "= 51 \\times 16 + 27",
+        "= 816 + 27 = 843"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "A number with 4 or more digits is divisible by 8 if the last three digits of number are divisible by 8.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "If the sum of digits of a number is subtracted from the number, then the resulting number is always divisible by 9.\ne.g. Let $10x + y$ is a two digit number.\nThen, $10x + y - (x + y) = 9x$, it is divisible by 9 and let $100x + 10y + z$ is a three digit number, then\n$100x + 10y + z - (x + y + z) = 99x + 9y$ or $9(11x + y)$, it is divisible by 9.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10x + y",
+        "10x + y - (x + y) = 9x",
+        "100x + 10y + z",
+        "100x + 10y + z - (x + y + z) = 99x + 9y",
+        "9(11x + y)"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Option (a), $50 - (100 \\div 4) = 50 - 25 = 25$,\nOption (b), $20 + (20 \\div 4) = 20 + 5 = 25$,\nOption (c), $10 + (5 \\times 2) + (10 - 5) = 10 + 10 + 5 = 25$,\nOption (d), $24 + (2 \\times 1) = 24 + 2 = 26 \\neq 25$\nHence, option (d) is the correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50 - (100 \\div 4) = 50 - 25 = 25",
+        "20 + (20 \\div 4) = 20 + 5 = 25",
+        "10 + (5 \\times 2) + (10 - 5) = 10 + 10 + 5 = 25",
+        "24 + (2 \\times 1) = 24 + 2 = 26 \\neq 25"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "According to the question,\n∴ Required answer $= (-1) \\times (-1)^{100} = (-1)^{101} = -1$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(-1) \\times (-1)^{100} = (-1)^{101} = -1"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Price of packet of 5 apples is ₹ 25.\nPrice of a single apple = ₹ 6\nNow, 27 apples = 5 packet + 2 apples\n$= 5 \\times 25 + 2 \\times 6 = 125 + 12 = \\text{₹ } 137$\n∴ Price of 27 apples $= \\text{₹ } 137$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\times 25 + 2 \\times 6 = 125 + 12 = 137"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Let marks obtained by Kaku $= x$\nMarks obtained by Raman $= x + 3$\nMarks obtained by Bakshi $= x + 7$\nAccording to the question,\n$x + x + 3 + x + 7 = 76$\n$3x + 10 = 76$\n$\\Rightarrow 3x = 66 \\Rightarrow x = 22$\n∴ Marks obtains by Raman $= x + 3 = 22 + 3 = 25$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x + x + 3 + x + 7 = 76",
+        "3x + 10 = 76",
+        "3x = 66",
+        "x = 22",
+        "x + 3 = 22 + 3 = 25"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Let the marks obtained by Shyam be $x$.\nThen, marks obtained by Ram $= x + 8$\nand marks obtained by Anil $= x + 8 + 4 = x + 12$\nAccording to the question,\n$x + x + 8 + x + 12 = 128$\n$\\Rightarrow 3x + 20 = 128$\n$\\Rightarrow 3x = 108 \\Rightarrow x = 36$\nSo, marks obtained by Ram $= x + 8 = 36 + 8 = 44$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x + x + 8 + x + 12 = 128",
+        "3x + 20 = 128",
+        "3x = 108",
+        "x = 36",
+        "x + 8 = 36 + 8 = 44"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Suppose Ram's weight $= x\\text{ kg}$\nThen, Rajesh's weight $= (x - 5)\\text{ kg}$\nand Neha's weight $= (x + 3)\\text{ kg}$\nThen, $x + (x - 5) + (x + 3) = 103$\n$\\Rightarrow 3x - 2 = 103$\n$\\Rightarrow 3x = 105$\n∴ $x = \\frac{105}{3} = 35\\text{ kg}$\nSo, the weight of Ram is $35\\text{ kg}$.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x + (x - 5) + (x + 3) = 103",
+        "3x - 2 = 103",
+        "3x = 105",
+        "x = \\frac{105}{3} = 35"
+      ]
+    }
+  ]
+}

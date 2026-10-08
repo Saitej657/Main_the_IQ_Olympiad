@@ -1,0 +1,276 @@
+{
+  "page_number": 2,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_2.png",
+  "page_type": "questions",
+  "raw_text": "4 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nPart - 3\n\nDirections (Q. Nos. 9-12) There is a question figure on the left hand side, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) on the right side and find out the answer figure which, without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure. Indicate your answer by darkening the circle in the OMR answer sheet against the number corresponding to the question.\n\n9. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n10. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n11. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n12. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\nPart - 4\n\nDirections (Q. Nos. 13-16) There are three question figures on the left hand side and the space for the fourth figure is left blank. The question figures are in a series. Find out one figure from among the answer figures given on the right hand side which occupies the blank space for the fourth figure on the left hand side and completes the series. Indicate your answer by darkening the circle in the OMR answer sheet against the number corresponding to the question.\n\n13. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n14. Question Figures\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p2_d9_q",
+      "bounding_box_norm": [
+        206,
+        105,
+        285,
+        201
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "A square split into 4 smaller quadrants with diagonal lines forming an X inside. Top-left quadrant has a circle and a dot. Bottom-left has a dot and a circle. Bottom-right has a dot and a circle. Top-right has a question mark '?'."
+    },
+    {
+      "diagram_id": "p2_d9_a",
+      "bounding_box_norm": [
+        308,
+        104,
+        359,
+        407
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Four options (a, b, c, d) showing different square quadrant patterns with diagonal lines, circles, and filled dots."
+    },
+    {
+      "diagram_id": "p2_d10_q",
+      "bounding_box_norm": [
+        396,
+        103,
+        475,
+        212
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "A square divided into 4 quadrants with diagonals and circular arcs forming a symmetric pattern; bottom-right quadrant contains a question mark '?'."
+    },
+    {
+      "diagram_id": "p2_d10_a",
+      "bounding_box_norm": [
+        497,
+        102,
+        546,
+        399
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Four options (a, b, c, d) representing the missing bottom-right quadrant pattern with diagonals and curved lines."
+    },
+    {
+      "diagram_id": "p2_d11_q",
+      "bounding_box_norm": [
+        206,
+        571,
+        286,
+        666
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "A square divided into 4 quadrants with diagonal lines and shapes. Top-left contains circles, top-right contains a triangle, bottom-left contains circles, bottom-right contains a question mark '?'."
+    },
+    {
+      "diagram_id": "p2_d11_a",
+      "bounding_box_norm": [
+        309,
+        568,
+        359,
+        866
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Four options (a, b, c, d) with different line and shape configurations inside a square quadrant."
+    },
+    {
+      "diagram_id": "p2_d12_q",
+      "bounding_box_norm": [
+        395,
+        570,
+        474,
+        666
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "A square with a large circle inscribed, divided into 4 quadrants with small circles in top-left, top-right, bottom-left, and a question mark '?' in bottom-right."
+    },
+    {
+      "diagram_id": "p2_d12_a",
+      "bounding_box_norm": [
+        498,
+        567,
+        539,
+        853
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Four options (a, b, c, d) representing the quarter-circle pattern with a small circle inside."
+    },
+    {
+      "diagram_id": "p2_d13_q",
+      "bounding_box_norm": [
+        706,
+        103,
+        756,
+        403
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "A series of three triangles with horizontal lines and downward-pointing tick marks inside, followed by a fourth box containing a question mark '?'."
+    },
+    {
+      "diagram_id": "p2_d13_a",
+      "bounding_box_norm": [
+        780,
+        102,
+        831,
+        398
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Four options (a, b, c, d) showing variations of triangles with horizontal lines and ticks."
+    },
+    {
+      "diagram_id": "p2_d14_q",
+      "bounding_box_norm": [
+        706,
+        568,
+        757,
+        867
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "A series of three squares containing increasing numbers of 'X' marks inside triangular divisions, followed by a fourth box with a question mark '?'."
+    },
+    {
+      "diagram_id": "p2_d14_a",
+      "bounding_box_norm": [
+        780,
+        567,
+        831,
+        865
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Four options (a, b, c, d) showing squares with 'X' or '+' marks arranged in various patterns."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "9",
+      "section_or_subject": "Part - 3",
+      "question_text": "Select the answer figure that fits into the missing part '?' of the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d9_q",
+        "p2_d9_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Part - 3",
+      "question_text": "Select the answer figure that fits into the missing part '?' of the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d10_q",
+        "p2_d10_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Part - 3",
+      "question_text": "Select the answer figure that fits into the missing part '?' of the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d11_q",
+        "p2_d11_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Part - 3",
+      "question_text": "Select the answer figure that fits into the missing part '?' of the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d12_q",
+        "p2_d12_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Part - 4",
+      "question_text": "Find out one figure from among the answer figures given on the right hand side which occupies the blank space for the fourth figure on the left hand side and completes the series.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d13_q",
+        "p2_d13_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Part - 4",
+      "question_text": "Find out one figure from among the answer figures given on the right hand side which occupies the blank space for the fourth figure on the left hand side and completes the series.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d14_q",
+        "p2_d14_a"
+      ],
+      "math_latex": []
+    }
+  ]
+}

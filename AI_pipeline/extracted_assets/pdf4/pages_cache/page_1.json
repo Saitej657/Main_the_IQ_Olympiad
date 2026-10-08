@@ -1,0 +1,283 @@
+{
+  "page_number": 1,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf4\\page_1.png",
+  "page_type": "questions",
+  "raw_text": "Solved Paper 2025 / 07\n\nSection III - Intelligence\n\n101. Find the next pair of letters in the series.\nAQ, CM, EI, GE, ?\n(a) JB\n(b) IB\n(c) IA\n(d) JA\n\n102. Arrange the following words in English alphabetical order\nI. Extract\nII. Extravagant\nIII. Extradition\nIV. Exterior\n(a) (I), (II), (III), (IV)\n(b) (IV), (I), (III), (II)\n(c) (II), (III), (I), (IV)\n(d) (IV), (II), (I), (III)\n\n103. Ranbir is travelling to his parent's home from the workplace. He travelled for 5 h 35 min by train, 2 h 15 min by car and 20 min by bus to reach his parents. How much time did it take Ranbir to reach his parent's home?\n(a) 8 h 10 min\n(b) 7 h 10 min\n(c) 8 h 70 min\n(d) 7 h 50 min\n\n104. What will come in the place of question mark (?)\nHAND : IBOE :: MIKE : ?\n(a) EKIM\n(b) KIME\n(c) NLJF\n(d) NJLF\n\n105. Introducing a boy to her mother, Richa said that he is the son of the daughter of the father of her uncle. How is Richa related to the boy?\n(a) Brother-in-law\n(b) Brother\n(c) Father\n(d) Son\n\n106. If 'green' means 'white', 'white' means 'orange', 'orange' means 'black' and 'black' means 'white', what is the colour of milk?\n(a) green\n(b) white\n(c) black\n(d) orange\n\n107. It was Sunday on Jan 1, 2006. What was the day of the week Jan 1, 2010?\n(a) Sunday\n(b) Saturday\n(c) Friday\n(d) Wednesday\n\n108. Which one of the following capital letters of the English alphabet does not have the same water image as its original form?\n(a) H\n(b) X\n(c) A\n(d) O\n\n109. Read the information and answer the question below.\nI. There is a group of five students with their Mathematics scores.\nII. S has scored second highest marks.\nIII. P has scored more marks than M, but less than S.\nIV. H is the topper.\nV. Q has scored less than M.\nWho has scored less than H, but more than P?\n(a) M\n(b) S\n(c) Q\n(d) None of these\n\n110. Find the odd one out from the given options.\n(i) (ii) (iii) (iv)\n(a) (i)\n(b) (ii)\n(c) (iii)\n(d) (iv)\n\n111. Find the missing term, if same rule is followed in all three figures:\n(a) 17\n(b) 18\n(c) 13\n(d) 20\n\n112. Kartik left for his office in his car. He drove 15 km towards North and then 10 km towards West. He then turned to the South and covered 5 km. Further, he turned to East and moved 8 km. Finally, he turned right and moved 10 km. How far and in which direction is he from his starting point?\n(a) 3 km, North\n(b) 3 km, South\n(c) 2 km, West\n(d) 5 km, East\n\n113. Which of the images from Answer Figures (i) to (iv) is next in the sequence?\n(i) (ii) (iii) (iv)\nAnswer Figure\n(i) (ii) (iii) (iv)\n(a) (i)\n(b) (ii)\n(c) (iii)\n(d) (iv)\n\n114. P is Q's daughter. Q is R's mother. S is R's brother. How is S related to P?\n(a) Father\n(b) Grandfather\n(c) Brother\n(d) Son",
+  "math_latex": [
+    "5\\text{ h } 35\\text{ min } + 2\\text{ h } 15\\text{ min } + 20\\text{ min } = 8\\text{ h } 10\\text{ min}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p1_d1",
+      "bounding_box_norm": [
+        233,
+        568,
+        290,
+        814
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "110",
+      "diagram_type": "illustration",
+      "visual_description": "Four figures labelled (i), (ii), (iii), and (iv). Figure (i) shows a circle enclosed within a square. Figure (ii) shows a triangle enclosed within a circle. Figure (iii) shows a square enclosed within a larger square. Figure (iv) shows a pentagon enclosed within a larger pentagon."
+    },
+    {
+      "diagram_id": "p1_d2",
+      "bounding_box_norm": [
+        362,
+        570,
+        412,
+        843
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "111",
+      "diagram_type": "illustration",
+      "visual_description": "Three figure arrangements consisting of connected circles. Figure 1: Top circle contains 8, right circle contains 2, bottom circle contains 5, center circle contains 42. Figure 2: Top circle contains 6, right circle contains 3, bottom circle contains 3, center circle contains 21. Figure 3: Top circle contains 5, right circle contains 2, bottom circle contains 3, center circle contains a question mark '?'."
+    },
+    {
+      "diagram_id": "p1_d3",
+      "bounding_box_norm": [
+        608,
+        566,
+        674,
+        825
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "113",
+      "diagram_type": "illustration",
+      "visual_description": "Sequence of problem figures (i) through (iv) showing vertical arrangements of shapes (triangles, squares, circles, some shaded) inside rectangular frames, followed by a frame with a question mark '?'."
+    },
+    {
+      "diagram_id": "p1_d4",
+      "bounding_box_norm": [
+        694,
+        567,
+        760,
+        775
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "113",
+      "diagram_type": "illustration",
+      "visual_description": "Answer figures labelled (i), (ii), (iii), and (iv), each displaying a candidate vertical arrangement of shapes inside rectangular frames."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "101",
+      "section_or_subject": "Intelligence",
+      "question_text": "Find the next pair of letters in the series.\nAQ, CM, EI, GE, ?",
+      "options": {
+        "a": "JB",
+        "b": "IB",
+        "c": "IA",
+        "d": "JA"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "102",
+      "section_or_subject": "Intelligence",
+      "question_text": "Arrange the following words in English alphabetical order\nI. Extract\nII. Extravagant\nIII. Extradition\nIV. Exterior",
+      "options": {
+        "a": "(I), (II), (III), (IV)",
+        "b": "(IV), (I), (III), (II)",
+        "c": "(II), (III), (I), (IV)",
+        "d": "(IV), (II), (I), (III)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "103",
+      "section_or_subject": "Intelligence",
+      "question_text": "Ranbir is travelling to his parent's home from the workplace. He travelled for 5 h 35 min by train, 2 h 15 min by car and 20 min by bus to reach his parents. How much time did it take Ranbir to reach his parent's home?",
+      "options": {
+        "a": "8 h 10 min",
+        "b": "7 h 10 min",
+        "c": "8 h 70 min",
+        "d": "7 h 50 min"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "104",
+      "section_or_subject": "Intelligence",
+      "question_text": "What will come in the place of question mark (?)\nHAND : IBOE :: MIKE : ?",
+      "options": {
+        "a": "EKIM",
+        "b": "KIME",
+        "c": "NLJF",
+        "d": "NJLF"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "105",
+      "section_or_subject": "Intelligence",
+      "question_text": "Introducing a boy to her mother, Richa said that he is the son of the daughter of the father of her uncle. How is Richa related to the boy?",
+      "options": {
+        "a": "Brother-in-law",
+        "b": "Brother",
+        "c": "Father",
+        "d": "Son"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "106",
+      "section_or_subject": "Intelligence",
+      "question_text": "If 'green' means 'white', 'white' means 'orange', 'orange' means 'black' and 'black' means 'white', what is the colour of milk?",
+      "options": {
+        "a": "green",
+        "b": "white",
+        "c": "black",
+        "d": "orange"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "107",
+      "section_or_subject": "Intelligence",
+      "question_text": "It was Sunday on Jan 1, 2006. What was the day of the week Jan 1, 2010?",
+      "options": {
+        "a": "Sunday",
+        "b": "Saturday",
+        "c": "Friday",
+        "d": "Wednesday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "108",
+      "section_or_subject": "Intelligence",
+      "question_text": "Which one of the following capital letters of the English alphabet does not have the same water image as its original form?",
+      "options": {
+        "a": "H",
+        "b": "X",
+        "c": "A",
+        "d": "O"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "109",
+      "section_or_subject": "Intelligence",
+      "question_text": "Read the information and answer the question below.\nI. There is a group of five students with their Mathematics scores.\nII. S has scored second highest marks.\nIII. P has scored more marks than M, but less than S.\nIV. H is the topper.\nV. Q has scored less than M.\nWho has scored less than H, but more than P?",
+      "options": {
+        "a": "M",
+        "b": "S",
+        "c": "Q",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "110",
+      "section_or_subject": "Intelligence",
+      "question_text": "Find the odd one out from the given options.",
+      "options": {
+        "a": "(i)",
+        "b": "(ii)",
+        "c": "(iii)",
+        "d": "(iv)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "111",
+      "section_or_subject": "Intelligence",
+      "question_text": "Find the missing term, if same rule is followed in all three figures:",
+      "options": {
+        "a": "17",
+        "b": "18",
+        "c": "13",
+        "d": "20"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "112",
+      "section_or_subject": "Intelligence",
+      "question_text": "Kartik left for his office in his car. He drove 15 km towards North and then 10 km towards West. He then turned to the South and covered 5 km. Further, he turned to East and moved 8 km. Finally, he turned right and moved 10 km. How far and in which direction is he from his starting point?",
+      "options": {
+        "a": "3 km, North",
+        "b": "3 km, South",
+        "c": "2 km, West",
+        "d": "5 km, East"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "113",
+      "section_or_subject": "Intelligence",
+      "question_text": "Which of the images from Answer Figures (i) to (iv) is next in the sequence?",
+      "options": {
+        "a": "(i)",
+        "b": "(ii)",
+        "c": "(iii)",
+        "d": "(iv)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d3",
+        "p1_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "114",
+      "section_or_subject": "Intelligence",
+      "question_text": "P is Q's daughter. Q is R's mother. S is R's brother. How is S related to P?",
+      "options": {
+        "a": "Father",
+        "b": "Grandfather",
+        "c": "Brother",
+        "d": "Son"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

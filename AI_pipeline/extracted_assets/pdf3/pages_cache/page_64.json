@@ -1,0 +1,526 @@
+{
+  "page_number": 64,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_64.png",
+  "page_type": "solutions",
+  "raw_text": "Hints & Solutions\n\n1. (a) Clearly, figure I to figure II, the design is inverted and then it doubled.\n2. (a) Clearly, figure I to figure II, both designs interchange their position and figure I is inverted in figure II.\n3. (a) Clearly, figure I to figure II, the shaded sector move one step in clockwise direction.\n4. (a) Clearly, figure I to figure II, the circle moves one step in anti-clockwise direction.\n5. (d) All other designs have been made by three line segments, whereas figure (d) has been made by four line segments.\n6. (d) In all the figures except option (d), there is only one arrow with a dot at the other end.\n7. (c) Except figure (c), in all other figures, the direction of the two smaller arrows is the same.\n8. (c) Except figure (c), in all other figures, the inner design consists of less number of sides than that of the outer design.\n9. (b) In the given figure series, symbol '^' increased by one and dots also increased by one and shift up and down alternatively. So, option figure (b) will be the next figure.\n10. (b) From figures 1 to 2, one curve is deleted and the shaded parts of square move two sectors in clockwise direction. So, option (b) will replace symbol '?'.\n\n11. (c) In the given figure series, symbol '◇' is increased by two and then decreased by one alternatively and symbol 'O' is decreased by two and then increased by one alternatively. So, option figure (c) will be the next figure.\n12. (d) In the given figure series, whole figure is rotating 45° in clockwise direction. So, option figure (d) will be the next figure.\n13. (c) The correct mirror image of the question figure is as follows,\nWATER | RETAW\n14. (d) The correct mirror image of the question figure is as follows,\nMISSION | NOISSIM\n15. (d) The correct mirror image of the given word is as follows,\nS F Q 8 P G | 𝜕 9 8 0 𝜏 2\n16. (c) The correct mirror image of the question figure is,\nhikgezn | nzegkih\n17. (c) The correct mirror image of the question figure is option (c).\n18. (a) Image given in option (a) is the correct mirror image of the given figure.\n\n19. (a) Option (a) represents the correct water image.\n20. (c) Option (c) represents the correct water image.\n21. (d) Option (d) represents the correct water image.\n22. (a) Option (a) represents the correct water image.\n23. (b) The figure in option (b) represents the correct image of figure (A), as shown below.\n24. (c) The figure in option (c) represents the correct water image of figure (A), as shown below.\n25. (d) Clearly, option (d) figure will complete the pattern of the given figure.\n26. (c) Clearly, option (c) figure will complete the pattern of the figure.\n27. (b) Clearly, option (b) will complete the given pattern as follows,",
+  "math_latex": [
+    "45^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p64_d1",
+      "bounding_box_norm": [
+        165,
+        200,
+        212,
+        264
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Transformation showing single inverted structure becoming doubled upright structure."
+    },
+    {
+      "diagram_id": "p64_d2",
+      "bounding_box_norm": [
+        258,
+        201,
+        305,
+        266
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Two geometric symbols swapping position with one inverting."
+    },
+    {
+      "diagram_id": "p64_d3",
+      "bounding_box_norm": [
+        352,
+        203,
+        395,
+        267
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Circle divided into sectors showing shaded sector rotation."
+    },
+    {
+      "diagram_id": "p64_d4",
+      "bounding_box_norm": [
+        444,
+        203,
+        490,
+        266
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Square with interior circle moving counter-clockwise."
+    },
+    {
+      "diagram_id": "p64_d11",
+      "bounding_box_norm": [
+        218,
+        517,
+        263,
+        572
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Grid of diamonds and circles in a figure series."
+    },
+    {
+      "diagram_id": "p64_d13",
+      "bounding_box_norm": [
+        338,
+        538,
+        394,
+        617
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror reflection of the word WATER to RETAW across vertical line AB."
+    },
+    {
+      "diagram_id": "p64_d14",
+      "bounding_box_norm": [
+        429,
+        539,
+        477,
+        618
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror reflection of the word MISSION across vertical line AB."
+    },
+    {
+      "diagram_id": "p64_d15",
+      "bounding_box_norm": [
+        510,
+        538,
+        567,
+        650
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image of alphanumeric sequence SFQ8PG across mirror line PQ."
+    },
+    {
+      "diagram_id": "p64_d16",
+      "bounding_box_norm": [
+        600,
+        538,
+        642,
+        630
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image of text string across mirror line PQ."
+    },
+    {
+      "diagram_id": "p64_d17",
+      "bounding_box_norm": [
+        678,
+        461,
+        728,
+        631
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image of a stick figure holding objects across mirror AB."
+    },
+    {
+      "diagram_id": "p64_d18",
+      "bounding_box_norm": [
+        775,
+        485,
+        834,
+        617
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror reflection of an arrow-like geometric shape across mirror line."
+    },
+    {
+      "diagram_id": "p64_d23",
+      "bounding_box_norm": [
+        307,
+        725,
+        398,
+        912
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "illustration",
+      "visual_description": "Water image of a stick figure reflected across horizontal water line."
+    },
+    {
+      "diagram_id": "p64_d24",
+      "bounding_box_norm": [
+        458,
+        725,
+        549,
+        914
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "illustration",
+      "visual_description": "Water image reflection of a square/arrow design across horizontal water line."
+    },
+    {
+      "diagram_id": "p64_d25",
+      "bounding_box_norm": [
+        611,
+        830,
+        649,
+        891
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "illustration",
+      "visual_description": "Pattern completion puzzle showing a square with missing quadrant filled in."
+    },
+    {
+      "diagram_id": "p64_d26",
+      "bounding_box_norm": [
+        697,
+        830,
+        737,
+        893
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "illustration",
+      "visual_description": "Pattern completion showing a square with geometric sector and star."
+    },
+    {
+      "diagram_id": "p64_d27",
+      "bounding_box_norm": [
+        782,
+        825,
+        835,
+        900
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "illustration",
+      "visual_description": "Completed geometric grid pattern with diagonal lines and shaded parts."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "1. (a) Clearly, figure I to figure II, the design is inverted and then it doubled.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Clearly, figure I to figure II, the design is inverted and then it doubled.",
+      "associated_diagram_ids": [
+        "p64_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "2. (a) Clearly, figure I to figure II, both designs interchange their position and figure I is inverted in figure II.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Clearly, figure I to figure II, both designs interchange their position and figure I is inverted in figure II.",
+      "associated_diagram_ids": [
+        "p64_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "3. (a) Clearly, figure I to figure II, the shaded sector move one step in clockwise direction.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Clearly, figure I to figure II, the shaded sector move one step in clockwise direction.",
+      "associated_diagram_ids": [
+        "p64_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "4. (a) Clearly, figure I to figure II, the circle moves one step in anti-clockwise direction.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Clearly, figure I to figure II, the circle moves one step in anti-clockwise direction.",
+      "associated_diagram_ids": [
+        "p64_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "5. (d) All other designs have been made by three line segments, whereas figure (d) has been made by four line segments.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "All other designs have been made by three line segments, whereas figure (d) has been made by four line segments.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "6. (d) In all the figures except option (d), there is only one arrow with a dot at the other end.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "In all the figures except option (d), there is only one arrow with a dot at the other end.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "7. (c) Except figure (c), in all other figures, the direction of the two smaller arrows is the same.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Except figure (c), in all other figures, the direction of the two smaller arrows is the same.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "8. (c) Except figure (c), in all other figures, the inner design consists of less number of sides than that of the outer design.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Except figure (c), in all other figures, the inner design consists of less number of sides than that of the outer design.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "9. (b) In the given figure series, symbol '^' increased by one and dots also increased by one and shift up and down alternatively. So, option figure (b) will be the next figure.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "In the given figure series, symbol '^' increased by one and dots also increased by one and shift up and down alternatively. So, option figure (b) will be the next figure.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "10. (b) From figures 1 to 2, one curve is deleted and the shaded parts of square move two sectors in clockwise direction. So, option (b) will replace symbol '?'.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "From figures 1 to 2, one curve is deleted and the shaded parts of square move two sectors in clockwise direction. So, option (b) will replace symbol '?'.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "11. (c) In the given figure series, symbol '◇' is increased by two and then decreased by one alternatively and symbol 'O' is decreased by two and then increased by one alternatively. So, option figure (c) will be the next figure.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "In the given figure series, symbol '◇' is increased by two and then decreased by one alternatively and symbol 'O' is decreased by two and then increased by one alternatively. So, option figure (c) will be the next figure.",
+      "associated_diagram_ids": [
+        "p64_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "12. (d) In the given figure series, whole figure is rotating 45° in clockwise direction. So, option figure (d) will be the next figure.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "In the given figure series, whole figure is rotating 45° in clockwise direction. So, option figure (d) will be the next figure.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45^\\circ"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "13. (c) The correct mirror image of the question figure is as follows,",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The correct mirror image of the question figure is as follows,",
+      "associated_diagram_ids": [
+        "p64_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "14. (d) The correct mirror image of the question figure is as follows,",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The correct mirror image of the question figure is as follows,",
+      "associated_diagram_ids": [
+        "p64_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "15. (d) The correct mirror image of the given word is as follows,",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The correct mirror image of the given word is as follows,",
+      "associated_diagram_ids": [
+        "p64_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "16. (c) The correct mirror image of the question figure is,",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The correct mirror image of the question figure is,",
+      "associated_diagram_ids": [
+        "p64_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "17. (c) The correct mirror image of the question figure is option (c).",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The correct mirror image of the question figure is option (c).",
+      "associated_diagram_ids": [
+        "p64_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "18. (a) Image given in option (a) is the correct mirror image of the given figure.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Image given in option (a) is the correct mirror image of the given figure.",
+      "associated_diagram_ids": [
+        "p64_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "19. (a) Option (a) represents the correct water image.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Option (a) represents the correct water image.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "20. (c) Option (c) represents the correct water image.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Option (c) represents the correct water image.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "21. (d) Option (d) represents the correct water image.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Option (d) represents the correct water image.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "22. (a) Option (a) represents the correct water image.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Option (a) represents the correct water image.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "23. (b) The figure in option (b) represents the correct image of figure (A), as shown below.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The figure in option (b) represents the correct image of figure (A), as shown below.",
+      "associated_diagram_ids": [
+        "p64_d23"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": null,
+      "question_text": "24. (c) The figure in option (c) represents the correct water image of figure (A), as shown below.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The figure in option (c) represents the correct water image of figure (A), as shown below.",
+      "associated_diagram_ids": [
+        "p64_d24"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": null,
+      "question_text": "25. (d) Clearly, option (d) figure will complete the pattern of the given figure.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Clearly, option (d) figure will complete the pattern of the given figure.",
+      "associated_diagram_ids": [
+        "p64_d25"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": null,
+      "question_text": "26. (c) Clearly, option (c) figure will complete the pattern of the figure.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Clearly, option (c) figure will complete the pattern of the figure.",
+      "associated_diagram_ids": [
+        "p64_d26"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": null,
+      "question_text": "27. (b) Clearly, option (b) will complete the given pattern as follows,",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Clearly, option (b) will complete the given pattern as follows,",
+      "associated_diagram_ids": [
+        "p64_d27"
+      ],
+      "math_latex": []
+    }
+  ]
+}

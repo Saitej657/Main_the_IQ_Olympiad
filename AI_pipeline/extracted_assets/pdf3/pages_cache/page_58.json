@@ -1,0 +1,252 @@
+{
+  "page_number": 58,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_58.png",
+  "page_type": "questions",
+  "raw_text": "Non-Verbal Reasoning / 103\n\n39. Question Figures\n[X] [Y] [Z]\nAnswer Figures\n(a) (b) (c) (d)\n\n40. Question Figures\n(X)\nAnswer Figures\n(a) (b) (c) (d)\n\nFigure Matrix\nDirections (Q. Nos. 41-44) In each of the following questions, find out which of the answer figures (a), (b), (c) and (d) complete the figure matrix(?).\n\n41. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n42. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n43. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n44. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\nCounting of Figures\n45. How many squares are there in the figure given below?\n(a) 4 (b) 5\n(c) 6 (d) 7\n\n46. How many triangles are there in the following figure?\n(a) 18 (b) 16 (c) 22 (d) 26",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p58_d39",
+      "bounding_box_norm": [
+        80,
+        95,
+        220,
+        350
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding sequence X, Y, Z showing folding and cutting of a square paper, followed by options (a), (b), (c), and (d) showing various patterns of unfolded diamond cutouts."
+    },
+    {
+      "diagram_id": "p58_d40",
+      "bounding_box_norm": [
+        245,
+        95,
+        375,
+        355
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding diagram (X) with punched holes, followed by options (a), (b), (c), and (d) displaying combinations of circular cutouts and line segments."
+    },
+    {
+      "diagram_id": "p58_d41",
+      "bounding_box_norm": [
+        465,
+        95,
+        645,
+        350
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "41",
+      "diagram_type": "grid",
+      "visual_description": "3x3 matrix containing black solid triangles: 1 triangle in (1,1), 3 triangles in (1,2), 2 triangles in (2,1), 3 triangles in (2,2), missing entry at (2,3). Below are answer figures (a) to (d) showing different arrangements of solid black triangles."
+    },
+    {
+      "diagram_id": "p58_d42",
+      "bounding_box_norm": [
+        655,
+        95,
+        860,
+        350
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "42",
+      "diagram_type": "grid",
+      "visual_description": "3x3 figure matrix: top row contains outlines of triangles, middle row contains plus (+) signs, bottom row contains black dots, with missing entry at (3,3). Answer options (a) to (d) show different arrangements of black dots."
+    },
+    {
+      "diagram_id": "p58_d43",
+      "bounding_box_norm": [
+        80,
+        560,
+        320,
+        815
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "43",
+      "diagram_type": "grid",
+      "visual_description": "3x3 matrix containing geometric figures divided into parts: square with diagonals, circle with cross, triangle with vertical line, etc. Missing element at position (3,3). Below are answer figures (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p58_d44",
+      "bounding_box_norm": [
+        345,
+        560,
+        565,
+        815
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "44",
+      "diagram_type": "grid",
+      "visual_description": "3x3 matrix showing partially shaded triangles, circles, and squares. Missing entry at position (3,3). Below are answer figures (a), (b), (c), (d) showing different shaded square patterns."
+    },
+    {
+      "diagram_id": "p58_d45",
+      "bounding_box_norm": [
+        640,
+        700,
+        715,
+        800
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "45",
+      "diagram_type": "geometry",
+      "visual_description": "A 2x2 grid of equal smaller squares forming one large square."
+    },
+    {
+      "diagram_id": "p58_d46",
+      "bounding_box_norm": [
+        760,
+        690,
+        845,
+        805
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "46",
+      "diagram_type": "geometry",
+      "visual_description": "A large triangle with horizontal lines dividing it into layers and internal vertical/diagonal lines intersecting to form multiple smaller triangles."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "39",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "39. Question Figures\nAnswer Figures",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p58_d39"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "40. Question Figures\nAnswer Figures",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p58_d40"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Non-Verbal Reasoning - Figure Matrix",
+      "question_text": "Directions (Q. Nos. 41-44) In each of the following questions, find out which of the answer figures (a), (b), (c) and (d) complete the figure matrix(?).\n\n41. Question Figure\nAnswer Figures",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p58_d41"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Non-Verbal Reasoning - Figure Matrix",
+      "question_text": "42. Question Figures\nAnswer Figures",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p58_d42"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Non-Verbal Reasoning - Figure Matrix",
+      "question_text": "43. Question Figures\nAnswer Figures",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p58_d43"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Non-Verbal Reasoning - Figure Matrix",
+      "question_text": "44. Question Figures\nAnswer Figures",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p58_d44"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Non-Verbal Reasoning - Counting of Figures",
+      "question_text": "45. How many squares are there in the figure given below?",
+      "options": {
+        "a": "4",
+        "b": "5",
+        "c": "6",
+        "d": "7"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p58_d45"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Non-Verbal Reasoning - Counting of Figures",
+      "question_text": "46. How many triangles are there in the following figure?",
+      "options": {
+        "a": "18",
+        "b": "16",
+        "c": "22",
+        "d": "26"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p58_d46"
+      ],
+      "math_latex": []
+    }
+  ]
+}

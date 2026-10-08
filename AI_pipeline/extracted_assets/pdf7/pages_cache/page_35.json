@@ -1,0 +1,294 @@
+{
+  "page_number": 35,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_35.png",
+  "page_type": "questions",
+  "raw_text": "Data Analysis | 121\n\n13. Following graph represents the various transport medium used by the students.\nTransport | Number of students\nBicycle | :-) :-)\nScooter | :-) :-) :-)\nCar | :-) :-) :-) :-)\nSchool van | :-) :-) :-) :-) :-) :-)\n\nHere, :-) = 50 students\nHow many percentage of students use school van?\nJNV 2015\n(a) 6%\n(b) 16%\n(c) 40%\n(d) 36%\n\nDirection (Q. No. 14) Following graph represents the number of carton filled with oranges in 4 days of a week sold by a vendor.\nDay | Number of Oranges Sold\nMonday | • • •\nWednesday | • • • • •\nFriday | • • • • • •\nSunday | • • • •\n\n• Represents 15 oranges\n\n14. If vendor still remain with 25 oranges in a carton, then what was the number of oranges at the beginning?\nJNV 2014\n(a) 200\n(b) 225\n(c) 250\n(d) 300\n\n15. A class visit a park and they saw some animals and birds. They plot a graph by placing the number of animals and birds.\n[Bar Graph: Number of Animals/Birds vs Animal/Bird]\nSum of number of Deer and Monkey is more than the number of Peacock is\nJNV 2014\n(a) 12\n(b) 10\n(c) 15\n(d) 9\n\n16. Study the diagram and find the number of students obtain less than 20 marks.\nJNV 2013\n[Histogram: Number of Students vs Marks]\n(a) 35\n(b) 45\n(c) 65\n(d) 85\n\n17. In the following pie-chart if the expenditure on food is ₹ 6800 per month. Find out the expenditure on education.\nJNV 2012\n[Pie Chart: Clothing 28%, Rent 26%, Food 17%, Electricity 13%, Education 16%]\n(a) ₹ 5000\n(b) ₹ 6400\n(c) ₹ 6000\n(d) ₹ 6260\n\n18. In a college library different subjectwise book pictures detail are given below.\nMathematics | [ ][ ][ ][ ]\nScience | [ ][ ][ ]\nHindi | [ ][ ][ ][ ][ ][ ]\nEnglish | [ ][ ][ ][ ][ ]\nHistory | [ ][ ]\n[ ] = 10 Books\n\nHow many subjects have books more than 50?\nJNV 2010\n(a) 2\n(b) 3\n(c) 1\n(d) 4",
+  "math_latex": [
+    "6\\%",
+    "16\\%",
+    "40\\%",
+    "36\\%",
+    "25",
+    "15",
+    "200",
+    "225",
+    "250",
+    "300",
+    "12",
+    "10",
+    "15",
+    "9",
+    "35",
+    "45",
+    "65",
+    "85",
+    "\\text{₹ } 6800",
+    "28\\%",
+    "26\\%",
+    "17\\%",
+    "13\\%",
+    "16\\%",
+    "\\text{₹ } 5000",
+    "\\text{₹ } 6400",
+    "\\text{₹ } 6000",
+    "\\text{₹ } 6260",
+    "10"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Transport",
+        "Number of students"
+      ],
+      "rows": [
+        [
+          "Bicycle",
+          ":-) :-)"
+        ],
+        [
+          "Scooter",
+          ":-) :-) :-)"
+        ],
+        [
+          "Car",
+          ":-) :-) :-) :-)"
+        ],
+        [
+          "School van",
+          ":-) :-) :-) :-) :-) :-)"
+        ]
+      ],
+      "markdown": "| Transport | Number of students |\n|---|---|\n| Bicycle | :-) :-) |\n| Scooter | :-) :-) :-) |\n| Car | :-) :-) :-) :-) |\n| School van | :-) :-) :-) :-) :-) :-) |",
+      "caption": "Pictograph representing transport medium used by students (Key: :-) = 50 students)"
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "Day",
+        "Number of Oranges Sold"
+      ],
+      "rows": [
+        [
+          "Monday",
+          "• • •"
+        ],
+        [
+          "Wednesday",
+          "• • • • •"
+        ],
+        [
+          "Friday",
+          "• • • • • •"
+        ],
+        [
+          "Sunday",
+          "• • • •"
+        ]
+      ],
+      "markdown": "| Day | Number of Oranges Sold |\n|---|---|\n| Monday | • • • |\n| Wednesday | • • • • • |\n| Friday | • • • • • • |\n| Sunday | • • • • |",
+      "caption": "Pictograph representing orange sales by vendor (Key: • Represents 15 oranges)"
+    },
+    {
+      "table_id": "table_3",
+      "headers": [
+        "Subject",
+        "Books"
+      ],
+      "rows": [
+        [
+          "Mathematics",
+          "[ ][ ][ ][ ]"
+        ],
+        [
+          "Science",
+          "[ ][ ][ ]"
+        ],
+        [
+          "Hindi",
+          "[ ][ ][ ][ ][ ][ ]"
+        ],
+        [
+          "English",
+          "[ ][ ][ ][ ][ ]"
+        ],
+        [
+          "History",
+          "[ ][ ]"
+        ]
+      ],
+      "markdown": "| Subject | Books |\n|---|---|\n| Mathematics | [ ][ ][ ][ ] |\n| Science | [ ][ ][ ] |\n| Hindi | [ ][ ][ ][ ][ ][ ] |\n| English | [ ][ ][ ][ ][ ] |\n| History | [ ][ ] |",
+      "caption": "Pictograph representing books in library (Key: [ ] = 10 Books)"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p35_d1",
+      "bounding_box_norm": [
+        604,
+        160,
+        755,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar chart with Y-axis labeled 'Number of Animals/Birds' from 0 to 60 in increments of 5. X-axis shows types of Animals/Birds: Monkey (height 20), Deer (height 40), Peacock (height 50), Duck (height 35), Pig (height 15)."
+    },
+    {
+      "diagram_id": "p35_d2",
+      "bounding_box_norm": [
+        116,
+        658,
+        230,
+        872
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "chart",
+      "visual_description": "A histogram/bar graph showing 'Number of Students' on Y-axis (0, 5, 10, 15, 20, 25) vs 'Marks' on X-axis (0, 5, 10, 15, 20, 25, 30, 35, 40). Bars show frequencies for different mark ranges."
+    },
+    {
+      "diagram_id": "p35_d3",
+      "bounding_box_norm": [
+        372,
+        680,
+        498,
+        867
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "chart",
+      "visual_description": "A pie chart showing monthly expenditure breakdown: Clothing 28%, Rent 26%, Food 17%, Electricity 13%, Education 16%."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "13",
+      "section_or_subject": "Data Analysis",
+      "question_text": "Following graph represents the various transport medium used by the students.\nHere, :-) = 50 students\nHow many percentage of students use school van?",
+      "options": {
+        "a": "6%",
+        "b": "16%",
+        "c": "40%",
+        "d": "36%"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6\\%",
+        "16\\%",
+        "40\\%",
+        "36\\%"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Data Analysis",
+      "question_text": "Direction (Q. No. 14) Following graph represents the number of carton filled with oranges in 4 days of a week sold by a vendor.\n• Represents 15 oranges\n\nIf vendor still remain with 25 oranges in a carton, then what was the number of oranges at the beginning?",
+      "options": {
+        "a": "200",
+        "b": "225",
+        "c": "250",
+        "d": "300"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "25",
+        "200",
+        "225",
+        "250",
+        "300"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Data Analysis",
+      "question_text": "A class visit a park and they saw some animals and birds. They plot a graph by placing the number of animals and birds.\nSum of number of Deer and Monkey is more than the number of Peacock is",
+      "options": {
+        "a": "12",
+        "b": "10",
+        "c": "15",
+        "d": "9"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d1"
+      ],
+      "math_latex": [
+        "12",
+        "10",
+        "15",
+        "9"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Data Analysis",
+      "question_text": "Study the diagram and find the number of students obtain less than 20 marks.",
+      "options": {
+        "a": "35",
+        "b": "45",
+        "c": "65",
+        "d": "85"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d2"
+      ],
+      "math_latex": [
+        "20",
+        "35",
+        "45",
+        "65",
+        "85"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Data Analysis",
+      "question_text": "In the following pie-chart if the expenditure on food is ₹ 6800 per month. Find out the expenditure on education.",
+      "options": {
+        "a": "₹ 5000",
+        "b": "₹ 6400",
+        "c": "₹ 6000",
+        "d": "₹ 6260"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d3"
+      ],
+      "math_latex": [
+        "\\text{₹ } 6800",
+        "\\text{₹ } 5000",
+        "\\text{₹ } 6400",
+        "\\text{₹ } 6000",
+        "\\text{₹ } 6260"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Data Analysis",
+      "question_text": "In a college library different subjectwise book pictures detail are given below.\n[ ] = 10 Books\nHow many subjects have books more than 50?",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "1",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10",
+        "50"
+      ]
+    }
+  ]
+}

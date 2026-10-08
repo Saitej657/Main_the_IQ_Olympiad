@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-09-23T07:26:10.213462+00:00",
+  "pipeline_version": "2.0.0",
+  "total_documents": 7,
+  "total_pages": 336,
+  "total_items": 4539,
+  "total_multiple_choice_questions": 2554,
+  "total_tables": 114,
+  "total_diagrams_linked": 1439,
+  "total_duplicates_tagged": 919,
+  "quality_breakdown": {
+    "VALIDATED": 2993,
+    "REVIEW_REQUIRED": 1546
+  },
+  "subject_breakdown": {
+    "Mental Ability": 1263,
+    "Mathematics": 2299,
+    "Language / English": 3,
+    "General": 974
+  },
+  "documents_summary": [
+    {
+      "pdf_name": "pdf1.pdf",
+      "total_pages": 32,
+      "total_items": 388,
+      "multiple_choice_count": 202,
+      "tables_count": 8,
+      "diagrams_count": 4,
+      "validated_count": 281,
+      "review_required_count": 107,
+      "duplicates_count": 0
+    },
+    {
+      "pdf_name": "pdf2.pdf",
+      "total_pages": 54,
+      "total_items": 773,
+      "multiple_choice_count": 400,
+      "tables_count": 17,
+      "diagrams_count": 20,
+      "validated_count": 424,
+      "review_required_count": 349,
+      "duplicates_count": 3
+    },
+    {
+      "pdf_name": "pdf3.pdf",
+      "total_pages": 67,
+      "total_items": 794,
+      "multiple_choice_count": 410,
+      "tables_count": 34,
+      "diagrams_count": 421,
+      "validated_count": 473,
+      "review_required_count": 321,
+      "duplicates_count": 181
+    },
+    {
+      "pdf_name": "pdf4.pdf",
+      "total_pages": 15,
+      "total_items": 300,
+      "multiple_choice_count": 100,
+      "tables_count": 1,
+      "diagrams_count": 28,
+      "validated_count": 300,
+      "review_required_count": 0,
+      "duplicates_count": 9
+    },
+    {
+      "pdf_name": "pdf5.pdf",
+      "total_pages": 43,
+      "total_items": 474,
+      "multiple_choice_count": 394,
+      "tables_count": 6,
+      "diagrams_count": 368,
+      "validated_count": 449,
+      "review_required_count": 25,
+      "duplicates_count": 202
+    },
+    {
+      "pdf_name": "pdf6.pdf",
+      "total_pages": 45,
+      "total_items": 708,
+      "multiple_choice_count": 449,
+      "tables_count": 9,
+      "diagrams_count": 575,
+      "validated_count": 506,
+      "review_required_count": 202,
+      "duplicates_count": 439
+    },
+    {
+      "pdf_name": "pdf7.pdf",
+      "total_pages": 80,
+      "total_items": 1102,
+      "multiple_choice_count": 599,
+      "tables_count": 39,
+      "diagrams_count": 23,
+      "validated_count": 560,
+      "review_required_count": 542,
+      "duplicates_count": 85
+    }
+  ]
+}

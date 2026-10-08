@@ -1,0 +1,282 @@
+{
+  "page_number": 44,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_44.png",
+  "page_type": "questions",
+  "raw_text": "Exam Style MCQs\n\n1. Two different positions of the same dice are shown below. Select the number that will be at the top, if 6 is at the bottom.\n4 2\n1 6 1 3\n(a) 4 (b) 5 (c) 2 (d) 3\n\n2. Two different positions of the same dice are shown, the faces of which are marked with the letters p, q, r, s, t and u. Select the letter that will be on the face opposite to the face having the letter 'q'.\nt t\nr s u q\nI II\n(a) s (b) r (c) u (d) p\n\n3. Two positions of a dice are shown below. When 4 is at the top what number will be at the bottom?\n5 1\n4 6 4 3\n(a) 5 (b) 1\n(c) 2 (d) 6\n\n4. Two different positions of the same dice are shown, the six faces of which are marked by the letters A, B, C, D, E and F. Which letter will be on the face opposite to the one showing D?\nA D\nC D B F\n(a) C (b) F\n(c) E (d) A\n\n5. Study the two different positions of a cube given below with dots from 1 to 6 marked on its faces. When 3 is at the bottom, what will be at the top?\n(a) 2 (b) 3 (c) 4 (d) 6\n\n6. Three different positions of the same dice are shown. Find the letter on the face opposite to the one having the letter A.\nA F A\nB F D A E B\nI II III\n(a) E (b) D\n(c) B (d) C\n\n7. A cube is made by folding the given sheet. In the cube so formed, what would be the symbol on the opposite side of the '#' symbol?\n&\n@\n% #\n$\n+\n(a) $ (b) +\n(c) & (d) %\n\n8. The following figure is folded to form a block. Which symbol will appear to the opposite of ▲ ?\n*\n● ▲ ★ ○\n■\n(a) * (b) ○\n(c) ■ (d) ●\n\n9. A cube is made by folding the given sheet. In the cube so formed, what would be the symbol on the opposite side of '$'?\n@\n#\n& %\n$ *\n(a) * (b) @\n(c) # (d) &\n",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p44_d1",
+      "bounding_box_norm": [
+        181,
+        206,
+        237,
+        372
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Two 2D views of a dice. Left view shows 4 on top, 1 on front-left, 6 on front-right. Right view shows 2 on top, 1 on front-left, 3 on front-right."
+    },
+    {
+      "diagram_id": "p44_d2",
+      "bounding_box_norm": [
+        327,
+        218,
+        389,
+        362
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Two 2D views of a dice labelled I and II. View I shows 't' on top, 'r' on front-left, 's' on front-right. View II shows 't' on top, 'u' on front-left, 'q' on front-right."
+    },
+    {
+      "diagram_id": "p44_d3",
+      "bounding_box_norm": [
+        448,
+        206,
+        502,
+        383
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Two 3D perspective views of a cube. Left cube shows 5 on top, 4 on front-left, 6 on front-right. Right cube shows 1 on top, 4 on front-left, 3 on front-right."
+    },
+    {
+      "diagram_id": "p44_d4",
+      "bounding_box_norm": [
+        602,
+        215,
+        658,
+        372
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Two views of a cube. Left view shows 'A' on top, 'C' on front-left, 'D' on front-right. Right view shows 'D' on top, 'B' on front-left, 'F' on front-right."
+    },
+    {
+      "diagram_id": "p44_d5",
+      "bounding_box_norm": [
+        738,
+        213,
+        792,
+        373
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Two views of a cube with dots on faces. Left cube shows 5 dots on top, 2 dots on left face, 4 dots on right face. Right cube shows 4 dots on top, 2 dots on left face, 3 dots on right face."
+    },
+    {
+      "diagram_id": "p44_d6",
+      "bounding_box_norm": [
+        181,
+        642,
+        243,
+        871
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Three views of a dice labelled I, II, III. Position I shows A on top, B on left, F on right. Position II shows F on top, D on left, A on right. Position III shows A on top, E on left, B on right."
+    },
+    {
+      "diagram_id": "p44_d7",
+      "bounding_box_norm": [
+        335,
+        735,
+        447,
+        788
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "grid",
+      "visual_description": "An unfolded cube net formed by a vertical column of 5 squares containing symbols &, @, %, $, + from top to bottom, with a square containing # attached to the right of %."
+    },
+    {
+      "diagram_id": "p44_d8",
+      "bounding_box_norm": [
+        520,
+        558,
+        592,
+        693
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "grid",
+      "visual_description": "An unfolded cube net with a cross pattern: top square has asterisk (*), middle horizontal row has black circle (●), triangle (▲), black star (★), and white circle (○). Bottom square under ▲ has a black square (■)."
+    },
+    {
+      "diagram_id": "p44_d9",
+      "bounding_box_norm": [
+        688,
+        706,
+        778,
+        810
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "grid",
+      "visual_description": "An unfolded cube net consisting of a vertical column containing @, #, %, $ from top to bottom. Attached to the left of % is &, and attached to the right of $ is *."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "Two different positions of the same dice are shown below. Select the number that will be at the top, if 6 is at the bottom.",
+      "options": {
+        "a": "4",
+        "b": "5",
+        "c": "2",
+        "d": "3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "Two different positions of the same dice are shown, the faces of which are marked with the letters p, q, r, s, t and u. Select the letter that will be on the face opposite to the face having the letter 'q'.",
+      "options": {
+        "a": "s",
+        "b": "r",
+        "c": "u",
+        "d": "p"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "Two positions of a dice are shown below. When 4 is at the top what number will be at the bottom?",
+      "options": {
+        "a": "5",
+        "b": "1",
+        "c": "2",
+        "d": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "Two different positions of the same dice are shown, the six faces of which are marked by the letters A, B, C, D, E and F. Which letter will be on the face opposite to the one showing D?",
+      "options": {
+        "a": "C",
+        "b": "F",
+        "c": "E",
+        "d": "A"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "Study the two different positions of a cube given below with dots from 1 to 6 marked on its faces. When 3 is at the bottom, what will be at the top?",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "Three different positions of the same dice are shown. Find the letter on the face opposite to the one having the letter A.",
+      "options": {
+        "a": "E",
+        "b": "D",
+        "c": "B",
+        "d": "C"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "A cube is made by folding the given sheet. In the cube so formed, what would be the symbol on the opposite side of the '#' symbol?",
+      "options": {
+        "a": "$",
+        "b": "+",
+        "c": "&",
+        "d": "%"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "The following figure is folded to form a block. Which symbol will appear to the opposite of ▲ ?",
+      "options": {
+        "a": "*",
+        "b": "○",
+        "c": "■",
+        "d": "●"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "A cube is made by folding the given sheet. In the cube so formed, what would be the symbol on the opposite side of '$'?",
+      "options": {
+        "a": "*",
+        "b": "@",
+        "c": "#",
+        "d": "&"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d9"
+      ],
+      "math_latex": []
+    }
+  ]
+}

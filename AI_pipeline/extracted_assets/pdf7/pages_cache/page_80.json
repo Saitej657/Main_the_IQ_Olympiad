@@ -1,0 +1,349 @@
+{
+  "page_number": 80,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_80.png",
+  "page_type": "solutions",
+  "raw_text": "22\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n10. (c) Let the score of Bhavna be x.\nThen, score of Karan = x + 10\nScore of Isha = x - 5\nAccording to the question,\nx + 10 + x - 5 + x = 170\n3x + 5 = 170\n3x = 165\nObtained mark of Isha = 55 - 5 = 50\n\n11. (d) Sum = 893645 + 635489 = 1529134\nLet the number which is to be subtracted is x. Then\n1529134 - x = 1000000\n⇒ x = 1529134 - 1000000 = 529134\n\n12. (b) Given, 1 crate = 30 bottles\n185 bottles = 6 crate + 5 bottles\nSo, the total amount have to be paid by Vandana\n= 6 × 240 + 5 × 10 = 1440 + 50 = 1490\n\n13. (a) Smallest number of seven digit = 1000000\nGreatest number of six digit = 999999\n∴ Required difference = 1000000 - 999999 = 1\n\n14. (d) First ten prime numbers is\n2, 3, 5, 7, 11, 13, 17, 19, 23, 29\nProduct of first ten prime numbers\n2 × 3 × 5 × 7 × 11 × 13 × 17 × 19 × 23 × 29\n∴ Unit digit of product of 2 × 5 = 0\nHence, the unit digit of first ten prime number = 0\n(*: 0 multiplied by any number gives always 0).\n\n15. (d) Largest number of 5 digits = 98630\nSamallest number of 5 digits = 30689\nHence, required difference = 98630 - 30689 = 67941\n\n16. (c) Suppose, first number = x\nand second number = x + 10010\nThen, x + x + 10010 = 234560\n⇒ 2x = 234560 - 10010\n⇒ 2x = 224550\n⇒ x = 112275\nHence, the greatest number = x + 10010 = 112275 + 10010 = 122285\n\n17. (c) 3207 × 12 × 17 × 13\n↓ ↓ ↓ ↓\n7 2 7 3\n∴ Unit's digits are 7, 2, 7 and 3.\nUnit's digit in = 7 × 2 × 7 × 3\nUnit's digit in = 14 × 21\nUnit's digit in = 4 × 1 = 4\n\n18. (a) Smallest four digits number = 1000\n\n19. (c) Multiples of 7 between 14 and 77 = 21, 28, 35, 42, 49, 56, 63, 70\nSo, total numbers of multiples are = 8\n\n20. (b) The numbers divisible by 25 are only the numbers with last digits 25, 50, 75 and 100. So, 5 is required number.\n\n21. (d) 20.91 ÷ 0.17 = (2091/100) × (100/17) = 123.0\n\n22. (a) Requird number of cars = 14 × 420 = 5880\n\n23. (b) Required number = 42 (multiple of 7 less than 50)\n∴ Factors of 42 = 2 × 3 × 7\n\n24. (d) Right angle is 90°.\n∴ 90° - 65° = 25°\n\n25. (a) Required level = 18 - 3.5 = 14.5 m\n\n26. (a) Arrange it in descending order starting from 9.\nHence, required number = 9876\n\n27. (c) 2408 × 200 = (2400 + 8) × 200 = 480000 + 1600 = 481600\n\n28. (d) Third number = 7980 / 228 = 35\n\n29. (b) The greatest 4-digit number = 9999\nThe smallest 4-digit number = 1000\n∴ Required sum = 9999 + 1000 = 10999\n\n30. (d) Let the number be x and 2x.\n∴ x × 2x = 8192\nx × x = 8192 / 2 = 4096\n⇒ x² = 4096 ⇒ x = √4096 ⇒ x = 64\nSo, the smaller number is 64.\n\n31. (a) Smallest odd number = 10345\n\n32. (b) The smallest five digit number beginning with 14 is 14000.\n13) 14000 (1076\n    13\n    --\n    100\n     91\n    ---\n     90\n     78\n     --\n     12\n∴ The required number will be = 14000 + (13 - 12) = 14000 + 1 = 14001\n\n33. (a) As we know,\nDividend = Divisor × Quotient + Remainder\nDividend = 51 × 16 + 27 = 816 + 27 = 843",
+  "math_latex": [
+    "x + 10 + x - 5 + x = 170",
+    "3x + 5 = 170",
+    "3x = 165",
+    "55 - 5 = 50",
+    "893645 + 635489 = 1529134",
+    "1529134 - x = 1000000",
+    "x = 1529134 - 1000000 = 529134",
+    "6 \\times 240 + 5 \\times 10 = 1440 + 50 = 1490",
+    "1000000 - 999999 = 1",
+    "2 \\times 3 \\times 5 \\times 7 \\times 11 \\times 13 \\times 17 \\times 19 \\times 23 \\times 29",
+    "2 \\times 5 = 0",
+    "98630 - 30689 = 67941",
+    "x + x + 10010 = 234560",
+    "2x = 234560 - 10010",
+    "2x = 224550",
+    "x = 112275",
+    "x + 10010 = 112275 + 10010 = 122285",
+    "3207 \\times 12 \\times 17 \\times 13",
+    "7 \\times 2 \\times 7 \\times 3",
+    "14 \\times 21",
+    "4 \\times 1 = 4",
+    "20.91 \\div 0.17 = \\frac{2091}{100} \\times \\frac{100}{17} = 123.0",
+    "14 \\times 420 = 5880",
+    "42 = 2 \\times 3 \\times 7",
+    "90^\\circ - 65^\\circ = 25^\\circ",
+    "18 - 3.5 = 14.5",
+    "2408 \\times 200 = (2400 + 8) \\times 200 = 480000 + 1600 = 481600",
+    "\\frac{7980}{228} = 35",
+    "9999 + 1000 = 10999",
+    "x \\times 2x = 8192",
+    "x \\times x = \\frac{8192}{2} = 4096",
+    "x^2 = 4096 \\Rightarrow x = \\sqrt{4096} = 64",
+    "14000 + (13 - 12) = 14001",
+    "\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}",
+    "51 \\times 16 + 27 = 816 + 27 = 843"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Let the score of Bhavna be $x$.\nThen, score of Karan = $x + 10$\nScore of Isha = $x - 5$\nAccording to the question,\n$x + 10 + x - 5 + x = 170$\n$3x + 5 = 170$\n$3x = 165$\nObtained mark of Isha = $55 - 5 = 50$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "x + 10",
+        "x - 5",
+        "x + 10 + x - 5 + x = 170",
+        "3x + 5 = 170",
+        "3x = 165",
+        "55 - 5 = 50"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Sum = $893645 + 635489 = 1529134$\nLet the number which is to be subtracted is $x$. Then\n$1529134 - x = 1000000$\n$\\Rightarrow x = 1529134 - 1000000 = 529134$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "893645 + 635489 = 1529134",
+        "x",
+        "1529134 - x = 1000000",
+        "x = 1529134 - 1000000 = 529134"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Given, 1 crate = 30 bottles\n185 bottles = 6 crate + 5 bottles\nSo, the total amount have to be paid by Vandana\n$= 6 \\times 240 + 5 \\times 10 = 1440 + 50 = 1490$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 \\times 240 + 5 \\times 10 = 1440 + 50 = 1490"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Smallest number of seven digit = 1000000\nGreatest number of six digit = 999999\n$\\therefore$ Required difference = $1000000 - 999999 = 1$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1000000 - 999999 = 1"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "First ten prime numbers is\n2, 3, 5, 7, 11, 13, 17, 19, 23, 29\nProduct of first ten prime numbers\n$2 \\times 3 \\times 5 \\times 7 \\times 11 \\times 13 \\times 17 \\times 19 \\times 23 \\times 29$\n$\\therefore$ Unit digit of product of $2 \\times 5 = 0$\nHence, the unit digit of first ten prime number = 0\n(*: 0 multiplied by any number gives always 0).",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 3 \\times 5 \\times 7 \\times 11 \\times 13 \\times 17 \\times 19 \\times 23 \\times 29",
+        "2 \\times 5 = 0"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Largest number of 5 digits = 98630\nSamallest number of 5 digits = 30689\nHence, required difference = $98630 - 30689 = 67941$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "98630 - 30689 = 67941"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Suppose, first number = $x$\nand second number = $x + 10010$\nThen, $x + x + 10010 = 234560$\n$\\Rightarrow 2x = 234560 - 10010$\n$\\Rightarrow 2x = 224550$\n$\\Rightarrow x = 112275$\nHence, the greatest number = $x + 10010 = 112275 + 10010 = 122285$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "x + 10010",
+        "x + x + 10010 = 234560",
+        "2x = 234560 - 10010",
+        "2x = 224550",
+        "x = 112275",
+        "x + 10010 = 112275 + 10010 = 122285"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "$3207 \\times 12 \\times 17 \\times 13$\nUnit's digits are 7, 2, 7 and 3.\nUnit's digit in $= 7 \\times 2 \\times 7 \\times 3$\nUnit's digit in $= 14 \\times 21$\nUnit's digit in $= 4 \\times 1 = 4$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3207 \\times 12 \\times 17 \\times 13",
+        "7 \\times 2 \\times 7 \\times 3",
+        "14 \\times 21",
+        "4 \\times 1 = 4"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Smallest four digits number = 1000",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Multiples of 7 between 14 and 77 = 21, 28, 35, 42, 49, 56, 63, 70\nSo, total numbers of multiples are = 8",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The numbers divisible by 25 are only the numbers with last digits 25, 50, 75 and 100. So, 5 is required number.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "$20.91 \\div 0.17 = \\frac{2091}{100} \\times \\frac{100}{17} = 123.0$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20.91 \\div 0.17 = \\frac{2091}{100} \\times \\frac{100}{17} = 123.0"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Requird number of cars = $14 \\times 420 = 5880$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "14 \\times 420 = 5880"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Required number = 42 (multiple of 7 less than 50)\n$\\therefore$ Factors of $42 = 2 \\times 3 \\times 7$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "42 = 2 \\times 3 \\times 7"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Right angle is 90°.\n$\\therefore 90^\\circ - 65^\\circ = 25^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ - 65^\\circ = 25^\\circ"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Required level = $18 - 3.5 = 14.5\\text{ m}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "18 - 3.5 = 14.5"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Arrange it in descending order starting from 9.\nHence, required number = 9876",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "$2408 \\times 200 = (2400 + 8) \\times 200 = 480000 + 1600 = 481600$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2408 \\times 200 = (2400 + 8) \\times 200 = 480000 + 1600 = 481600"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Third number = $\\frac{7980}{228} = 35$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{7980}{228} = 35"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The greatest 4-digit number = 9999\nThe smallest 4-digit number = 1000\n$\\therefore$ Required sum = $9999 + 1000 = 10999$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9999 + 1000 = 10999"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Let the number be $x$ and $2x$.\n$\\therefore x \\times 2x = 8192$\n$x \\times x = \\frac{8192}{2} = 4096$\n$\\Rightarrow x^2 = 4096 \\Rightarrow x = \\sqrt{4096} \\Rightarrow x = 64$\nSo, the smaller number is 64.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "2x",
+        "x \\times 2x = 8192",
+        "x \\times x = \\frac{8192}{2} = 4096",
+        "x^2 = 4096 \\Rightarrow x = \\sqrt{4096} = 64"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Smallest odd number = 10345",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The smallest five digit number beginning with 14 is 14000.\n$14000 \\div 13$: Quotient = 1076, Remainder = 12.\n$\\therefore$ The required number will be $= 14000 + (13 - 12) = 14000 + 1 = 14001$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "14000 + (13 - 12) = 14001"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "As we know,\n$\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}$\n$\\text{Dividend} = 51 \\times 16 + 27 = 816 + 27 = 843$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}",
+        "51 \\times 16 + 27 = 816 + 27 = 843"
+      ]
+    }
+  ]
+}

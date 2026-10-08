@@ -1,0 +1,387 @@
+{
+  "page_number": 66,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_66.png",
+  "page_type": "questions",
+  "raw_text": "08 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n37. In number 97580, if the digits 7 and 5 interchange their places, the difference between the original and the new number is\n(a) 1800\n(b) 1080\n(c) 1008\n(d) 1000\n\n38. The predecessor of the 4-digits smallest number is\n(a) 1001\n(b) 998\n(c) 1100\n(d) 999\n\n39. The successor of the largest 6-digits number is\n(a) 999998\n(b) 999999\n(c) 1000001\n(d) 1000000\n\n40. The predecessor of the number 5385200 is\n(a) 5385199\n(b) 5385190\n(c) 5385209\n(d) 5385201\n\n41. Write 92 in the Roman numeral.\n(a) XCIII\n(b) XCII\n(c) CXIII\n(d) XCIV\n\n42. Write CXCV in Hindu-Arabic numerals.\n(a) 190\n(b) 195\n(c) 185\n(d) 205\n\n43. The sum of all even number from 1 to 60.\n(a) 870\n(b) 960\n(c) 840\n(d) 930\n\n44. The sum of all odd numbers from 1 and 32.\n(a) 256\n(b) 128\n(c) 25\n(d) 16\n\n45. The sum of natural numers from 75 to 99, is\n(a) 1598\n(b) 1798\n(c) 1958\n(d) 2175\n\n46. Arrange in descending order : 6721, 6712, 6127, 6217\n(a) 6721, 6712, 6217, 6127\n(b) 6127, 6217, 6712, 6721\n(c) 6712, 6721, 6127, 6217\n(d) 6217, 6127, 6721, 6712\n\n47. Arrange the following numbers in ascending order :\n4536, 4356, 4653, 4365\n(a) 4356, 4365, 4536, 4653\n(b) 4365, 4356, 4536, 4653\n(c) 4536, 4356, 4653, 4365\n(d) 4653, 4536, 4365, 4356\n\n48. Round off 4875 to the nearest hundred.\n(a) 4800\n(b) 4900\n(c) 4870\n(d) 5000\n\n49. What is the number name of 3,05,041 (Indian place value system)?\n(a) Three lakh five thousand forty one\n(b) Thirty lakh five thousand forty one\n(c) Three lakh fifty thousand forty one\n(d) Three lakh five hundred forty one\n\nCorrect Options\n1. (b) 2. (d) 3. (a) 4. (b) 5. (a) 6. (a) 7. (a) 8. (c) 9. (c) 10. (a)\n11. (c) 12. (d) 13. (b) 14. (c) 15. (d) 16. (b) 17. (b) 18. (c) 19. (d) 20. (d)\n21. (a) 22. (a) 23. (a) 24. (a) 25. (b) 26. (a) 27. (c) 28. (b) 29. (a) 30. (d)\n31. (a) 32. (b) 33. (d) 34. (a) 35. (c) 36. (c) 37. (a) 38. (d) 39. (d) 40. (a)\n41. (b) 42. (b) 43. (d) 44. (a) 45. (d) 46. (a) 47. (a) 48. (b) 49. (a)",
+  "math_latex": [
+    "97580",
+    "7",
+    "5",
+    "5385200",
+    "92",
+    "1",
+    "60",
+    "1",
+    "32",
+    "75",
+    "99",
+    "6721, 6712, 6127, 6217",
+    "4536, 4356, 4653, 4365",
+    "4875",
+    "3,05,041"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans."
+      ],
+      "rows": [
+        [
+          "1.",
+          "(b)",
+          "2.",
+          "(d)",
+          "3.",
+          "(a)",
+          "4.",
+          "(b)",
+          "5.",
+          "(a)"
+        ],
+        [
+          "6.",
+          "(a)",
+          "7.",
+          "(a)",
+          "8.",
+          "(c)",
+          "9.",
+          "(c)",
+          "10.",
+          "(a)"
+        ],
+        [
+          "11.",
+          "(c)",
+          "12.",
+          "(d)",
+          "13.",
+          "(b)",
+          "14.",
+          "(c)",
+          "15.",
+          "(d)"
+        ],
+        [
+          "16.",
+          "(b)",
+          "17.",
+          "(b)",
+          "18.",
+          "(c)",
+          "19.",
+          "(d)",
+          "20.",
+          "(d)"
+        ],
+        [
+          "21.",
+          "(a)",
+          "22.",
+          "(a)",
+          "23.",
+          "(a)",
+          "24.",
+          "(a)",
+          "25.",
+          "(b)"
+        ],
+        [
+          "26.",
+          "(a)",
+          "27.",
+          "(c)",
+          "28.",
+          "(b)",
+          "29.",
+          "(a)",
+          "30.",
+          "(d)"
+        ],
+        [
+          "31.",
+          "(a)",
+          "32.",
+          "(b)",
+          "33.",
+          "(d)",
+          "34.",
+          "(a)",
+          "35.",
+          "(c)"
+        ],
+        [
+          "36.",
+          "(c)",
+          "37.",
+          "(a)",
+          "38.",
+          "(d)",
+          "39.",
+          "(d)",
+          "40.",
+          "(a)"
+        ],
+        [
+          "41.",
+          "(b)",
+          "42.",
+          "(b)",
+          "43.",
+          "(d)",
+          "44.",
+          "(a)",
+          "45.",
+          "(d)"
+        ],
+        [
+          "46.",
+          "(a)",
+          "47.",
+          "(a)",
+          "48.",
+          "(b)",
+          "49.",
+          "(a)",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Q.No. | Ans. | Q.No. | Ans. | Q.No. | Ans. | Q.No. | Ans. | Q.No. | Ans. |\n|---|---|---|---|---|---|---|---|---|---|\n| 1. | (b) | 2. | (d) | 3. | (a) | 4. | (b) | 5. | (a) |\n| 6. | (a) | 7. | (a) | 8. | (c) | 9. | (c) | 10. | (a) |\n| 11. | (c) | 12. | (d) | 13. | (b) | 14. | (c) | 15. | (d) |\n| 16. | (b) | 17. | (b) | 18. | (c) | 19. | (d) | 20. | (d) |\n| 21. | (a) | 22. | (a) | 23. | (a) | 24. | (a) | 25. | (b) |\n| 26. | (a) | 27. | (c) | 28. | (b) | 29. | (a) | 30. | (d) |\n| 31. | (a) | 32. | (b) | 33. | (d) | 34. | (a) | 35. | (c) |\n| 36. | (c) | 37. | (a) | 38. | (d) | 39. | (d) | 40. | (a) |\n| 41. | (b) | 42. | (b) | 43. | (d) | 44. | (a) | 45. | (d) |\n| 46. | (a) | 47. | (a) | 48. | (b) | 49. | (a) | | |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "37",
+      "section_or_subject": "Mathematics",
+      "question_text": "In number 97580, if the digits 7 and 5 interchange their places, the difference between the original and the new number is",
+      "options": {
+        "a": "1800",
+        "b": "1080",
+        "c": "1008",
+        "d": "1000"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "97580",
+        "7",
+        "5"
+      ]
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Mathematics",
+      "question_text": "The predecessor of the 4-digits smallest number is",
+      "options": {
+        "a": "1001",
+        "b": "998",
+        "c": "1100",
+        "d": "999"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mathematics",
+      "question_text": "The successor of the largest 6-digits number is",
+      "options": {
+        "a": "999998",
+        "b": "999999",
+        "c": "1000001",
+        "d": "1000000"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Mathematics",
+      "question_text": "The predecessor of the number 5385200 is",
+      "options": {
+        "a": "5385199",
+        "b": "5385190",
+        "c": "5385209",
+        "d": "5385201"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5385200"
+      ]
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write 92 in the Roman numeral.",
+      "options": {
+        "a": "XCIII",
+        "b": "XCII",
+        "c": "CXIII",
+        "d": "XCIV"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "92"
+      ]
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write CXCV in Hindu-Arabic numerals.",
+      "options": {
+        "a": "190",
+        "b": "195",
+        "c": "185",
+        "d": "205"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of all even number from 1 to 60.",
+      "options": {
+        "a": "870",
+        "b": "960",
+        "c": "840",
+        "d": "930"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1",
+        "60"
+      ]
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of all odd numbers from 1 and 32.",
+      "options": {
+        "a": "256",
+        "b": "128",
+        "c": "25",
+        "d": "16"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1",
+        "32"
+      ]
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of natural numers from 75 to 99, is",
+      "options": {
+        "a": "1598",
+        "b": "1798",
+        "c": "1958",
+        "d": "2175"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "75",
+        "99"
+      ]
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Mathematics",
+      "question_text": "Arrange in descending order : 6721, 6712, 6127, 6217",
+      "options": {
+        "a": "6721, 6712, 6217, 6127",
+        "b": "6127, 6217, 6712, 6721",
+        "c": "6712, 6721, 6127, 6217",
+        "d": "6217, 6127, 6721, 6712"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6721, 6712, 6127, 6217"
+      ]
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Mathematics",
+      "question_text": "Arrange the following numbers in ascending order : 4536, 4356, 4653, 4365",
+      "options": {
+        "a": "4356, 4365, 4536, 4653",
+        "b": "4365, 4356, 4536, 4653",
+        "c": "4536, 4356, 4653, 4365",
+        "d": "4653, 4536, 4365, 4356"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4536, 4356, 4653, 4365"
+      ]
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Mathematics",
+      "question_text": "Round off 4875 to the nearest hundred.",
+      "options": {
+        "a": "4800",
+        "b": "4900",
+        "c": "4870",
+        "d": "5000"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4875"
+      ]
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the number name of 3,05,041 (Indian place value system)?",
+      "options": {
+        "a": "Three lakh five thousand forty one",
+        "b": "Thirty lakh five thousand forty one",
+        "c": "Three lakh fifty thousand forty one",
+        "d": "Three lakh five hundred forty one"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3,05,041"
+      ]
+    }
+  ]
+}

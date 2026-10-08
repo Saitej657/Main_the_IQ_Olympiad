@@ -1,0 +1,487 @@
+{
+  "page_number": 22,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_22.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 52\n\nCheck Points\n1. Complete the table.\n\nCountry | Total matches played | Matches won | Winning % | Loosing %\nIndia | 160 | 45 | (a) | (b)\nNew Zealand | 150 | (c) | 60% | (d)\nWest Indies | 250 | (e) | 18% | (f)\nAustralia | 450 | (g) | (h) | 24%\n\n2. Calculate the percentage of the shaded region for each figure.\n(a) .....................\n(b) .....................\n(c) .....................\n\nAnswers\n1. (a) 28.125 (b) 71.875 (c) 90 (d) 40% (e) 45 (f) 82% (g) 342 (h) 76%\n2. (a) 40% (b) 50% (c) 37.5%\n\nExam Style MCQs\n\n1. What is the percentage form of 0.4?\n(a) 50% (b) 40% (c) 0.4% (d) 0.04%\n\n2. What is the fraction form of 22 1/2 %?\n(a) 9/40 (b) 40/9 (c) 16/9 (d) 45/2\n\n3. Convert 5 3/5 into percentage.\n(a) 168.68% (b) 166.67% (c) 165.55% (d) 168.67%\n\n4. Convert 2 2/7 % into fraction.\n(a) 1/340 (b) 1/220 (c) 1/400 (d) 1/350\n\n5. Find the value of 7/2 % of 80.\n(a) 12/5 (b) 15 (c) 14/5 (d) 13/4\n\n6. 36 is what per cent of 144?\n(a) 25% (b) 28% (c) 30% (d) 20%\n\n7. What per cent of 80 is 16?\n(a) 23% (b) 20% (c) 30% (d) 40%\n\n8. Find 0.02% of 6500.\n(a) 13/10 (b) 17/10 (c) 11/10 (d) 19/10\n\n9. What is 80% of 50% of 90?\n(a) 36 (b) 30 (c) 32 (d) 34\n\n10. 40 g is what per cent of 1 kg?\n(a) 4% (b) 10% (c) 0.1% (d) 16%\n\n11. Find 10% of 5% of 320.\n(a) 7/5 (b) 9/5 (c) 8/5 (d) 6/5\n\n12. 2.5 is 5% of what?\n(a) 45 (b) 50 (c) 52 (d) 57\n\n13. Express 120% into decimal.\n(a) 120 (b) 1.2 (c) 1.12 (d) 0.120\n\n14. Express 5 3/5 in percent.\n(a) 620% (b) 310% (c) 110% (d) None of these\n\n15. If 23% of A is 46, then find A.\n(a) 300 (b) 400 (c) 200 (d) 150\n\n16. Simplify 35% of x = 3/4 of 48 + 62.\n(a) 280 (b) 250 (c) 260 (d) 275\n\n17. Simplify 5 1/2 of 240 = 150% of x.\n(a) 625 (b) 600 (c) 800 (d) 880\n\n18. Sohan secured 28% marks out of total marks of 300. If he failed by 39 marks, the precentage marks required to pass are\n(a) 51% (b) 31% (c) 41% (d) 46%\n\n19. A town population is 200000. In which 40% males, 30% females and rest are children, then find the number of children.\n(a) 45000 (b) 65000 (c) 50000 (d) 60000\n\n20. David is having 33 1/3 % more money than Raghu. If total money of David and Raghu is ₹ 567, then find the money that Raghu.\n(a) ₹ 324 (b) ₹ 243 (c) ₹ 343 (d) ₹ 224",
+  "math_latex": [
+    "0.4",
+    "22\\frac{1}{2}\\%",
+    "\\frac{9}{40}",
+    "\\frac{40}{9}",
+    "\\frac{16}{9}",
+    "\\frac{45}{2}",
+    "5\\frac{3}{5}",
+    "2\\frac{2}{7}\\%",
+    "\\frac{1}{340}",
+    "\\frac{1}{220}",
+    "\\frac{1}{400}",
+    "\\frac{1}{350}",
+    "\\frac{7}{2}\\%",
+    "\\frac{12}{5}",
+    "\\frac{14}{5}",
+    "\\frac{13}{4}",
+    "\\frac{13}{10}",
+    "\\frac{17}{10}",
+    "\\frac{11}{10}",
+    "\\frac{19}{10}",
+    "\\frac{7}{5}",
+    "\\frac{9}{5}",
+    "\\frac{8}{5}",
+    "\\frac{6}{5}",
+    "5\\frac{3}{5}",
+    "35\\% \\text{ of } x = \\frac{3}{4} \\text{ of } 48 + 62",
+    "5\\frac{1}{2} \\text{ of } 240 = 150\\% \\text{ of } x",
+    "33\\frac{1}{3}\\%"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Country",
+        "Total matches played",
+        "Matches won",
+        "Winning %",
+        "Loosing %"
+      ],
+      "rows": [
+        [
+          "India",
+          "160",
+          "45",
+          "(a)",
+          "(b)"
+        ],
+        [
+          "New Zealand",
+          "150",
+          "(c)",
+          "60%",
+          "(d)"
+        ],
+        [
+          "West Indies",
+          "250",
+          "(e)",
+          "18%",
+          "(f)"
+        ],
+        [
+          "Australia",
+          "450",
+          "(g)",
+          "(h)",
+          "24%"
+        ]
+      ],
+      "markdown": "| Country | Total matches played | Matches won | Winning % | Loosing % |\n|---|---|---|---|---|\n| India | 160 | 45 | (a) | (b) |\n| New Zealand | 150 | (c) | 60% | (d) |\n| West Indies | 250 | (e) | 18% | (f) |\n| Australia | 450 | (g) | (h) | 24% |",
+      "caption": "Complete the table."
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p22_d1",
+      "bounding_box_norm": [
+        105,
+        590,
+        168,
+        690
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Check Points Q2(a)",
+      "diagram_type": "geometry",
+      "visual_description": "Cross figure consisting of 5 squares. Some triangular sections are shaded."
+    },
+    {
+      "diagram_id": "p22_d2",
+      "bounding_box_norm": [
+        105,
+        730,
+        168,
+        815
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Check Points Q2(b)",
+      "diagram_type": "geometry",
+      "visual_description": "Square divided into 16 smaller triangles/regions with half shaded."
+    },
+    {
+      "diagram_id": "p22_d3",
+      "bounding_box_norm": [
+        105,
+        850,
+        168,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Check Points Q2(c)",
+      "diagram_type": "geometry",
+      "visual_description": "Star-like figure formed of 8 triangles, 3 of which are shaded."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "Complete the table.",
+      "options": {},
+      "correct_answer": null,
+      "solution_or_explanation": "Answers: (a) 28.125, (b) 71.875, (c) 90, (d) 40%, (e) 45, (f) 82%, (g) 342, (h) 76%",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "Calculate the percentage of the shaded region for each figure.\n(a) .....................\n(b) .....................\n(c) .....................",
+      "options": {},
+      "correct_answer": null,
+      "solution_or_explanation": "Answers: (a) 40%, (b) 50%, (c) 37.5%",
+      "associated_diagram_ids": [
+        "p22_d1",
+        "p22_d2",
+        "p22_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "What is the percentage form of $0.4$?",
+      "options": {
+        "a": "50%",
+        "b": "40%",
+        "c": "0.4%",
+        "d": "0.04%"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0.4"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "What is the fraction form of $22\\frac{1}{2}\\%$?",
+      "options": {
+        "a": "\\frac{9}{40}",
+        "b": "\\frac{40}{9}",
+        "c": "\\frac{16}{9}",
+        "d": "\\frac{45}{2}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "22\\frac{1}{2}\\%",
+        "\\frac{9}{40}",
+        "\\frac{40}{9}",
+        "\\frac{16}{9}",
+        "\\frac{45}{2}"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Convert $5\\frac{3}{5}$ into percentage.",
+      "options": {
+        "a": "168.68%",
+        "b": "166.67%",
+        "c": "165.55%",
+        "d": "168.67%"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5\\frac{3}{5}"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Convert $2\\frac{2}{7}\\%$ into fraction.",
+      "options": {
+        "a": "\\frac{1}{340}",
+        "b": "\\frac{1}{220}",
+        "c": "\\frac{1}{400}",
+        "d": "\\frac{1}{350}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2\\frac{2}{7}\\%",
+        "\\frac{1}{340}",
+        "\\frac{1}{220}",
+        "\\frac{1}{400}",
+        "\\frac{1}{350}"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the value of $\\frac{7}{2}\\%$ of 80.",
+      "options": {
+        "a": "\\frac{12}{5}",
+        "b": "15",
+        "c": "\\frac{14}{5}",
+        "d": "\\frac{13}{4}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{7}{2}\\%",
+        "\\frac{12}{5}",
+        "\\frac{14}{5}",
+        "\\frac{13}{4}"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "36 is what per cent of 144?",
+      "options": {
+        "a": "25%",
+        "b": "28%",
+        "c": "30%",
+        "d": "20%"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "What per cent of 80 is 16?",
+      "options": {
+        "a": "23%",
+        "b": "20%",
+        "c": "30%",
+        "d": "40%"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find 0.02% of 6500.",
+      "options": {
+        "a": "\\frac{13}{10}",
+        "b": "\\frac{17}{10}",
+        "c": "\\frac{11}{10}",
+        "d": "\\frac{19}{10}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{13}{10}",
+        "\\frac{17}{10}",
+        "\\frac{11}{10}",
+        "\\frac{19}{10}"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "What is 80% of 50% of 90?",
+      "options": {
+        "a": "36",
+        "b": "30",
+        "c": "32",
+        "d": "34"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "40 g is what per cent of 1 kg?",
+      "options": {
+        "a": "4%",
+        "b": "10%",
+        "c": "0.1%",
+        "d": "16%"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find 10% of 5% of 320.",
+      "options": {
+        "a": "\\frac{7}{5}",
+        "b": "\\frac{9}{5}",
+        "c": "\\frac{8}{5}",
+        "d": "\\frac{6}{5}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{7}{5}",
+        "\\frac{9}{5}",
+        "\\frac{8}{5}",
+        "\\frac{6}{5}"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "2.5 is 5% of what?",
+      "options": {
+        "a": "45",
+        "b": "50",
+        "c": "52",
+        "d": "57"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Express 120% into decimal.",
+      "options": {
+        "a": "120",
+        "b": "1.2",
+        "c": "1.12",
+        "d": "0.120"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Express $5\\frac{3}{5}$ in percent.",
+      "options": {
+        "a": "620%",
+        "b": "310%",
+        "c": "110%",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5\\frac{3}{5}"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "If 23% of A is 46, then find A.",
+      "options": {
+        "a": "300",
+        "b": "400",
+        "c": "200",
+        "d": "150"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Simplify 35% of $x = \\frac{3}{4}$ of $48 + 62$.",
+      "options": {
+        "a": "280",
+        "b": "250",
+        "c": "260",
+        "d": "275"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x = \\frac{3}{4}"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Simplify $5\\frac{1}{2}$ of $240 = 150\\%$ of $x$.",
+      "options": {
+        "a": "625",
+        "b": "600",
+        "c": "800",
+        "d": "880"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5\\frac{1}{2}",
+        "150\\%"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Sohan secured 28% marks out of total marks of 300. If he failed by 39 marks, the precentage marks required to pass are",
+      "options": {
+        "a": "51%",
+        "b": "31%",
+        "c": "41%",
+        "d": "46%"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "A town population is 200000. In which 40% males, 30% females and rest are children, then find the number of children.",
+      "options": {
+        "a": "45000",
+        "b": "65000",
+        "c": "50000",
+        "d": "60000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "David is having $33\\frac{1}{3}\\%$ more money than Raghu. If total money of David and Raghu is ₹ 567, then find the money that Raghu.",
+      "options": {
+        "a": "₹ 324",
+        "b": "₹ 243",
+        "c": "₹ 343",
+        "d": "₹ 224"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "33\\frac{1}{3}\\%"
+      ]
+    }
+  ]
+}

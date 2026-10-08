@@ -1,0 +1,612 @@
+{
+  "page_number": 26,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_26.png",
+  "page_type": "questions",
+  "raw_text": "Pattern Completion 9\n\n27. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2021\n\n28. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2021\n\n29. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2020\n\n30. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2020\n\n31. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2020\n\n32. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2020\n\n33. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2019\n\n34. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2019\n\n35. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2019\n\n36. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2019\n\n37. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2018\n\n38. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2018\n\n39. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2018\n\n40. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2018\n\n41. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2018\n\n42. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2017\n\n43. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2017\n\n44. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2017\n\n45. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2017\n\n46. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d) JNV 2017",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p26_d27",
+      "bounding_box_norm": [
+        82,
+        70,
+        163,
+        508
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "grid",
+      "visual_description": "27. Pattern Completion question with a 2x2 grid in Question Figure containing patterned semicircles/loops, with the bottom-right quadrant missing. Answer Figures (a), (b), (c), (d) provide options to complete the missing quarter."
+    },
+    {
+      "diagram_id": "p26_d28",
+      "bounding_box_norm": [
+        170,
+        70,
+        245,
+        508
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "grid",
+      "visual_description": "28. Pattern Completion question with diagonal and inner square lines missing the bottom-right portion. Options (a), (b), (c), (d) show different line configurations."
+    },
+    {
+      "diagram_id": "p26_d29",
+      "bounding_box_norm": [
+        248,
+        70,
+        318,
+        508
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "grid",
+      "visual_description": "29. Pattern Completion question with black triangular shaded corners missing the top-right quarter. Options (a), (b), (c), (d) show different corner shading."
+    },
+    {
+      "diagram_id": "p26_d30",
+      "bounding_box_norm": [
+        322,
+        70,
+        395,
+        508
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "grid",
+      "visual_description": "30. Pattern Completion question with diagonal lines and crosshatching, missing the top-left section. Options (a)-(d) show options to complete the square."
+    },
+    {
+      "diagram_id": "p26_d31",
+      "bounding_box_norm": [
+        400,
+        70,
+        475,
+        508
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "grid",
+      "visual_description": "31. Pattern Completion visual puzzle featuring curved arc patterns with small circles attached along diagonals, with one quarter missing."
+    },
+    {
+      "diagram_id": "p26_d32",
+      "bounding_box_norm": [
+        480,
+        70,
+        550,
+        508
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "grid",
+      "visual_description": "32. Pattern Completion featuring shaded regions and concentric arcs, missing the top-left quarter."
+    },
+    {
+      "diagram_id": "p26_d33",
+      "bounding_box_norm": [
+        555,
+        70,
+        625,
+        508
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "grid",
+      "visual_description": "33. Pattern Completion with vertical lines and intersecting diagonals, missing the bottom-right corner."
+    },
+    {
+      "diagram_id": "p26_d34",
+      "bounding_box_norm": [
+        628,
+        70,
+        698,
+        508
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "grid",
+      "visual_description": "34. Pattern Completion containing inner arrows pointing in different directions in a 2x2 grid with missing bottom-right square."
+    },
+    {
+      "diagram_id": "p26_d35",
+      "bounding_box_norm": [
+        700,
+        70,
+        772,
+        508
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "grid",
+      "visual_description": "35. Pattern Completion with shaded leaf/oval shapes radiating from the center, missing the top-left quarter."
+    },
+    {
+      "diagram_id": "p26_d36",
+      "bounding_box_norm": [
+        775,
+        70,
+        850,
+        508
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "grid",
+      "visual_description": "36. Pattern Completion showing nested L-shaped shaded blocks, missing the top-left quadrant."
+    },
+    {
+      "diagram_id": "p26_d37",
+      "bounding_box_norm": [
+        82,
+        540,
+        163,
+        978
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "grid",
+      "visual_description": "37. Question figure with geometric diagonal and horizontal partition lines, missing the bottom-right section."
+    },
+    {
+      "diagram_id": "p26_d38",
+      "bounding_box_norm": [
+        170,
+        540,
+        245,
+        978
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "grid",
+      "visual_description": "38. Square divided with criss-cross diagonal lines, missing bottom-right quadrant."
+    },
+    {
+      "diagram_id": "p26_d39",
+      "bounding_box_norm": [
+        245,
+        540,
+        318,
+        978
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "grid",
+      "visual_description": "39. Square containing circular arcs and corner dots, missing the bottom-right quadrant."
+    },
+    {
+      "diagram_id": "p26_d40",
+      "bounding_box_norm": [
+        318,
+        540,
+        390,
+        978
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "grid",
+      "visual_description": "40. Geometric figure with intersecting lines and a shaded small triangle, missing the bottom-right quarter."
+    },
+    {
+      "diagram_id": "p26_d41",
+      "bounding_box_norm": [
+        390,
+        540,
+        465,
+        978
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "41",
+      "diagram_type": "grid",
+      "visual_description": "41. Geometric figure with black circle and small circle markings, missing the top-right quadrant."
+    },
+    {
+      "diagram_id": "p26_d42",
+      "bounding_box_norm": [
+        468,
+        540,
+        538,
+        978
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "42",
+      "diagram_type": "grid",
+      "visual_description": "42. Circular divided shape inside a square with a question mark in the missing bottom-right quarter."
+    },
+    {
+      "diagram_id": "p26_d43",
+      "bounding_box_norm": [
+        538,
+        540,
+        612,
+        978
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "43",
+      "diagram_type": "grid",
+      "visual_description": "43. Grid pattern with diagonal lines and a question mark in the missing bottom-right quadrant."
+    },
+    {
+      "diagram_id": "p26_d44",
+      "bounding_box_norm": [
+        615,
+        540,
+        690,
+        978
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "44",
+      "diagram_type": "grid",
+      "visual_description": "44. Pattern with small black rectangles along the inner edge and a question mark in the missing top-left quadrant."
+    },
+    {
+      "diagram_id": "p26_d45",
+      "bounding_box_norm": [
+        695,
+        540,
+        775,
+        978
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "45",
+      "diagram_type": "grid",
+      "visual_description": "45. Nested triangular shapes with a question mark in the missing bottom-right quadrant."
+    },
+    {
+      "diagram_id": "p26_d46",
+      "bounding_box_norm": [
+        778,
+        540,
+        855,
+        978
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "46",
+      "diagram_type": "grid",
+      "visual_description": "46. Concentric nested squares/triangles with a question mark in the missing bottom-right quadrant."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "27",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d27"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d28"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d29"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d30"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d32"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d33"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d34"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d35"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d36"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d37"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d38"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d39"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d40"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that completes the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d41"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that replaces the question mark '?' to complete the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d42"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that replaces the question mark '?' to complete the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d43"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that replaces the question mark '?' to complete the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d44"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that replaces the question mark '?' to complete the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d45"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the correct option from the Answer Figures (a, b, c, d) that replaces the question mark '?' to complete the pattern in the Question Figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d46"
+      ],
+      "math_latex": []
+    }
+  ]
+}

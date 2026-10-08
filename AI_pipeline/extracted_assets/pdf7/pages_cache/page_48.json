@@ -1,0 +1,177 @@
+{
+  "page_number": 48,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_48.png",
+  "page_type": "solutions",
+  "raw_text": "58 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n17. (a) HCF of 45, 75 and 165\n45) 75 (1\n    45\n    30) 45 (1\n        30\n        15) 30 (2\n            30\n            X\n15) 165 (11\n    15\n    15\n    15\n    X\n∴ Required HCF = 15\n\n18. (a) Required smallest number = LCM of 42, 98 and 70\n2 | 42, 98, 70\n7 | 21, 49, 35\n3 | 3, 7, 5\n5 | 1, 7, 5\n7 | 1, 7, 1\n  | 1, 1, 1\n∴ Required number = 2 × 7 × 3 × 5 × 7 = 1470\n\n19. (a)\n2 | 12, 18, 24\n2 | 6, 9, 12\n2 | 3, 9, 6\n3 | 3, 9, 3\n3 | 1, 3, 1\n  | 1, 1, 1\n∴ LCM of 12, 18 and 24 = 2 × 2 × 2 × 3 × 3 = 72\n\n20. (c) LCM of 42, 70, 98 and 126\n2 | 42, 70, 98, 126\n3 | 21, 35, 49, 63\n7 | 7, 35, 49, 21\n  | 1, 5, 7, 3\n∴ LCM = 2 × 3 × 7 × 5 × 7 × 3 = 4410\n\n21. (d) ∵ 12 = 1 × 2 × 2 × 3 and 15 = 1 × 3 × 5\n∴ Common factor = 1, 3\n\n22. (d) Here, HCF of 16 and 20.\n16) 20 (1\n    16\n    4) 16 (4\n       16\n        X\nSo, 4 is the required greatest number that divides both 16 and 20 exactly.\n\n23. (c) LCM of 15 and 18\n2 | 15, 18\n3 | 15, 9\n3 | 5, 3\n5 | 5, 1\n  | 1, 1\n∴ Required number = 2 × 3 × 3 × 5 = 90\n\n24. (b) LCM of 30, 40 and 60\n2 | 30, 40, 60\n2 | 15, 20, 30\n3 | 15, 10, 15\n5 | 5, 10, 5\n  | 1, 2, 1\n∴ Required LCM = 2 × 2 × 3 × 5 × 2 = 120\n\n25. (c) HCF of 48 and 144,\n48) 144 (3\n    144\n     X\nAgain HCF of 48 and 576,\n48) 576 (12\n    48\n    96\n    96\n     X\nHence, the HCF of 48, 144 and 576 = 48\n\n26. (c) LCM of 16, 80 and 48\n2 | 16, 80, 48\n2 | 8, 40, 24\n2 | 4, 20, 12\n2 | 2, 10, 6\n  | 1, 5, 3\n∴ LCM = 2 × 2 × 2 × 2 × 5 × 3 = 16 × 15 = 240\n\n27. (d) LCM of 30, 36 and 90\n2 | 30, 36, 90\n2 | 15, 18, 45\n3 | 15, 9, 45\n3 | 5, 3, 15\n5 | 5, 1, 5\n  | 1, 1, 1\n∴ LCM = 2 × 2 × 3 × 3 × 5 = 180",
+  "math_latex": [
+    "\\text{HCF of } 45, 75 \\text{ and } 165",
+    "\\text{Required HCF} = 15",
+    "\\text{Required smallest number} = \\text{LCM of } 42, 98 \\text{ and } 70",
+    "\\text{Required number} = 2 \\times 7 \\times 3 \\times 5 \\times 7 = 1470",
+    "\\text{LCM of } 12, 18 \\text{ and } 24 = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72",
+    "\\text{LCM of } 42, 70, 98 \\text{ and } 126",
+    "\\text{LCM} = 2 \\times 3 \\times 7 \\times 5 \\times 7 \\times 3 = 4410",
+    "12 = 1 \\times 2 \\times 2 \\times 3",
+    "15 = 1 \\times 3 \\times 5",
+    "\\text{Common factor} = 1, 3",
+    "\\text{HCF of } 16 \\text{ and } 20",
+    "\\text{LCM of } 15 \\text{ and } 18",
+    "\\text{Required number} = 2 \\times 3 \\times 3 \\times 5 = 90",
+    "\\text{LCM of } 30, 40 \\text{ and } 60",
+    "\\text{Required LCM} = 2 \\times 2 \\times 3 \\times 5 \\times 2 = 120",
+    "\\text{HCF of } 48 \\text{ and } 144",
+    "\\text{HCF of } 48 \\text{ and } 576",
+    "\\text{HCF of } 48, 144 \\text{ and } 576 = 48",
+    "\\text{LCM of } 16, 80 \\text{ and } 48",
+    "\\text{LCM} = 2 \\times 2 \\times 2 \\times 2 \\times 5 \\times 3 = 16 \\times 15 = 240",
+    "\\text{LCM of } 30, 36 \\text{ and } 90",
+    "\\text{LCM} = 2 \\times 2 \\times 3 \\times 3 \\times 5 = 180"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the HCF of 45, 75 and 165.",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "HCF of 45, 75 and 165:\n45) 75 (1\n    45\n    30) 45 (1\n        30\n        15) 30 (2\n            30\n            X\n\n15) 165 (11\n    15\n    15\n    15\n    X\n\n∴ Required HCF = 15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF of } 45, 75 \\text{ and } 165",
+        "\\text{Required HCF} = 15"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the smallest number that is the LCM of 42, 98 and 70.",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Required smallest number = LCM of 42, 98 and 70\n2 | 42, 98, 70\n7 | 21, 49, 35\n3 | 3, 7, 5\n5 | 1, 7, 5\n7 | 1, 7, 1\n  | 1, 1, 1\n\n∴ Required number = 2 × 7 × 3 × 5 × 7 = 1470",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required smallest number} = \\text{LCM of } 42, 98 \\text{ and } 70",
+        "\\text{Required number} = 2 \\times 7 \\times 3 \\times 5 \\times 7 = 1470"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of 12, 18 and 24.",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "2 | 12, 18, 24\n2 | 6, 9, 12\n2 | 3, 9, 6\n3 | 3, 9, 3\n3 | 1, 3, 1\n  | 1, 1, 1\n\n∴ LCM of 12, 18 and 24 = 2 × 2 × 2 × 3 × 3 = 72",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of } 12, 18 \\text{ and } 24 = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of 42, 70, 98 and 126.",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "LCM of 42, 70, 98 and 126\n2 | 42, 70, 98, 126\n3 | 21, 35, 49, 63\n7 | 7, 35, 49, 21\n  | 1, 5, 7, 3\n\n∴ LCM = 2 × 3 × 7 × 5 × 7 × 3 = 4410",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of } 42, 70, 98 \\text{ and } 126",
+        "\\text{LCM} = 2 \\times 3 \\times 7 \\times 5 \\times 7 \\times 3 = 4410"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the common factors of 12 and 15.",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "∵ 12 = 1 × 2 × 2 × 3 and 15 = 1 × 3 × 5\n∴ Common factor = 1, 3",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 = 1 \\times 2 \\times 2 \\times 3",
+        "15 = 1 \\times 3 \\times 5",
+        "\\text{Common factor} = 1, 3"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the greatest number that divides both 16 and 20 exactly.",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Here, HCF of 16 and 20.\n16) 20 (1\n    16\n    4) 16 (4\n       16\n        X\nSo, 4 is the required greatest number that divides both 16 and 20 exactly.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF of } 16 \\text{ and } 20"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of 15 and 18.",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "LCM of 15 and 18\n2 | 15, 18\n3 | 15, 9\n3 | 5, 3\n5 | 5, 1\n  | 1, 1\n\n∴ Required number = 2 × 3 × 3 × 5 = 90",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of } 15 \\text{ and } 18",
+        "\\text{Required number} = 2 \\times 3 \\times 3 \\times 5 = 90"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of 30, 40 and 60.",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "LCM of 30, 40 and 60\n2 | 30, 40, 60\n2 | 15, 20, 30\n3 | 15, 10, 15\n5 | 5, 10, 5\n  | 1, 2, 1\n\n∴ Required LCM = 2 × 2 × 3 × 5 × 2 = 120",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of } 30, 40 \\text{ and } 60",
+        "\\text{Required LCM} = 2 \\times 2 \\times 3 \\times 5 \\times 2 = 120"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the HCF of 48, 144 and 576.",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "HCF of 48 and 144,\n48) 144 (3\n    144\n     X\nAgain HCF of 48 and 576,\n48) 576 (12\n    48\n    96\n    96\n     X\nHence, the HCF of 48, 144 and 576 = 48",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF of } 48 \\text{ and } 144",
+        "\\text{HCF of } 48 \\text{ and } 576",
+        "\\text{HCF of } 48, 144 \\text{ and } 576 = 48"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of 16, 80 and 48.",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "LCM of 16, 80 and 48\n2 | 16, 80, 48\n2 | 8, 40, 24\n2 | 4, 20, 12\n2 | 2, 10, 6\n  | 1, 5, 3\n\n∴ LCM = 2 × 2 × 2 × 2 × 5 × 3 = 16 × 15 = 240",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of } 16, 80 \\text{ and } 48",
+        "\\text{LCM} = 2 \\times 2 \\times 2 \\times 2 \\times 5 \\times 3 = 16 \\times 15 = 240"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of 30, 36 and 90.",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "LCM of 30, 36 and 90\n2 | 30, 36, 90\n2 | 15, 18, 45\n3 | 15, 9, 45\n3 | 5, 3, 15\n5 | 5, 1, 5\n  | 1, 1, 1\n\n∴ LCM = 2 × 2 × 3 × 3 × 5 = 180",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of } 30, 36 \\text{ and } 90",
+        "\\text{LCM} = 2 \\times 2 \\times 3 \\times 3 \\times 5 = 180"
+      ]
+    }
+  ]
+}

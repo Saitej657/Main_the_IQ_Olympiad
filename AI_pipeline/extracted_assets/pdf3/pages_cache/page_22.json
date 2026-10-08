@@ -1,0 +1,290 @@
+{
+  "page_number": 22,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_22.png",
+  "page_type": "questions",
+  "raw_text": "Direction Sense Test / 67\n\n11. Pratap starts from school and walks 7 km towards East. He takes a left and walks 4 km, then takes a right and walks 2 km, again takes a right and walks 3 km. How far is he from the school now?\n(a) 9 km (b) 7 km (c) 5 km (d) 3 km\n\n12. Sanu starts from point A and drives 12 km towards the South. He then takes a left turn, drives 8 km, turns left and drives 19 km. He then takes a right turn and drives 22 km. He takes a final right turn, drives 7 km and stops at point P. How far (shortest distance) and towards which direction should he drive in order to reach point A again? (All turns are 90 degree turns only unless specified.)\n(a) 24 km, West (b) 18 km, East\n(c) 22 km, North (d) 30 km, West\n\n13. Aman starts from point A and drives 19 km towards the South. He then takes a left turn and drives 8 km, then he takes another left turn and drives 19 km. He then takes a left turn and drives 5 km and stops at point P. How far (shortest distance) and towards which direction should he drive in order to reach point A again? (All turns are 90 degree turns only unless specified.)\n(a) 5 km, West (b) 4 km, East\n(c) 3 km, West (d) 3 km, North\n\nRMS PYQs\n\n14. A man walks 5 km toward to South and then turns to his right. After walking 3 km he turns to the left and walks 5 km. Now, in which direction is he from the starting place? RMS 2024\n(a) West (b) South-West\n(c) South (d) South-East\n\n15. If North becomes West, North-West becomes South-West and so on, then East will become RMS 2024\n(a) South-West (b) West\n(c) North (d) South\n\n16. Akshit wants to go to the school. He starts from his home, which is in the East, and comes to a crossing. The road to the left ends in a theatre and straight ahead is the hospital. In which direction is the school? RMS 2024\n(a) East (b) West\n(c) North (d) South\n\n17. If North-East becomes West and South-East becomes North, then what will West becomes? RMS 2023\n(a) South-East (b) North-East\n(c) South (d) North-West\n\n18. While facing East you turn your left and walk 10 yards, then turn to your left and walk 10 yards: and now you turn 45° towards your right and go straight to cover 25 yards. Now, in which direction are you from your starting point? RMS 2023\n(a) North-East (b) South-West (c) East (d) North-West\n\n19. A person goes 5 km towards the East and then he goes 4 km. After turning to the right. Then, he turns to the left and goes 5 km. In which direction is he going? RMS 2023\n(a) North (b) South (c) East (d) West\n\n20. A man goes to the market which is 5 km away from his house and then, he goes to a fair at 2 km distance. Then, he comes back to his house. How long distance did he cover in the entire journey? RMS 2023\n(a) 7 km (b) 3 km (c) 14 km (d) 15 km\n\n21. Rahul and Govind start a race, and together they run for 50 m. Rahul turns right and runs 60 m. While Govind turns left and runs 40 m. Then, Rahul turns left and runs 50 m. While Govind turns right and runs 50 m. How far are both now from each other? RMS 2022\n(a) 60 m (b) 100 m (c) 200 m (d) 150 m\n\n22. Piya walks a distance of 4 m towards South. Then, she turns io the left and walks 3 m, After this she turns to the right and walks 4 m. In which direction is she facing now? RMS 2021\n(a) North-East (b) South\n(c) North (d) South-West\n\n23. A rat runs 20 m towards East and turns to right, runs 10 m and turns to right run 9 m and again turns to left runs 5 m and then turns to left, runs 12 m and finally turns to left and runs 6 m. Now, which direction is the rat facing? RMS 2019\n(a) East (b) North (c) West (d) South\n\nRight Answers\n1 (d) 2 (b) 3 (a) 4 (b) 5 (c) 6 (b) 7 (d) 8 (b) 9 (a) 10 (c)\n11 (a) 12 (d) 13 (c) 14 (c) 15 (c) 16 (d) 17 (a) 18 (d) 19 (c) 20 (a)\n21 (b) 22 (b) 23 (b)",
+  "math_latex": [
+    "45^\\circ"
+  ],
+  "tables": [
+    {
+      "table_id": "right_answers_table",
+      "headers": [
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "1",
+          "(d)",
+          "2",
+          "(b)",
+          "3",
+          "(a)",
+          "4",
+          "(b)",
+          "5",
+          "(c)"
+        ],
+        [
+          "6",
+          "(b)",
+          "7",
+          "(d)",
+          "8",
+          "(b)",
+          "9",
+          "(a)",
+          "10",
+          "(c)"
+        ],
+        [
+          "11",
+          "(a)",
+          "12",
+          "(d)",
+          "13",
+          "(c)",
+          "14",
+          "(c)",
+          "15",
+          "(c)"
+        ],
+        [
+          "16",
+          "(d)",
+          "17",
+          "(a)",
+          "18",
+          "(d)",
+          "19",
+          "(c)",
+          "20",
+          "(a)"
+        ],
+        [
+          "21",
+          "(b)",
+          "22",
+          "(b)",
+          "23",
+          "(b)",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Question | Answer | Question | Answer | Question | Answer | Question | Answer | Question | Answer |\n|---|---|---|---|---|---|---|---|---|---|\n| 1 | (d) | 2 | (b) | 3 | (a) | 4 | (b) | 5 | (c) |\n| 6 | (b) | 7 | (d) | 8 | (b) | 9 | (a) | 10 | (c) |\n| 11 | (a) | 12 | (d) | 13 | (c) | 14 | (c) | 15 | (c) |\n| 16 | (d) | 17 | (a) | 18 | (d) | 19 | (c) | 20 | (a) |\n| 21 | (b) | 22 | (b) | 23 | (b) | | | | |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "11",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Pratap starts from school and walks 7 km towards East. He takes a left and walks 4 km, then takes a right and walks 2 km, again takes a right and walks 3 km. How far is he from the school now?",
+      "options": {
+        "a": "9 km",
+        "b": "7 km",
+        "c": "5 km",
+        "d": "3 km"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Sanu starts from point A and drives 12 km towards the South. He then takes a left turn, drives 8 km, turns left and drives 19 km. He then takes a right turn and drives 22 km. He takes a final right turn, drives 7 km and stops at point P. How far (shortest distance) and towards which direction should he drive in order to reach point A again? (All turns are 90 degree turns only unless specified.)",
+      "options": {
+        "a": "24 km, West",
+        "b": "18 km, East",
+        "c": "22 km, North",
+        "d": "30 km, West"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Aman starts from point A and drives 19 km towards the South. He then takes a left turn and drives 8 km, then he takes another left turn and drives 19 km. He then takes a left turn and drives 5 km and stops at point P. How far (shortest distance) and towards which direction should he drive in order to reach point A again? (All turns are 90 degree turns only unless specified.)",
+      "options": {
+        "a": "5 km, West",
+        "b": "4 km, East",
+        "c": "3 km, West",
+        "d": "3 km, North"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "General Intelligence",
+      "question_text": "A man walks 5 km toward to South and then turns to his right. After walking 3 km he turns to the left and walks 5 km. Now, in which direction is he from the starting place?",
+      "options": {
+        "a": "West",
+        "b": "South-West",
+        "c": "South",
+        "d": "South-East"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "General Intelligence",
+      "question_text": "If North becomes West, North-West becomes South-West and so on, then East will become",
+      "options": {
+        "a": "South-West",
+        "b": "West",
+        "c": "North",
+        "d": "South"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Akshit wants to go to the school. He starts from his home, which is in the East, and comes to a crossing. The road to the left ends in a theatre and straight ahead is the hospital. In which direction is the school?",
+      "options": {
+        "a": "East",
+        "b": "West",
+        "c": "North",
+        "d": "South"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "General Intelligence",
+      "question_text": "If North-East becomes West and South-East becomes North, then what will West becomes?",
+      "options": {
+        "a": "South-East",
+        "b": "North-East",
+        "c": "South",
+        "d": "North-West"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "General Intelligence",
+      "question_text": "While facing East you turn your left and walk 10 yards, then turn to your left and walk 10 yards: and now you turn $45^\\circ$ towards your right and go straight to cover 25 yards. Now, in which direction are you from your starting point?",
+      "options": {
+        "a": "North-East",
+        "b": "South-West",
+        "c": "East",
+        "d": "North-West"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45^\\circ"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "General Intelligence",
+      "question_text": "A person goes 5 km towards the East and then he goes 4 km. After turning to the right. Then, he turns to the left and goes 5 km. In which direction is he going?",
+      "options": {
+        "a": "North",
+        "b": "South",
+        "c": "East",
+        "d": "West"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "General Intelligence",
+      "question_text": "A man goes to the market which is 5 km away from his house and then, he goes to a fair at 2 km distance. Then, he comes back to his house. How long distance did he cover in the entire journey?",
+      "options": {
+        "a": "7 km",
+        "b": "3 km",
+        "c": "14 km",
+        "d": "15 km"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Rahul and Govind start a race, and together they run for 50 m. Rahul turns right and runs 60 m. While Govind turns left and runs 40 m. Then, Rahul turns left and runs 50 m. While Govind turns right and runs 50 m. How far are both now from each other?",
+      "options": {
+        "a": "60 m",
+        "b": "100 m",
+        "c": "200 m",
+        "d": "150 m"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Piya walks a distance of 4 m towards South. Then, she turns io the left and walks 3 m, After this she turns to the right and walks 4 m. In which direction is she facing now?",
+      "options": {
+        "a": "North-East",
+        "b": "South",
+        "c": "North",
+        "d": "South-West"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "General Intelligence",
+      "question_text": "A rat runs 20 m towards East and turns to right, runs 10 m and turns to right run 9 m and again turns to left runs 5 m and then turns to left, runs 12 m and finally turns to left and runs 6 m. Now, which direction is the rat facing?",
+      "options": {
+        "a": "East",
+        "b": "North",
+        "c": "West",
+        "d": "South"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

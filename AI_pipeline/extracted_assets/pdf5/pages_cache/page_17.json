@@ -1,0 +1,390 @@
+{
+  "page_number": 17,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_17.png",
+  "page_type": "questions",
+  "raw_text": "08\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nSection 2 Arithmetic Ability Test\n\nDirections: For every question, four probable answers as (a), (b), (c) and (d) are given. Only one out of these is correct. Choose the correct answer and darken the circle in the OMR Answer Sheet against the number corresponding to the question.\n\n41. The product of 0.2 and 0.03 is\n(a) 0.006 (b) 0.06\n(c) 0.6 (d) 6\n\n42. How many prime numbers are there between 1 and 11?\n(a) 5 (b) 4 (c) 6 (d) 3\n\n43. The greatest common factor of 20 and 30 is\n(a) 5 (b) 8 (c) 10 (d) 25\n\n44. The following, on simplification, gives\n6.082 + 60.82 + 608.2 - 0.6082\n(a) 674.102 (b) 674.4938\n(c) 675.1022 (d) 675.5916\n\n45. The product of 999 and 9999 is\n(a) 999999 (b) 999001\n(c) 9989001 (d) 899991\n\n46. The sum of all factors of 64 is\n(a) 125 (b) 126 (c) 127 (d) 128\n\n47. 3/2 ÷ 3/2 × 2 + 3/2 is equal to\n(a) 2 (b) 6 2/7\n(c) 7/2 (d) 2/7\n\n48. 100 cm² converted to m² (metre square) is\n(a) 0.1 m² (b) 0.01 m²\n(c) 1 m² (d) 10 m²\n\n49. 0.1 × 0.1 × 0.1 is equal to\n(a) 0.1 (b) 0.001\n(c) 0.01 (d) 1.000\n\n50. 999/1000 in decimal form is\n(a) 0.0999 (b) 9.99\n(c) 0.999 (d) 0.00999\n\n51. 0.238 is equal to the fraction\n(a) 119/500 (b) 238/25\n(c) 119/25 (d) 119/50\n\n52. There were 500 eggs in a box. 3/25 of them broke and 1/5 of the total are to be kept for the guests. The number of eggs which can be used is\n(a) 60 (b) 100\n(c) 340 (d) 440\n\n53. The length of the 5th side of a pentagon, with perimeter 80 cm and the sum of lengths of whose four sides is 63 cm, is\n(a) 12 cm (b) 13 cm\n(c) 15 cm (d) 17 cm\n\n54. A train left Delhi for Jaipur at 10:45 a.m. and reached Jaipur at 3:30 p.m. The time of the journey is\n(a) 7 h 15 min (b) 4 h 45 min\n(c) 4 h 30 min (d) 2 h 15 min\n\n55. A fruit seller bought apples for ₹1500 and spent ₹100 in bringing the apples to his shop. He sold these apples for a total of ₹2236. How much profit did he earn?\n(a) ₹630 (b) ₹636 (c) ₹640 (d) ₹642\n\n56. The missing number in the given expression\n58394 - 86 - 86 = _____ × 86 is\n(a) 677 (b) 678\n(c) 680 (d) 681\n\n57. A shopkeeper bought a wall clock for ₹200 and sold it at a profit of ₹40. The selling price of the wall clock is\n(a) ₹220 (b) ₹230\n(c) ₹240 (d) ₹250\n\n58. The sum of all interior angles of a rectangle is equal to\n(a) 360° (b) 90° (c) 270° (d) 180°\n\n59. In a survey of 115 families, the number of children in each family was recorded and the data has been represented by the bar graph. From the bar graph, the number of families having no child is\n(a) 10 (b) 20 (c) 25 (d) 40\n\n60. A complete angle is equal to\n(a) 1 right angle (b) 2 right angles\n(c) 3 right angles (d) 4 right angles",
+  "math_latex": [
+    "0.2 \\times 0.03",
+    "6.082 + 60.82 + 608.2 - 0.6082",
+    "999 \\times 9999",
+    "\\frac{3}{2} \\div \\frac{3}{2} \\times 2 + \\frac{3}{2}",
+    "100\\text{ cm}^2",
+    "\\text{m}^2",
+    "0.1\\text{ m}^2",
+    "0.01\\text{ m}^2",
+    "1\\text{ m}^2",
+    "10\\text{ m}^2",
+    "0.1 \\times 0.1 \\times 0.1",
+    "\\frac{999}{1000}",
+    "0.238",
+    "\\frac{119}{500}",
+    "\\frac{238}{25}",
+    "\\frac{119}{25}",
+    "\\frac{119}{50}",
+    "\\frac{3}{25}",
+    "\\frac{1}{5}",
+    "58394 - 86 - 86 = \\text{______} \\times 86",
+    "360^\\circ",
+    "90^\\circ",
+    "270^\\circ",
+    "180^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p17_d1",
+      "bounding_box_norm": [
+        645,
+        560,
+        785,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "59",
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar chart with y-axis labeled 'Number of families' (values 0, 5, 10, 15, 20, 25, 30, 35, 40, 45) and x-axis labeled 'Number of children' (values 1, 2, 3, 4). The bar heights are: 1 child = 20, 2 children = 30, 3 children = 35, 4 children = 10."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "41",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The product of 0.2 and 0.03 is",
+      "options": {
+        "a": "0.006",
+        "b": "0.06",
+        "c": "0.6",
+        "d": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0.2 \\times 0.03"
+      ]
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "How many prime numbers are there between 1 and 11?",
+      "options": {
+        "a": "5",
+        "b": "4",
+        "c": "6",
+        "d": "3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The greatest common factor of 20 and 30 is",
+      "options": {
+        "a": "5",
+        "b": "8",
+        "c": "10",
+        "d": "25"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The following, on simplification, gives\n$6.082 + 60.82 + 608.2 - 0.6082$",
+      "options": {
+        "a": "674.102",
+        "b": "674.4938",
+        "c": "675.1022",
+        "d": "675.5916"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6.082 + 60.82 + 608.2 - 0.6082"
+      ]
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The product of 999 and 9999 is",
+      "options": {
+        "a": "999999",
+        "b": "999001",
+        "c": "9989001",
+        "d": "899991"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "999 \\times 9999"
+      ]
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The sum of all factors of 64 is",
+      "options": {
+        "a": "125",
+        "b": "126",
+        "c": "127",
+        "d": "128"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "$\\frac{3}{2} \\div \\frac{3}{2} \\times 2 + \\frac{3}{2}$ is equal to",
+      "options": {
+        "a": "2",
+        "b": "6 2/7",
+        "c": "7/2",
+        "d": "2/7"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{2} \\div \\frac{3}{2} \\times 2 + \\frac{3}{2}",
+        "6\\frac{2}{7}",
+        "\\frac{7}{2}",
+        "\\frac{2}{7}"
+      ]
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "$100\\text{ cm}^2$ converted to $\\text{m}^2$ (metre square) is",
+      "options": {
+        "a": "0.1 m²",
+        "b": "0.01 m²",
+        "c": "1 m²",
+        "d": "10 m²"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "100\\text{ cm}^2",
+        "\\text{m}^2",
+        "0.1\\text{ m}^2",
+        "0.01\\text{ m}^2",
+        "1\\text{ m}^2",
+        "10\\text{ m}^2"
+      ]
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "$0.1 \\times 0.1 \\times 0.1$ is equal to",
+      "options": {
+        "a": "0.1",
+        "b": "0.001",
+        "c": "0.01",
+        "d": "1.000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0.1 \\times 0.1 \\times 0.1"
+      ]
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "$\\frac{999}{1000}$ in decimal form is",
+      "options": {
+        "a": "0.0999",
+        "b": "9.99",
+        "c": "0.999",
+        "d": "0.00999"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{999}{1000}"
+      ]
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "0.238 is equal to the fraction",
+      "options": {
+        "a": "119/500",
+        "b": "238/25",
+        "c": "119/25",
+        "d": "119/50"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0.238",
+        "\\frac{119}{500}",
+        "\\frac{238}{25}",
+        "\\frac{119}{25}",
+        "\\frac{119}{50}"
+      ]
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "There were 500 eggs in a box. $\\frac{3}{25}$ of them broke and $\\frac{1}{5}$ of the total are to be kept for the guests. The number of eggs which can be used is",
+      "options": {
+        "a": "60",
+        "b": "100",
+        "c": "340",
+        "d": "440"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{25}",
+        "\\frac{1}{5}"
+      ]
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The length of the 5th side of a pentagon, with perimeter 80 cm and the sum of lengths of whose four sides is 63 cm, is",
+      "options": {
+        "a": "12 cm",
+        "b": "13 cm",
+        "c": "15 cm",
+        "d": "17 cm"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "A train left Delhi for Jaipur at 10:45 a.m. and reached Jaipur at 3:30 p.m. The time of the journey is",
+      "options": {
+        "a": "7 h 15 min",
+        "b": "4 h 45 min",
+        "c": "4 h 30 min",
+        "d": "2 h 15 min"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "A fruit seller bought apples for ₹1500 and spent ₹100 in bringing the apples to his shop. He sold these apples for a total of ₹2236. How much profit did he earn?",
+      "options": {
+        "a": "₹ 630",
+        "b": "₹ 636",
+        "c": "₹ 640",
+        "d": "₹ 642"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The missing number in the given expression\n$58394 - 86 - 86 = \\text{______} \\times 86$ is",
+      "options": {
+        "a": "677",
+        "b": "678",
+        "c": "680",
+        "d": "681"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "58394 - 86 - 86 = \\text{______} \\times 86"
+      ]
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "A shopkeeper bought a wall clock for ₹200 and sold it at a profit of ₹40. The selling price of the wall clock is",
+      "options": {
+        "a": "₹ 220",
+        "b": "₹ 230",
+        "c": "₹ 240",
+        "d": "₹ 250"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The sum of all interior angles of a rectangle is equal to",
+      "options": {
+        "a": "360°",
+        "b": "90°",
+        "c": "270°",
+        "d": "180°"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "360^\\circ",
+        "90^\\circ",
+        "270^\\circ",
+        "180^\\circ"
+      ]
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "In a survey of 115 families, the number of children in each family was recorded and the data has been represented by the bar graph. From the bar graph, the number of families having no child is",
+      "options": {
+        "a": "10",
+        "b": "20",
+        "c": "25",
+        "d": "40"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p17_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "A complete angle is equal to",
+      "options": {
+        "a": "1 right angle",
+        "b": "2 right angles",
+        "c": "3 right angles",
+        "d": "4 right angles"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

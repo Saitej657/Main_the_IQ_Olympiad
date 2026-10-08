@@ -1,0 +1,201 @@
+{
+  "page_number": 37,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_37.png",
+  "page_type": "solutions",
+  "raw_text": "Data Analysis 123\n\n8. (d) Jogging by Arun in a day = 400 m\nJogging by Adesh in a day = 600 m\nTotal jogging by both Arun and Adesh = 1000 m\nJogging by Vishal in a day = 800 m\nJogging by Rinku in a day = 1000 m\nTotal jogging by both Vishal and Rinku = 1800 m\n∴ Required difference = 1800 - 1000 = 800 m\n\n9. (c) Mangoes sold on Monday = 48\nMangoes sold on Tuesday = 56\nMangoes sold on Wednesday = 40\nMangoes sold on Thursday = 64\nMangoes sold on Friday = 72\n∴ Total mangoes sold\n= 48 + 56 + 40 + 64 + 72\n= 104 + 40 + 64 + 72\n= 144 + 64 + 72\n= 208 + 72\n= 280\n\n10. (b) Compare mangoes sold each day:\nMonday = 48\nTuesday = 56\nWednesday = 40\nThursday = 64\nFriday = 72\nThe smallest value among these is 40.\n∴ Least mangoes were sold on Wednesday = 40 mangoes.\n\n11. (c) Mangoes sold on Friday = 72\nMangoes sold on Wednesday = 40\n∴ Difference = 72 - 40 = 32\n\n12. (c) Compare books issued by each class:\nClass VI = 54\nClass VII = 48\nClass VIII = 62\nClass IX = 40\nClass X = 56\nThe largest value = 62, issued by Class VIII.\nBooks issued by Class IX = 40\n∴ Difference = 62 - 40 = 22\n∴ Class VIII issued the maximum books, 22 more than class IX.\n\n13. (b) Total books issued = 260\nNumber of classes = 5\n∴ Average = Total books issued ÷ Number of classes\n= 260 ÷ 5 = 52\n\nJNV PYQs Section\n\n1. (c) The number of cars sold in January = 20000\nThe number of cars sold in March = 10000\nThe number of cars sold in May = 15000\n∴ Total number of cars sold in all the three months\n= 20000 + 10000 + 15000\n= 45000\n\n2. (a) The number of questions solved by Q and R\n= 6 + 10 = 16\nand by P and S = 4 + 8 = 12\n∴ Required difference = 16 - 12 = 4\n\n3. (a) Required number of matches = Number of matches played by Australia - Number of matches played by Pakistan = 32 - 24 = 8\n\n4. (c) Total monthly expenditure of the family\n= ₹ (9378 + 3780 + 2817 + 4388)\n= ₹ 20363\nTotal monthly expenditure of the family in round off to the nearest thousand = ₹ 20000\n\n5. (b) From bar chart, marks obtained in English = 80, Hindi = 70\nMathematics = 90, Science = 60\n∴ Average marks = Total marks obtained / Number of subjects\n= (80 + 70 + 90 + 60) / 4\n= 300 / 4 = 75\n\n6. (a) Total sale of Burger = 320\nBurger sold on Wednesday = 40\nBurger sold on Thursday = 60\nBurger sold on Friday = 80\nBurger sold on Saturday = 55\nNow, burger sold on Sunday = Total sale - Sale on (Wed + Thu + Fri + Sat)\n= 320 - (40 + 60 + 80 + 55)\n= 320 - 235 = 85\n\n7. (d) Number of plant sold from Monday to Friday\n= 20 × (2 + 4 + 5 + 3 + 5)\n= 20 × 19 = 380\n\n8. (b) Number of sold bananas in March\n= 6 × 12 × 5 = 360 bananas\nNumber of sold bananas in April\n= 3 × 12 × 5 = 180 bananas\nNumber of sold bananas in May\n= 5 × 12 × 5 = 300 bananas",
+  "math_latex": [
+    "1800 - 1000 = 800",
+    "48 + 56 + 40 + 64 + 72 = 280",
+    "72 - 40 = 32",
+    "62 - 40 = 22",
+    "260 \\div 5 = 52",
+    "20000 + 10000 + 15000 = 45000",
+    "6 + 10 = 16",
+    "4 + 8 = 12",
+    "16 - 12 = 4",
+    "32 - 24 = 8",
+    "\\text{₹ } (9378 + 3780 + 2817 + 4388) = \\text{₹ } 20363",
+    "\\text{₹ } 20000",
+    "\\frac{80 + 70 + 90 + 60}{4} = \\frac{300}{4} = 75",
+    "320 - (40 + 60 + 80 + 55) = 320 - 235 = 85",
+    "20 \\times (2 + 4 + 5 + 3 + 5) = 20 \\times 19 = 380",
+    "6 \\times 12 \\times 5 = 360",
+    "3 \\times 12 \\times 5 = 180",
+    "5 \\times 12 \\times 5 = 300"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "8",
+      "section_or_subject": "Data Analysis",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Jogging by Arun in a day = 400 m\nJogging by Adesh in a day = 600 m\nTotal jogging by both Arun and Adesh = 1000 m\nJogging by Vishal in a day = 800 m\nJogging by Rinku in a day = 1000 m\nTotal jogging by both Vishal and Rinku = 1800 m\n∴ Required difference = 1800 - 1000 = 800 m",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1800 - 1000 = 800"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Data Analysis",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Mangoes sold on Monday = 48\nMangoes sold on Tuesday = 56\nMangoes sold on Wednesday = 40\nMangoes sold on Thursday = 64\nMangoes sold on Friday = 72\n∴ Total mangoes sold\n= 48 + 56 + 40 + 64 + 72\n= 104 + 40 + 64 + 72\n= 144 + 64 + 72\n= 208 + 72\n= 280",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "48 + 56 + 40 + 64 + 72 = 280"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Data Analysis",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Compare mangoes sold each day:\nMonday = 48\nTuesday = 56\nWednesday = 40\nThursday = 64\nFriday = 72\nThe smallest value among these is 40.\n∴ Least mangoes were sold on Wednesday = 40 mangoes.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Data Analysis",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Mangoes sold on Friday = 72\nMangoes sold on Wednesday = 40\n∴ Difference = 72 - 40 = 32",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "72 - 40 = 32"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Data Analysis",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Compare books issued by each class:\nClass VI = 54\nClass VII = 48\nClass VIII = 62\nClass IX = 40\nClass X = 56\nThe largest value = 62, issued by Class VIII.\nBooks issued by Class IX = 40\n∴ Difference = 62 - 40 = 22\n∴ Class VIII issued the maximum books, 22 more than class IX.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "62 - 40 = 22"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Data Analysis",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Total books issued = 260\nNumber of classes = 5\n∴ Average = Total books issued ÷ Number of classes\n= 260 ÷ 5 = 52",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "260 \\div 5 = 52"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "The number of cars sold in January = 20000\nThe number of cars sold in March = 10000\nThe number of cars sold in May = 15000\n∴ Total number of cars sold in all the three months\n= 20000 + 10000 + 15000\n= 45000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20000 + 10000 + 15000 = 45000"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "The number of questions solved by Q and R\n= 6 + 10 = 16\nand by P and S = 4 + 8 = 12\n∴ Required difference = 16 - 12 = 4",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 + 10 = 16",
+        "4 + 8 = 12",
+        "16 - 12 = 4"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Required number of matches = Number of matches played by Australia - Number of matches played by Pakistan = 32 - 24 = 8",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "32 - 24 = 8"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Total monthly expenditure of the family\n= ₹ (9378 + 3780 + 2817 + 4388)\n= ₹ 20363\nTotal monthly expenditure of the family in round off to the nearest thousand = ₹ 20000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{₹ } (9378 + 3780 + 2817 + 4388) = \\text{₹ } 20363",
+        "\\text{₹ } 20000"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "From bar chart, marks obtained in English = 80, Hindi = 70\nMathematics = 90, Science = 60\n∴ Average marks = Total marks obtained / Number of subjects\n= (80 + 70 + 90 + 60) / 4\n= 300 / 4 = 75",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{80 + 70 + 90 + 60}{4} = \\frac{300}{4} = 75"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Total sale of Burger = 320\nBurger sold on Wednesday = 40\nBurger sold on Thursday = 60\nBurger sold on Friday = 80\nBurger sold on Saturday = 55\nNow, burger sold on Sunday = Total sale - Sale on (Wed + Thu + Fri + Sat)\n= 320 - (40 + 60 + 80 + 55)\n= 320 - 235 = 85",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "320 - (40 + 60 + 80 + 55) = 320 - 235 = 85"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Number of plant sold from Monday to Friday\n= 20 × (2 + 4 + 5 + 3 + 5)\n= 20 × 19 = 380",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20 \\times (2 + 4 + 5 + 3 + 5) = 20 \\times 19 = 380"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Number of sold bananas in March\n= 6 × 12 × 5 = 360 bananas\nNumber of sold bananas in April\n= 3 × 12 × 5 = 180 bananas\nNumber of sold bananas in May\n= 5 × 12 × 5 = 300 bananas",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 \\times 12 \\times 5 = 360",
+        "3 \\times 12 \\times 5 = 180",
+        "5 \\times 12 \\times 5 = 300"
+      ]
+    }
+  ]
+}

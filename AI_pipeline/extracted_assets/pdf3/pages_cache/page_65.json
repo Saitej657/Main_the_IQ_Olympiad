@@ -1,0 +1,541 @@
+{
+  "page_number": 65,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_65.png",
+  "page_type": "solutions",
+  "raw_text": "Rashtriya Military School - Class 6 / 110\n\n28. (b) Clearly, option (b) figure will complete the pattern of the given figure.\n\n29. (c) The question figure can be formed by joining the pieces given in option (c).\n\n30. (a) The question figure can be formed by joining the pieces given in option (a).\n\n31. (c) The question figure can be formed by joining the pieces given in option (c).\n\n32. (a) Clearly, question figure is embedded in answer figure (a), as shown below.\n\n33. (a) The given question figure is embedded in answer figure (a).\n\n34. (d) Clearly, question figure is embedded in answer figure (d), as shown below.\n\n35. (a) Clearly, question figure is embedded in answer figure (a), as shown below.\n\n36. (b) After unfolding the last fold, the transparent sheet will look like the figure given in option (b).\n\n37. (d) After unfolding the last fold, the transparent sheet will look like the figure given in option (d).\n\n38. (c) After unfolding the last fold, the transparent sheet will look like the figure given in option (c).\n\n39. (b) After unfolding the last fold, the transparent sheet will look like the figure given in option (b).\n\n40. (a) After careful observation of the question figure, we find that sheet (X), when unfolded will look like as answer figure (a), as shown below.\n\n41. (d) In each row moving from left to right, the number of triangles in the second part is thrice the first part. So, in the missing figure, there will be 2 \\times 3 = 6 triangles.\n\n42. (a) From left to right in each row, the number of elements is increasing by one.\n\n43. (c) In the given matrix, in each column three types of geometrical figures i.e. square, circle and triangle are used. Moreover in first row 'x', in second row '+' and in third row '1' is used. Therefore, the figure (c) will replace the question mark.\n\n44. (b) Moving from left to right, the first figure in each row is completely unshaded. The second one has one-fourth part shaded and the third one is half shaded, where the direction of shading for the last two figures in each row remains the same.\n\n45. (b) Naming the figure,\nClearly, there are 5 squares in the given figure viz.\n\\square AHOE, \\square HOFB, \\square FOGC, \\square OGDE and \\square ABCD.\n\n46. (a) Given figure can be labelled as follows,\nSingle triangles = \\Delta AEF, \\Delta AEPR, \\Delta FSQ, \\Delta APRD, \\Delta ARSD, \\Delta ASQD, \\Delta APBD, \\Delta AQDC, \\Delta AEFD = 9\nTriangles formed with two triangles = \\Delta APSD, \\Delta ARQD, \\Delta AFDQ, \\Delta AEDP = 4\nTriangles formed with three or four triangles = \\Delta AAPQ, \\Delta AFDC, \\Delta ABDE, \\Delta APQD = 4\nLargest triangle = \\Delta ABC = 1\n\\therefore Total number of triangles = 9 + 4 + 4 + 1 = 18\n\n47. (b) Counting the circles,\nTotal number of circles = 19\n\n48. (d) Counting the circles,\nTotal number of circles = 13\n\n49. (d) Given figure can be labelled as follows,",
+  "math_latex": [
+    "2 \\times 3 = 6",
+    "\\square AHOE",
+    "\\square HOFB",
+    "\\square FOGC",
+    "\\square OGDE",
+    "\\square ABCD",
+    "\\Delta AEF",
+    "\\Delta AEPR",
+    "\\Delta FSQ",
+    "\\Delta APRD",
+    "\\Delta ARSD",
+    "\\Delta ASQD",
+    "\\Delta APBD",
+    "\\Delta AQDC",
+    "\\Delta AEFD = 9",
+    "\\Delta APSD",
+    "\\Delta ARQD",
+    "\\Delta AFDQ",
+    "\\Delta AEDP = 4",
+    "\\Delta AAPQ",
+    "\\Delta AFDC",
+    "\\Delta ABDE",
+    "\\Delta APQD = 4",
+    "\\Delta ABC = 1",
+    "\\therefore \\text{Total number of triangles} = 9 + 4 + 4 + 1 = 18"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p65_d1",
+      "bounding_box_norm": [
+        116,
+        169,
+        163,
+        222
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "grid",
+      "visual_description": "Square grid split into 4 smaller squares with diagonals and inner patterns showing completion of a pattern."
+    },
+    {
+      "diagram_id": "p65_d2",
+      "bounding_box_norm": [
+        223,
+        93,
+        269,
+        298
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "illustration",
+      "visual_description": "Numbered geometric components (1, 2, 3, 4) on the left combining into a single assembled figure on the right with numbers 1, 2, 3, 4."
+    },
+    {
+      "diagram_id": "p65_d3",
+      "bounding_box_norm": [
+        323,
+        46,
+        391,
+        316
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "illustration",
+      "visual_description": "Numbered geometric pieces 1 through 10 on the left joining together into a combined square figure on the right."
+    },
+    {
+      "diagram_id": "p65_d4",
+      "bounding_box_norm": [
+        440,
+        106,
+        479,
+        273
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "geometry",
+      "visual_description": "Triangle decomposed into smaller numbered parts (1, 2, 3, 4, 5, 6) pointing into a joined pattern."
+    },
+    {
+      "diagram_id": "p65_d5",
+      "bounding_box_norm": [
+        528,
+        156,
+        572,
+        223
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "geometry",
+      "visual_description": "Square with an embedded diamond/rhombus shape."
+    },
+    {
+      "diagram_id": "p65_d6",
+      "bounding_box_norm": [
+        609,
+        154,
+        653,
+        220
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "geometry",
+      "visual_description": "Complex square figure containing inner diagonals, diamond, and smaller intersected triangles."
+    },
+    {
+      "diagram_id": "p65_d7",
+      "bounding_box_norm": [
+        703,
+        154,
+        745,
+        214
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "geometry",
+      "visual_description": "Square with internal lines forming triangles."
+    },
+    {
+      "diagram_id": "p65_d8",
+      "bounding_box_norm": [
+        795,
+        148,
+        839,
+        213
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "geometry",
+      "visual_description": "Square containing a centered hourglass shape."
+    },
+    {
+      "diagram_id": "p65_d9",
+      "bounding_box_norm": [
+        117,
+        431,
+        150,
+        584
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding sequence showing a triangle folded with small circles cut, unfolding to show symmetric circles."
+    },
+    {
+      "diagram_id": "p65_d10",
+      "bounding_box_norm": [
+        201,
+        423,
+        236,
+        613
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding steps of an oval sheet with triangular cutouts."
+    },
+    {
+      "diagram_id": "p65_d11",
+      "bounding_box_norm": [
+        287,
+        432,
+        323,
+        582
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Folded square sheet with circle and square punches unfolding."
+    },
+    {
+      "diagram_id": "p65_d12",
+      "bounding_box_norm": [
+        381,
+        403,
+        422,
+        618
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding steps with a diamond shape cut."
+    },
+    {
+      "diagram_id": "p65_d13",
+      "bounding_box_norm": [
+        501,
+        423,
+        540,
+        577
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "illustration",
+      "visual_description": "Folded paper sheet X unfolding to show a symmetrical circular cutout pattern."
+    },
+    {
+      "diagram_id": "p65_d14",
+      "bounding_box_norm": [
+        130,
+        770,
+        210,
+        873
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "45",
+      "diagram_type": "geometry",
+      "visual_description": "Square ABCD divided into 4 smaller squares by midpoints H, G, F, E meeting at central vertex O."
+    },
+    {
+      "diagram_id": "p65_d15",
+      "bounding_box_norm": [
+        319,
+        755,
+        417,
+        865
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "46",
+      "diagram_type": "geometry",
+      "visual_description": "Large triangle ABC with top vertex A, bottom vertices B and C, internal vertices E, F, P, R, S, Q, D forming multiple nested triangles."
+    },
+    {
+      "diagram_id": "p65_d16",
+      "bounding_box_norm": [
+        611,
+        688,
+        679,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "47",
+      "diagram_type": "illustration",
+      "visual_description": "Overlapping set of numbered circles labeled 1 through 19."
+    },
+    {
+      "diagram_id": "p65_d17",
+      "bounding_box_norm": [
+        726,
+        768,
+        807,
+        903
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "48",
+      "diagram_type": "illustration",
+      "visual_description": "Arrangement of intersecting circles numbered 1 through 13."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "28",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(b) Clearly, option (b) figure will complete the pattern of the given figure.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Clearly, option (b) figure will complete the pattern of the given figure.",
+      "associated_diagram_ids": [
+        "p65_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(c) The question figure can be formed by joining the pieces given in option (c).",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The question figure can be formed by joining the pieces given in option (c).",
+      "associated_diagram_ids": [
+        "p65_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(a) The question figure can be formed by joining the pieces given in option (a).",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "The question figure can be formed by joining the pieces given in option (a).",
+      "associated_diagram_ids": [
+        "p65_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(c) The question figure can be formed by joining the pieces given in option (c).",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The question figure can be formed by joining the pieces given in option (c).",
+      "associated_diagram_ids": [
+        "p65_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(a) Clearly, question figure is embedded in answer figure (a), as shown below.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Clearly, question figure is embedded in answer figure (a), as shown below.",
+      "associated_diagram_ids": [
+        "p65_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(a) The given question figure is embedded in answer figure (a).",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "The given question figure is embedded in answer figure (a).",
+      "associated_diagram_ids": [
+        "p65_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(d) Clearly, question figure is embedded in answer figure (d), as shown below.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Clearly, question figure is embedded in answer figure (d), as shown below.",
+      "associated_diagram_ids": [
+        "p65_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(a) Clearly, question figure is embedded in answer figure (a), as shown below.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Clearly, question figure is embedded in answer figure (a), as shown below.",
+      "associated_diagram_ids": [
+        "p65_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(b) After unfolding the last fold, the transparent sheet will look like the figure given in option (b).",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "After unfolding the last fold, the transparent sheet will look like the figure given in option (b).",
+      "associated_diagram_ids": [
+        "p65_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(d) After unfolding the last fold, the transparent sheet will look like the figure given in option (d).",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "After unfolding the last fold, the transparent sheet will look like the figure given in option (d).",
+      "associated_diagram_ids": [
+        "p65_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(c) After unfolding the last fold, the transparent sheet will look like the figure given in option (c).",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "After unfolding the last fold, the transparent sheet will look like the figure given in option (c).",
+      "associated_diagram_ids": [
+        "p65_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(b) After unfolding the last fold, the transparent sheet will look like the figure given in option (b).",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "After unfolding the last fold, the transparent sheet will look like the figure given in option (b).",
+      "associated_diagram_ids": [
+        "p65_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(a) After careful observation of the question figure, we find that sheet (X), when unfolded will look like as answer figure (a), as shown below.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "After careful observation of the question figure, we find that sheet (X), when unfolded will look like as answer figure (a), as shown below.",
+      "associated_diagram_ids": [
+        "p65_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(d) In each row moving from left to right, the number of triangles in the second part is thrice the first part. So, in the missing figure, there will be 2 \\times 3 = 6 triangles.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "In each row moving from left to right, the number of triangles in the second part is thrice the first part. So, in the missing figure, there will be 2 \\times 3 = 6 triangles.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 3 = 6"
+      ]
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(a) From left to right in each row, the number of elements is increasing by one.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "From left to right in each row, the number of elements is increasing by one.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(c) In the given matrix, in each column three types of geometrical figures i.e. square, circle and triangle are used. Moreover in first row 'x', in second row '+' and in third row '1' is used. Therefore, the figure (c) will replace the question mark.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "In the given matrix, in each column three types of geometrical figures i.e. square, circle and triangle are used. Moreover in first row 'x', in second row '+' and in third row '1' is used. Therefore, the figure (c) will replace the question mark.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(b) Moving from left to right, the first figure in each row is completely unshaded. The second one has one-fourth part shaded and the third one is half shaded, where the direction of shading for the last two figures in each row remains the same.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Moving from left to right, the first figure in each row is completely unshaded. The second one has one-fourth part shaded and the third one is half shaded, where the direction of shading for the last two figures in each row remains the same.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(b) Naming the figure,\nClearly, there are 5 squares in the given figure viz. \\square AHOE, \\square HOFB, \\square FOGC, \\square OGDE and \\square ABCD.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Naming the figure,\nClearly, there are 5 squares in the given figure viz. \\square AHOE, \\square HOFB, \\square FOGC, \\square OGDE and \\square ABCD.",
+      "associated_diagram_ids": [
+        "p65_d14"
+      ],
+      "math_latex": [
+        "\\square AHOE",
+        "\\square HOFB",
+        "\\square FOGC",
+        "\\square OGDE",
+        "\\square ABCD"
+      ]
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(a) Given figure can be labelled as follows,\nSingle triangles = \\Delta AEF, \\Delta AEPR, \\Delta FSQ, \\Delta APRD, \\Delta ARSD, \\Delta ASQD, \\Delta APBD, \\Delta AQDC, \\Delta AEFD = 9\nTriangles formed with two triangles = \\Delta APSD, \\Delta ARQD, \\Delta AFDQ, \\Delta AEDP = 4\nTriangles formed with three or four triangles = \\Delta AAPQ, \\Delta AFDC, \\Delta ABDE, \\Delta APQD = 4\nLargest triangle = \\Delta ABC = 1\n\\therefore Total number of triangles = 9 + 4 + 4 + 1 = 18",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Single triangles = \\Delta AEF, \\Delta AEPR, \\Delta FSQ, \\Delta APRD, \\Delta ARSD, \\Delta ASQD, \\Delta APBD, \\Delta AQDC, \\Delta AEFD = 9\nTriangles formed with two triangles = \\Delta APSD, \\Delta ARQD, \\Delta AFDQ, \\Delta AEDP = 4\nTriangles formed with three or four triangles = \\Delta AAPQ, \\Delta AFDC, \\Delta ABDE, \\Delta APQD = 4\nLargest triangle = \\Delta ABC = 1\n\\therefore Total number of triangles = 9 + 4 + 4 + 1 = 18",
+      "associated_diagram_ids": [
+        "p65_d15"
+      ],
+      "math_latex": [
+        "\\Delta AEF",
+        "\\Delta AEPR",
+        "\\Delta FSQ",
+        "\\Delta APRD",
+        "\\Delta ARSD",
+        "\\Delta ASQD",
+        "\\Delta APBD",
+        "\\Delta AQDC",
+        "\\Delta AEFD = 9",
+        "\\Delta APSD",
+        "\\Delta ARQD",
+        "\\Delta AFDQ",
+        "\\Delta AEDP = 4",
+        "\\Delta AAPQ",
+        "\\Delta AFDC",
+        "\\Delta ABDE",
+        "\\Delta APQD = 4",
+        "\\Delta ABC = 1",
+        "\\therefore \\text{Total number of triangles} = 9 + 4 + 4 + 1 = 18"
+      ]
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(b) Counting the circles,\nTotal number of circles = 19",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Counting the circles,\nTotal number of circles = 19",
+      "associated_diagram_ids": [
+        "p65_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(d) Counting the circles,\nTotal number of circles = 13",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Counting the circles,\nTotal number of circles = 13",
+      "associated_diagram_ids": [
+        "p65_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "General Intelligence",
+      "question_text": "(d) Given figure can be labelled as follows,",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Given figure can be labelled as follows,",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

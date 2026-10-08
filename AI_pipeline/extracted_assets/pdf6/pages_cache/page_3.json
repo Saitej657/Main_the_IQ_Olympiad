@@ -1,0 +1,282 @@
+{
+  "page_number": 3,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_3.png",
+  "page_type": "questions",
+  "raw_text": "Figure Series Completion\n29\n\n63. Question Figures\nAnswer Figures\n(a)\n(b)\n(c)\n(d)\nJNV 2009\n\n64.\n?\n(a)\n(b)\n(c)\n(d)\nJNV 2009\n\n65.\n?\n(a)\n(b)\n(c)\n(d)\nJNV 2008\n\n66.\n?\n(a)\n(b)\n(c)\n(d)\nJNV 2008\n\n67.\n?\n(a)\n(b)\n(c)\n(d)\nJNV 2007\n\n68.\n?\n(a)\n(b)\n(c)\n(d)\nJNV 2007\n\n69.\n?\n(a)\n(b)\n(c)\n(d)\nJNV 2007\n\n70.\n?\n(a)\n(b)\n(c)\n(d)\nJNV 2004\n\n71.\n?\n(a)\n(b)\n(c)\n(d)\nJNV 2004",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p3_d63",
+      "bounding_box_norm": [
+        80,
+        90,
+        160,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "63",
+      "diagram_type": "illustration",
+      "visual_description": "Question figures show '+' and 'X' symbols moving across boxes. Answer figures offer four options (a), (b), (c), and (d) with different arrangements of 'X' and '+'."
+    },
+    {
+      "diagram_id": "p3_d64",
+      "bounding_box_norm": [
+        175,
+        90,
+        240,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "64",
+      "diagram_type": "illustration",
+      "visual_description": "Series of semi-circles with pins attached to top edge: 1 pin in first, 3 pins in second, 5 pins in third. Options (a)-(d) show different numbers of pins (5, 4, 7, 6)."
+    },
+    {
+      "diagram_id": "p3_d65",
+      "bounding_box_norm": [
+        255,
+        90,
+        325,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "65",
+      "diagram_type": "illustration",
+      "visual_description": "Grid box with geometric symbols (square, circle, triangle, solid shapes) rotating/shifting positions across frames. Options (a)-(d) show different combinations."
+    },
+    {
+      "diagram_id": "p3_d66",
+      "bounding_box_norm": [
+        340,
+        90,
+        405,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "66",
+      "diagram_type": "illustration",
+      "visual_description": "Circles divided into 4 quadrants with a shaded sector and a 'x' mark shifting positions. Options (a)-(d) show different positions of the shaded sector and 'x'."
+    },
+    {
+      "diagram_id": "p3_d67",
+      "bounding_box_norm": [
+        420,
+        90,
+        490,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "67",
+      "diagram_type": "illustration",
+      "visual_description": "Arrows rotating directions in successive frames (diagonal down-left, straight up, horizontal right). Options (a)-(d) show arrows pointing down, left, diagonal down-left, diagonal up-right."
+    },
+    {
+      "diagram_id": "p3_d68",
+      "bounding_box_norm": [
+        505,
+        90,
+        575,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "68",
+      "diagram_type": "illustration",
+      "visual_description": "Polymino shapes adding blocks (single vertical bar, L-shape, extended stair step). Options (a)-(d) show variations of expanded stepped block shapes."
+    },
+    {
+      "diagram_id": "p3_d69",
+      "bounding_box_norm": [
+        590,
+        90,
+        655,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "69",
+      "diagram_type": "illustration",
+      "visual_description": "Spoked wheel (8 sectors) with a single black dot moving clockwise/counter-clockwise from sector to sector. Options (a)-(d) show the dot in different sectors."
+    },
+    {
+      "diagram_id": "p3_d70",
+      "bounding_box_norm": [
+        670,
+        90,
+        735,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "70",
+      "diagram_type": "illustration",
+      "visual_description": "Line drawings resembling chairs/stick figures changing line components frame by frame. Options (a)-(d) present different completed stick figure structures."
+    },
+    {
+      "diagram_id": "p3_d71",
+      "bounding_box_norm": [
+        750,
+        90,
+        815,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "71",
+      "diagram_type": "illustration",
+      "visual_description": "3D isometric dice showing varying numbers of dots on three visible faces following an increasing pattern. Options (a)-(d) show candidate dice faces."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "63",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series in the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d63"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series in the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d64"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "65",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series in the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d65"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "66",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series in the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d66"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "67",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series in the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d67"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "68",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series in the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d68"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "69",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series in the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d69"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "70",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series in the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d70"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "71",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series in the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d71"
+      ],
+      "math_latex": []
+    }
+  ]
+}

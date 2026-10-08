@@ -1,0 +1,315 @@
+{
+  "page_number": 4,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf4\\page_4.png",
+  "page_type": "questions",
+  "raw_text": "Solved Paper 2025 / 10\n\n142. Amisha does her Maths, Sanskrit and History homework. It takes her a total of three hours. She spends 70 min on her History homework. Amisha spends 15 min less on her Maths homework than her History homework. How many minutes does Amisha spend doing her Sanskrit homework?\n(a) 125 min\n(b) 55 min\n(c) 110 min\n(d) 25 min\n\n143. Read the following information, then find the correct answer to the question.\nA cat has 5 kittens.\n2 are brown and 2 are grey.\nAll black and grey kittens have green eyes.\nWhite kittens have blue eyes.\nIf these statements are true, only one of the sentences below must be definitely true. Which is the statement which must be true?\n(a) None of the kittens are black.\n(b) The grey kittens have blue eyes.\n(c) All of the kittens are male.\n(d) At least 2 of the kittens have green eyes.\n\n144. Which of the following options will complete the given number series?\n3, 9, 27, 81, ?\n(a) 343\n(b) 243\n(c) 324\n(d) 162\n\n145. Find the odd one out from the given options.\n(i) (ii) (iii) (iv)\n(a) (i)\n(b) (ii)\n(c) (iii)\n(d) (iv)\n\n146. Mohit is taller than Rohit but shorter than Samay. Rohit is shorter than Anil but taller than Raghu. Who among them is the shortest with respect to height?\n(a) Raghu\n(b) Anil\n(c) Rohit\n(d) Samay\n\n147. Find the number that continue the series in the most sensible way.\n27, 26, 28, 25, 29, 24, 30, ?\n(a) 33\n(b) 23\n(c) 29\n(d) 31\n\n148. Use the diagram to answer the question. Ashish is facing South. He turns 45° in clockwise direction and 90° in anti-clockwise direction. Which direction is he facing now?\nAnti-clock wise\n360°/0°\n315° 45°\n270° 90°\n225° 135°\n180°\nClock wise\n360°/0°\n315° 45°\n270° 90°\n225° 135°\n180°\n(a) North-East\n(b) North-West\n(c) South-East\n(d) South-West\n\n149. In a certain code, EAT is written as 248, CHAIR is written as 13457. How is TEACHER written in the same code?\n(a) 2841327\n(b) 8241325\n(c) 8243127\n(d) 8241327\n\n150. In a certain language 'GIVE' is written as 'VIEG' and 'OVER' is written as 'EVRO'. How will 'DISK' be written in that same code?\n(a) SIDK\n(b) KISD\n(c) KDSI\n(d) SIKD\n\nSection IV - Mathematics\n\n151. A shopkeeper gives a 12% discount on ₹ 500. What is the selling price?\n(a) ₹ 400\n(b) ₹ 460\n(c) ₹ 60\n(d) ₹ 440\n\n152. A cricketer scored 35, 45 and 40 runs in three matches. What is his average score?\n(a) 38\n(b) 41\n(c) 40\n(d) 42\n\n153. In a bar graph, the height of the bar represents the\n(a) Type of data\n(b) Frequency of the data\n(c) Order of the data\n(d) Total number of data points\n\n154. Rohan had ₹ 50000. He bought a television for ₹ 28560. How much money is left with him?\n(a) ₹ 31440\n(b) ₹ 22440\n(c) ₹ 21440\n(d) ₹ 78560\n\n155. What is the remainder, when 2256 is divided by 5?\n(a) 1\n(b) 4\n(c) 2\n(d) 3\n\n156. A tailor used 2 m 50 cm of cloth for a shirt and 1 m 75 m for a pair of trousers. What is the total length of cloth he used (in cm)?\n(a) 375\n(b) 325\n(c) 450\n(d) 425",
+  "math_latex": [
+    "45^\\circ",
+    "90^\\circ",
+    "360^\\circ / 0^\\circ",
+    "315^\\circ",
+    "45^\\circ",
+    "270^\\circ",
+    "90^\\circ",
+    "225^\\circ",
+    "135^\\circ",
+    "180^\\circ",
+    "12\\%",
+    "\\text{₹ } 500",
+    "\\text{₹ } 400",
+    "\\text{₹ } 460",
+    "\\text{₹ } 60",
+    "\\text{₹ } 440",
+    "\\text{₹ } 50000",
+    "\\text{₹ } 28560",
+    "\\text{₹ } 31440",
+    "\\text{₹ } 22440",
+    "\\text{₹ } 21440",
+    "\\text{₹ } 78560",
+    "2256 \\div 5",
+    "2 \\text{ m } 50 \\text{ cm}",
+    "1 \\text{ m } 75 \\text{ cm}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p4_d1",
+      "bounding_box_norm": [
+        508,
+        80,
+        561,
+        318
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "145",
+      "diagram_type": "illustration",
+      "visual_description": "Four square boxes labeled (i), (ii), (iii), and (iv). (i) Square divided diagonally into four triangles with a shaded sector/circle at the top. (ii) Square with diagonal lines forming a central cross shape with vertical shading. (iii) Square with horizontal shading lines in a central box. (iv) Triangle shape inside a square box."
+    },
+    {
+      "diagram_id": "p4_d2",
+      "bounding_box_norm": [
+        320,
+        541,
+        388,
+        800
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "148",
+      "diagram_type": "illustration",
+      "visual_description": "Two circular dials showing degree angles (0°, 45°, 90°, 135°, 180°, 225°, 270°, 315°, 360°). One is labeled 'Anti-clock wise' (counterclockwise degree measurement) and the other is labeled 'Clock wise' (clockwise degree measurement)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "142",
+      "section_or_subject": null,
+      "question_text": "Amisha does her Maths, Sanskrit and History homework. It takes her a total of three hours. She spends 70 min on her History homework. Amisha spends 15 min less on her Maths homework than her History homework. How many minutes does Amisha spend doing her Sanskrit homework?",
+      "options": {
+        "a": "125 min",
+        "b": "55 min",
+        "c": "110 min",
+        "d": "25 min"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "143",
+      "section_or_subject": null,
+      "question_text": "Read the following information, then find the correct answer to the question.\nA cat has 5 kittens.\n2 are brown and 2 are grey.\nAll black and grey kittens have green eyes.\nWhite kittens have blue eyes.\nIf these statements are true, only one of the sentences below must be definitely true. Which is the statement which must be true?",
+      "options": {
+        "a": "None of the kittens are black.",
+        "b": "The grey kittens have blue eyes.",
+        "c": "All of the kittens are male.",
+        "d": "At least 2 of the kittens have green eyes."
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "144",
+      "section_or_subject": null,
+      "question_text": "Which of the following options will complete the given number series?\n3, 9, 27, 81, ?",
+      "options": {
+        "a": "343",
+        "b": "243",
+        "c": "324",
+        "d": "162"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "145",
+      "section_or_subject": null,
+      "question_text": "Find the odd one out from the given options.",
+      "options": {
+        "a": "(i)",
+        "b": "(ii)",
+        "c": "(iii)",
+        "d": "(iv)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "146",
+      "section_or_subject": null,
+      "question_text": "Mohit is taller than Rohit but shorter than Samay. Rohit is shorter than Anil but taller than Raghu. Who among them is the shortest with respect to height?",
+      "options": {
+        "a": "Raghu",
+        "b": "Anil",
+        "c": "Rohit",
+        "d": "Samay"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "147",
+      "section_or_subject": null,
+      "question_text": "Find the number that continue the series in the most sensible way.\n27, 26, 28, 25, 29, 24, 30, ?",
+      "options": {
+        "a": "33",
+        "b": "23",
+        "c": "29",
+        "d": "31"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "148",
+      "section_or_subject": null,
+      "question_text": "Use the diagram to answer the question. Ashish is facing South. He turns 45° in clockwise direction and 90° in anti-clockwise direction. Which direction is he facing now?",
+      "options": {
+        "a": "North-East",
+        "b": "North-West",
+        "c": "South-East",
+        "d": "South-West"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d2"
+      ],
+      "math_latex": [
+        "45^\\circ",
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "149",
+      "section_or_subject": null,
+      "question_text": "In a certain code, EAT is written as 248, CHAIR is written as 13457. How is TEACHER written in the same code?",
+      "options": {
+        "a": "2841327",
+        "b": "8241325",
+        "c": "8243127",
+        "d": "8241327"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "150",
+      "section_or_subject": null,
+      "question_text": "In a certain language 'GIVE' is written as 'VIEG' and 'OVER' is written as 'EVRO'. How will 'DISK' be written in that same code?",
+      "options": {
+        "a": "SIDK",
+        "b": "KISD",
+        "c": "KDSI",
+        "d": "SIKD"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "151",
+      "section_or_subject": "Mathematics",
+      "question_text": "A shopkeeper gives a 12% discount on ₹ 500. What is the selling price?",
+      "options": {
+        "a": "₹ 400",
+        "b": "₹ 460",
+        "c": "₹ 60",
+        "d": "₹ 440"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12\\%",
+        "\\text{₹ } 500",
+        "\\text{₹ } 400",
+        "\\text{₹ } 460",
+        "\\text{₹ } 60",
+        "\\text{₹ } 440"
+      ]
+    },
+    {
+      "item_number": "152",
+      "section_or_subject": "Mathematics",
+      "question_text": "A cricketer scored 35, 45 and 40 runs in three matches. What is his average score?",
+      "options": {
+        "a": "38",
+        "b": "41",
+        "c": "40",
+        "d": "42"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "153",
+      "section_or_subject": "Mathematics",
+      "question_text": "In a bar graph, the height of the bar represents the",
+      "options": {
+        "a": "Type of data",
+        "b": "Frequency of the data",
+        "c": "Order of the data",
+        "d": "Total number of data points"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "154",
+      "section_or_subject": "Mathematics",
+      "question_text": "Rohan had ₹ 50000. He bought a television for ₹ 28560. How much money is left with him?",
+      "options": {
+        "a": "₹ 31440",
+        "b": "₹ 22440",
+        "c": "₹ 21440",
+        "d": "₹ 78560"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{₹ } 50000",
+        "\\text{₹ } 28560",
+        "\\text{₹ } 31440",
+        "\\text{₹ } 22440",
+        "\\text{₹ } 21440",
+        "\\text{₹ } 78560"
+      ]
+    },
+    {
+      "item_number": "155",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the remainder, when 2256 is divided by 5?",
+      "options": {
+        "a": "1",
+        "b": "4",
+        "c": "2",
+        "d": "3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2256 \\div 5"
+      ]
+    },
+    {
+      "item_number": "156",
+      "section_or_subject": "Mathematics",
+      "question_text": "A tailor used 2 m 50 cm of cloth for a shirt and 1 m 75 m for a pair of trousers. What is the total length of cloth he used (in cm)?",
+      "options": {
+        "a": "375",
+        "b": "325",
+        "c": "450",
+        "d": "425"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\text{ m } 50 \\text{ cm}",
+        "1 \\text{ m } 75 \\text{ cm}"
+      ]
+    }
+  ]
+}

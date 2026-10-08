@@ -1,0 +1,367 @@
+{
+  "page_number": 42,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_42.png",
+  "page_type": "questions",
+  "raw_text": "52\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n18. Three bells ring at intervals of 15 s, 21 s and 16 s, respectively. All bells ring simultaneously at 12: 00 noon. They will again ring simultaneously at\n(a) 28 min past 12\n(b) 25 min past 12\n(c) 26 min past 12\n(d) 24 min past 12\n\n19. Three bells ring at intervals of 12 s, 9 s and 24 s, respectively. All bells ring simultaneously at 3: 00 pm. They will again ring simultaneously after\n(a) 2 min 36 s\n(b) 2 min 12 s\n(c) 1 min 12 s\n(d) 1 min 24 s\n\n20. Raghav, Arun and Rinku jogging around a rectangular park and complete one round in 24 s, 18 s and 10 s, respectively. In how much time will they meet again at strating point?\n(a) 5 min\n(b) 6 min\n(c) 5 min 38 s\n(d) 6 min 14 s\n\n21. Six bells begin tolling together and toll at interval of 2 s, 4 s, 6 s, 8 s, 10 s, 12 s, respectively. The time after which they will toll together is\n(a) 2 min\n(b) 103 s\n(c) 150 s\n(d) 1 min\n\n22. The measure of the greatest length which can measure 24 m, 32 m and 44 m completely, is\n(a) 2 m\n(b) 3 m\n(c) 4 m\n(d) 5 m\n\n23. The greatest number which divides 18 and 30 completely, is\n(a) 6\n(b) 8\n(c) 10\n(d) 12\n\n24. The HCF and LCM of two numbers are 4 and 48, respectively. If one of these number is 12, then the other number is\n(a) 16\n(b) 12\n(c) 8\n(d) 4\n\n25. The greatest number which divides 36 and 48 completely, is\n(a) 10\n(b) 11\n(c) 12\n(d) 13\n\n26. The greatest number less than 1500, which is divisible by both 16 and 18, is\n(a) 1440\n(b) 1404\n(c) 1386\n(d) 1368\n\n27. What is the number, which when divided by 8, 12 and 15, leaves a remainder 3 in each case?\n(a) 63\n(b) 66\n(c) 123\n(d) 183\n\n28. Which of the following smallest four-digit number divisible by 2, 3, 4, 5, 6 and 7?\n(a) 1260\n(b) 420\n(c) 840\n(d) 2100\n\n29. The greatest number which will divide 2112 and 2792 leaving 4 as the remainder in each case is\n(a) 68\n(b) 58\n(c) 78\n(d) 188\n\n30. The smallest 4-digit number such that when it is divided by 12, 18, 21 and 28. It leaves remainder 3 in each case is\n(a) 1101\n(b) 1000\n(c) 1011\n(d) 1110\n\n31. The smallest number which when divided by 25, 40, 60 leaves remainder 7 in each case is\n(a) 600\n(b) 607\n(c) 508\n(d) 916\n\n32. The least possible 5-digit number, which when divided by 10, 12, 16 and 18 leaves remainder 27 is\n(a) 10107\n(b) 11007\n(c) 11700\n(d) 10170\n\nCorrect Options\n1. (c)  2. (a)  3. (a)  4. (c)  5. (b)  6. (b)  7. (c)  8. (b)  9. (c)  10. (b)\n11. (a) 12. (d) 13. (a) 14. (c) 15. (c) 16. (d) 17. (d) 18. (a) 19. (c)  20. (b)\n21. (a) 22. (c) 23. (a) 24. (a) 25. (c) 26. (a) 27. (c) 28. (a) 29. (a)  30. (c)\n31. (b) 32. (a)",
+  "math_latex": [
+    "15\\text{ s}",
+    "21\\text{ s}",
+    "16\\text{ s}",
+    "12\\text{ s}",
+    "9\\text{ s}",
+    "24\\text{ s}",
+    "18\\text{ s}",
+    "10\\text{ s}",
+    "2\\text{ s}, 4\\text{ s}, 6\\text{ s}, 8\\text{ s}, 10\\text{ s}, 12\\text{ s}",
+    "24\\text{ m}, 32\\text{ m}, 44\\text{ m}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1.",
+          "(c)",
+          "2.",
+          "(a)",
+          "3.",
+          "(a)",
+          "4.",
+          "(c)",
+          "5.",
+          "(b)"
+        ],
+        [
+          "6.",
+          "(b)",
+          "7.",
+          "(c)",
+          "8.",
+          "(b)",
+          "9.",
+          "(c)",
+          "10.",
+          "(b)"
+        ],
+        [
+          "11.",
+          "(a)",
+          "12.",
+          "(d)",
+          "13.",
+          "(a)",
+          "14.",
+          "(c)",
+          "15.",
+          "(c)"
+        ],
+        [
+          "16.",
+          "(d)",
+          "17.",
+          "(d)",
+          "18.",
+          "(a)",
+          "19.",
+          "(c)",
+          "20.",
+          "(b)"
+        ],
+        [
+          "21.",
+          "(a)",
+          "22.",
+          "(c)",
+          "23.",
+          "(a)",
+          "24.",
+          "(a)",
+          "25.",
+          "(c)"
+        ],
+        [
+          "26.",
+          "(a)",
+          "27.",
+          "(c)",
+          "28.",
+          "(a)",
+          "29.",
+          "(a)",
+          "30.",
+          "(c)"
+        ],
+        [
+          "31.",
+          "(b)",
+          "32.",
+          "(a)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans |\n|---|---|---|---|---|---|---|---|---|---|\n| 1. | (c) | 2. | (a) | 3. | (a) | 4. | (c) | 5. | (b) |\n| 6. | (b) | 7. | (c) | 8. | (b) | 9. | (c) | 10. | (b) |\n| 11. | (a) | 12. | (d) | 13. | (a) | 14. | (c) | 15. | (c) |\n| 16. | (d) | 17. | (d) | 18. | (a) | 19. | (c) | 20. | (b) |\n| 21. | (a) | 22. | (c) | 23. | (a) | 24. | (a) | 25. | (c) |\n| 26. | (a) | 27. | (c) | 28. | (a) | 29. | (a) | 30. | (c) |\n| 31. | (b) | 32. | (a) | | | | | | |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "Three bells ring at intervals of $15\\text{ s}$, $21\\text{ s}$ and $16\\text{ s}$, respectively. All bells ring simultaneously at 12: 00 noon. They will again ring simultaneously at",
+      "options": {
+        "a": "28 min past 12",
+        "b": "25 min past 12",
+        "c": "26 min past 12",
+        "d": "24 min past 12"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15\\text{ s}",
+        "21\\text{ s}",
+        "16\\text{ s}"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "Three bells ring at intervals of $12\\text{ s}$, $9\\text{ s}$ and $24\\text{ s}$, respectively. All bells ring simultaneously at 3: 00 pm. They will again ring simultaneously after",
+      "options": {
+        "a": "2 min 36 s",
+        "b": "2 min 12 s",
+        "c": "1 min 12 s",
+        "d": "1 min 24 s"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12\\text{ s}",
+        "9\\text{ s}",
+        "24\\text{ s}"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "Raghav, Arun and Rinku jogging around a rectangular park and complete one round in $24\\text{ s}$, $18\\text{ s}$ and $10\\text{ s}$, respectively. In how much time will they meet again at strating point?",
+      "options": {
+        "a": "5 min",
+        "b": "6 min",
+        "c": "5 min 38 s",
+        "d": "6 min 14 s"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24\\text{ s}",
+        "18\\text{ s}",
+        "10\\text{ s}"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "Six bells begin tolling together and toll at interval of $2\\text{ s}, 4\\text{ s}, 6\\text{ s}, 8\\text{ s}, 10\\text{ s}, 12\\text{ s}$, respectively. The time after which they will toll together is",
+      "options": {
+        "a": "2 min",
+        "b": "103 s",
+        "c": "150 s",
+        "d": "1 min"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2\\text{ s}, 4\\text{ s}, 6\\text{ s}, 8\\text{ s}, 10\\text{ s}, 12\\text{ s}"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "The measure of the greatest length which can measure $24\\text{ m}, 32\\text{ m}$ and $44\\text{ m}$ completely, is",
+      "options": {
+        "a": "2 m",
+        "b": "3 m",
+        "c": "4 m",
+        "d": "5 m"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24\\text{ m}, 32\\text{ m}, 44\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "The greatest number which divides 18 and 30 completely, is",
+      "options": {
+        "a": "6",
+        "b": "8",
+        "c": "10",
+        "d": "12"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "The HCF and LCM of two numbers are 4 and 48, respectively. If one of these number is 12, then the other number is",
+      "options": {
+        "a": "16",
+        "b": "12",
+        "c": "8",
+        "d": "4"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "The greatest number which divides 36 and 48 completely, is",
+      "options": {
+        "a": "10",
+        "b": "11",
+        "c": "12",
+        "d": "13"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "The greatest number less than 1500, which is divisible by both 16 and 18, is",
+      "options": {
+        "a": "1440",
+        "b": "1404",
+        "c": "1386",
+        "d": "1368"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the number, which when divided by 8, 12 and 15, leaves a remainder 3 in each case?",
+      "options": {
+        "a": "63",
+        "b": "66",
+        "c": "123",
+        "d": "183"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following smallest four-digit number divisible by 2, 3, 4, 5, 6 and 7?",
+      "options": {
+        "a": "1260",
+        "b": "420",
+        "c": "840",
+        "d": "2100"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "The greatest number which will divide 2112 and 2792 leaving 4 as the remainder in each case is",
+      "options": {
+        "a": "68",
+        "b": "58",
+        "c": "78",
+        "d": "188"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "The smallest 4-digit number such that when it is divided by 12, 18, 21 and 28. It leaves remainder 3 in each case is",
+      "options": {
+        "a": "1101",
+        "b": "1000",
+        "c": "1011",
+        "d": "1110"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "The smallest number which when divided by 25, 40, 60 leaves remainder 7 in each case is",
+      "options": {
+        "a": "600",
+        "b": "607",
+        "c": "508",
+        "d": "916"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "The least possible 5-digit number, which when divided by 10, 12, 16 and 18 leaves remainder 27 is",
+      "options": {
+        "a": "10107",
+        "b": "11007",
+        "c": "11700",
+        "d": "10170"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

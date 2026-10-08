@@ -1,0 +1,384 @@
+{
+  "page_number": 52,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_52.png",
+  "page_type": "mixed",
+  "raw_text": "Non-Verbal Reasoning / 97\n\nAnti-clockwise Movement\n360° or 0°\n315° 45°\n270° 90°\n225° 135°\n180°\nAnti-clockwise\n\nEx. 3 Select the next figure in the given figure series.\nQuestion Figures\n?\nAnswer Figures\n(a) (b) (c) (d)\nSol. (d) It is clear that figures rotate 90° clockwise and anti-clockwise alternatively and one arrow is deleted alternatively. Hence, the correct answer figure is (d).\n\nEx. 4 Select the next figure in the given figure series.\nQuestion Figures\n?\nAnswer Figures\n(a) (b) (c) (d)\nSol. (a) In the given figure series, whole figure is rotating 90° and 45° alternatively in anti-clockwise direction and leaves are increasing by one in every step. So, option figure (a) will replace the question mark.\n\nMirror Image\nThe figure obtained by putting a mirror in front of the real image is known as mirror image or we can say that the reflection of an object into the mirror is called its mirror image.\nLet us consider an example\nTop Top\nLHS RHS LHS RHS\nBottom Bottom\nReal Image Mirror Mirror Image\n\nMirror Image of Capital Letters\nReal Image | A | B | C | D | E | F | G | H | I | J | K | L | M\nMirror Image | A | ᙠ | Ɔ | ᗡ | Ǝ | ᘛ | Ɔ | H | I | ᒐ | ʞ | J | M\nReal Image | N | O | P | Q | R | S | T | U | V | W | X | Y | Z\nMirror Image | И | O | ꟼ | Ϙ | Я | Ƨ | T | U | V | W | X | Y | Ѕ\n\nThe letters which have the same mirror images are - A, H, I, M, O, T, U, V, W, X and Y.\n\nMirror Image of Small Letters\nReal Image | a | b | c | d | e | f | g | h | i | j | k | l | m\nMirror Image | ɒ | d | ɔ | b | ɘ | ʇ | ϱ | d | i | j | ʞ | l | m\nReal Image | n | o | p | q | r | s | t | u | v | w | x | y | z\nMirror Image | n | o | q | p | ɿ | ƨ | ʇ | u | v | w | x | y | z\n\nThe letters which have the same mirror images are - i, l, o, v, w and x.\n\nMirror Image of Numbers\nReal Image | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0\nMirror Image | ⇂ | Ѕ | Ɛ | ᔭ | Ƨ | ∂ | 𐌵 | 8 | e | 0\n\nNumbers 0 and 8 have the same mirror images.\n\nEx. 5 Find the mirror image of the figure given in the question figure out of the figures given in the answer choices, when mirror is placed on line AB.\nQuestion Figure\nA\nB\nAnswer Figures\n(a) (b) (c) (d)\nSol. (c) Here, the mirror is placed vertically at AB on the RHS of the question figure.\nHence, only the figure given in answer figure (c) would be obtained as the correct mirror image by lateral inversion of the question figure.\nSo, correct mirror image is as follows.\n\nEx. 6 Select the correct mirror image of the given combination, when the mirror is placed at XY as shown below.\nQuestion Figure\nX\nH2J4K6\nY\nAnswer Figures\n(a) H2J4K6 (b) 9K4J2H (c) H7J4K2 (d) ∂ʞᔭᒐSᕼ\nSol. (d) The correct mirror image of the given figure is shown in option figure (d).\nX\nH2J4K6 ∂ʞᔭᒐSᕼ\nY",
+  "math_latex": [
+    "360^\\circ",
+    "0^\\circ",
+    "45^\\circ",
+    "90^\\circ",
+    "135^\\circ",
+    "180^\\circ",
+    "225^\\circ",
+    "270^\\circ",
+    "315^\\circ"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Type",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M"
+      ],
+      "rows": [
+        [
+          "Real Image",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M"
+        ],
+        [
+          "Mirror Image",
+          "A",
+          "ᙠ",
+          "Ɔ",
+          "ᗡ",
+          "Ǝ",
+          "ᘛ",
+          "Ɔ",
+          "H",
+          "I",
+          "ᒐ",
+          "ʞ",
+          "J",
+          "M"
+        ],
+        [
+          "Real Image",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ],
+        [
+          "Mirror Image",
+          "И",
+          "O",
+          "ꟼ",
+          "Ϙ",
+          "Я",
+          "Ƨ",
+          "T",
+          "U",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Ѕ"
+        ]
+      ],
+      "markdown": "| Type | A | B | C | D | E | F | G | H | I | J | K | L | M |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Real Image | A | B | C | D | E | F | G | H | I | J | K | L | M |\n| Mirror Image | A | ᙠ | Ɔ | ᗡ | Ǝ | ᘛ | Ɔ | H | I | ᒐ | ʞ | J | M |\n| Real Image | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |\n| Mirror Image | И | O | ꟼ | Ϙ | Я | Ƨ | T | U | V | W | X | Y | Ѕ |",
+      "caption": "Mirror Image of Capital Letters"
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "Type",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m"
+      ],
+      "rows": [
+        [
+          "Real Image",
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l",
+          "m"
+        ],
+        [
+          "Mirror Image",
+          "ɒ",
+          "d",
+          "ɔ",
+          "b",
+          "ɘ",
+          "ʇ",
+          "ϱ",
+          "d",
+          "i",
+          "j",
+          "ʞ",
+          "l",
+          "m"
+        ],
+        [
+          "Real Image",
+          "n",
+          "o",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "u",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ],
+        [
+          "Mirror Image",
+          "n",
+          "o",
+          "q",
+          "p",
+          "ɿ",
+          "ƨ",
+          "ʇ",
+          "u",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ]
+      ],
+      "markdown": "| Type | a | b | c | d | e | f | g | h | i | j | k | l | m |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Real Image | a | b | c | d | e | f | g | h | i | j | k | l | m |\n| Mirror Image | ɒ | d | ɔ | b | ɘ | ʇ | ϱ | d | i | j | ʞ | l | m |\n| Real Image | n | o | p | q | r | s | t | u | v | w | x | y | z |\n| Mirror Image | n | o | q | p | ɿ | ƨ | ʇ | u | v | w | x | y | z |",
+      "caption": "Mirror Image of Small Letters"
+    },
+    {
+      "table_id": "table_3",
+      "headers": [
+        "Type",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "0"
+      ],
+      "rows": [
+        [
+          "Real Image",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "0"
+        ],
+        [
+          "Mirror Image",
+          "⇂",
+          "Ѕ",
+          "Ɛ",
+          "ᔭ",
+          "Ƨ",
+          "∂",
+          "𐌵",
+          "8",
+          "e",
+          "0"
+        ]
+      ],
+      "markdown": "| Type | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Real Image | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 |\n| Mirror Image | ⇂ | Ѕ | Ɛ | ᔭ | Ƨ | ∂ | 𐌵 | 8 | e | 0 |",
+      "caption": "Mirror Image of Numbers"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p52_d1",
+      "bounding_box_norm": [
+        85,
+        237,
+        189,
+        396
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Compass-like circular angle diagram illustrating Anti-clockwise Movement from 0°/360° counter-clockwise through 45°, 90°, 135°, 180°, 225°, 270°, and 315°."
+    },
+    {
+      "diagram_id": "p52_d2",
+      "bounding_box_norm": [
+        240,
+        80,
+        342,
+        351
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 3",
+      "diagram_type": "grid",
+      "visual_description": "Series of arrows inside rectangular boxes showing sequence of 90-degree rotations and arrow deletions."
+    },
+    {
+      "diagram_id": "p52_d3",
+      "bounding_box_norm": [
+        450,
+        81,
+        550,
+        329
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 4",
+      "diagram_type": "grid",
+      "visual_description": "Series of leaf shapes rotating anti-clockwise by 90° and 45° alternatively with increasing number of leaves."
+    },
+    {
+      "diagram_id": "p52_d4",
+      "bounding_box_norm": [
+        738,
+        126,
+        856,
+        463
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Diagram illustrating Real Image vs Mirror Image with labels Top, Bottom, LHS, RHS, and a central mirror line."
+    },
+    {
+      "diagram_id": "p52_d5",
+      "bounding_box_norm": [
+        476,
+        545,
+        532,
+        921
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 5",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with vertical mirror line AB on RHS and four multiple-choice answer options depicting laterally inverted line-and-circle figures."
+    },
+    {
+      "diagram_id": "p52_d6",
+      "bounding_box_norm": [
+        689,
+        542,
+        762,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 6",
+      "diagram_type": "illustration",
+      "visual_description": "Alphanumeric string H2J4K6 with vertical mirror XY, showing laterally inverted options."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the next figure in the given figure series.",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "It is clear that figures rotate 90° clockwise and anti-clockwise alternatively and one arrow is deleted alternatively. Hence, the correct answer figure is (d).",
+      "associated_diagram_ids": [
+        "p52_d2"
+      ],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the next figure in the given figure series.",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "In the given figure series, whole figure is rotating 90° and 45° alternatively in anti-clockwise direction and leaves are increasing by one in every step. So, option figure (a) will replace the question mark.",
+      "associated_diagram_ids": [
+        "p52_d3"
+      ],
+      "math_latex": [
+        "90^\\circ",
+        "45^\\circ"
+      ]
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Find the mirror image of the figure given in the question figure out of the figures given in the answer choices, when mirror is placed on line AB.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Here, the mirror is placed vertically at AB on the RHS of the question figure. Hence, only the figure given in answer figure (c) would be obtained as the correct mirror image by lateral inversion of the question figure. So, correct mirror image is as follows.",
+      "associated_diagram_ids": [
+        "p52_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 6",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct mirror image of the given combination, when the mirror is placed at XY as shown below.",
+      "options": {
+        "a": "H2J4K6",
+        "b": "9K4J2H",
+        "c": "H7J4K2",
+        "d": "∂ʞᔭᒐSᕼ"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "The correct mirror image of the given figure is shown in option figure (d).",
+      "associated_diagram_ids": [
+        "p52_d6"
+      ],
+      "math_latex": []
+    }
+  ]
+}

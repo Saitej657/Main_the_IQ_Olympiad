@@ -1,0 +1,279 @@
+{
+  "page_number": 13,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_13.png",
+  "page_type": "solutions",
+  "raw_text": "Solved Paper | 2026\n15\n\n56. (a) Given 1 yard = 0.914 m\n\\therefore 22 yards = 0.914 \\times 22 = 20.108 m\n\n57. (b) Greatest two digit natural number = 99\nGreatest three digit natural number = 999\n\\therefore Number of all 3 digit natural numbers = 999 - 99 = 900\n\n58. (a) 6 + \\frac{9}{10} + \\frac{19}{100} + \\frac{19}{1000} = 6 + 0.9 + 0.19 + 0.019 = 7.109\n\n59. (c) Greatest number using largest digits = (9, 8, 7, 6, 5) = 98765\nSmallest number using smallest digits = 10234\n\\therefore Required difference = 98765 - 10234 = 88531\n\n60. (c) Greatest 6 digit number = 999999\nGreatest 3 digit number = 999\n\\therefore Required result = \\frac{999999}{999} = 1001\n\n61. (c) 'Success comes easily' means without difficulty. 'Effortlessly' directly matches this meaning.\n\n62. (d) 'By her' is correct pronoun usage, and 'done well' is the correct adverb form describing how the work was done.\n\n63. (d) The company 'almost collapsed', so it must have been facing difficulty. 'Struggling' best fits this negative situation.\n\n64. (b) 'Practised' shows an action (she practised medicine), so it is a verb, not a noun or adjective.\n\n65. (a) 'Collapse' means to fail or break down. Its opposite is 'rejuvenate', which means to revive or restore.\n\n66. (c) People who eat both eggs and dairy products are called lacto-ovo vegetarians.\n\n67. (b) 'Cultivated in the mind' means developed or grown. Among options, 'to grow vegetables' is closest to the idea of cultivation.\n\n68. (c) 'The passage' is singular, so verb must be 'promotes'. It agrees with the subject in present tense.\n\n69. (b) 'Multifaceted' means having many aspects or features. So option (b) is correct.\n\n70. (c) 'Implicit' means indirect or implied. 'Suggestive' is closest because it hints rather than states directly.\n\n71. (c) The passage clearly says the Egyptian writing system is called Hieroglyphics. 'Sacred writing' is its meaning, not its name.\n\n72. (b) The passage explains it is called 'sacred writing' because it was used in religious and important places. Hence, option (b) is correct.\n\n73. (d) 'Invent' means create, design or develop something new. 'Destroy' is the opposite, so it is not similar.\n\n74. (b) The passage says pictures were used to tell stories and share information. So option (b) directly matches.\n\n75. (d) 'Public' means open or for everyone. Its opposite is 'private', meaning restricted or personal.\n\n76. (d) Though sugarcane is mentioned, the method is described as useful for crops in general. So, 'all crops' fits best.\n\n77. (a) Music treatment helped increase production (6-8 tons more). So its purpose is to improve crop yield.\n\n78. (c) The passage clearly states crops were exposed to music for half an hour twice a day. Hence, option (c) is correct.\n\n79. (c) It is clearly mentioned that instrumental music gave maximum growth. So this is the correct choice.\n\n80. (d) The company promoted the method by distributing free cassettes. This helped farmers adopt the technique.",
+  "math_latex": [
+    "1\\text{ yard} = 0.914\\text{ m}",
+    "22\\text{ yards} = 0.914 \\times 22 = 20.108\\text{ m}",
+    "999 - 99 = 900",
+    "6 + \\frac{9}{10} + \\frac{19}{100} + \\frac{19}{1000} = 6 + 0.9 + 0.19 + 0.019 = 7.109",
+    "98765 - 10234 = 88531",
+    "\\frac{999999}{999} = 1001"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "56",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Given $1\\text{ yard} = 0.914\\text{ m}$\n$\\therefore 22\\text{ yards} = 0.914 \\times 22 = 20.108\\text{ m}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ yard} = 0.914\\text{ m}",
+        "22\\text{ yards} = 0.914 \\times 22 = 20.108\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Greatest two digit natural number = 99\nGreatest three digit natural number = 999\n$\\therefore$ Number of all 3 digit natural numbers $= 999 - 99 = 900$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "999 - 99 = 900"
+      ]
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "$6 + \\frac{9}{10} + \\frac{19}{100} + \\frac{19}{1000} = 6 + 0.9 + 0.19 + 0.019 = 7.109$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 + \\frac{9}{10} + \\frac{19}{100} + \\frac{19}{1000} = 6 + 0.9 + 0.19 + 0.019 = 7.109"
+      ]
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Greatest number using largest digits = $(9, 8, 7, 6, 5) = 98765$\nSmallest number using smallest digits = $10234$\n$\\therefore$ Required difference $= 98765 - 10234 = 88531$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "98765 - 10234 = 88531"
+      ]
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Greatest 6 digit number = 999999\nGreatest 3 digit number = 999\n$\\therefore$ Required result $= \\frac{999999}{999} = 1001$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{999999}{999} = 1001"
+      ]
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "'Success comes easily' means without difficulty. 'Effortlessly' directly matches this meaning.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "'By her' is correct pronoun usage, and 'done well' is the correct adverb form describing how the work was done.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The company 'almost collapsed', so it must have been facing difficulty. 'Struggling' best fits this negative situation.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "'Practised' shows an action (she practised medicine), so it is a verb, not a noun or adjective.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "65",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "'Collapse' means to fail or break down. Its opposite is 'rejuvenate', which means to revive or restore.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "66",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "People who eat both eggs and dairy products are called lacto-ovo vegetarians.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "67",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "'Cultivated in the mind' means developed or grown. Among options, 'to grow vegetables' is closest to the idea of cultivation.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "68",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "'The passage' is singular, so verb must be 'promotes'. It agrees with the subject in present tense.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "69",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "'Multifaceted' means having many aspects or features. So option (b) is correct.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "70",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "'Implicit' means indirect or implied. 'Suggestive' is closest because it hints rather than states directly.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "71",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The passage clearly says the Egyptian writing system is called Hieroglyphics. 'Sacred writing' is its meaning, not its name.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "72",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The passage explains it is called 'sacred writing' because it was used in religious and important places. Hence, option (b) is correct.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "73",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "'Invent' means create, design or develop something new. 'Destroy' is the opposite, so it is not similar.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "74",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The passage says pictures were used to tell stories and share information. So option (b) directly matches.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "75",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "'Public' means open or for everyone. Its opposite is 'private', meaning restricted or personal.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "76",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Though sugarcane is mentioned, the method is described as useful for crops in general. So, 'all crops' fits best.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "77",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Music treatment helped increase production (6-8 tons more). So its purpose is to improve crop yield.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "78",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The passage clearly states crops were exposed to music for half an hour twice a day. Hence, option (c) is correct.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "79",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "It is clearly mentioned that instrumental music gave maximum growth. So this is the correct choice.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "80",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The company promoted the method by distributing free cassettes. This helped farmers adopt the technique.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

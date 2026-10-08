@@ -1,0 +1,377 @@
+{
+  "page_number": 12,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf4\\page_12.png",
+  "page_type": "solutions",
+  "raw_text": "Solved Paper 2025 / 18\n\n109. (b) The correct arrangement of the five students with their Mathematics scores is as shown below.\nH > S > P > M > Q\n1 2 3 4 5\nHence, 'S' score less than H, but more than P.\n\n110. (c) Except, figure (iii) in all other figure inner and outer figure are same. But, in figure (iii) inner figure is square and outer figure is in the shape of rectangle.\n\n111. (a) As, In first figure, 8 × 5 + 2 = 42\nand\nIn second figure, 6 × 3 + 3 = 21\nSimilarly,\nIn third figure, 5 × 3 + 2 = 17\n\n112. (c) According to the question,\nBA = 10 - 8 = 2 km\nHence, Kartik is 2 km, West far from his starting point.\n\n113. (c) The pattern of the given series is as shown below.\nHence, option figure (c) is the correct answer.\n\n114. (c) According to the question,\nHence, 'S' is the brother of P.\n\n115. (c) According to the question,\nMango tree | Neem tree\nWell | Cabin\nLemon/coconut tree | coconut/Lemon tree\nHence, coconut tree is at the corner adjacent to the well is definitely false.\n\n116. (a) In the given figure series, inner and outer figure becomes shaded and unshaded alternatively and outer figure side is one more than inner figure. Hence, option figure (a) is the correct answer.\n\n117. (a) Pattern of the given series is as shown below.\n.. ? = 12\n\n118. (b) The pattern of the given series is as shown below.\n.. ? = GO\n\n119. (d) Except, option figure (iv) in all other option there is one unshaded portion given in the middle of the figure. Hence, the correct answer is option (d).\n\n120. (c) The correct dictionary order is as shown below.\nAlmond → Apple → Apricot → Avocado\nIV, I, II, III\n⇒ IV, I, II, III\n\n121. (c) The correct arrangement of the five students with their Mathematics scores is as shown below.\nH > S > P > M > Q\n1 2 3 4 5\nHence, 'Q' got the least score.\n\n122. (c) According to the question,\n78 h 19 min\n= 3 days 6 h and 19 min\nTrain arrived at city B\n= 5:06 + 6 h 19 min = 11:25 pm\nSo, the train arrive in city B after 3 day at 11:25 pm.\n\n123. (a) No movies starts at 9 : 30 pm, as the schedule allows movies to be shown only at half hour intervals on weekends and on week days movie start at either a full hour or 15 min intervals.\n\n124. (d) Number of letter use for code\n= 3(A, I, T)\nSo, each letter use any exactly once each.\nCombination is = 3 × 2 × 1 = 6\n\n125. (c) As, 'Flood' and 'Drought' are antonym of each other. Similarly 'Idiot' is the antonym of 'Genius'.\n\n126. (c) As,\n32974 - 22222 = 10752\nSimilarly,\n46295 - 22222 = 24073\n\n127. (c) Number of 2 from 100 to 200\nFrom 100 to 199 (Ones) = 10\nFrom 100 to 199 (Tens) = 10\nIn the digit 200 '2's is = 1\n.. Total = 10 + 10 + 1 = 21\n\n128. (a) Number of girls = 4\nNumber of boys = 3\n1 girl and 1 boy each can possibly\n= ^4C_1 × ^3C_1 = 4!/3! × 3!/2! = 4 × 3 = 12\n\n129. (d) So, Figure (IV) will place in the blank space. Hence, the correct answer is option (d).\n\n130. (a) 9th day of a month is 4 days earlier = Wednesday - 4 = Saturday\nSo, the odd days\n= (20 - 9)/7 = 11/7 = 4 odd day\n.. Day on the 20th of the month\n= Saturday + 4\n= Wednesday",
+  "math_latex": [
+    "H > S > P > M > Q",
+    "8 \\times 5 + 2 = 42",
+    "6 \\times 3 + 3 = 21",
+    "5 \\times 3 + 2 = 17",
+    "BA = 10 - 8 = 2\\text{ km}",
+    "\\therefore ? = 12",
+    "\\therefore ? = \\text{GO}",
+    "\\text{Almond} \\rightarrow \\text{Apple} \\rightarrow \\text{Apricot} \\rightarrow \\text{Avocado}",
+    "\\Rightarrow \\text{IV, I, II, III}",
+    "78\\text{ h } 19\\text{ min} = 3\\text{ days } 6\\text{ h and } 19\\text{ min}",
+    "5:06 + 6\\text{ h } 19\\text{ min} = 11:25\\text{ pm}",
+    "3(A, I, T)",
+    "3 \\times 2 \\times 1 = 6",
+    "32974 - 22222 = 10752",
+    "46295 - 22222 = 24073",
+    "\\therefore \\text{Total} = 10 + 10 + 1 = 21",
+    "{}^4 C_1 \\times {}^3 C_1 = \\frac{4!}{3!} \\times \\frac{3!}{2!} = 4 \\times 3 = 12",
+    "\\text{Wednesday} - 4 = \\text{Saturday}",
+    "\\frac{20 - 9}{7} = \\frac{11}{7} = 4\\text{ odd day}",
+    "\\therefore \\text{Day on the 20th of the month} = \\text{Saturday} + 4 = \\text{Wednesday}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p12_d1",
+      "bounding_box_norm": [
+        365,
+        105,
+        485,
+        318
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "112",
+      "diagram_type": "geometry",
+      "visual_description": "Direction path diagram for Kartik's movement with lengths 15 km, 8 km, 10 km, starting point, end point B, and points A and BA = 10 - 8 = 2 km, along with a direction compass (N, E, S, W)."
+    },
+    {
+      "diagram_id": "p12_d2",
+      "bounding_box_norm": [
+        560,
+        192,
+        625,
+        218
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "113",
+      "diagram_type": "illustration",
+      "visual_description": "Vertical pattern of black and white dots connected by arrows indicating movement pattern."
+    },
+    {
+      "diagram_id": "p12_d3",
+      "bounding_box_norm": [
+        688,
+        103,
+        755,
+        311
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "114",
+      "diagram_type": "illustration",
+      "visual_description": "Family relation diagram showing Q(-), Mother, Daughter, P(-), R, Brother, S(+) with gender signs."
+    },
+    {
+      "diagram_id": "p12_d4",
+      "bounding_box_norm": [
+        80,
+        439,
+        175,
+        620
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "115",
+      "diagram_type": "grid",
+      "visual_description": "2x3 grid layout showing positions of Mango tree, Neem tree, Well, Cabin, Lemon/coconut tree, coconut/Lemon tree."
+    },
+    {
+      "diagram_id": "p12_d5",
+      "bounding_box_norm": [
+        340,
+        410,
+        395,
+        638
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "117",
+      "diagram_type": "grid",
+      "visual_description": "Series diagram with boxes containing numbers 28, 32, 25, 27, 22, 22, 19, 17, 16, 12, showing operations -5, -3, -5, -3, -5, +1."
+    },
+    {
+      "diagram_id": "p12_d6",
+      "bounding_box_norm": [
+        450,
+        417,
+        490,
+        628
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "118",
+      "diagram_type": "illustration",
+      "visual_description": "Letter sequence transformation: C (+1) -> D (+1) -> E (+1) -> F (+1) -> G, and Q (+0) -> Q (-1) -> P (+0) -> P (-1) -> O."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "109",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The correct arrangement of the five students with their Mathematics scores is as shown below.\nH > S > P > M > Q\n1 2 3 4 5\nHence, 'S' score less than H, but more than P.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "H > S > P > M > Q"
+      ]
+    },
+    {
+      "item_number": "110",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Except, figure (iii) in all other figure inner and outer figure are same. But, in figure (iii) inner figure is square and outer figure is in the shape of rectangle.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "111",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "As, In first figure, 8 \\times 5 + 2 = 42\nand\nIn second figure, 6 \\times 3 + 3 = 21\nSimilarly,\nIn third figure, 5 \\times 3 + 2 = 17",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 \\times 5 + 2 = 42",
+        "6 \\times 3 + 3 = 21",
+        "5 \\times 3 + 2 = 17"
+      ]
+    },
+    {
+      "item_number": "112",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\nBA = 10 - 8 = 2 km\nHence, Kartik is 2 km, West far from his starting point.",
+      "associated_diagram_ids": [
+        "p12_d1"
+      ],
+      "math_latex": [
+        "BA = 10 - 8 = 2\\text{ km}"
+      ]
+    },
+    {
+      "item_number": "113",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The pattern of the given series is as shown below.\nHence, option figure (c) is the correct answer.",
+      "associated_diagram_ids": [
+        "p12_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "114",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\nHence, 'S' is the brother of P.",
+      "associated_diagram_ids": [
+        "p12_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "115",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\nHence, coconut tree is at the corner adjacent to the well is definitely false.",
+      "associated_diagram_ids": [
+        "p12_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "116",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "In the given figure series, inner and outer figure becomes shaded and unshaded alternatively and outer figure side is one more than inner figure. Hence, option figure (a) is the correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "117",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Pattern of the given series is as shown below.\n\\therefore ? = 12",
+      "associated_diagram_ids": [
+        "p12_d5"
+      ],
+      "math_latex": [
+        "\\therefore ? = 12"
+      ]
+    },
+    {
+      "item_number": "118",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The pattern of the given series is as shown below.\n\\therefore ? = GO",
+      "associated_diagram_ids": [
+        "p12_d6"
+      ],
+      "math_latex": [
+        "\\therefore ? = \\text{GO}"
+      ]
+    },
+    {
+      "item_number": "119",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Except, option figure (iv) in all other option there is one unshaded portion given in the middle of the figure. Hence, the correct answer is option (d).",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "120",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The correct dictionary order is as shown below.\nAlmond → Apple → Apricot → Avocado\nIV, I, II, III\n\\Rightarrow IV, I, II, III",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Almond} \\rightarrow \\text{Apple} \\rightarrow \\text{Apricot} \\rightarrow \\text{Avocado}",
+        "\\Rightarrow \\text{IV, I, II, III}"
+      ]
+    },
+    {
+      "item_number": "121",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The correct arrangement of the five students with their Mathematics scores is as shown below.\nH > S > P > M > Q\n1 2 3 4 5\nHence, 'Q' got the least score.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "H > S > P > M > Q"
+      ]
+    },
+    {
+      "item_number": "122",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\n78 h 19 min\n= 3 days 6 h and 19 min\nTrain arrived at city B\n= 5:06 + 6 h 19 min = 11:25 pm\nSo, the train arrive in city B after 3 day at 11:25 pm.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "78\\text{ h } 19\\text{ min} = 3\\text{ days } 6\\text{ h and } 19\\text{ min}",
+        "5:06 + 6\\text{ h } 19\\text{ min} = 11:25\\text{ pm}"
+      ]
+    },
+    {
+      "item_number": "123",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "No movies starts at 9 : 30 pm, as the schedule allows movies to be shown only at half hour intervals on weekends and on week days movie start at either a full hour or 15 min intervals.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "124",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Number of letter use for code\n= 3(A, I, T)\nSo, each letter use any exactly once each.\nCombination is = 3 \\times 2 \\times 1 = 6",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3(A, I, T)",
+        "3 \\times 2 \\times 1 = 6"
+      ]
+    },
+    {
+      "item_number": "125",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "As, 'Flood' and 'Drought' are antonym of each other. Similarly 'Idiot' is the antonym of 'Genius'.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "126",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "As,\n32974 - 22222 = 10752\nSimilarly,\n46295 - 22222 = 24073",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "32974 - 22222 = 10752",
+        "46295 - 22222 = 24073"
+      ]
+    },
+    {
+      "item_number": "127",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Number of 2 from 100 to 200\nFrom 100 to 199 (Ones) = 10\nFrom 100 to 199 (Tens) = 10\nIn the digit 200 '2's is = 1\n\\text{Total} = 10 + 10 + 1 = 21",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Total} = 10 + 10 + 1 = 21"
+      ]
+    },
+    {
+      "item_number": "128",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Number of girls = 4\nNumber of boys = 3\n1 girl and 1 boy each can possibly\n= {}^4 C_1 \\times {}^3 C_1 = \\frac{4!}{3!} \\times \\frac{3!}{2!} = 4 \\times 3 = 12",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "{}^4 C_1 \\times {}^3 C_1 = \\frac{4!}{3!} \\times \\frac{3!}{2!} = 4 \\times 3 = 12"
+      ]
+    },
+    {
+      "item_number": "129",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "So, Figure (IV) will place in the blank space. Hence, the correct answer is option (d).",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "130",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "9th day of a month is 4 days earlier = Wednesday - 4 = Saturday\nSo, the odd days\n= \\frac{(20 - 9)}{7} = \\frac{11}{7} = 4\\text{ odd day}\n\\therefore \\text{Day on the 20th of the month}\n= \\text{Saturday} + 4\n= \\text{Wednesday}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Wednesday} - 4 = \\text{Saturday}",
+        "\\frac{20 - 9}{7} = \\frac{11}{7} = 4\\text{ odd day}",
+        "\\therefore \\text{Day on the 20th of the month} = \\text{Saturday} + 4 = \\text{Wednesday}"
+      ]
+    }
+  ]
+}

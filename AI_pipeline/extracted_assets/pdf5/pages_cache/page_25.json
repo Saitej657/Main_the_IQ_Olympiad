@@ -1,0 +1,552 @@
+{
+  "page_number": 25,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_25.png",
+  "page_type": "questions",
+  "raw_text": "8\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n9. Ques. Fig. Ans. Fig.\nJNV 2024 II\n\n10.\nJNV 2024 II\n\n11.\nJNV 2024 II\n\n12.\nJNV 2024 II\n\n13.\nJNV 2024 I\n\n14.\nJNV 2024 I\n\n15.\nJNV 2024 I\n\n16.\nJNV 2024 I\n\n17.\nJNV 2023\n\n18. Ques. Fig. Ans. Fig.\nJNV 2023\n\n19.\nJNV 2023\n\n20.\nJNV 2023\n\n21.\nJNV 2022\n\n22.\nJNV 2022\n\n23.\nJNV 2022\n\n24.\nJNV 2022\n\n25.\nJNV 2021\n\n26.\nJNV 2021",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p25_d9",
+      "bounding_box_norm": [
+        101,
+        95,
+        172,
+        471
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "grid",
+      "visual_description": "Question figure is a 2x2 grid with three completed quadrants containing zigzag lines with circles at vertices, and a question mark in the bottom-right quadrant. Answer figures (a), (b), (c), (d) show different orientations of the missing pattern segment."
+    },
+    {
+      "diagram_id": "p25_d10",
+      "bounding_box_norm": [
+        183,
+        93,
+        252,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "grid",
+      "visual_description": "Question figure shows a circle divided into four quadrants with arc shading pattern in three quadrants and a question mark in the bottom-left quadrant. Answer figures (a), (b), (c), (d) offer candidate arc patterns."
+    },
+    {
+      "diagram_id": "p25_d11",
+      "bounding_box_norm": [
+        262,
+        93,
+        334,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "grid",
+      "visual_description": "Question figure is a square divided into four quadrants with diagonal lines drawn in three quadrants and a question mark in the bottom-right quadrant. Answer figures (a), (b), (c), (d) show candidate diagonal line orientations."
+    },
+    {
+      "diagram_id": "p25_d12",
+      "bounding_box_norm": [
+        345,
+        93,
+        417,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "grid",
+      "visual_description": "Question figure is a square with black dots and shaded triangles in three quadrants and a question mark in top-left quadrant. Answer options (a), (b), (c), (d) show potential matching patterns."
+    },
+    {
+      "diagram_id": "p25_d13",
+      "bounding_box_norm": [
+        426,
+        92,
+        499,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "grid",
+      "visual_description": "Question figure is a square split into 4 quadrants with line designs, missing top-right quadrant (indicated by '?'). Answer figures (a), (b), (c), (d) show different line network options."
+    },
+    {
+      "diagram_id": "p25_d14",
+      "bounding_box_norm": [
+        508,
+        92,
+        581,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "grid",
+      "visual_description": "Question figure consists of a 2x2 grid with black and white corner-shaded squares in three quadrants and a '?' in the bottom-right quadrant. Options (a)-(d) show options to complete symmetry."
+    },
+    {
+      "diagram_id": "p25_d15",
+      "bounding_box_norm": [
+        591,
+        92,
+        663,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "grid",
+      "visual_description": "Question figure is a 2x2 grid containing triangles with circles inside in 3 quadrants and '?' in bottom-right quadrant. Options (a)-(d) show different orientations of the triangle and circle pattern."
+    },
+    {
+      "diagram_id": "p25_d16",
+      "bounding_box_norm": [
+        672,
+        92,
+        746,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "grid",
+      "visual_description": "Question figure shows a 2x2 grid with intersecting diagonals in 3 quadrants and '?' in top-left quadrant. Options (a)-(d) show candidate inner patterns."
+    },
+    {
+      "diagram_id": "p25_d17",
+      "bounding_box_norm": [
+        757,
+        92,
+        831,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "grid",
+      "visual_description": "Question figure shows a square split into 4 quadrants with diagonal lines forming a symmetrical diamond/triangle pattern in 3 quadrants, missing top-left quadrant. Options (a)-(d) show potential completions."
+    },
+    {
+      "diagram_id": "p25_d18",
+      "bounding_box_norm": [
+        103,
+        558,
+        175,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "grid",
+      "visual_description": "Question figure is a square with diagonal lines forming triangles in 3 quadrants and missing bottom-right quadrant. Options (a)-(d) show candidate triangles with inner shading/diagonals."
+    },
+    {
+      "diagram_id": "p25_d19",
+      "bounding_box_norm": [
+        183,
+        558,
+        255,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "grid",
+      "visual_description": "Question figure shows 3 quadrants with curved quarter-circles and missing bottom-left quadrant. Options (a)-(d) show options for completion."
+    },
+    {
+      "diagram_id": "p25_d20",
+      "bounding_box_norm": [
+        267,
+        558,
+        339,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "grid",
+      "visual_description": "Question figure shows 4 quadrants with plus signs '+' distributed in specific quantities per quadrant. Options (a)-(d) show candidate quadrants with plus signs."
+    },
+    {
+      "diagram_id": "p25_d21",
+      "bounding_box_norm": [
+        348,
+        558,
+        421,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "grid",
+      "visual_description": "Question figure shows shaded concentric L-shaped corners in 3 quadrants and missing top-right quadrant. Options (a)-(d) show L-shapes in different orientations."
+    },
+    {
+      "diagram_id": "p25_d22",
+      "bounding_box_norm": [
+        428,
+        558,
+        501,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "grid",
+      "visual_description": "Question figure is a 2x2 grid with crossed diagonals forming a pattern with small circles in three quadrants and missing bottom-right quadrant. Options (a)-(d) present candidate patterns."
+    },
+    {
+      "diagram_id": "p25_d23",
+      "bounding_box_norm": [
+        510,
+        558,
+        583,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "grid",
+      "visual_description": "Question figure shows a square divided into 4 quadrants with diagonal lines and small circles in 3 quadrants, missing top-left quadrant. Options (a)-(d) show candidate quadrant designs."
+    },
+    {
+      "diagram_id": "p25_d24",
+      "bounding_box_norm": [
+        591,
+        558,
+        665,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "grid",
+      "visual_description": "Question figure shows concentric quarter circles in 3 quadrants and missing bottom-right quadrant. Options (a)-(d) show matching corner arc patterns."
+    },
+    {
+      "diagram_id": "p25_d25",
+      "bounding_box_norm": [
+        674,
+        558,
+        747,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "grid",
+      "visual_description": "Question figure shows diagonal and central lines forming geometric symmetry in 3 quadrants, missing top-right quadrant. Options (a)-(d) present completed candidate lines."
+    },
+    {
+      "diagram_id": "p25_d26",
+      "bounding_box_norm": [
+        755,
+        558,
+        830,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "grid",
+      "visual_description": "Question figure shows 4 quadrants with combinations of 'x', '+', and 'O' symbols in corners. Options (a)-(d) show symbol placements to complete the grid symmetry."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "9",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d21"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d22"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d23"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d24"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d25"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure from among (a), (b), (c), and (d) which fits in the missing portion of the question figure in order to complete the pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p25_d26"
+      ],
+      "math_latex": []
+    }
+  ]
+}

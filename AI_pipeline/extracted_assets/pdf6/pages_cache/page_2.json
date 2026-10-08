@@ -1,0 +1,282 @@
+{
+  "page_number": 2,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_2.png",
+  "page_type": "questions",
+  "raw_text": "28 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n54. Question Figures Answer Figures\n? (a) (b) (c) (d) JNV 2014\n\n55. ? (a) (b) (c) (d) JNV 2013\n\n56. ? (a) (b) (c) (d) JNV 2013\n\n57. ? (a) (b) (c) (d) JNV 2012\n\n58. ? (a) (b) (c) (d) JNV 2012\n\n59. ? (a) (b) (c) (d) JNV 2011\n\n60. ? (a) (b) (c) (d) JNV 2011\n\n61. ? (a) (b) (c) (d) JNV 2010\n\n62. ? (a) (b) (c) (d) JNV 2010",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p2_d54",
+      "bounding_box_norm": [
+        95,
+        90,
+        155,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "54",
+      "diagram_type": "visual puzzle",
+      "visual_description": "Question Figures show a circle inside a square: 1st figure has 1 diagonal line, 2nd has 2 parallel diagonal lines, 3rd has 3 parallel diagonal lines, 4th is '?'. Answer Figures show: (a) vertical lines, (b) circle with 1 line, (c) circle with 3 lines, (d) circle with 4 parallel diagonal lines."
+    },
+    {
+      "diagram_id": "p2_d55",
+      "bounding_box_norm": [
+        180,
+        90,
+        240,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "55",
+      "diagram_type": "visual puzzle",
+      "visual_description": "Question Figures show a circle with an arrow: 1st arrow pointing UP, 2nd pointing LEFT, 3rd pointing DOWN (counter-clockwise rotation by 90 degrees). Answer Figures show: (a) arrow pointing LEFT, (b) arrow pointing UP, (c) arrow pointing RIGHT, (d) arrow pointing DOWN-LEFT."
+    },
+    {
+      "diagram_id": "p2_d56",
+      "bounding_box_norm": [
+        260,
+        90,
+        320,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "56",
+      "diagram_type": "visual puzzle",
+      "visual_description": "Question Figures show rectangular blocks stacked: 1st has 1 block, 2nd has 2 stacked blocks, 3rd has 3 stacked blocks. Answer Figures show: (a) 3-tier block stack, (b) horizontal lined box, (c) 4-tier upside down stack, (d) 4-tier block stack decreasing in width towards the top."
+    },
+    {
+      "diagram_id": "p2_d57",
+      "bounding_box_norm": [
+        340,
+        90,
+        400,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "57",
+      "diagram_type": "visual puzzle",
+      "visual_description": "Question Figures show rectangles with two small circles attached to edges: 1st top edge, 2nd right edge, 3rd bottom edge (rotating clockwise). Answer Figures show: (a) circles at top and bottom edges, (b) circles at bottom and left edges, (c) circles at left edge (rotating to left side), (d) 3 circles on top."
+    },
+    {
+      "diagram_id": "p2_d58",
+      "bounding_box_norm": [
+        420,
+        90,
+        480,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "58",
+      "diagram_type": "visual puzzle",
+      "visual_description": "Question Figures show human figures in sequence: 1st kneeling, 2nd semi-standing/crouching, 3rd fully standing. Answer Figures show: (a) crouching figure, (b) walking figure, (c) front facing sitting figure, (d) standing figure facing right."
+    },
+    {
+      "diagram_id": "p2_d59",
+      "bounding_box_norm": [
+        500,
+        90,
+        560,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "59",
+      "diagram_type": "visual puzzle",
+      "visual_description": "Question Figures show square and circle positions in a 2x2 layout: 1st has square top-left & circle bottom-right; 2nd has circle top-right & square bottom-left; 3rd has circle top-right & square bottom-right. Answer Figures show options (a), (b), (c), (d) with different combinations of square and circle positions."
+    },
+    {
+      "diagram_id": "p2_d60",
+      "bounding_box_norm": [
+        580,
+        90,
+        640,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "60",
+      "diagram_type": "visual puzzle",
+      "visual_description": "Question Figures show polygons containing a '+' sign inside: 1st is 3-sided (triangle), 2nd is 4-sided (square), 3rd is 5-sided (pentagon). Answer Figures show: (a) square with '+', (b) rectangle with '+', (c) 6-sided polygon (hexagon) with '+', (d) downward pentagon with '+'."
+    },
+    {
+      "diagram_id": "p2_d61",
+      "bounding_box_norm": [
+        665,
+        90,
+        725,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "61",
+      "diagram_type": "visual puzzle",
+      "visual_description": "Question Figures show an 'X' shape adding small circles at its line ends step-by-step: 1st has 0 circles, 2nd has 2 circles at bottom ends, 3rd has 3 circles at ends (2 bottom, 1 top-left). Answer Figures show options: (a) 2 circles top, (b) 2 circles bottom, (c) 3 circles, (d) 4 circles at all four ends."
+    },
+    {
+      "diagram_id": "p2_d62",
+      "bounding_box_norm": [
+        740,
+        90,
+        805,
+        845
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "62",
+      "diagram_type": "visual puzzle",
+      "visual_description": "Question Figures show 3x3 grids containing geometric symbols (circles, triangles, Y, +, X, dots) shifting position according to a pattern. Answer Figures (a), (b), (c), (d) show different 3x3 grid configurations of the symbols."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "54",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which will replace the question mark (?) in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d54"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which will replace the question mark (?) in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d55"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which will replace the question mark (?) in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d56"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which will replace the question mark (?) in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d57"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which will replace the question mark (?) in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d58"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which will replace the question mark (?) in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d59"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which will replace the question mark (?) in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d60"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which will replace the question mark (?) in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d61"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which will replace the question mark (?) in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d62"
+      ],
+      "math_latex": []
+    }
+  ]
+}

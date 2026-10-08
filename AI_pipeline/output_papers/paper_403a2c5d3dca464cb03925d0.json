@@ -1,0 +1,3474 @@
+{
+  "paper_id": "403a2c5d3dca464cb03925d0",
+  "title": "PDF Test Olympiad Paper",
+  "target_audience": "Classes 7–12",
+  "total_questions": 50,
+  "total_marks": 100,
+  "duration_minutes": 90,
+  "marks_per_question": 2,
+  "questions": [
+    {
+      "question_id": "THINK_001",
+      "section": "THINK",
+      "cognitive_skill": "Two-Constraint Counting",
+      "construction_type": "Interleaved two-rule sequence",
+      "difficulty": "easy",
+      "question": "Find the next term in the number pattern:\n7, 12, 19, 28, 39, … ?",
+      "options": {
+        "A": "52",
+        "B": "54",
+        "C": "56",
+        "D": "53"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: The differences grow by 2 each time, starting at +5.\nStep 2: Next difference = 13; next term = 39 + 13 = 52.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question THINK_009 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "7a0aa86d64480a4c59ee25267ed2b81b60799cc2e329938fbf6193d6a63d7de5",
+      "q_number": 1,
+      "topic": "Number Sequences and Patterns",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:04.661789+00:00",
+      "text": "Find the next term in the number pattern:\n7, 12, 19, 28, 39, … ?",
+      "questionText": "Find the next term in the number pattern:\n7, 12, 19, 28, 39, … ?",
+      "explanation": "Step 1: The differences grow by 2 each time, starting at +5.\nStep 2: Next difference = 13; next term = 39 + 13 = 52.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "THINK_002",
+      "section": "THINK",
+      "cognitive_skill": "Pattern Deduction",
+      "construction_type": "Incomplete ranking with one missing relation",
+      "difficulty": "medium",
+      "question": "The figure shows a stack of identical cubes. How many cubes are used in the stack?",
+      "options": {
+        "A": "10",
+        "B": "7",
+        "C": "9",
+        "D": "14"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Count cubes by rows from front to back: 4, 3, 2, 1.\nStep 2: Total = 4 + 3 + 2 + 1 = 10.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "pattern",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\THINK_002.png",
+        "description": "Isometric cube stack for counting",
+        "alt_text": "Figure for question 2",
+        "labels": [],
+        "spec": {
+          "kind": "cube_stacking",
+          "data": {
+            "rows": [
+              4,
+              3,
+              2,
+              1
+            ]
+          },
+          "title": "",
+          "ylabel": "",
+          "categories": [],
+          "values": []
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "e41e21f42302577869fcc2287c1aacb98683becb238eec3121be4b1421cd1229",
+      "q_number": 2,
+      "topic": "Visual Puzzle: Cube Stacking",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:05.217618+00:00",
+      "text": "The figure shows a stack of identical cubes. How many cubes are used in the stack?",
+      "questionText": "The figure shows a stack of identical cubes. How many cubes are used in the stack?",
+      "explanation": "Step 1: Count cubes by rows from front to back: 4, 3, 2, 1.\nStep 2: Total = 4 + 3 + 2 + 1 = 10.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "THINK_003",
+      "section": "THINK",
+      "cognitive_skill": "Hidden Number Rule",
+      "construction_type": "Number machine applied twice",
+      "difficulty": "easy",
+      "question": "A number machine multiplies by 3 and then adds 1. Starting with 2, what is the result after 3 full operations?",
+      "options": {
+        "A": "67",
+        "B": "71",
+        "C": "68",
+        "D": "72"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Apply ×3 then +1, repeated 3 times, starting at 2.\nStep 2: Final result = 67.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question THINK_009 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "5f98558f0abfb7565cfc577feade434f27d5bf0f5c3730e1fc24660de8bc9030",
+      "q_number": 3,
+      "topic": "Repeated Operations (Clock)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:05.226706+00:00",
+      "text": "A number machine multiplies by 3 and then adds 1. Starting with 2, what is the result after 3 full operations?",
+      "questionText": "A number machine multiplies by 3 and then adds 1. Starting with 2, what is the result after 3 full operations?",
+      "explanation": "Step 1: Apply ×3 then +1, repeated 3 times, starting at 2.\nStep 2: Final result = 67.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "THINK_004",
+      "section": "THINK",
+      "cognitive_skill": "Spatial Rotation",
+      "construction_type": "Counting with inclusion AND exclusion",
+      "difficulty": "medium",
+      "question": "Which option shows the correct mirror image of the arrow figure when the mirror is placed vertically to the right of the figure?",
+      "options": {
+        "A": "Down-left",
+        "B": "Down-right",
+        "C": "Down",
+        "D": "Right"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: A vertical mirror reverses left–right and keeps up–down.\nStep 2: The mirrored direction is Down-right.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "pattern",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\THINK_004.png",
+        "description": "Arrow figure with a vertical mirror on the right",
+        "alt_text": "Figure for question 4",
+        "labels": [],
+        "spec": {
+          "kind": "mirror_arrow",
+          "data": {
+            "source_angle": 225
+          },
+          "title": "",
+          "ylabel": "",
+          "categories": [],
+          "values": []
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "30baadce3794b3fb5096aa3f974c1e8da98d2fe6ab7c03a05ac382c9d2fddb00",
+      "q_number": 4,
+      "topic": "Visual Puzzle: Mirror Image",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:05.755384+00:00",
+      "text": "Which option shows the correct mirror image of the arrow figure when the mirror is placed vertically to the right of the figure?",
+      "questionText": "Which option shows the correct mirror image of the arrow figure when the mirror is placed vertically to the right of the figure?",
+      "explanation": "Step 1: A vertical mirror reverses left–right and keeps up–down.\nStep 2: The mirrored direction is Down-right.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "THINK_005",
+      "section": "THINK",
+      "cognitive_skill": "Incomplete Ranking",
+      "construction_type": "Shape-number with undisclosed operator",
+      "difficulty": "medium",
+      "question": "Find the next term in the number pattern:\n5, 9, 15, 23, 33, … ?",
+      "options": {
+        "A": "45",
+        "B": "49",
+        "C": "41",
+        "D": "42"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: The differences grow by 2 each time, starting at +4.\nStep 2: Next difference = 12; next term = 33 + 12 = 45.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question THINK_009 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "2cb349d6ac1212c6b829f388095180e2b96c72be8aaff000f1f1b52346778bc3",
+      "q_number": 5,
+      "topic": "Number Sequences and Patterns",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:05.768709+00:00",
+      "text": "Find the next term in the number pattern:\n5, 9, 15, 23, 33, … ?",
+      "questionText": "Find the next term in the number pattern:\n5, 9, 15, 23, 33, … ?",
+      "explanation": "Step 1: The differences grow by 2 each time, starting at +4.\nStep 2: Next difference = 12; next term = 33 + 12 = 45.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "THINK_006",
+      "section": "THINK",
+      "cognitive_skill": "Figure Invariance",
+      "construction_type": "Visual series with two simultaneous transforms",
+      "difficulty": "medium",
+      "question": "Eshan finished first and Diya finished last. Exactly one runner finished between Asha and Bala. Asha finished before Bala. Who finished second?",
+      "options": {
+        "A": "Eshan",
+        "B": "Asha",
+        "C": "Diya",
+        "D": "Bala"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: The finishing order is Eshan > Asha > Bala > Diya (first to last).\nStep 2: Second place is Asha.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question THINK_008 (Jaccard similarity: 0.47)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "61ab297d03aa708a49468d535cb5a765148c7043fed3b3769aa58ecffeffb5f2",
+      "q_number": 6,
+      "topic": "Ordering and Arrangement Logic",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:05.780292+00:00",
+      "text": "Eshan finished first and Diya finished last. Exactly one runner finished between Asha and Bala. Asha finished before Bala. Who finished second?",
+      "questionText": "Eshan finished first and Diya finished last. Exactly one runner finished between Asha and Bala. Asha finished before Bala. Who finished second?",
+      "explanation": "Step 1: The finishing order is Eshan > Asha > Bala > Diya (first to last).\nStep 2: Second place is Asha.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "THINK_007",
+      "section": "THINK",
+      "cognitive_skill": "Visual Series Transform",
+      "construction_type": "Hidden growing-difference sequence (rule not stated)",
+      "difficulty": "medium",
+      "question": "Each cross figure follows the same hidden rule relating the outer numbers to the centre.\n\nExample 1: outer numbers 9, 7, 4, 8 → centre 24\nExample 2: outer numbers 4, 4, 5, 8 → centre 17\n\nUsing the same rule, what is the centre number when the outer numbers are 7, 2, 9, 8?",
+      "options": {
+        "A": "21",
+        "B": "24",
+        "C": "29",
+        "D": "22"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: From the examples, the centre equals the sum of the outer numbers minus the smallest.\nStep 2: Sum = 26; smallest = 2; centre = 26 − 2 = 24.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "pattern",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\THINK_007.png",
+        "description": "cross find-the-rule puzzle with examples and a question figure",
+        "alt_text": "Figure for question 7",
+        "labels": [],
+        "spec": {
+          "kind": "shape_number",
+          "data": {
+            "shape": "cross",
+            "examples": [
+              {
+                "corners": [
+                  9,
+                  7,
+                  4,
+                  8
+                ],
+                "centre": 24
+              },
+              {
+                "corners": [
+                  4,
+                  4,
+                  5,
+                  8
+                ],
+                "centre": 17
+              }
+            ],
+            "ask_corners": [
+              7,
+              2,
+              9,
+              8
+            ],
+            "centre": "?",
+            "answer_centre": 24
+          },
+          "title": "",
+          "ylabel": "",
+          "categories": [],
+          "values": []
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question THINK_007 (Jaccard similarity: 0.89)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "e09b5193b83c7f4de1edb3b5d65b33351cb98cbd50bc7d3ebad2b9610ce26001",
+      "q_number": 7,
+      "topic": "Shape-Number Puzzle (Square)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:06.495683+00:00",
+      "text": "Each cross figure follows the same hidden rule relating the outer numbers to the centre.\n\nExample 1: outer numbers 9, 7, 4, 8 → centre 24\nExample 2: outer numbers 4, 4, 5, 8 → centre 17\n\nUsing the same rule, what is the centre number when the outer numbers are 7, 2, 9, 8?",
+      "questionText": "Each cross figure follows the same hidden rule relating the outer numbers to the centre.\n\nExample 1: outer numbers 9, 7, 4, 8 → centre 24\nExample 2: outer numbers 4, 4, 5, 8 → centre 17\n\nUsing the same rule, what is the centre number when the outer numbers are 7, 2, 9, 8?",
+      "explanation": "Step 1: From the examples, the centre equals the sum of the outer numbers minus the smallest.\nStep 2: Sum = 26; smallest = 2; centre = 26 − 2 = 24.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "THINK_008",
+      "section": "THINK",
+      "cognitive_skill": "Two-Constraint Counting",
+      "construction_type": "Interleaved two-rule sequence",
+      "difficulty": "hard",
+      "question": "A club has 7 members including Arun and Pia. How many 2-member teams can be formed if Arun must be included and Pia must be excluded?",
+      "options": {
+        "A": "10",
+        "B": "4",
+        "C": "8",
+        "D": "5"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Fix Arun on the team and remove Pia from the pool → 5 members left to fill 1 seat(s).\nStep 2: Number of teams = C(5, 1) = 5.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but content reads as light medium. Add an extra constraint, hidden rule, or nested case.",
+            "Gate 5 [Novelty]: Too similar to existing question THINK_005 (Jaccard similarity: 0.45)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "4b3dce3675846fe3f839730a8d3d01dd2c57e7ea788f78c5fd98deb02b9a2f46",
+      "q_number": 8,
+      "topic": "Counting and Combinations (With Restriction)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:06.501717+00:00",
+      "text": "A club has 7 members including Arun and Pia. How many 2-member teams can be formed if Arun must be included and Pia must be excluded?",
+      "questionText": "A club has 7 members including Arun and Pia. How many 2-member teams can be formed if Arun must be included and Pia must be excluded?",
+      "explanation": "Step 1: Fix Arun on the team and remove Pia from the pool → 5 members left to fill 1 seat(s).\nStep 2: Number of teams = C(5, 1) = 5.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "THINK_009",
+      "section": "THINK",
+      "cognitive_skill": "Pattern Deduction",
+      "construction_type": "Incomplete ranking with one missing relation",
+      "difficulty": "easy",
+      "question": "Look at the figure: a square with both diagonals drawn. How many triangles are there?",
+      "options": {
+        "A": "9",
+        "B": "7",
+        "C": "13",
+        "D": "8"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: The diagonals make 4 small triangles meeting at the centre.\nStep 2: Adjacent pairs form 4 larger triangles.\nStep 3: Total = 4 + 4 = 8.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "pattern",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\THINK_009.png",
+        "description": "Counting figures diagram (square_diagonals)",
+        "alt_text": "Figure for question 9",
+        "labels": [],
+        "spec": {
+          "kind": "counting_figures",
+          "data": {
+            "style": "square_diagonals"
+          },
+          "title": "",
+          "ylabel": "",
+          "categories": [],
+          "values": []
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "54fd90687fa3725da1751a8005fe9a8d87453e23a606384473de6dbe7bbbf0b9",
+      "q_number": 9,
+      "topic": "Visual Puzzle: Counting Figures",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:06.848278+00:00",
+      "text": "Look at the figure: a square with both diagonals drawn. How many triangles are there?",
+      "questionText": "Look at the figure: a square with both diagonals drawn. How many triangles are there?",
+      "explanation": "Step 1: The diagonals make 4 small triangles meeting at the centre.\nStep 2: Adjacent pairs form 4 larger triangles.\nStep 3: Total = 4 + 4 = 8.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "THINK_010",
+      "section": "THINK",
+      "cognitive_skill": "Hidden Number Rule",
+      "construction_type": "Number machine applied twice",
+      "difficulty": "hard",
+      "question": "A number leaves remainder 1 when divided by 5. If that number is 96, what remainder does 96 + 6 leave when divided by 5?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "3",
+        "D": "2"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Compute 96 + 6 = 102.\nStep 2: 102 ÷ 5 = 20 remainder 2.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question THINK_010 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "9d6ebc7b2c522b570e19a919ded5cecb0c4a5524c4f8878f561817fbbd8008c3",
+      "q_number": 10,
+      "topic": "Number Properties (Divisibility and Remainders)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:06.854217+00:00",
+      "text": "A number leaves remainder 1 when divided by 5. If that number is 96, what remainder does 96 + 6 leave when divided by 5?",
+      "questionText": "A number leaves remainder 1 when divided by 5. If that number is 96, what remainder does 96 + 6 leave when divided by 5?",
+      "explanation": "Step 1: Compute 96 + 6 = 102.\nStep 2: 102 ÷ 5 = 20 remainder 2.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "ANALYSE_011",
+      "section": "ANALYSE",
+      "cognitive_skill": "Set Intersection",
+      "construction_type": "Compare two aggregates, not two cells",
+      "difficulty": "easy",
+      "question": "The bar chart shows points scored in a weekend workshop for Neha (18), Chetan (12), Omar (11), and Milan (18).\n\nHow many more did Neha and Chetan achieve combined than Omar and Milan combined?",
+      "options": {
+        "A": "2",
+        "B": "-3",
+        "C": "-5",
+        "D": "1"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Neha+Chetan = 18+12 = 30.\nStep 2: Omar+Milan = 11+18 = 29.\nStep 3: Difference = 1.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "chart",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\ANALYSE_011.png",
+        "description": "Bar chart of points scored for Neha, Chetan, Omar, Milan",
+        "alt_text": "Figure for question 11",
+        "labels": [
+          "Neha",
+          "Chetan",
+          "Omar",
+          "Milan"
+        ],
+        "spec": {
+          "kind": "chart_bar",
+          "data": {
+            "categories": [
+              "Neha",
+              "Chetan",
+              "Omar",
+              "Milan"
+            ],
+            "values": [
+              18,
+              12,
+              11,
+              18
+            ],
+            "title": "Points Scored — Weekend Workshop",
+            "ylabel": "Points Scored"
+          },
+          "title": "Points Scored — Weekend Workshop",
+          "ylabel": "Points Scored",
+          "categories": [
+            "Neha",
+            "Chetan",
+            "Omar",
+            "Milan"
+          ],
+          "values": [
+            18,
+            12,
+            11,
+            18
+          ]
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question ANALYSE_011 (Jaccard similarity: 0.56)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "026ca9b74b05ef59ca77dd11e14bf64149a3b81e699c7d2449e0fe9afa897311",
+      "q_number": 11,
+      "topic": "Path / move aggregation | skill=Set Intersection | construction=Compare two aggregates, not two cells",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:07.314735+00:00",
+      "text": "The bar chart shows points scored in a weekend workshop for Neha (18), Chetan (12), Omar (11), and Milan (18).\n\nHow many more did Neha and Chetan achieve combined than Omar and Milan combined?",
+      "questionText": "The bar chart shows points scored in a weekend workshop for Neha (18), Chetan (12), Omar (11), and Milan (18).\n\nHow many more did Neha and Chetan achieve combined than Omar and Milan combined?",
+      "explanation": "Step 1: Neha+Chetan = 18+12 = 30.\nStep 2: Omar+Milan = 11+18 = 29.\nStep 3: Difference = 1.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "ANALYSE_012",
+      "section": "ANALYSE",
+      "cognitive_skill": "Path Aggregation",
+      "construction_type": "Path table: net displacement, not last cell",
+      "difficulty": "medium",
+      "question": "The table shows Gold and Silver tokens earned by four teams:\n\n| Team | Gold | Silver |\n| :--- | :---: | :---: |\n| Beacon | 6 | 4 |\n| Pulse | 6 | 5 |\n| Orion | 2 | 5 |\n| Nimbus | 7 | 4 |\n\nWhich team earned strictly more Silver than Gold tokens?",
+      "options": {
+        "A": "Beacon",
+        "B": "Pulse",
+        "C": "Orion",
+        "D": "Nimbus"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Compare Silver vs Gold for each team.\nStep 2: Only Orion has Silver (5) > Gold (2).\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Independent verifier [Trivial]: direct two-column cell comparison with no derived quantity. Change the reasoning structure — not just names/numbers.",
+            "Gate 5 [Novelty]: Too similar to existing question ANALYSE_012 (Jaccard similarity: 0.73)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "541189211852d624119c19c9835ad1fc04c3a206eb85fd430dd1dcebb6611117",
+      "q_number": 12,
+      "topic": "Rate over intervals | skill=Path Aggregation | construction=Path table: net displacement, not last cell",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:07.350154+00:00",
+      "text": "The table shows Gold and Silver tokens earned by four teams:\n\n| Team | Gold | Silver |\n| :--- | :---: | :---: |\n| Beacon | 6 | 4 |\n| Pulse | 6 | 5 |\n| Orion | 2 | 5 |\n| Nimbus | 7 | 4 |\n\nWhich team earned strictly more Silver than Gold tokens?",
+      "questionText": "The table shows Gold and Silver tokens earned by four teams:\n\n| Team | Gold | Silver |\n| :--- | :---: | :---: |\n| Beacon | 6 | 4 |\n| Pulse | 6 | 5 |\n| Orion | 2 | 5 |\n| Nimbus | 7 | 4 |\n\nWhich team earned strictly more Silver than Gold tokens?",
+      "explanation": "Step 1: Compare Silver vs Gold for each team.\nStep 2: Only Orion has Silver (5) > Gold (2).\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "ANALYSE_013",
+      "section": "ANALYSE",
+      "cognitive_skill": "Multi-row Filter",
+      "construction_type": "Table → derived metric (not a raw cell lookup)",
+      "difficulty": "easy",
+      "question": "A courier bot starts at (2, 3) and follows these moves:\n\n| Move | Direction | Distance |\n| :---: | :---: | :---: |\n| Move 1 | Right | 5 units |\n| Move 2 | Up | 1 units |\n| Move 3 | Up | 2 units |\n| Move 4 | Right | 1 units |\n\nWhat are its final coordinates?",
+      "options": {
+        "A": "(8, 7)",
+        "B": "(7, 6)",
+        "C": "(9, 6)",
+        "D": "(8, 6)"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Track x and y from (2, 3) through each move.\nStep 2: Final position = (8, 6).\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Independent verifier [Options]: Options A and D share the same numeric value 8.",
+            "Gate 5 [Novelty]: Too similar to existing question ANALYSE_013 (Jaccard similarity: 0.75)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "889d7f7c000bdc3d7f8097cb71b1a686661a5c199446e13150d831c786f54c3f",
+      "q_number": 13,
+      "topic": "Mean / distribution tables | skill=Multi-row Filter | construction=Table → derived metric (not a raw cell lookup)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:07.382676+00:00",
+      "text": "A courier bot starts at (2, 3) and follows these moves:\n\n| Move | Direction | Distance |\n| :---: | :---: | :---: |\n| Move 1 | Right | 5 units |\n| Move 2 | Up | 1 units |\n| Move 3 | Up | 2 units |\n| Move 4 | Right | 1 units |\n\nWhat are its final coordinates?",
+      "questionText": "A courier bot starts at (2, 3) and follows these moves:\n\n| Move | Direction | Distance |\n| :---: | :---: | :---: |\n| Move 1 | Right | 5 units |\n| Move 2 | Up | 1 units |\n| Move 3 | Up | 2 units |\n| Move 4 | Right | 1 units |\n\nWhat are its final coordinates?",
+      "explanation": "Step 1: Track x and y from (2, 3) through each move.\nStep 2: Final position = (8, 6).\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "ANALYSE_014",
+      "section": "ANALYSE",
+      "cognitive_skill": "Rate from Intervals",
+      "construction_type": "Read a chart then compute a gap or mean",
+      "difficulty": "medium",
+      "question": "The table records battery % across the day:\n\n| Time | Value |\n| :--- | :---: |\n| 8 AM | 21 |\n| 10 AM | 15 |\n| 12 PM | 12 |\n| 2 PM | 17 |\n| 4 PM | 15 |\n\nDuring which 2-hour interval was the increase the greatest?",
+      "options": {
+        "A": "8 AM to 10 AM",
+        "B": "10 AM to 12 PM",
+        "C": "12 PM to 2 PM",
+        "D": "2 PM to 4 PM"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Changes = [-6, -3, 5, -2].\nStep 2: Largest increase is 5 during 12 PM to 2 PM.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question ANALYSE_014 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "c712f254e6ec245000dbc5b56abd834a1d43c56dd3a49a24425fcacf57b60859",
+      "q_number": 14,
+      "topic": "Venn / set counts | skill=Rate from Intervals | construction=Read a chart then compute a gap or mean",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:07.621625+00:00",
+      "text": "The table records battery % across the day:\n\n| Time | Value |\n| :--- | :---: |\n| 8 AM | 21 |\n| 10 AM | 15 |\n| 12 PM | 12 |\n| 2 PM | 17 |\n| 4 PM | 15 |\n\nDuring which 2-hour interval was the increase the greatest?",
+      "questionText": "The table records battery % across the day:\n\n| Time | Value |\n| :--- | :---: |\n| 8 AM | 21 |\n| 10 AM | 15 |\n| 12 PM | 12 |\n| 2 PM | 17 |\n| 4 PM | 15 |\n\nDuring which 2-hour interval was the increase the greatest?",
+      "explanation": "Step 1: Changes = [-6, -3, 5, -2].\nStep 2: Largest increase is 5 during 12 PM to 2 PM.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "ANALYSE_015",
+      "section": "ANALYSE",
+      "cognitive_skill": "Conditional Comparison",
+      "construction_type": "Filter rows by a compound condition",
+      "difficulty": "hard",
+      "question": "In a group of 36 students, 18 do chess, 15 do music, and 5 do neither. How many do both?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "-6",
+        "D": "6"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: At least one activity = 36-5 = 31.\nStep 2: Both = 18+15-31 = 2.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but content reads as light medium. Add an extra constraint, hidden rule, or nested case.",
+            "Gate 5 [Novelty]: Too similar to existing question ANALYSE_015 (Jaccard similarity: 0.64)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "87af65d6068e3613b9847f186d1622fd5d8116dae7707ba966b970017d22d637",
+      "q_number": 15,
+      "topic": "Bar/table derived comparison | skill=Conditional Comparison | construction=Filter rows by a compound condition",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:07.648269+00:00",
+      "text": "In a group of 36 students, 18 do chess, 15 do music, and 5 do neither. How many do both?",
+      "questionText": "In a group of 36 students, 18 do chess, 15 do music, and 5 do neither. How many do both?",
+      "explanation": "Step 1: At least one activity = 36-5 = 31.\nStep 2: Both = 18+15-31 = 2.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "ANALYSE_016",
+      "section": "ANALYSE",
+      "cognitive_skill": "Derived Quantity",
+      "construction_type": "Compare two aggregates, not two cells",
+      "difficulty": "medium",
+      "question": "Score distribution of 23 students:\n\n| Score | Students |\n| :---: | :---: |\n| 2 | 7 |\n| 3 | 5 |\n| 4 | 3 |\n| 5 | 8 |\n\nWhat is the mean score?",
+      "options": {
+        "A": "3.7",
+        "B": "3.5",
+        "C": "3.9",
+        "D": "3.3"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Total points = 81.\nStep 2: Mean = 81/23 = 3.5.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "FAIL",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "FAIL",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 1 [Alignment]: Question content lacks core cognitive markers for section 'ANALYSE'. Expected keywords related to ['data', 'table', 'evidence', 'argument'].",
+            "Gate 5 [Novelty]: Too similar to existing question ANALYSE_016 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "a30cafa6a7605ee96a01d0d0d8b4734a0b0143ce32f924c2f09ccaa6c3c25dea",
+      "q_number": 16,
+      "topic": "Two-column conditional scan | skill=Derived Quantity | construction=Compare two aggregates, not two cells",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:07.930311+00:00",
+      "text": "Score distribution of 23 students:\n\n| Score | Students |\n| :---: | :---: |\n| 2 | 7 |\n| 3 | 5 |\n| 4 | 3 |\n| 5 | 8 |\n\nWhat is the mean score?",
+      "questionText": "Score distribution of 23 students:\n\n| Score | Students |\n| :---: | :---: |\n| 2 | 7 |\n| 3 | 5 |\n| 4 | 3 |\n| 5 | 8 |\n\nWhat is the mean score?",
+      "explanation": "Step 1: Total points = 81.\nStep 2: Mean = 81/23 = 3.5.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "ANALYSE_017",
+      "section": "ANALYSE",
+      "cognitive_skill": "Set Intersection",
+      "construction_type": "Path table: net displacement, not last cell",
+      "difficulty": "medium",
+      "question": "A shop recorded messages over four weeks: Week 1 (173 messages), Week 2 (144 messages), Week 3 (171 messages), Week 4 (192 messages). What was the average weekly amount?",
+      "options": {
+        "A": "167 messages",
+        "B": "175 messages",
+        "C": "164 messages",
+        "D": "170 messages"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Sum = 680.\nStep 2: Average = 680/4 = 170.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question ANALYSE_017 (Jaccard similarity: 0.57)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "b3a429140e8963346c9e44f8e6487b8eeb022eb8bb394c59abb199e18e40916d",
+      "q_number": 17,
+      "topic": "Path / move aggregation | skill=Set Intersection | construction=Path table: net displacement, not last cell",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:07.969737+00:00",
+      "text": "A shop recorded messages over four weeks: Week 1 (173 messages), Week 2 (144 messages), Week 3 (171 messages), Week 4 (192 messages). What was the average weekly amount?",
+      "questionText": "A shop recorded messages over four weeks: Week 1 (173 messages), Week 2 (144 messages), Week 3 (171 messages), Week 4 (192 messages). What was the average weekly amount?",
+      "explanation": "Step 1: Sum = 680.\nStep 2: Average = 680/4 = 170.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "ANALYSE_018",
+      "section": "ANALYSE",
+      "cognitive_skill": "Path Aggregation",
+      "construction_type": "Table → derived metric (not a raw cell lookup)",
+      "difficulty": "medium",
+      "question": "A vehicle travels at 43 km/h for 2 h, then at 69 km/h for 1 h, then rests 1 h. What total distance is travelled?",
+      "options": {
+        "A": "153 km",
+        "B": "161 km",
+        "C": "155 km",
+        "D": "152 km"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Stage 1 = 43×2 = 86 km.\nStep 2: Stage 2 = 69×1 = 69 km.\nStep 3: Rest adds 0. Total = 155 km.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question ANALYSE_018 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "5b55dacf63fcf4a9d4427c818a58008b6855a89d870dd773d4e0023e739b826e",
+      "q_number": 18,
+      "topic": "Rate over intervals | skill=Path Aggregation | construction=Table → derived metric (not a raw cell lookup)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.001889+00:00",
+      "text": "A vehicle travels at 43 km/h for 2 h, then at 69 km/h for 1 h, then rests 1 h. What total distance is travelled?",
+      "questionText": "A vehicle travels at 43 km/h for 2 h, then at 69 km/h for 1 h, then rests 1 h. What total distance is travelled?",
+      "explanation": "Step 1: Stage 1 = 43×2 = 86 km.\nStep 2: Stage 2 = 69×1 = 69 km.\nStep 3: Rest adds 0. Total = 155 km.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "ANALYSE_019",
+      "section": "ANALYSE",
+      "cognitive_skill": "Multi-row Filter",
+      "construction_type": "Read a chart then compute a gap or mean",
+      "difficulty": "easy",
+      "question": "A collection of 108 items is classified as:\n\n| Type | Set A | Set B |\n| :--- | :---: | :---: |\n| Fiction | 50 | 12 |\n| Non-Fiction | 40 | 6 |\n\nWhat percentage of all items are Non-Fiction?",
+      "options": {
+        "A": "47 %",
+        "B": "43 %",
+        "C": "35 %",
+        "D": "46 %"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Non-Fiction = 40+6 = 46.\nStep 2: Percentage = 46/108×100% ≈ 43%.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Independent verifier [Key]: verification derives 46, which matches option(s) ['D'], not designated B.",
+            "Gate 5 [Novelty]: Too similar to existing question ANALYSE_019 (Jaccard similarity: 0.92)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "2450bac5ed94af30101aa98b352371a97411a37200a9dece0412244956f87c38",
+      "q_number": 19,
+      "topic": "Mean / distribution tables | skill=Multi-row Filter | construction=Read a chart then compute a gap or mean",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.036804+00:00",
+      "text": "A collection of 108 items is classified as:\n\n| Type | Set A | Set B |\n| :--- | :---: | :---: |\n| Fiction | 50 | 12 |\n| Non-Fiction | 40 | 6 |\n\nWhat percentage of all items are Non-Fiction?",
+      "questionText": "A collection of 108 items is classified as:\n\n| Type | Set A | Set B |\n| :--- | :---: | :---: |\n| Fiction | 50 | 12 |\n| Non-Fiction | 40 | 6 |\n\nWhat percentage of all items are Non-Fiction?",
+      "explanation": "Step 1: Non-Fiction = 40+6 = 46.\nStep 2: Percentage = 46/108×100% ≈ 43%.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "ANALYSE_020",
+      "section": "ANALYSE",
+      "cognitive_skill": "Rate from Intervals",
+      "construction_type": "Filter rows by a compound condition",
+      "difficulty": "hard",
+      "question": "Refer to the figure of efficiency score for four units (Beacon=51, Vertex=88, Orion=43, Pulse=58). What is the difference between the highest and second-highest values?",
+      "options": {
+        "A": "33",
+        "B": "34",
+        "C": "30",
+        "D": "22"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Rank values: top = 88, second = 58.\nStep 2: Difference = 88 − 58 = 30.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "chart",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\ANALYSE_020.png",
+        "description": "Bar chart of efficiency score",
+        "alt_text": "Figure for question 20",
+        "labels": [
+          "Beacon",
+          "Vertex",
+          "Orion",
+          "Pulse"
+        ],
+        "spec": {
+          "kind": "chart_bar",
+          "data": {
+            "categories": [
+              "Beacon",
+              "Vertex",
+              "Orion",
+              "Pulse"
+            ],
+            "values": [
+              51,
+              88,
+              43,
+              58
+            ],
+            "title": "Efficiency Score",
+            "ylabel": "Efficiency Score"
+          },
+          "title": "Efficiency Score",
+          "ylabel": "Efficiency Score",
+          "categories": [
+            "Beacon",
+            "Vertex",
+            "Orion",
+            "Pulse"
+          ],
+          "values": [
+            51,
+            88,
+            43,
+            58
+          ]
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but content reads as light medium. Add an extra constraint, hidden rule, or nested case.",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "85995a52fe356bec9008b6c044d7e7288eee70bd544a2eef4b29b34407d87f77",
+      "q_number": 20,
+      "topic": "Venn / set counts | skill=Rate from Intervals | construction=Filter rows by a compound condition",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.437072+00:00",
+      "text": "Refer to the figure of efficiency score for four units (Beacon=51, Vertex=88, Orion=43, Pulse=58). What is the difference between the highest and second-highest values?",
+      "questionText": "Refer to the figure of efficiency score for four units (Beacon=51, Vertex=88, Orion=43, Pulse=58). What is the difference between the highest and second-highest values?",
+      "explanation": "Step 1: Rank values: top = 88, second = 58.\nStep 2: Difference = 88 − 58 = 30.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "SOLVE_021",
+      "section": "SOLVE",
+      "cognitive_skill": "Constraint Optimisation",
+      "construction_type": "Journey with a stop, then average speed",
+      "difficulty": "medium",
+      "question": "One printer finishes a job in 5 hours and another in 6 hours. If both work together, how long will the job take?",
+      "options": {
+        "A": "2.23 hours",
+        "B": "2.73 hours",
+        "C": "2.5 hours",
+        "D": "3.23 hours"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Rates = 1/5 and 1/6.\nStep 2: Combined rate = 0.3667 jobs/hour.\nStep 3: Time = 1/rate = 2.73 hours.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question SOLVE_021 (Jaccard similarity: 0.88)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "5988be23380aad04d48cf42b8ab115ce56b549efb013d419adc3f9dffe267cfb",
+      "q_number": 21,
+      "topic": "Current / still-water | skill=Constraint Optimisation | construction=Journey with a stop, then average speed",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.482912+00:00",
+      "text": "One printer finishes a job in 5 hours and another in 6 hours. If both work together, how long will the job take?",
+      "questionText": "One printer finishes a job in 5 hours and another in 6 hours. If both work together, how long will the job take?",
+      "explanation": "Step 1: Rates = 1/5 and 1/6.\nStep 2: Combined rate = 0.3667 jobs/hour.\nStep 3: Time = 1/rate = 2.73 hours.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_022",
+      "section": "SOLVE",
+      "cognitive_skill": "Composed Modelling",
+      "construction_type": "Two-rate composition then a remainder/time leftover",
+      "difficulty": "hard",
+      "question": "A coach leaves at 9:30 AM, travels 40 km at 50 km/h, stops 45 minutes, then travels 60 km at 45 km/h. When does it arrive?",
+      "options": {
+        "A": "12:23 PM",
+        "B": "12:53 PM",
+        "C": "12:08 PM",
+        "D": "12:38 PM"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Travel times = 40/50 h + 45 min + 60/45 h.\nStep 2: Total ≈ 173 minutes after start.\nStep 3: Arrival = 12:23 PM.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Independent verifier [Options]: Options A and B share the same numeric value 12.",
+            "Independent verifier [Options]: Options A and C share the same numeric value 12.",
+            "Independent verifier [Options]: Options A and D share the same numeric value 12.",
+            "Independent verifier [Options]: derived value 12 matches multiple options ['A', 'B', 'C', 'D'].",
+            "Gate 5 [Novelty]: Too similar to existing question SOLVE_022 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "71b4539fdabce052094909e79ba4f8cefa1c2c01f5f2b29711b57d2b5b189c2c",
+      "q_number": 22,
+      "topic": "Combined work / rates | skill=Composed Modelling | construction=Two-rate composition then a remainder/time leftover",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.515812+00:00",
+      "text": "A coach leaves at 9:30 AM, travels 40 km at 50 km/h, stops 45 minutes, then travels 60 km at 45 km/h. When does it arrive?",
+      "questionText": "A coach leaves at 9:30 AM, travels 40 km at 50 km/h, stops 45 minutes, then travels 60 km at 45 km/h. When does it arrive?",
+      "explanation": "Step 1: Travel times = 40/50 h + 45 min + 60/45 h.\nStep 2: Total ≈ 173 minutes after start.\nStep 3: Arrival = 12:23 PM.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "SOLVE_023",
+      "section": "SOLVE",
+      "cognitive_skill": "Ratio then Remainder",
+      "construction_type": "Perimeter/area under a whole-number side constraint",
+      "difficulty": "medium",
+      "question": "You need 14 cables. A pack of 4 costs $10; singles cost $4 each. What is the lowest total cost?",
+      "options": {
+        "A": "$34",
+        "B": "$40",
+        "C": "$38",
+        "D": "$44"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Compare pack+singles vs extra packs.\nStep 2: Minimum cost = $38.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question SOLVE_028 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "1a256d25ca1bee6c47fd0bf3a678ec3ca70637406c23eb3c81f14e58c4922d94",
+      "q_number": 23,
+      "topic": "Mixtures | skill=Ratio then Remainder | construction=Perimeter/area under a whole-number side constraint",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.549803+00:00",
+      "text": "You need 14 cables. A pack of 4 costs $10; singles cost $4 each. What is the lowest total cost?",
+      "questionText": "You need 14 cables. A pack of 4 costs $10; singles cost $4 each. What is the lowest total cost?",
+      "explanation": "Step 1: Compare pack+singles vs extra packs.\nStep 2: Minimum cost = $38.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "SOLVE_024",
+      "section": "SOLVE",
+      "cognitive_skill": "Mixture Transform",
+      "construction_type": "Mixture then a second transform",
+      "difficulty": "medium",
+      "question": "A rectangular plot has perimeter 28 metres with whole-number sides. What is the largest possible area in square metres?",
+      "options": {
+        "A": "44 square metres",
+        "B": "49 square metres",
+        "C": "53 square metres",
+        "D": "41 square metres"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: length + width = 14.\nStep 2: Product maximised near equal sides → area 49.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question SOLVE_024 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "db4f90a06b12687843b67dde6cd0cbf7f9a5e4e80cb242b295d70eebb86f53a7",
+      "q_number": 24,
+      "topic": "Money / bundle optimisation | skill=Mixture Transform | construction=Mixture then a second transform",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.591493+00:00",
+      "text": "A rectangular plot has perimeter 28 metres with whole-number sides. What is the largest possible area in square metres?",
+      "questionText": "A rectangular plot has perimeter 28 metres with whole-number sides. What is the largest possible area in square metres?",
+      "explanation": "Step 1: length + width = 14.\nStep 2: Product maximised near equal sides → area 49.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_025",
+      "section": "SOLVE",
+      "cognitive_skill": "Journey with Break",
+      "construction_type": "Share in a ratio, then a constraint on one share",
+      "difficulty": "hard",
+      "question": "A teacher is currently 3 times as old as a student. In 5 years, the teacher will be 2 times as old as the student. How old is the student now?",
+      "options": {
+        "A": "-3 years",
+        "B": "5 years",
+        "C": "2 years",
+        "D": "9 years"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Let the student's age be S; teacher is 3S.\nStep 2: 3S + 5 = 2(S + 5) → S = 5.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but content reads as light medium. Add an extra constraint, hidden rule, or nested case.",
+            "Gate 5 [Novelty]: Too similar to existing question SOLVE_023 (Jaccard similarity: 0.67)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "e2c2edac2495ace6b13e630c6d4581c746bb5292588ced6d06c13d64be6cc619",
+      "q_number": 25,
+      "topic": "Age / ratio with a future state | skill=Journey with Break | construction=Share in a ratio, then a constraint on one share",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.622887+00:00",
+      "text": "A teacher is currently 3 times as old as a student. In 5 years, the teacher will be 2 times as old as the student. How old is the student now?",
+      "questionText": "A teacher is currently 3 times as old as a student. In 5 years, the teacher will be 2 times as old as the student. How old is the student now?",
+      "explanation": "Step 1: Let the student's age be S; teacher is 3S.\nStep 2: 3S + 5 = 2(S + 5) → S = 5.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_026",
+      "section": "SOLVE",
+      "cognitive_skill": "Constraint Optimisation",
+      "construction_type": "Journey with a stop, then average speed",
+      "difficulty": "easy",
+      "question": "A container holds 20 litres of a 20% acid solution. How many litres of water must be added to make it 10% acid?",
+      "options": {
+        "A": "20 litres",
+        "B": "14 litres",
+        "C": "12 litres",
+        "D": "25 litres"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Acid amount = 4 litres (unchanged).\nStep 2: New volume for 10% = 40 litres.\nStep 3: Water to add = 20 litres.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "FAIL",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "FAIL",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 1 [Alignment]: Question content lacks core cognitive markers for section 'SOLVE'. Expected keywords related to ['calculat', 'optim', 'constrain', 'cost'].",
+            "Gate 4 [Age Fairness]: Question relies on advanced mathematical machinery beyond Class 7 access ('3D volume'). Assessment questions must rely on simple mathematics with deeper reasoning, not advanced curriculum.",
+            "Gate 5 [Novelty]: Too similar to existing question SOLVE_026 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "1a37eceef57994cfb643414d927cbe49d667b5278c9317ff64ade8ffc7bab68f",
+      "q_number": 26,
+      "topic": "Journeys with breaks | skill=Constraint Optimisation | construction=Journey with a stop, then average speed",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.657250+00:00",
+      "text": "A container holds 20 litres of a 20% acid solution. How many litres of water must be added to make it 10% acid?",
+      "questionText": "A container holds 20 litres of a 20% acid solution. How many litres of water must be added to make it 10% acid?",
+      "explanation": "Step 1: Acid amount = 4 litres (unchanged).\nStep 2: New volume for 10% = 40 litres.\nStep 3: Water to add = 20 litres.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "SOLVE_027",
+      "section": "SOLVE",
+      "cognitive_skill": "Composed Modelling",
+      "construction_type": "Two-rate composition then a remainder/time leftover",
+      "difficulty": "hard",
+      "question": "A prize of $400 is shared in the ratio 2 : 3 : 5. What is the largest share?",
+      "options": {
+        "A": "$200",
+        "B": "$230",
+        "C": "$220",
+        "D": "$180"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Total parts = 10; each part = $40.\nStep 2: Largest = 5 parts = $200.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but content reads as light medium. Add an extra constraint, hidden rule, or nested case.",
+            "Gate 5 [Novelty]: Too similar to existing question SOLVE_021 (Jaccard similarity: 0.78)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "57d30790800f3e4c12e5f6f824d7fc1a5f6301ed43e671fd47dcfa3eaee1384b",
+      "q_number": 27,
+      "topic": "Current / still-water | skill=Composed Modelling | construction=Two-rate composition then a remainder/time leftover",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.695389+00:00",
+      "text": "A prize of $400 is shared in the ratio 2 : 3 : 5. What is the largest share?",
+      "questionText": "A prize of $400 is shared in the ratio 2 : 3 : 5. What is the largest share?",
+      "explanation": "Step 1: Total parts = 10; each part = $40.\nStep 2: Largest = 5 parts = $200.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "SOLVE_028",
+      "section": "SOLVE",
+      "cognitive_skill": "Ratio then Remainder",
+      "construction_type": "Perimeter/area under a whole-number side constraint",
+      "difficulty": "medium",
+      "question": "A boat speed in still water is 15 km/h and the current is 4 km/h. How long does it take to travel 36 km downstream?",
+      "options": {
+        "A": "1 hours",
+        "B": "9 hours",
+        "C": "-3 hours",
+        "D": "7 hours"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Downstream speed = 15+4 = 19 km/h.\nStep 2: Time = 36/19 = 1 hours.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question SOLVE_022 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "b1c08c9d0262f72283f98fb6967dff63d8d19c3d7789afb3327c483aaa3651dc",
+      "q_number": 28,
+      "topic": "Combined work / rates | skill=Ratio then Remainder | construction=Perimeter/area under a whole-number side constraint",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.728939+00:00",
+      "text": "A boat speed in still water is 15 km/h and the current is 4 km/h. How long does it take to travel 36 km downstream?",
+      "questionText": "A boat speed in still water is 15 km/h and the current is 4 km/h. How long does it take to travel 36 km downstream?",
+      "explanation": "Step 1: Downstream speed = 15+4 = 19 km/h.\nStep 2: Time = 36/19 = 1 hours.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "SOLVE_029",
+      "section": "SOLVE",
+      "cognitive_skill": "Mixture Transform",
+      "construction_type": "Mixture then a second transform",
+      "difficulty": "easy",
+      "question": "A service charges $5 for the first 3 km and $1 for each extra km. What is the cost for 9 km?",
+      "options": {
+        "A": "$11",
+        "B": "$8",
+        "C": "$9",
+        "D": "$15"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Base = $5. Extra km = 6.\nStep 2: Extra cost = 6. Total = $11.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question SOLVE_026 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "e7286468e75b2b72827a771a19f837eb8e053d80f12f38f42b3ed912d14271ff",
+      "q_number": 29,
+      "topic": "Mixtures | skill=Mixture Transform | construction=Mixture then a second transform",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.768955+00:00",
+      "text": "A service charges $5 for the first 3 km and $1 for each extra km. What is the cost for 9 km?",
+      "questionText": "A service charges $5 for the first 3 km and $1 for each extra km. What is the cost for 9 km?",
+      "explanation": "Step 1: Base = $5. Extra km = 6.\nStep 2: Extra cost = 6. Total = $11.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "SOLVE_030",
+      "section": "SOLVE",
+      "cognitive_skill": "Journey with Break",
+      "construction_type": "Share in a ratio, then a constraint on one share",
+      "difficulty": "medium",
+      "question": "In a meeting of 9 people, each person shakes hands once with every other person. How many handshakes occur?",
+      "options": {
+        "A": "31",
+        "B": "39",
+        "C": "33",
+        "D": "36"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Number of pairs = n(n-1)/2.\nStep 2: 9×8/2 = 36.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question SOLVE_030 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "6f311802a2ba20c5976ee62be204a5946fdb3e4e40d3c3d3e9e5afd821893509",
+      "q_number": 30,
+      "topic": "Money / bundle optimisation | skill=Journey with Break | construction=Share in a ratio, then a constraint on one share",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.802124+00:00",
+      "text": "In a meeting of 9 people, each person shakes hands once with every other person. How many handshakes occur?",
+      "questionText": "In a meeting of 9 people, each person shakes hands once with every other person. How many handshakes occur?",
+      "explanation": "Step 1: Number of pairs = n(n-1)/2.\nStep 2: 9×8/2 = 36.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "DECIDE_031",
+      "section": "DECIDE",
+      "cognitive_skill": "Claim Evaluation",
+      "construction_type": "Judge whether given information is sufficient",
+      "difficulty": "medium",
+      "question": "A student claims: \"Multiplying any whole number by 9 always gives an even number.\"\n\nWhich statement correctly evaluates this claim?",
+      "options": {
+        "A": "The claim cannot be judged without a calculator.",
+        "B": "The claim is correct because the multiplier is a prime number.",
+        "C": "The claim is incorrect because 1 × 9 = 9, which is odd.",
+        "D": "The claim is correct because one positive example is enough to prove it."
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Evaluate the universal claim carefully.\nStep 2: The claim is incorrect because 1 × 9 = 9, which is odd.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question DECIDE_032 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "1d1f9975fcfeaa0e20f80b9bab48866adca8b89aaf6ae1bb6288329a581c1db0",
+      "q_number": 31,
+      "topic": "Fallacious generalisation | skill=Claim Evaluation | construction=Judge whether given information is sufficient",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.838569+00:00",
+      "text": "A student claims: \"Multiplying any whole number by 9 always gives an even number.\"\n\nWhich statement correctly evaluates this claim?",
+      "questionText": "A student claims: \"Multiplying any whole number by 9 always gives an even number.\"\n\nWhich statement correctly evaluates this claim?",
+      "explanation": "Step 1: Evaluate the universal claim carefully.\nStep 2: The claim is incorrect because 1 × 9 = 9, which is odd.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "DECIDE_032",
+      "section": "DECIDE",
+      "cognitive_skill": "Counterexample Search",
+      "construction_type": "Choose a plan that meets TWO constraints",
+      "difficulty": "medium",
+      "question": "Which number is a valid counterexample to the claim: \"Every integer divisible by 6 is also divisible by 9.\"?",
+      "options": {
+        "A": "36",
+        "B": "21",
+        "C": "24",
+        "D": "18"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Need divisible by 6 but not by 9.\nStep 2: 24 works.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question DECIDE_036 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "8fecdc367d4c1507f05aea8773211e18d035d4531f3a9106dbb3570648ba7923",
+      "q_number": 32,
+      "topic": "Mathematical claims | skill=Counterexample Search | construction=Choose a plan that meets TWO constraints",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.875572+00:00",
+      "text": "Which number is a valid counterexample to the claim: \"Every integer divisible by 6 is also divisible by 9.\"?",
+      "questionText": "Which number is a valid counterexample to the claim: \"Every integer divisible by 6 is also divisible by 9.\"?",
+      "explanation": "Step 1: Need divisible by 6 but not by 9.\nStep 2: 24 works.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "DECIDE_033",
+      "section": "DECIDE",
+      "cognitive_skill": "Method Validity",
+      "construction_type": "Evaluate a claim; student must find the flaw",
+      "difficulty": "hard",
+      "question": "Pia, Hari, Eshan, and Asha have different quiz scores. Who scored highest?\nStatement 1: Pia scored higher than Hari and Eshan.\nStatement 2: Asha scored lower than Eshan.\nWhich option is correct about sufficiency?",
+      "options": {
+        "A": "Statement 1 alone is sufficient, but Statement 2 alone is not.",
+        "B": "Both statements together are sufficient, but neither alone is sufficient.",
+        "C": "Statement 2 alone is sufficient, but Statement 1 alone is not.",
+        "D": "Both statements together are NOT sufficient."
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Statement 1 alone does not compare Pia with Asha.\nStep 2: Statement 2 alone is weak.\nStep 3: Together: Pia > Eshan > Asha and Pia > Hari, so Pia is highest.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question DECIDE_034 (Jaccard similarity: 0.83)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "b73b89268623aa7dcf5fa7c77af4862ea82ed8e1cd57a88f1ccde8ca59916542",
+      "q_number": 33,
+      "topic": "Sufficiency of data | skill=Method Validity | construction=Evaluate a claim; student must find the flaw",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.912151+00:00",
+      "text": "Pia, Hari, Eshan, and Asha have different quiz scores. Who scored highest?\nStatement 1: Pia scored higher than Hari and Eshan.\nStatement 2: Asha scored lower than Eshan.\nWhich option is correct about sufficiency?",
+      "questionText": "Pia, Hari, Eshan, and Asha have different quiz scores. Who scored highest?\nStatement 1: Pia scored higher than Hari and Eshan.\nStatement 2: Asha scored lower than Eshan.\nWhich option is correct about sufficiency?",
+      "explanation": "Step 1: Statement 1 alone does not compare Pia with Asha.\nStep 2: Statement 2 alone is weak.\nStep 3: Together: Pia > Eshan > Asha and Pia > Hari, so Pia is highest.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "DECIDE_034",
+      "section": "DECIDE",
+      "cognitive_skill": "Sufficiency Judgement",
+      "construction_type": "Detect an invalid algebraic move",
+      "difficulty": "hard",
+      "question": "A team must finish a project by Friday and stay within budget. Which decision rule is best?",
+      "options": {
+        "A": "Pick any plan because all plans finish equally fast.",
+        "B": "Choose the plan with the lowest total cost while meeting the deadline.",
+        "C": "Always pick the plan that uses the most workers.",
+        "D": "Ignore cost if the plan sounds more advanced."
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Constraints are deadline and budget.\nStep 2: The best rule minimises cost subject to finishing on time.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "FAIL",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "FAIL"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but content reads as light medium. Add an extra constraint, hidden rule, or nested case.",
+            "Gate 5 [Novelty]: Too similar to existing question DECIDE_034 (Jaccard similarity: 1.00)",
+            "Gate 7 [Clarity]: Question uses subjective evaluative word 'best' without defining an explicit objective criterion (e.g., 'lowest cost', 'shortest time', 'highest probability', 'minimum risk'). Decisions must be objectively testable."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "c1ed36b3a27e3f4167b8839f785a59dd0f3acfb28c7583a94b4262bc2155cdea",
+      "q_number": 34,
+      "topic": "Strategy comparison | skill=Sufficiency Judgement | construction=Detect an invalid algebraic move",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.950766+00:00",
+      "text": "A team must finish a project by Friday and stay within budget. Which decision rule is best?",
+      "questionText": "A team must finish a project by Friday and stay within budget. Which decision rule is best?",
+      "explanation": "Step 1: Constraints are deadline and budget.\nStep 2: The best rule minimises cost subject to finishing on time.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "DECIDE_035",
+      "section": "DECIDE",
+      "cognitive_skill": "Best Plan under Constraints",
+      "construction_type": "Identify a valid counterexample, not a true/false of a single fact",
+      "difficulty": "medium",
+      "question": "A student argues: \"5×4=20 is even, so every multiple of 5 is even.\" What is the main flaw?",
+      "options": {
+        "A": "It treats one supporting example as proof of a universal rule.",
+        "B": "It forgets to multiply by zero.",
+        "C": "It uses too much algebra.",
+        "D": "It mixes units of metres and centimetres."
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: A single example cannot prove a universal claim.\nStep 2: It treats one supporting example as proof of a universal rule.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question DECIDE_033 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "79e9529b0df8d6639962f0540a6fd9d298818d8ef34691b666591e5b5b58e7a6",
+      "q_number": 35,
+      "topic": "Best estimate vs exact | skill=Best Plan under Constraints | construction=Identify a valid counterexample, not a true/false of a single fact",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:08.986941+00:00",
+      "text": "A student argues: \"5×4=20 is even, so every multiple of 5 is even.\" What is the main flaw?",
+      "questionText": "A student argues: \"5×4=20 is even, so every multiple of 5 is even.\" What is the main flaw?",
+      "explanation": "Step 1: A single example cannot prove a universal claim.\nStep 2: It treats one supporting example as proof of a universal rule.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "DECIDE_036",
+      "section": "DECIDE",
+      "cognitive_skill": "Claim Evaluation",
+      "construction_type": "Judge whether given information is sufficient",
+      "difficulty": "medium",
+      "question": "Statement 1: 11 is an odd number.\nStatement 2: 11 is divisible by 2.\nWhich option is correct?",
+      "options": {
+        "A": "Both statements are true.",
+        "B": "Both statements are false.",
+        "C": "Statement 1 is true; Statement 2 is false.",
+        "D": "Statement 1 is false; Statement 2 is true."
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: 11 is odd → Statement 1 true.\nStep 2: Odd numbers are not divisible by 2 → Statement 2 false.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Depth]: Question is too easy / trivial (literal parity / divisibility of a given integer). Change the reasoning STRUCTURE (hidden rule, extra constraint, derived quantity) — not just names and numbers.",
+            "Independent verifier [Trivial]: true/false of two elementary facts about a single integer. Change the reasoning structure — not just names/numbers.",
+            "Independent verifier [Options]: Options C and D share the same numeric value 1.",
+            "Gate 5 [Novelty]: Too similar to existing question DECIDE_040 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "522aee0fb139ca096434084c32e781abef530da6f564e422cf8d916ec280ab05",
+      "q_number": 36,
+      "topic": "Fallacious generalisation | skill=Claim Evaluation | construction=Judge whether given information is sufficient",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.014402+00:00",
+      "text": "Statement 1: 11 is an odd number.\nStatement 2: 11 is divisible by 2.\nWhich option is correct?",
+      "questionText": "Statement 1: 11 is an odd number.\nStatement 2: 11 is divisible by 2.\nWhich option is correct?",
+      "explanation": "Step 1: 11 is odd → Statement 1 true.\nStep 2: Odd numbers are not divisible by 2 → Statement 2 false.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "DECIDE_037",
+      "section": "DECIDE",
+      "cognitive_skill": "Counterexample Search",
+      "construction_type": "Choose a plan that meets TWO constraints",
+      "difficulty": "medium",
+      "question": "A student has 60 minutes and must complete tasks needing 75 minutes in total, with no overlapping allowed. Which conclusion is correct?",
+      "options": {
+        "A": "The schedule works because tasks can overlap freely with no limit.",
+        "B": "The schedule is possible only if every task takes zero minutes.",
+        "C": "The schedule works if lunch is skipped without checking the numbers.",
+        "D": "The schedule is impossible because the total required time exceeds the available time."
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Required time 75 > available 60.\nStep 2: Without overlap the plan is impossible.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question DECIDE_037 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "6d900113773ee18f90635d5aa70fc919dcf82f86dee892ab9b56043e1a5a5375",
+      "q_number": 37,
+      "topic": "Mathematical claims | skill=Counterexample Search | construction=Choose a plan that meets TWO constraints",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.051220+00:00",
+      "text": "A student has 60 minutes and must complete tasks needing 75 minutes in total, with no overlapping allowed. Which conclusion is correct?",
+      "questionText": "A student has 60 minutes and must complete tasks needing 75 minutes in total, with no overlapping allowed. Which conclusion is correct?",
+      "explanation": "Step 1: Required time 75 > available 60.\nStep 2: Without overlap the plan is impossible.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "DECIDE_038",
+      "section": "DECIDE",
+      "cognitive_skill": "Method Validity",
+      "construction_type": "Evaluate a claim; student must find the flaw",
+      "difficulty": "easy",
+      "question": "To solve 2x = 12, a student divides both sides by 2 and gets x = 6. Is this method valid?",
+      "options": {
+        "A": "Valid, because both sides of the equation were divided by the same non-zero number.",
+        "B": "Invalid, because dividing both sides always changes the solution set.",
+        "C": "Invalid, because equations cannot be simplified.",
+        "D": "Valid only when the number is zero."
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Dividing by non-zero 2 preserves equality.\nStep 2: x = 6 is correct.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question DECIDE_031 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "3b43abb99156c4c41cbd1431130c90fdbddb9e06a65583f26674d47b4c7b19e6",
+      "q_number": 38,
+      "topic": "Sufficiency of data | skill=Method Validity | construction=Evaluate a claim; student must find the flaw",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.089512+00:00",
+      "text": "To solve 2x = 12, a student divides both sides by 2 and gets x = 6. Is this method valid?",
+      "questionText": "To solve 2x = 12, a student divides both sides by 2 and gets x = 6. Is this method valid?",
+      "explanation": "Step 1: Dividing by non-zero 2 preserves equality.\nStep 2: x = 6 is correct.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "DECIDE_039",
+      "section": "DECIDE",
+      "cognitive_skill": "Sufficiency Judgement",
+      "construction_type": "Detect an invalid algebraic move",
+      "difficulty": "easy",
+      "question": "Which option gives the closest estimate of 198 ÷ 4?",
+      "options": {
+        "A": "About 50, because 200 ÷ 4 = 50 and 198 is a little under 200.",
+        "B": "About 400, because 198 was doubled twice.",
+        "C": "About 200, because division was ignored.",
+        "D": "About 10, because 198 is near 100."
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: 200 ÷ 4 = 50, and 198 is slightly less than 200.\nStep 2: The closest estimate is about 50.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question DECIDE_039 (Jaccard similarity: 0.50)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "40dd42e0489dc6efb1c4d09227b8d0aa45556a0dedcbfab10445ca10edf527da",
+      "q_number": 39,
+      "topic": "Strategy comparison | skill=Sufficiency Judgement | construction=Detect an invalid algebraic move",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.124679+00:00",
+      "text": "Which option gives the closest estimate of 198 ÷ 4?",
+      "questionText": "Which option gives the closest estimate of 198 ÷ 4?",
+      "explanation": "Step 1: 200 ÷ 4 = 50, and 198 is slightly less than 200.\nStep 2: The closest estimate is about 50.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "DECIDE_040",
+      "section": "DECIDE",
+      "cognitive_skill": "Best Plan under Constraints",
+      "construction_type": "Identify a valid counterexample, not a true/false of a single fact",
+      "difficulty": "hard",
+      "question": "A plan says: \"Distance = speed × time, so 5 km at 5 km/h takes 1 hour.\" What assumption is required?",
+      "options": {
+        "A": "That multiplication is not commutative.",
+        "B": "That time can be negative.",
+        "C": "That the walking speed stays constant for the whole trip.",
+        "D": "That the Earth is flat."
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: The formula uses a single speed value.\nStep 2: That assumes constant speed.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but content reads as light medium. Add an extra constraint, hidden rule, or nested case.",
+            "Gate 5 [Novelty]: Too similar to existing question DECIDE_035 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "628d5a8848a276c8d31e569b403a4a1ec49d797eabd844ffaf8311f462585282",
+      "q_number": 40,
+      "topic": "Best estimate vs exact | skill=Best Plan under Constraints | construction=Identify a valid counterexample, not a true/false of a single fact",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.165200+00:00",
+      "text": "A plan says: \"Distance = speed × time, so 5 km at 5 km/h takes 1 hour.\" What assumption is required?",
+      "questionText": "A plan says: \"Distance = speed × time, so 5 km at 5 km/h takes 1 hour.\" What assumption is required?",
+      "explanation": "Step 1: The formula uses a single speed value.\nStep 2: That assumes constant speed.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "CREATE_041",
+      "section": "CREATE",
+      "cognitive_skill": "Rule Invention",
+      "construction_type": "Choose the object that satisfies two constraints",
+      "difficulty": "medium",
+      "question": "Which expression represents 3 times a number x, then increased by 7?",
+      "options": {
+        "A": "3x - 7",
+        "B": "3x + 7",
+        "C": "7x + 3",
+        "D": "x^3 + 7"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: 3 times x is 3x.\nStep 2: Increase by 7 → 3x + 7.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Independent verifier [Options]: Options A and B share the same numeric value 3.",
+            "Independent verifier [Options]: Options A and D share the same numeric value 3.",
+            "Gate 5 [Novelty]: Too similar to existing question CREATE_047 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "5f623e5d4097153c7a36e5d08a175b1a807b4f1256501e749480bdef5cfa2d42",
+      "q_number": 41,
+      "topic": "Grid / symmetry constructions | skill=Rule Invention | construction=Choose the object that satisfies two constraints",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.202030+00:00",
+      "text": "Which expression represents 3 times a number x, then increased by 7?",
+      "questionText": "Which expression represents 3 times a number x, then increased by 7?",
+      "explanation": "Step 1: 3 times x is 3x.\nStep 2: Increase by 7 → 3x + 7.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_042",
+      "section": "CREATE",
+      "cognitive_skill": "Mapping under Constraints",
+      "construction_type": "Construct a mapping image then invert",
+      "difficulty": "medium",
+      "question": "Which rule constructs the sequence 2, 9, 16, 23?",
+      "options": {
+        "A": "Start at 7; add 2 each time",
+        "B": "Start at 2; subtract 7 each time",
+        "C": "Start at 2; add 7 each time",
+        "D": "Start at 2; multiply by 7 each time"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Differences are constant 7.\nStep 2: Rule starts at 2 and adds 7.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Independent verifier [Trivial]: sequence is a constant-gap AP asking only for the next term. Use a hidden/growing/interleaved rule instead.",
+            "Independent verifier [Options]: Options B and C share the same numeric value 2.",
+            "Independent verifier [Options]: Options B and D share the same numeric value 2.",
+            "Gate 5 [Novelty]: Too similar to existing question CREATE_042 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "b2fe3fb39ed8b26b660be511fb4372040121b88389ba84e21d4d49e4f431cd44",
+      "q_number": 42,
+      "topic": "Set partitions under a constraint | skill=Mapping under Constraints | construction=Construct a mapping image then invert",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.235371+00:00",
+      "text": "Which rule constructs the sequence 2, 9, 16, 23?",
+      "questionText": "Which rule constructs the sequence 2, 9, 16, 23?",
+      "explanation": "Step 1: Differences are constant 7.\nStep 2: Rule starts at 2 and adds 7.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "CREATE_043",
+      "section": "CREATE",
+      "cognitive_skill": "Object Satisfying Invariants",
+      "construction_type": "Pick an expression matching a stated process, with a distractor process",
+      "difficulty": "hard",
+      "question": "How many ways can 8 distinct students be split into two unlabeled teams of equal size if team order does not matter? (Choose the count of team-size choices for one team, i.e. how many students go to team A when teams are equal-sized.)",
+      "options": {
+        "A": "4",
+        "B": "0",
+        "C": "-4",
+        "D": "12"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Equal teams → each team has 4 students.\nStep 2: Team A size must be 4.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "FAIL",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "FAIL"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question CREATE_043 (Jaccard similarity: 1.00)",
+            "Gate 7 [Clarity]: Question text does not end with a proper punctuation mark ('?', ':', or '.')."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "11b4167173369ed990c5ccb9e865f048f0ac8b38871a5efc5684bc0d83d1d3c4",
+      "q_number": 43,
+      "topic": "Expressions matching a process | skill=Object Satisfying Invariants | construction=Pick an expression matching a stated process, with a distractor process",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.282174+00:00",
+      "text": "How many ways can 8 distinct students be split into two unlabeled teams of equal size if team order does not matter? (Choose the count of team-size choices for one team, i.e. how many students go to team A when teams are equal-sized.)",
+      "questionText": "How many ways can 8 distinct students be split into two unlabeled teams of equal size if team order does not matter? (Choose the count of team-size choices for one team, i.e. how many students go to team A when teams are equal-sized.)",
+      "explanation": "Step 1: Equal teams → each team has 4 students.\nStep 2: Team A size must be 4.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "CREATE_044",
+      "section": "CREATE",
+      "cognitive_skill": "Configuration Design",
+      "construction_type": "Count configurations that remain after a constraint (not n!)",
+      "difficulty": "medium",
+      "question": "A 4×4 grid has 7 cells shaded. How many cells remain unshaded if one valid complete colouring uses exactly those shaded cells?",
+      "options": {
+        "A": "8",
+        "B": "17",
+        "C": "13",
+        "D": "9"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Total cells = 4×4 = 16.\nStep 2: Unshaded = 16-7 = 9.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question CREATE_044 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "68cd4302403ae4a120ad8b5d46c49e2a918ecb0cb20f3bb1a397cc8b58b3f911",
+      "q_number": 44,
+      "topic": "Coordinate maps | skill=Configuration Design | construction=Count configurations that remain after a constraint (not n!)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.331291+00:00",
+      "text": "A 4×4 grid has 7 cells shaded. How many cells remain unshaded if one valid complete colouring uses exactly those shaded cells?",
+      "questionText": "A 4×4 grid has 7 cells shaded. How many cells remain unshaded if one valid complete colouring uses exactly those shaded cells?",
+      "explanation": "Step 1: Total cells = 4×4 = 16.\nStep 2: Unshaded = 16-7 = 9.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "CREATE_045",
+      "section": "CREATE",
+      "cognitive_skill": "Construct-then-Choose",
+      "construction_type": "Select the rule that generates the whole sequence",
+      "difficulty": "hard",
+      "question": "A mapping sends (x, y) to (x+2, y-1). What is the image of (1, 4)?",
+      "options": {
+        "A": "(-1, 5)",
+        "B": "(4, 1)",
+        "C": "(3, 3)",
+        "D": "(2, 6)"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Apply +2 to x and −1 to y.\nStep 2: Image = (3, 3).\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but content reads as light medium. Add an extra constraint, hidden rule, or nested case.",
+            "Gate 5 [Novelty]: Too similar to existing question CREATE_045 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "1f90cef15091b5f2d5fa2aa9100c5e9f706f48a519f779062698866a0972b3b9",
+      "q_number": 45,
+      "topic": "Sequence-rule selection | skill=Construct-then-Choose | construction=Select the rule that generates the whole sequence",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.364609+00:00",
+      "text": "A mapping sends (x, y) to (x+2, y-1). What is the image of (1, 4)?",
+      "questionText": "A mapping sends (x, y) to (x+2, y-1). What is the image of (1, 4)?",
+      "explanation": "Step 1: Apply +2 to x and −1 to y.\nStep 2: Image = (3, 3).\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "CREATE_046",
+      "section": "CREATE",
+      "cognitive_skill": "Rule Invention",
+      "construction_type": "Choose the object that satisfies two constraints",
+      "difficulty": "easy",
+      "question": "Which object can be constructed to have at least one line of symmetry?",
+      "options": {
+        "A": "A scalene triangle with all sides different",
+        "B": "The letter F drawn normally",
+        "C": "A comma shape with no mirror line",
+        "D": "A rectangle that is not a square"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: A non-square rectangle has two lines of symmetry.\nStep 2: The other options lack a line of symmetry.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question CREATE_041 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "1d3bd351423563bb497f6c2d5025efaebcc6ffb789547c06a9547c103351567f",
+      "q_number": 46,
+      "topic": "Arrangements with a restriction | skill=Rule Invention | construction=Choose the object that satisfies two constraints",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.398385+00:00",
+      "text": "Which object can be constructed to have at least one line of symmetry?",
+      "questionText": "Which object can be constructed to have at least one line of symmetry?",
+      "explanation": "Step 1: A non-square rectangle has two lines of symmetry.\nStep 2: The other options lack a line of symmetry.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "CREATE_047",
+      "section": "CREATE",
+      "cognitive_skill": "Mapping under Constraints",
+      "construction_type": "Construct a mapping image then invert",
+      "difficulty": "medium",
+      "question": "Using a letter-shift cipher of +5 (A→F), which codeword is the encrypted form of \"TASK\"?",
+      "options": {
+        "A": "YFXP",
+        "B": "ZGYQ",
+        "C": "XEWO",
+        "D": "KSAT"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Shift each letter of TASK by 5.\nStep 2: Result = YFXP.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Too similar to existing question CREATE_047 (Jaccard similarity: 0.82)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "68c49531f45a46708170ec6be8e5fd7df26ee1dd5e425952fbfd859f7187e52a",
+      "q_number": 47,
+      "topic": "Grid / symmetry constructions | skill=Mapping under Constraints | construction=Construct a mapping image then invert",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.450148+00:00",
+      "text": "Using a letter-shift cipher of +5 (A→F), which codeword is the encrypted form of \"TASK\"?",
+      "questionText": "Using a letter-shift cipher of +5 (A→F), which codeword is the encrypted form of \"TASK\"?",
+      "explanation": "Step 1: Shift each letter of TASK by 5.\nStep 2: Result = YFXP.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "CREATE_048",
+      "section": "CREATE",
+      "cognitive_skill": "Object Satisfying Invariants",
+      "construction_type": "Pick an expression matching a stated process, with a distractor process",
+      "difficulty": "medium",
+      "question": "Which equation is satisfied by x = 8 and states that a number plus 8 equals twice the number?",
+      "options": {
+        "A": "x/8 = 16",
+        "B": "x + 8 = 16",
+        "C": "8x = 8",
+        "D": "x − 8 = 16"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: \"number plus 8\" is x+8; \"twice the number\" is 2x.\nStep 2: Equation x + 8 = 16 holds for x=8.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Independent verifier [Options]: Options A and B share the same numeric value 8.",
+            "Independent verifier [Options]: Options A and C share the same numeric value 8.",
+            "Independent verifier [Options]: Options A and D share the same numeric value 8.",
+            "Independent verifier [Options]: derived value 8 matches multiple options ['A', 'B', 'C', 'D'].",
+            "Gate 5 [Novelty]: Too similar to existing question CREATE_048 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "9d50679085e3f18eed68734c35e998cc983a30b74c93c0447eb48285f8d4aba6",
+      "q_number": 48,
+      "topic": "Set partitions under a constraint | skill=Object Satisfying Invariants | construction=Pick an expression matching a stated process, with a distractor process",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.480629+00:00",
+      "text": "Which equation is satisfied by x = 8 and states that a number plus 8 equals twice the number?",
+      "questionText": "Which equation is satisfied by x = 8 and states that a number plus 8 equals twice the number?",
+      "explanation": "Step 1: \"number plus 8\" is x+8; \"twice the number\" is 2x.\nStep 2: Equation x + 8 = 16 holds for x=8.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_049",
+      "section": "CREATE",
+      "cognitive_skill": "Configuration Design",
+      "construction_type": "Count configurations that remain after a constraint (not n!)",
+      "difficulty": "easy",
+      "question": "In how many different orders can 3 distinct books be arranged on a shelf?",
+      "options": {
+        "A": "6",
+        "B": "-2",
+        "C": "11",
+        "D": "12"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Arrangements of 3 distinct items = 3!.\nStep 2: 3! = 6.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Depth]: Question is too easy / trivial (bare n! permutation with no extra restriction). Change the reasoning STRUCTURE (hidden rule, extra constraint, derived quantity) — not just names and numbers.",
+            "Independent verifier [Trivial]: bare n! permutation count with no extra restriction. Change the reasoning structure — not just names/numbers.",
+            "Gate 5 [Novelty]: Too similar to existing question CREATE_046 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "1976ebec214d46b390626b82da6be4bb52f82807e9f3cb5fa9fefb996f27838c",
+      "q_number": 49,
+      "topic": "Expressions matching a process | skill=Configuration Design | construction=Count configurations that remain after a constraint (not n!)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.515948+00:00",
+      "text": "In how many different orders can 3 distinct books be arranged on a shelf?",
+      "questionText": "In how many different orders can 3 distinct books be arranged on a shelf?",
+      "explanation": "Step 1: Arrangements of 3 distinct items = 3!.\nStep 2: 3! = 6.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "CREATE_050",
+      "section": "CREATE",
+      "cognitive_skill": "Construct-then-Choose",
+      "construction_type": "Select the rule that generates the whole sequence",
+      "difficulty": "hard",
+      "question": "How many 1×2 domino tiles are needed to cover an 4×4 board completely with no gaps?",
+      "options": {
+        "A": "9 tiles",
+        "B": "8 tiles",
+        "C": "16 tiles",
+        "D": "3 tiles"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Area = 16; each domino covers 2.\nStep 2: Tiles needed = 16/2 = 8.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but content reads as light medium. Add an extra constraint, hidden rule, or nested case.",
+            "Gate 5 [Novelty]: Too similar to existing question CREATE_050 (Jaccard similarity: 1.00)"
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "2909730cfed4c7d70791e94401cce3d5a4a4da53f71679a7581156e8008aa280",
+      "q_number": 50,
+      "topic": "Coordinate maps | skill=Construct-then-Choose | construction=Select the rule that generates the whole sequence",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-28T11:25:09.554604+00:00",
+      "text": "How many 1×2 domino tiles are needed to cover an 4×4 board completely with no gaps?",
+      "questionText": "How many 1×2 domino tiles are needed to cover an 4×4 board completely with no gaps?",
+      "explanation": "Step 1: Area = 16; each domino covers 2.\nStep 2: Tiles needed = 16/2 = 8.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    }
+  ],
+  "answer_key": {
+    "1": "A",
+    "2": "A",
+    "3": "A",
+    "4": "B",
+    "5": "A",
+    "6": "B",
+    "7": "B",
+    "8": "D",
+    "9": "D",
+    "10": "D",
+    "11": "D",
+    "12": "C",
+    "13": "D",
+    "14": "C",
+    "15": "B",
+    "16": "B",
+    "17": "D",
+    "18": "C",
+    "19": "B",
+    "20": "C",
+    "21": "B",
+    "22": "A",
+    "23": "C",
+    "24": "B",
+    "25": "B",
+    "26": "A",
+    "27": "A",
+    "28": "A",
+    "29": "A",
+    "30": "D",
+    "31": "C",
+    "32": "C",
+    "33": "B",
+    "34": "B",
+    "35": "A",
+    "36": "C",
+    "37": "D",
+    "38": "A",
+    "39": "A",
+    "40": "C",
+    "41": "B",
+    "42": "C",
+    "43": "A",
+    "44": "D",
+    "45": "C",
+    "46": "D",
+    "47": "A",
+    "48": "B",
+    "49": "A",
+    "50": "B"
+  },
+  "section_counts": {
+    "THINK": 10,
+    "ANALYSE": 10,
+    "SOLVE": 10,
+    "DECIDE": 10,
+    "CREATE": 10
+  },
+  "validation_status": "PASSED",
+  "validation_report": {
+    "passed": true,
+    "total_questions": 50,
+    "section_counts": {
+      "THINK": 10,
+      "ANALYSE": 10,
+      "SOLVE": 10,
+      "DECIDE": 10,
+      "CREATE": 10
+    },
+    "difficulty_distribution": {
+      "easy": 12,
+      "medium": 25,
+      "hard": 13
+    },
+    "answer_distribution": {
+      "A": 15,
+      "B": 14,
+      "C": 11,
+      "D": 10
+    },
+    "diagrams_included": 6,
+    "errors": [],
+    "warnings": []
+  },
+  "is_fallback": true,
+  "created_at": "2026-09-28T11:25:10.137005Z"
+}

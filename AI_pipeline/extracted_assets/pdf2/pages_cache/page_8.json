@@ -1,0 +1,83 @@
+{
+  "page_number": 8,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_8.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 06 Average\n\nThe average of two or more than two (same nature) quantities is equal to the sum of those quantities divided by the number of quantities.\nTherefore, we can write the formula\nAverage (A) = Sum of observations (S) / Number of observations (N)\n\ne.g., If we have to find out the average of 10, 15, 25 and 30, then the required average will be\n(10 + 15 + 25 + 30) / 4 = 80 / 4 = 20\n\nEx. 1 Find the average of 3.5, 5.7, 4.6, 2.8, 4.3 and 4.9 is\n(a) 4.5 (b) 4.3\n(c) 3.8 (d) 3.4\nSol. (b) Sum of the given numbers\n= (3.5 + 5.7 + 4.6 + 2.8 + 4.3 + 4.9) = 25.8\nNumber of observations = 6\n∴ Average = Sum of observations / Number of observations\n= 25.8 / 6 = 4.3\n\nEx. 2 The marks obtained by 8 students in a class test are, 15, 14, 12.5, 17.5, 20, 21, 23.5, 11.5. What is the average of the marks obtained by the students?\n(a) 16 (b) 16.5\n(c) 16.75 (d) 16.875\nSol. (d) Total marks obtained by the students\n= 15 + 14 + 12.5 + 17.5 + 20 + 21 + 23.5 + 11.5 = 135\nTotal number of students = 8\n∴ Required average\n= Total marks obtained by the students / Total number of students\n= 135 / 8 = 16.875\n\nImportant Facts\n■ If the given quantities include zero, then it is also included in the calculation.\n■ If all the numbers get increase by x, then their average is also increased by x.\n■ If all the numbers get decreased by x, then their average is also decreased by x.\n■ If all the numbers are multiplied by x, then their average is also multiplied by x.\n■ If all the numbers are divided by x, then their average is also divided by x.\n\nEx. 3 In a cricket match, 9 members of team A scored 250 runs and 7 members of team B scored 190 runs. Which team performed better?\n(a) Team A (b) Team B\n(c) Both team are equally performed (d) Cannot be determined\nSol. (a) Average score of a member of team A = 250 / 9 = 27.7\nAverage score of a member of team B = 190 / 7 = 27.1\nThus, the team A performed better.\n\nToppers Formulae\n■ Average of first n natural numbers = (n + 1) / 2\n■ Average of first n even numbers = (n + 1)\n■ Average of first n odd numbers = n\n■ Average of consecutive numbers = (First number + Last number) / 2\n■ Average of 'a' observations is x and average of 'b' observations is y then, average of (a + b) observations = (ax + by) / (a + b)",
+  "math_latex": [
+    "\\text{Average } (A) = \\frac{\\text{Sum of observations } (S)}{\\text{Number of observations } (N)}",
+    "\\frac{10+15+25+30}{4} = \\frac{80}{4} = 20",
+    "(3.5 + 5.7 + 4.6 + 2.8 + 4.3 + 4.9) = 25.8",
+    "\\text{Average} = \\frac{\\text{Sum of observations}}{\\text{Number of observations}}",
+    "\\frac{25.8}{6} = 4.3",
+    "15 + 14 + 12.5 + 17.5 + 20 + 21 + 23.5 + 11.5 = 135",
+    "\\text{Required average} = \\frac{\\text{Total marks obtained by the students}}{\\text{Total number of students}}",
+    "\\frac{135}{8} = 16.875",
+    "\\text{Average score of a member of team A} = \\frac{250}{9} = 27.7",
+    "\\text{Average score of a member of team B} = \\frac{190}{7} = 27.1",
+    "\\text{Average of first } n \\text{ natural numbers} = \\left(\\frac{n+1}{2}\\right)",
+    "\\text{Average of first } n \\text{ even numbers} = (n + 1)",
+    "\\text{Average of first } n \\text{ odd numbers} = n",
+    "\\text{Average of consecutive numbers} = \\frac{\\text{First number} + \\text{Last number}}{2}",
+    "\\text{average of } (a + b) \\text{ observations} = \\frac{ax + by}{a + b}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the average of 3.5, 5.7, 4.6, 2.8, 4.3 and 4.9 is",
+      "options": {
+        "a": "4.5",
+        "b": "4.3",
+        "c": "3.8",
+        "d": "3.4"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sum of the given numbers\n= (3.5 + 5.7 + 4.6 + 2.8 + 4.3 + 4.9) = 25.8\nNumber of observations = 6\n∴ Average = \\frac{\\text{Sum of observations}}{\\text{Number of observations}} = \\frac{25.8}{6} = 4.3",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(3.5 + 5.7 + 4.6 + 2.8 + 4.3 + 4.9) = 25.8",
+        "\\text{Average} = \\frac{\\text{Sum of observations}}{\\text{Number of observations}}",
+        "\\frac{25.8}{6} = 4.3"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Mathematics",
+      "question_text": "The marks obtained by 8 students in a class test are, 15, 14, 12.5, 17.5, 20, 21, 23.5, 11.5. What is the average of the marks obtained by the students?",
+      "options": {
+        "a": "16",
+        "b": "16.5",
+        "c": "16.75",
+        "d": "16.875"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Total marks obtained by the students\n= 15 + 14 + 12.5 + 17.5 + 20 + 21 + 23.5 + 11.5 = 135\nTotal number of students = 8\n∴ Required average = \\frac{\\text{Total marks obtained by the students}}{\\text{Total number of students}} = \\frac{135}{8} = 16.875",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 + 14 + 12.5 + 17.5 + 20 + 21 + 23.5 + 11.5 = 135",
+        "\\text{Required average} = \\frac{\\text{Total marks obtained by the students}}{\\text{Total number of students}}",
+        "\\frac{135}{8} = 16.875"
+      ]
+    },
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Mathematics",
+      "question_text": "In a cricket match, 9 members of team A scored 250 runs and 7 members of team B scored 190 runs. Which team performed better?",
+      "options": {
+        "a": "Team A",
+        "b": "Team B",
+        "c": "Both team are equally performed",
+        "d": "Cannot be determined"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Average score of a member of team A = \\frac{250}{9} = 27.7\nAverage score of a member of team B = \\frac{190}{7} = 27.1\nThus, the team A performed better.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Average score of a member of team A} = \\frac{250}{9} = 27.7",
+        "\\text{Average score of a member of team B} = \\frac{190}{7} = 27.1"
+      ]
+    }
+  ]
+}

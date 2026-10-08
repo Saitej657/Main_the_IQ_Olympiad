@@ -1,0 +1,335 @@
+{
+  "page_number": 23,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_23.png",
+  "page_type": "solutions",
+  "raw_text": "Hints & Solutions\n\n1. (d) The movement of policeman is shown in the figure given below\nPolice post 4 km C\n4 km 4 km\nA 4 km B\nFor reaching police post from C, policeman will have to move in the West direction.\n\n2. (b) The direction diagram is as follows\nStarting point\nEnd point\nFinally, he is running in West direction.\n\n3. (a) According to the question,\nNeeta\n50 m 50 m\nKamla (S-W) Rita (S-E)\nRita is in East direction with respect to Kamla.\n\n4. (b) The direction diagram is as follows,\nRight Hand Suraj Left Hand\nPole's shadows Pole\nSo, Suraj faces towards South direction.\n\n5. (c) According to the question,\nRaman -> Raman's shadow (left side)\n(Sun towards West) Arjun\nSo, Arjun was facing North.\n\n6. (b) The direction diagram is as follows,\n∴ Directions are moving 135° clockwise.\nHence, North will become South-East.\n\n7. (d) The movement of man is shown in the figure.\nFrom figure, finally he is facing in the OS direction, which is South-West.\n\n8. (b) According to the question,\nHence, she is facing North-East direction.\n\n9. (a) According to the question,\nLeft hand\nHead\nRight hand\nHence, it is clear from above figure that the left hand points towards North.\n\n10. (c) The direction diagram is as follows,\nA Final point\n1 km 1 km\n1 km\n∴ The distance between point A and final point is 1 km.\n\n11. (a) The direction diagram of Pratap is as follows,\nC 2 km D\nSchool 4 km 3 km\nA 7 km B E\nHere, AE = AB + CD = 7 + 2 = 9 km\nHence, required distance = 9 km\n\n12. (d) According to the question,\n22 km\nA 7 km P\n12 km 19 km\n8 km\nDistance between point A and point P = (22 + 8) km = 30 km\nHence, Sanu has to move 30 km towards West to reach point A from point P.",
+  "math_latex": [
+    "135^\\circ",
+    "270^\\circ",
+    "45^\\circ",
+    "180^\\circ",
+    "225^\\circ",
+    "AE = AB + CD = 7 + 2 = 9\\text{ km}",
+    "\\text{Distance} = 9\\text{ km}",
+    "(22 + 8)\\text{ km} = 30\\text{ km}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p23_d1",
+      "bounding_box_norm": [
+        95,
+        190,
+        180,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Direction diagram showing a square path A-B-C-Police Post with segment lengths 4 km and a compass indicator showing N, S, E, W."
+    },
+    {
+      "diagram_id": "p23_d2",
+      "bounding_box_norm": [
+        225,
+        160,
+        290,
+        440
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Path diagram starting from Starting point to End point with directional arrows pointing West, along with a direction compass."
+    },
+    {
+      "diagram_id": "p23_d3",
+      "bounding_box_norm": [
+        330,
+        165,
+        415,
+        455
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "geometry",
+      "visual_description": "Triangle with vertices labeled Neeta, Kamla (S-W), and Rita (S-E), sides of 50 m, along with an 8-point directional compass."
+    },
+    {
+      "diagram_id": "p23_d4",
+      "bounding_box_norm": [
+        450,
+        140,
+        560,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Illustration showing Suraj facing South, a pole, sun, and shadow direction, alongside a directional compass."
+    },
+    {
+      "diagram_id": "p23_d5",
+      "bounding_box_norm": [
+        610,
+        125,
+        680,
+        440
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Diagram depicting Sun towards West, Arjun facing North, Raman, and shadow position relative to direction compass."
+    },
+    {
+      "diagram_id": "p23_d6",
+      "bounding_box_norm": [
+        720,
+        220,
+        815,
+        355
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Compass diagram illustrating a 135 degree clockwise rotation from North to South-East."
+    },
+    {
+      "diagram_id": "p23_d7",
+      "bounding_box_norm": [
+        100,
+        655,
+        195,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Angular direction diagram showing angles 270°, 45°, 180° and final direction OS facing South-West."
+    },
+    {
+      "diagram_id": "p23_d8",
+      "bounding_box_norm": [
+        240,
+        625,
+        340,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Angular rotation diagram showing 225° and 180° shifts, pointing towards North-East direction."
+    },
+    {
+      "diagram_id": "p23_d9",
+      "bounding_box_norm": [
+        380,
+        635,
+        455,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Diagram mapping body parts (Head, Left hand, Right hand) to cardinal directions (East, North, South)."
+    },
+    {
+      "diagram_id": "p23_d10",
+      "bounding_box_norm": [
+        500,
+        650,
+        580,
+        845
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "geometry",
+      "visual_description": "Path diagram starting at A, moving 1 km along segments to a Final point, resulting in net distance 1 km."
+    },
+    {
+      "diagram_id": "p23_d11",
+      "bounding_box_norm": [
+        615,
+        605,
+        680,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "geometry",
+      "visual_description": "Path diagram with vertices A, B, C, D, E and School, showing lengths 7 km, 4 km, 2 km, 3 km."
+    },
+    {
+      "diagram_id": "p23_d12",
+      "bounding_box_norm": [
+        730,
+        595,
+        815,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "geometry",
+      "visual_description": "Distance path diagram showing horizontal segments of 22 km and 8 km (total 30 km) between point A and point P."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The movement of policeman is shown in the figure given below. For reaching police post from C, policeman will have to move in the West direction.",
+      "associated_diagram_ids": [
+        "p23_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The direction diagram is as follows. Finally, he is running in West direction.",
+      "associated_diagram_ids": [
+        "p23_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question, Rita is in East direction with respect to Kamla.",
+      "associated_diagram_ids": [
+        "p23_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The direction diagram is as follows, So, Suraj faces towards South direction.",
+      "associated_diagram_ids": [
+        "p23_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question, Raman -> Raman's shadow (left side). So, Arjun was facing North.",
+      "associated_diagram_ids": [
+        "p23_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The direction diagram is as follows, ∴ Directions are moving 135° clockwise. Hence, North will become South-East.",
+      "associated_diagram_ids": [
+        "p23_d6"
+      ],
+      "math_latex": [
+        "135^\\circ"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The movement of man is shown in the figure. From figure, finally he is facing in the OS direction, which is South-West.",
+      "associated_diagram_ids": [
+        "p23_d7"
+      ],
+      "math_latex": [
+        "270^\\circ",
+        "45^\\circ",
+        "180^\\circ"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "According to the question, Hence, she is facing North-East direction.",
+      "associated_diagram_ids": [
+        "p23_d8"
+      ],
+      "math_latex": [
+        "225^\\circ",
+        "180^\\circ"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question, Hence, it is clear from above figure that the left hand points towards North.",
+      "associated_diagram_ids": [
+        "p23_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The direction diagram is as follows, ∴ The distance between point A and final point is 1 km.",
+      "associated_diagram_ids": [
+        "p23_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "The direction diagram of Pratap is as follows, Here, AE = AB + CD = 7 + 2 = 9 km. Hence, required distance = 9 km",
+      "associated_diagram_ids": [
+        "p23_d11"
+      ],
+      "math_latex": [
+        "AE = AB + CD = 7 + 2 = 9\\text{ km}",
+        "\\text{required distance} = 9\\text{ km}"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question, Distance between point A and point P = (22 + 8) km = 30 km. Hence, Sanu has to move 30 km towards West to reach point A from point P.",
+      "associated_diagram_ids": [
+        "p23_d12"
+      ],
+      "math_latex": [
+        "(22 + 8)\\text{ km} = 30\\text{ km}"
+      ]
+    }
+  ]
+}

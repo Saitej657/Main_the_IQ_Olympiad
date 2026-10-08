@@ -1,0 +1,261 @@
+{
+  "page_number": 20,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_20.png",
+  "page_type": "solutions",
+  "raw_text": "Hints & Solutions\n\n1. (b) 160 = 2 × 2 × 2 × 2 × 2 × 5\n165 = 3 × 5 × 11\n305 = 5 × 61\nHCF of 160, 165 and 305 = 1 × 5 = 5\n∴ Required HCF = 5\n\n2. (c) Using prime factorisation method,\n384 = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 3 = 2^7 × 3^1\n432 = 2 × 2 × 2 × 2 × 3 × 3 × 3 × 3 = 2^4 × 3^3\n1200 = 2 × 2 × 2 × 2 × 3 × 5 × 5 = 2^4 × 3^1 × 5^2\n∴ HCF of (384, 432, 1200) = 2^4 × 3^1 = 48\n\n3. (c) Using division method,\n2 | 24, 36, 40\n2 | 12, 18, 20\n2 | 6, 9, 10\n3 | 3, 9, 5\n3 | 1, 3, 5\n5 | 1, 1, 5\n  | 1, 1, 1\n∴ LCM of (24, 36, 40) = 2 × 2 × 2 × 3 × 3 × 5 = 360\n\n4. (a) LCM of 28, 35, 56 and 84 is\n2 | 28, 35, 56, 84\n2 | 14, 35, 28, 42\n2 | 7, 35, 14, 21\n3 | 7, 35, 7, 21\n5 | 7, 35, 7, 7\n7 | 7, 7, 7, 7\n  | 1, 1, 1, 1\n∴ LCM = 2 × 2 × 2 × 3 × 5 × 7 = 840\n\n5. (d) Using prime factorisation method,\n3000 = 2 × 2 × 2 × 3 × 5 × 5 × 5\n400 = 2 × 2 × 2 × 2 × 5 × 5\nHCF of 3000 and 400 = 2 × 2 × 2 × 5 × 5 = 200\nSo, required HCF = 200 gm\n\n6. (b) Given, P = 2^3 × 3^10 × 5 = 2^3 × 3 × 3^9 × 5\nand Q = 2^5 × 3 × 7 = 2^3 × 2^2 × 3 × 7\nHCF of P and Q = 2^3 × 3\n\n7. (a) Given, fractions = 2/3, 4/9 and 5/6\nLCM of fractions = (LCM of numerators) / (HCF of denominators)\n= (LCM of (2, 4, 5)) / (HCF of (3, 9, 6)) = 20/3\n\n8. (d) Reciprocal of fractions = 4/3, 10/9, 16/15\nHCF of numerators = HCF of 4, 10 and 16 = 2\nLCM of denominators = LCM of 3, 9, 15 = 45\nHence, HCF of fraction = (HCF of numerators) / (LCM of denominators) = 2/45\n\n9. (d) HCF of 429 and 715 is\n429)715(1\n    429\n    ---\n    286)429(1\n        286\n        ---\n        143)286(2\n            286\n            ---\n            ×\n∴ HCF of 429 and 715 = 143\n\n10. (b) Using prime factorisation method,\n1375 = 5 × 5 × 5 × 11\n4935 = 3 × 5 × 329\nHCF of 1375 and 4935 = 5 × 1 = 5\n∴ Required number = 5.\n\n11. (c) LCM of 12, 15, 20 and 25 is\n2 | 12, 15, 20, 25\n2 | 6, 15, 10, 25\n3 | 3, 15, 5, 25\n5 | 1, 5, 5, 25\n5 | 1, 1, 1, 5\n  | 1, 1, 1, 1\n∴ LCM = 2 × 2 × 3 × 5 × 5 = 300\n300 is least number which is exactly divisible by 12, 15, 20 and 25.\n\n12. (a) 6 m 25 cm = 6 × 100 + 25 = 625 cm\n9 m 50 cm = 9 × 100 + 50 = 950 cm\n12 m 25 cm = 12 × 100 + 25 = 1225 cm\n[∵ 1 m = 100 cm]\n625 = 5 × 5 × 5 × 5\n950 = 2 × 5 × 5 × 19\n1225 = 5 × 5 × 7 × 7\nHCF of 625, 950 and 1225 = 5 × 5 = 25\n∴ The greatest possible length of scale to measure is 25 cm.\n\n13. (b) When we factors of 24 and 30, we get\n24 → 2 × 2 × 2 × 3\n30 → 2 × 3 × 5\nSo, common factors are 2 × 3.\n\n14. (d) First number × Second number = HCF × LCM\nSecond number = (HCF × LCM) / First number = (38 × 98154) / 1558 = 2394\n\n15. (a) To calculate the LCM of decimal numbers, first we have to convert the given decimal numbers into fractions.\n1.2 = 12/10 = 6/5\n0.24 = 24/100 = 6/25, 6 = 6/1\n∴ LCM of fractions = (LCM of numerators) / (HCF of denominators) = (LCM of (6, 6, 6)) / (HCF of (5, 25, 1))\n∴ LCM of (6, 6, 6)\n2 | 6, 6, 6\n3 | 3, 3, 3\n  | 1, 1, 1\n∴ LCM of (6, 6, 6) = 2 × 3 = 6\nand HCF of (5, 25, 1)\n1) 5 (5\n   5\n   --\n   ×",
+  "math_latex": [
+    "160 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 5",
+    "165 = 3 \\times 5 \\times 11",
+    "305 = 5 \\times 61",
+    "1 \\times 5 = 5",
+    "384 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 3 = 2^7 \\times 3^1",
+    "432 = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 3 \\times 3 = 2^4 \\times 3^3",
+    "1200 = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 5 = 2^4 \\times 3^1 \\times 5^2",
+    "2^4 \\times 3^1 = 48",
+    "2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5 = 360",
+    "2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 7 = 840",
+    "3000 = 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 5 \\times 5",
+    "400 = 2 \\times 2 \\times 2 \\times 2 \\times 5 \\times 5",
+    "2 \\times 2 \\times 2 \\times 5 \\times 5 = 200",
+    "P = 2^3 \\times 3^{10} \\times 5 = 2^3 \\times 3 \\times 3^9 \\times 5",
+    "Q = 2^5 \\times 3 \\times 7 = 2^3 \\times 2^2 \\times 3 \\times 7",
+    "2^3 \\times 3",
+    "\\frac{2}{3}, \\frac{4}{9} \\text{ and } \\frac{5}{6}",
+    "\\text{LCM of fractions} = \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}}",
+    "\\frac{\\text{LCM of } (2, 4, 5)}{\\text{HCF of } (3, 9, 6)} = \\frac{20}{3}",
+    "\\frac{4}{3}, \\frac{10}{9}, \\frac{16}{15}",
+    "\\frac{\\text{HCF of numerators}}{\\text{LCM of denominators}} = \\frac{2}{45}",
+    "1375 = 5 \\times 5 \\times 5 \\times 11",
+    "4935 = 3 \\times 5 \\times 329",
+    "5 \\times 1 = 5",
+    "2 \\times 2 \\times 3 \\times 5 \\times 5 = 300",
+    "6 \\text{ m } 25 \\text{ cm} = 6 \\times 100 + 25 = 625 \\text{ cm}",
+    "9 \\text{ m } 50 \\text{ cm} = 9 \\times 100 + 50 = 950 \\text{ cm}",
+    "12 \\text{ m } 25 \\text{ cm} = 12 \\times 100 + 25 = 1225 \\text{ cm}",
+    "1 \\text{ m} = 100 \\text{ cm}",
+    "625 = 5 \\times 5 \\times 5 \\times 5",
+    "950 = 2 \\times 5 \\times 5 \\times 19",
+    "1225 = 5 \\times 5 \\times 7 \\times 7",
+    "5 \\times 5 = 25",
+    "24 \\rightarrow 2 \\times 2 \\times 2 \\times 3",
+    "30 \\rightarrow 2 \\times 3 \\times 5",
+    "2 \\times 3",
+    "\\text{First number} \\times \\text{Second number} = \\text{HCF} \\times \\text{LCM}",
+    "\\text{Second number} = \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{38 \\times 98154}{1558} = 2394",
+    "1.2 = \\frac{12}{10} = \\frac{6}{5}",
+    "0.24 = \\frac{24}{100} = \\frac{6}{25}, 6 = \\frac{6}{1}",
+    "\\frac{\\text{LCM of } (6, 6, 6)}{\\text{HCF of } (5, 25, 1)}",
+    "2 \\times 3 = 6"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "(b) $160 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 5$\n$165 = 3 \\times 5 \\times 11$\n$305 = 5 \\times 61$\nHCF of 160, 165 and 305\n$= 1 \\times 5 = 5$\n$\\therefore$ Required HCF $= 5$",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) $160 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 5$\n$165 = 3 \\times 5 \\times 11$\n$305 = 5 \\times 61$\nHCF of 160, 165 and 305\n$= 1 \\times 5 = 5$\n$\\therefore$ Required HCF $= 5$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "160 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 5",
+        "165 = 3 \\times 5 \\times 11",
+        "305 = 5 \\times 61",
+        "= 1 \\times 5 = 5",
+        "\\text{Required HCF} = 5"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "(c) Using prime factorisation method,\n$384 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 3 = 2^7 \\times 3^1$\n$432 = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 3 \\times 3 = 2^4 \\times 3^3$\n$1200 = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 5 = 2^4 \\times 3^1 \\times 5^2$\n$\\therefore$ HCF of (384, 432, 1200) $= 2^4 \\times 3^1 = 48$",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) Using prime factorisation method,\n$384 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 3 = 2^7 \\times 3^1$\n$432 = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 3 \\times 3 = 2^4 \\times 3^3$\n$1200 = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 5 = 2^4 \\times 3^1 \\times 5^2$\n$\\therefore$ HCF of (384, 432, 1200) $= 2^4 \\times 3^1 = 48$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "384 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 3 = 2^7 \\times 3^1",
+        "432 = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 3 \\times 3 = 2^4 \\times 3^3",
+        "1200 = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 5 = 2^4 \\times 3^1 \\times 5^2",
+        "2^4 \\times 3^1 = 48"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "(c) Using division method,\n2 | 24, 36, 40\n2 | 12, 18, 20\n2 | 6, 9, 10\n3 | 3, 9, 5\n3 | 1, 3, 5\n5 | 1, 1, 5\n  | 1, 1, 1\n$\\therefore$ LCM of (24, 36, 40) $= 2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5 = 360$",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) Using division method,\n2 | 24, 36, 40\n2 | 12, 18, 20\n2 | 6, 9, 10\n3 | 3, 9, 5\n3 | 1, 3, 5\n5 | 1, 1, 5\n  | 1, 1, 1\n$\\therefore$ LCM of (24, 36, 40) $= 2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5 = 360$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5 = 360"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "(a) LCM of 28, 35, 56 and 84 is\n2 | 28, 35, 56, 84\n2 | 14, 35, 28, 42\n2 | 7, 35, 14, 21\n3 | 7, 35, 7, 21\n5 | 7, 35, 7, 7\n7 | 7, 7, 7, 7\n  | 1, 1, 1, 1\n$\\therefore$ LCM $= 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 7 = 840$",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) LCM of 28, 35, 56 and 84 is\n2 | 28, 35, 56, 84\n2 | 14, 35, 28, 42\n2 | 7, 35, 14, 21\n3 | 7, 35, 7, 21\n5 | 7, 35, 7, 7\n7 | 7, 7, 7, 7\n  | 1, 1, 1, 1\n$\\therefore$ LCM $= 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 7 = 840$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 7 = 840"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "(d) Using prime factorisation method,\n$3000 = 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 5 \\times 5$\n$400 = 2 \\times 2 \\times 2 \\times 2 \\times 5 \\times 5$\nHCF of 3000 and 400 $= 2 \\times 2 \\times 2 \\times 5 \\times 5 = 200$\nSo, required HCF $= 200$ gm",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) Using prime factorisation method,\n$3000 = 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 5 \\times 5$\n$400 = 2 \\times 2 \\times 2 \\times 2 \\times 5 \\times 5$\nHCF of 3000 and 400 $= 2 \\times 2 \\times 2 \\times 5 \\times 5 = 200$\nSo, required HCF $= 200$ gm",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3000 = 2 \\times 2 \\times 2 \\times 3 \\times 5 \\times 5 \\times 5",
+        "400 = 2 \\times 2 \\times 2 \\times 2 \\times 5 \\times 5",
+        "2 \\times 2 \\times 2 \\times 5 \\times 5 = 200"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "(b) Given, $P = 2^3 \\times 3^{10} \\times 5 = 2^3 \\times 3 \\times 3^9 \\times 5$\nand $Q = 2^5 \\times 3 \\times 7 = 2^3 \\times 2^2 \\times 3 \\times 7$\nHCF of $P$ and $Q = 2^3 \\times 3$",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) Given, $P = 2^3 \\times 3^{10} \\times 5 = 2^3 \\times 3 \\times 3^9 \\times 5$\nand $Q = 2^5 \\times 3 \\times 7 = 2^3 \\times 2^2 \\times 3 \\times 7$\nHCF of $P$ and $Q = 2^3 \\times 3$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = 2^3 \\times 3^{10} \\times 5 = 2^3 \\times 3 \\times 3^9 \\times 5",
+        "Q = 2^5 \\times 3 \\times 7 = 2^3 \\times 2^2 \\times 3 \\times 7",
+        "2^3 \\times 3"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "(a) Given, fractions $= \\frac{2}{3}, \\frac{4}{9} \\text{ and } \\frac{5}{6}$\n$\\text{LCM of fractions} = \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}}$\n$= \\frac{\\text{LCM of } (2, 4, 5)}{\\text{HCF of } (3, 9, 6)} = \\frac{20}{3}$",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) Given, fractions $= \\frac{2}{3}, \\frac{4}{9} \\text{ and } \\frac{5}{6}$\n$\\text{LCM of fractions} = \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}}$\n$= \\frac{\\text{LCM of } (2, 4, 5)}{\\text{HCF of } (3, 9, 6)} = \\frac{20}{3}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{2}{3}, \\frac{4}{9} \\text{ and } \\frac{5}{6}",
+        "\\text{LCM of fractions} = \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}}",
+        "\\frac{\\text{LCM of } (2, 4, 5)}{\\text{HCF of } (3, 9, 6)} = \\frac{20}{3}"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "(d) Reciprocal of fractions $= \\frac{4}{3}, \\frac{10}{9}, \\frac{16}{15}$\nHCF of numerators $= \\text{HCF of } 4, 10 \\text{ and } 16 = 2$\nLCM of denominators $= \\text{LCM of } 3, 9, 15 = 45$\nHence, HCF of fraction $= \\frac{\\text{HCF of numerators}}{\\text{LCM of denominators}} = \\frac{2}{45}$",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) Reciprocal of fractions $= \\frac{4}{3}, \\frac{10}{9}, \\frac{16}{15}$\nHCF of numerators $= \\text{HCF of } 4, 10 \\text{ and } 16 = 2$\nLCM of denominators $= \\text{LCM of } 3, 9, 15 = 45$\nHence, HCF of fraction $= \\frac{\\text{HCF of numerators}}{\\text{LCM of denominators}} = \\frac{2}{45}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{4}{3}, \\frac{10}{9}, \\frac{16}{15}",
+        "\\frac{\\text{HCF of numerators}}{\\text{LCM of denominators}} = \\frac{2}{45}"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "(d) HCF of 429 and 715 is\n429)715(1\n    429\n    ---\n    286)429(1\n        286\n        ---\n        143)286(2\n            286\n            ---\n            ×\n∴ HCF of 429 and 715 = 143",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) HCF of 429 and 715 is\n429)715(1\n    429\n    ---\n    286)429(1\n        286\n        ---\n        143)286(2\n            286\n            ---\n            ×\n∴ HCF of 429 and 715 = 143",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "(b) Using prime factorisation method,\n$1375 = 5 \\times 5 \\times 5 \\times 11$\n$4935 = 3 \\times 5 \\times 329$\nHCF of 1375 and $4935 = 5 \\times 1 = 5$\n$\\therefore$ Required number $= 5$.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) Using prime factorisation method,\n$1375 = 5 \\times 5 \\times 5 \\times 11$\n$4935 = 3 \\times 5 \\times 329$\nHCF of 1375 and $4935 = 5 \\times 1 = 5$\n$\\therefore$ Required number $= 5$.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1375 = 5 \\times 5 \\times 5 \\times 11",
+        "4935 = 3 \\times 5 \\times 329",
+        "5 \\times 1 = 5"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "(c) LCM of 12, 15, 20 and 25 is\n2 | 12, 15, 20, 25\n2 | 6, 15, 10, 25\n3 | 3, 15, 5, 25\n5 | 1, 5, 5, 25\n5 | 1, 1, 1, 5\n  | 1, 1, 1, 1\n$\\therefore$ LCM $= 2 \\times 2 \\times 3 \\times 5 \\times 5 = 300$\n300 is least number which is exactly divisible by 12, 15, 20 and 25.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) LCM of 12, 15, 20 and 25 is\n2 | 12, 15, 20, 25\n2 | 6, 15, 10, 25\n3 | 3, 15, 5, 25\n5 | 1, 5, 5, 25\n5 | 1, 1, 1, 5\n  | 1, 1, 1, 1\n$\\therefore$ LCM $= 2 \\times 2 \\times 3 \\times 5 \\times 5 = 300$\n300 is least number which is exactly divisible by 12, 15, 20 and 25.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 2 \\times 3 \\times 5 \\times 5 = 300"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "(a) $6\\text{ m } 25\\text{ cm} = 6 \\times 100 + 25 = 625\\text{ cm}$\n$9\\text{ m } 50\\text{ cm} = 9 \\times 100 + 50 = 950\\text{ cm}$\n$12\\text{ m } 25\\text{ cm} = 12 \\times 100 + 25 = 1225\\text{ cm}$\n$[\\because 1\\text{ m} = 100\\text{ cm}]$\n$625 = 5 \\times 5 \\times 5 \\times 5$\n$950 = 2 \\times 5 \\times 5 \\times 19$\n$1225 = 5 \\times 5 \\times 7 \\times 7$\nHCF of 625, 950 and 1225 $= 5 \\times 5 = 25$\n$\\therefore$ The greatest possible length of scale to measure is $25\\text{ cm}$.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) $6\\text{ m } 25\\text{ cm} = 6 \\times 100 + 25 = 625\\text{ cm}$\n$9\\text{ m } 50\\text{ cm} = 9 \\times 100 + 50 = 950\\text{ cm}$\n$12\\text{ m } 25\\text{ cm} = 12 \\times 100 + 25 = 1225\\text{ cm}$\n$[\\because 1\\text{ m} = 100\\text{ cm}]$\n$625 = 5 \\times 5 \\times 5 \\times 5$\n$950 = 2 \\times 5 \\times 5 \\times 19$\n$1225 = 5 \\times 5 \\times 7 \\times 7$\nHCF of 625, 950 and 1225 $= 5 \\times 5 = 25$\n$\\therefore$ The greatest possible length of scale to measure is $25\\text{ cm}$.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6\\text{ m } 25\\text{ cm} = 6 \\times 100 + 25 = 625\\text{ cm}",
+        "9\\text{ m } 50\\text{ cm} = 9 \\times 100 + 50 = 950\\text{ cm}",
+        "12\\text{ m } 25\\text{ cm} = 12 \\times 100 + 25 = 1225\\text{ cm}",
+        "1\\text{ m} = 100\\text{ cm}",
+        "625 = 5 \\times 5 \\times 5 \\times 5",
+        "950 = 2 \\times 5 \\times 5 \\times 19",
+        "1225 = 5 \\times 5 \\times 7 \\times 7",
+        "5 \\times 5 = 25"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "(b) When we factors of 24 and 30, we get\n$24 \\rightarrow 2 \\times 2 \\times 2 \\times 3$\n$30 \\rightarrow 2 \\times 3 \\times 5$\nSo, common factors are $2 \\times 3$.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) When we factors of 24 and 30, we get\n$24 \\rightarrow 2 \\times 2 \\times 2 \\times 3$\n$30 \\rightarrow 2 \\times 3 \\times 5$\nSo, common factors are $2 \\times 3$.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24 \\rightarrow 2 \\times 2 \\times 2 \\times 3",
+        "30 \\rightarrow 2 \\times 3 \\times 5",
+        "2 \\times 3"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "(d) First number $\\times$ Second number $= \\text{HCF} \\times \\text{LCM}$\nSecond number $= \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{38 \\times 98154}{1558} = 2394$",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) First number $\\times$ Second number $= \\text{HCF} \\times \\text{LCM}$\nSecond number $= \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{38 \\times 98154}{1558} = 2394$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{First number} \\times \\text{Second number} = \\text{HCF} \\times \\text{LCM}",
+        "\\text{Second number} = \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{38 \\times 98154}{1558} = 2394"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "(a) To calculate the LCM of decimal numbers, first we have to convert the given decimal numbers into fractions.\n$1.2 = \\frac{12}{10} = \\frac{6}{5}$\n$0.24 = \\frac{24}{100} = \\frac{6}{25}, 6 = \\frac{6}{1}$\n$\\therefore$ LCM of fractions $= \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}} = \\frac{\\text{LCM of } (6, 6, 6)}{\\text{HCF of } (5, 25, 1)}$\n$\\therefore$ LCM of $(6, 6, 6)$\n2 | 6, 6, 6\n3 | 3, 3, 3\n  | 1, 1, 1\n$\\therefore$ LCM of $(6, 6, 6) = 2 \\times 3 = 6$\nand HCF of $(5, 25, 1)$\n1)5(5\n  5\n  --\n  ×",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) To calculate the LCM of decimal numbers, first we have to convert the given decimal numbers into fractions.\n$1.2 = \\frac{12}{10} = \\frac{6}{5}$\n$0.24 = \\frac{24}{100} = \\frac{6}{25}, 6 = \\frac{6}{1}$\n$\\therefore$ LCM of fractions $= \\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}} = \\frac{\\text{LCM of } (6, 6, 6)}{\\text{HCF of } (5, 25, 1)}$\n$\\therefore$ LCM of $(6, 6, 6)$\n2 | 6, 6, 6\n3 | 3, 3, 3\n  | 1, 1, 1\n$\\therefore$ LCM of $(6, 6, 6) = 2 \\times 3 = 6$\nand HCF of $(5, 25, 1)$\n1)5(5\n  5\n  --\n  ×",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1.2 = \\frac{12}{10} = \\frac{6}{5}",
+        "0.24 = \\frac{24}{100} = \\frac{6}{25}, 6 = \\frac{6}{1}",
+        "\\frac{\\text{LCM of numerators}}{\\text{HCF of denominators}} = \\frac{\\text{LCM of } (6, 6, 6)}{\\text{HCF of } (5, 25, 1)}",
+        "2 \\times 3 = 6"
+      ]
+    }
+  ]
+}

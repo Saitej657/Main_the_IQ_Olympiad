@@ -1,0 +1,176 @@
+{
+  "page_number": 44,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_44.png",
+  "page_type": "text",
+  "raw_text": "Chapter 13 Geometry\n\n• Point A point has no length or breadth. It is represented as '.'.\n• Line A line has no end point. It is of infinite length.\n• Line Segment A line segment has two end points. It has a definite length.\n• Ray A part of line with one end point is called a ray. A ray has no definite length.\n\nAngles\nA figure consisting of two rays with common initial point is called an angle.\n\nAcute Angle\nAn angle which is less than 90° is called acute angle, e.g., 25°, 35°, 40°, 60° are all acute angles.\n\nRight Angle\nAngle of 90° is called right angle.\n\nObtuse Angle\nAn angle which is greater than 90° and less than 180° is called an obtuse angle, e.g., 98°, 130°, 145°, 178° are all obtuse angles.\n\nStraight Angle\nAn angle whose measure is 180° is called a straight angle.\n1 Straight angle = 2 Right angles\n\nReflex Angle\nAn angle which is greater than 180° and less than 360° is known as reflex angle as 185°, 190°, 280°, 355°.\n\nLinear Pair\nThe angles formed on a straight line at a common point are called linear pair angles.\n∴ ∠POR + ∠QOR = 180°\n\nBisector of an Angle\nA ray OQ is called the bisector of ∠POR, if ∠POQ = ∠ROQ.\n∴ ∠POQ = ∠QOR = 1/2 ∠POR",
+  "math_latex": [
+    "90^\\circ",
+    "25^\\circ",
+    "35^\\circ",
+    "40^\\circ",
+    "60^\\circ",
+    "180^\\circ",
+    "98^\\circ",
+    "130^\\circ",
+    "145^\\circ",
+    "178^\\circ",
+    "1\\text{ Straight angle} = 2\\text{ Right angles}",
+    "360^\\circ",
+    "185^\\circ",
+    "190^\\circ",
+    "280^\\circ",
+    "355^\\circ",
+    "\\theta",
+    "\\theta = 90^\\circ",
+    "\\therefore \\angle POR + \\angle QOR = 180^\\circ",
+    "\\angle POQ = \\angle ROQ",
+    "\\therefore \\angle POQ = \\angle QOR = \\frac{1}{2} \\angle POR"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p44_d1",
+      "bounding_box_norm": [
+        386,
+        182,
+        411,
+        352
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Horizontal line with arrows at both ends and points labeled a and b on it."
+    },
+    {
+      "diagram_id": "p44_d2",
+      "bounding_box_norm": [
+        459,
+        182,
+        477,
+        360
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Horizontal line segment bounded by endpoint vertical ticks marked A and B."
+    },
+    {
+      "diagram_id": "p44_d3",
+      "bounding_box_norm": [
+        520,
+        185,
+        538,
+        305
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Ray starting at point P and extending to the right with an arrowhead."
+    },
+    {
+      "diagram_id": "p44_d4",
+      "bounding_box_norm": [
+        547,
+        396,
+        608,
+        497
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Angle formed by rays OA and OB originating at vertex O with an interior angle marked θ."
+    },
+    {
+      "diagram_id": "p44_d5",
+      "bounding_box_norm": [
+        616,
+        400,
+        672,
+        502
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Acute angle formed by rays OA and OB starting at vertex O with interior angle mark θ."
+    },
+    {
+      "diagram_id": "p44_d6",
+      "bounding_box_norm": [
+        681,
+        415,
+        742,
+        509
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Right angle with horizontal ray OA and vertical ray OB at vertex O, marked with θ = 90°."
+    },
+    {
+      "diagram_id": "p44_d7",
+      "bounding_box_norm": [
+        748,
+        372,
+        816,
+        513
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Obtuse angle with vertex O, rays OA and OB, and interior angle mark θ."
+    },
+    {
+      "diagram_id": "p44_d8",
+      "bounding_box_norm": [
+        335,
+        836,
+        373,
+        958
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Straight angle along line segment AB with vertex O in the middle, showing angle θ = 180°."
+    },
+    {
+      "diagram_id": "p44_d9",
+      "bounding_box_norm": [
+        405,
+        836,
+        459,
+        959
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Reflex angle with vertex O, rays OA and OB, showing outer reflex angle marked θ."
+    },
+    {
+      "diagram_id": "p44_d10",
+      "bounding_box_norm": [
+        519,
+        638,
+        576,
+        846
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Linear pair diagram showing a straight line with points P, O, Q and a ray OR creating angles POR and QOR."
+    },
+    {
+      "diagram_id": "p44_d11",
+      "bounding_box_norm": [
+        680,
+        649,
+        769,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Angle bisector diagram with main angle POR and bisector ray OQ dividing angle POR into equal angles POQ and QOR."
+    }
+  ],
+  "items": []
+}

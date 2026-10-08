@@ -1,0 +1,302 @@
+{
+  "page_number": 41,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_41.png",
+  "page_type": "questions",
+  "raw_text": "Exam Style MCQs\n\n1. The highest power of a variable in linear equation of one variable is\n(a) 1 (b) 2\n(c) 3 (d) any number\n\n2. A linear equation in one variable has\n(a) only one solution\n(b) two solutions\n(c) more than two solutions\n(d) no solution\n\n3. The solution of the linear equation 3x +2(x + 5) = 75 is\n(a) x = 13 (b) y = 8\n(c) x = 18 (d) y = 15\n\n4. x = -2 is the solution of the equation\n(a) 6x - 3 = 3x - 5 (b) x - 3 = x + 4\n(c) 5x - 3 = 3x - 7 (d) 7x - 6 = 6x - 5\n\n5. If 7x : 63 = 1 : 9, then x is equal to\n(a) 1 (b) 2\n(c) 3 (d) -1\n\n6. The sum of first 4 odd numbers is 16. The smallest number is\n(a) 2 (b) 1 (c) 3 (d) 7\n\n7. If one number is thrice the other and their sum is 20, then the numbers are\n(a) 5, 15 (b) 4, 12\n(c) 3, 9 (d) 6, 18\n\nRMS PYQs =\n\n8. If 2/7 is equivalent to 18/x then x is equal to RMS 2024\n(a) 50 (b) 15\n(c) 14 (d) 63\n\n9. ......... If 3/4 is equivalent to x/24, then the value of x is RMS 2023\n(a) 4 (b) 6\n(c) 12 (d) 18\n\n10. Find the value of a. If 17 2/3 = 17 + (a + a) RMS 2022\n(a) 1/3 (b) 1/6\n(c) 2/3 (d) 4/3\n\n11. By solving equation 3(3x - 6) + 4(4x + 3) = 45x - 166, then value of 'x' is RMS 2021\n(a) 16 (b) 8\n(c) 12 (d) 14\n\n12. Find the value of x in the equation x - 15 = - 10 ? RMS 2020\n(a) 10 (b) 5\n(c) 25 (d) 0\n\n13. 4/5 of a number exceeds it's 2/3 by 8. The number is RMS 2018\n(a) 30 (b) 60\n(c) 90 (d) None of these\n\nRight Answers\n1 (a) | 2 (a) | 3 (a) | 4 (c) | 5 (a) | 6 (b) | 7 (a) | 8 (d) | 9 (d) | 10 (a) | 11 (b) | 12 (b) | 13 (b)",
+  "math_latex": [
+    "3x + 2(x + 5) = 75",
+    "x = 13",
+    "y = 8",
+    "x = 18",
+    "y = 15",
+    "x = -2",
+    "6x - 3 = 3x - 5",
+    "x - 3 = x + 4",
+    "5x - 3 = 3x - 7",
+    "7x - 6 = 6x - 5",
+    "7x : 63 = 1 : 9",
+    "\\frac{2}{7}",
+    "\\frac{18}{x}",
+    "\\frac{3}{4}",
+    "\\frac{x}{24}",
+    "17\\frac{2}{3} = 17 + (a + a)",
+    "\\frac{1}{3}",
+    "\\frac{1}{6}",
+    "\\frac{2}{3}",
+    "\\frac{4}{3}",
+    "3(3x - 6) + 4(4x + 3) = 45x - 166",
+    "x - 15 = -10",
+    "\\frac{4}{5}",
+    "\\frac{2}{3}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6",
+        "Q7",
+        "Q8",
+        "Q9",
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q13"
+      ],
+      "rows": [
+        [
+          "(a)",
+          "(a)",
+          "(a)",
+          "(c)",
+          "(a)",
+          "(b)",
+          "(a)",
+          "(d)",
+          "(d)",
+          "(a)",
+          "(b)",
+          "(b)",
+          "(b)"
+        ]
+      ],
+      "markdown": "| Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Q8 | Q9 | Q10 | Q11 | Q12 | Q13 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| (a) | (a) | (a) | (c) | (a) | (b) | (a) | (d) | (d) | (a) | (b) | (b) | (b) |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "The highest power of a variable in linear equation of one variable is",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "any number"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "A linear equation in one variable has",
+      "options": {
+        "a": "only one solution",
+        "b": "two solutions",
+        "c": "more than two solutions",
+        "d": "no solution"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "The solution of the linear equation $3x + 2(x + 5) = 75$ is",
+      "options": {
+        "a": "$x = 13$",
+        "b": "$y = 8$",
+        "c": "$x = 18$",
+        "d": "$y = 15$"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3x + 2(x + 5) = 75",
+        "x = 13",
+        "y = 8",
+        "x = 18",
+        "y = 15"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "$x = -2$ is the solution of the equation",
+      "options": {
+        "a": "$6x - 3 = 3x - 5$",
+        "b": "$x - 3 = x + 4$",
+        "c": "$5x - 3 = 3x - 7$",
+        "d": "$7x - 6 = 6x - 5$"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x = -2",
+        "6x - 3 = 3x - 5",
+        "x - 3 = x + 4",
+        "5x - 3 = 3x - 7",
+        "7x - 6 = 6x - 5"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $7x : 63 = 1 : 9$, then $x$ is equal to",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "-1"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7x : 63 = 1 : 9"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of first 4 odd numbers is 16. The smallest number is",
+      "options": {
+        "a": "2",
+        "b": "1",
+        "c": "3",
+        "d": "7"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "If one number is thrice the other and their sum is 20, then the numbers are",
+      "options": {
+        "a": "5, 15",
+        "b": "4, 12",
+        "c": "3, 9",
+        "d": "6, 18"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $\\frac{2}{7}$ is equivalent to $\\frac{18}{x}$, then $x$ is equal to",
+      "options": {
+        "a": "50",
+        "b": "15",
+        "c": "14",
+        "d": "63"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{2}{7}",
+        "\\frac{18}{x}"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "......... If $\\frac{3}{4}$ is equivalent to $\\frac{x}{24}$, then the value of $x$ is",
+      "options": {
+        "a": "4",
+        "b": "6",
+        "c": "12",
+        "d": "18"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{4}",
+        "\\frac{x}{24}"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of $a$. If $17\\frac{2}{3} = 17 + (a + a)$",
+      "options": {
+        "a": "$\\frac{1}{3}$",
+        "b": "$\\frac{1}{6}$",
+        "c": "$\\frac{2}{3}$",
+        "d": "$\\frac{4}{3}$"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "17\\frac{2}{3} = 17 + (a + a)",
+        "\\frac{1}{3}",
+        "\\frac{1}{6}",
+        "\\frac{2}{3}",
+        "\\frac{4}{3}"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "By solving equation $3(3x - 6) + 4(4x + 3) = 45x - 166$, then value of '$x$' is",
+      "options": {
+        "a": "16",
+        "b": "8",
+        "c": "12",
+        "d": "14"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3(3x - 6) + 4(4x + 3) = 45x - 166"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of $x$ in the equation $x - 15 = -10$?",
+      "options": {
+        "a": "10",
+        "b": "5",
+        "c": "25",
+        "d": "0"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x - 15 = -10"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "$\\frac{4}{5}$ of a number exceeds it's $\\frac{2}{3}$ by 8. The number is",
+      "options": {
+        "a": "30",
+        "b": "60",
+        "c": "90",
+        "d": "None of these"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{4}{5}",
+        "\\frac{2}{3}"
+      ]
+    }
+  ]
+}

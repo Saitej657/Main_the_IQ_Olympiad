@@ -1,0 +1,282 @@
+{
+  "page_number": 32,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_32.png",
+  "page_type": "questions",
+  "raw_text": "Figure Series Completion\n15\n\n4. Question Figures\nAnswer Figures\n? (a) (b) (c) (d)\n\n5.\n? (a) (b) (c) (d)\n\n6.\n? (a) (b) (c) (d)\n\n7.\n? (a) (b) (c) (d)\n\n8.\n? (a) (b) (c) (d)\n\n9.\n? (a) (b) (c) (d)\n\n10.\n? (a) (b) (c) (d)\n\n11.\n? (a) (b) (c) (d)\n\n12.\n? (a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p32_d4",
+      "bounding_box_norm": [
+        80,
+        100,
+        170,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Series of figures: Question Figures show a 6-pointed star, then a square with an overlapping rectangle, then a 6-pointed star, then a question mark. Answer figures (a)-(d) present options: (a) square with overlapping rectangle, (b) overlapping circles, (c) square with triangle, (d) square with two triangles inside."
+    },
+    {
+      "diagram_id": "p32_d5",
+      "bounding_box_norm": [
+        180,
+        100,
+        250,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Series of square figures with shaded sections: Question Figures show top-half shaded, right-half shaded, bottom-half shaded, and a question mark. Answer Figures show (a) bottom-half shaded, (b) left-half shaded, (c) top-half shaded, (d) right-half shaded."
+    },
+    {
+      "diagram_id": "p32_d6",
+      "bounding_box_norm": [
+        260,
+        100,
+        335,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Series of square figures containing circles: 1st has a circle, 2nd has a circle with a diagonal line from top-left to bottom-right, 3rd has a circle with a diagonal line from bottom-left to top-right, 4th is a question mark. Answer Figures show four variations of lines intersecting circles inside squares."
+    },
+    {
+      "diagram_id": "p32_d7",
+      "bounding_box_norm": [
+        345,
+        100,
+        420,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Series of cross shapes with small circles in quadrants around the central intersection. Question figures progress in circle count. Answer figures show candidate circle patterns labeled (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p32_d8",
+      "bounding_box_norm": [
+        430,
+        100,
+        505,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Series of circles with arrows and line segments extending from them. Question figures rotate arrow direction (up, right, down). Answer figures show options (a) arrow up, (b) arrow left, (c) two vertical arrows, (d) arrow up with line right."
+    },
+    {
+      "diagram_id": "p32_d9",
+      "bounding_box_norm": [
+        520,
+        100,
+        595,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Series of line-formed bracket shapes within square frames. Question figures show open rectangle structures changing orientation. Answer figures (a)-(d) show variations of open/closed rectangular frames."
+    },
+    {
+      "diagram_id": "p32_d10",
+      "bounding_box_norm": [
+        605,
+        100,
+        680,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Series of horizontal rectangles with internal division lines or diagonals. Question figures alternate between diagonal line, horizontal line, diagonal line. Answer figures show (a) vertical line divider, (b) horizontal line divider, (c) diagonal line, (d) cross lines divider."
+    },
+    {
+      "diagram_id": "p32_d11",
+      "bounding_box_norm": [
+        690,
+        100,
+        770,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Series of grid lines with small dots placed in various corners/quadrants. Question figures show changing dot locations. Answer figures (a)-(d) offer candidate dot patterns."
+    },
+    {
+      "diagram_id": "p32_d12",
+      "bounding_box_norm": [
+        780,
+        100,
+        855,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Series of angular chevron shapes: 1st is inverted V (^), 2nd is left-pointing angle (<), 3rd is inverted V (^), 4th is a question mark. Answer figures: (a) shape like a 7, (b) left-pointing angle (<), (c) inverted V (^), (d) V shape (v)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "4",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series started in the Question Figures.",
+      "options": {
+        "(a)": "Square intersected by rectangle",
+        "(b)": "Two overlapping oval shapes",
+        "(c)": "Square intersected by triangle",
+        "(d)": "Square with two small triangles inside"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series started in the Question Figures.",
+      "options": {
+        "(a)": "Bottom half shaded black",
+        "(b)": "Left half shaded black",
+        "(c)": "Top half shaded black",
+        "(d)": "Right half shaded black"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series started in the Question Figures.",
+      "options": {
+        "(a)": "Square containing a circle",
+        "(b)": "Square containing a circle with a diagonal line from top-left to bottom-right",
+        "(c)": "Square containing a circle with two diagonal lines",
+        "(d)": "Square containing a circle with four corner lines"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series started in the Question Figures.",
+      "options": {
+        "(a)": "Pattern (a)",
+        "(b)": "Pattern (b)",
+        "(c)": "Pattern (c)",
+        "(d)": "Pattern (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series started in the Question Figures.",
+      "options": {
+        "(a)": "Circle with arrow pointing up and line left",
+        "(b)": "Circle with arrow pointing left and line left",
+        "(c)": "Circle with two arrows pointing up and down",
+        "(d)": "Circle with arrow pointing up and line right"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series started in the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series started in the Question Figures.",
+      "options": {
+        "(a)": "Rectangle divided vertically",
+        "(b)": "Rectangle divided horizontally",
+        "(c)": "Rectangle with a diagonal line",
+        "(d)": "Rectangle divided by cross lines"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series started in the Question Figures.",
+      "options": {
+        "(a)": "Grid pattern (a)",
+        "(b)": "Grid pattern (b)",
+        "(c)": "Grid pattern (c)",
+        "(d)": "Grid pattern (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the correct figure from the Answer Figures that completes the series started in the Question Figures.",
+      "options": {
+        "(a)": "7-shape",
+        "(b)": "Left-pointing angle (<)",
+        "(c)": "Inverted V shape (^)",
+        "(d)": "V shape (v)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d12"
+      ],
+      "math_latex": []
+    }
+  ]
+}

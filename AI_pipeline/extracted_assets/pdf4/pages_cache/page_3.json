@@ -1,0 +1,290 @@
+{
+  "page_number": 3,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf4\\page_3.png",
+  "page_type": "questions",
+  "raw_text": "Solved Paper 2025 / 09\n\n128. How many different pairs of 1 girl and 1 boy each can possibly be formed from 4 girls and 3 boys?\n(a) 12\n(b) 7\n(c) 14\n(d) 11\n\n129. You may need one or more of the following operations to answer this question.\nThe 1st and 3rd symbols change places\nAll symbols reflect in the horizontal axis\nThe middle symbol rotates 90° anti-clockwise\nAll symbols change shading\nWhich of the images (i) to (iv) will go in the empty box?\nAnswer Figures\n(i) (ii) (iii) (iv)\n(a) (i)\n(b) (ii)\n(c) (iii)\n(d) (iv)\n\n130. If the 9th day of a month is 4 days earlier than Wednesday, what will be 20 day of the month?\n(a) Wednesday\n(b) Tuesday\n(c) Thursday\n(d) Monday\n\n131. A lady starts her journey facing the sun early in the morning. Given that the sun rises in the East, she then turns left and walks 2 km. After that, she turns left again and walks 3 km. Which direction is the lady facing now?\n(a) North\n(b) West\n(c) South\n(d) East\n\n132. Choose the odd pair.\n(a) Silver : Jewellery\n(b) Leather : Shoes\n(c) Cloth : Garments\n(d) Tools : Iron\n\n133. Select an image from the options which will replace the '?' in the given figure to complete the pattern.\nAnswer Figures\n(i) (ii) (iii) (iv)\n(a) (i)\n(b) (ii)\n(c) (iii)\n(d) (iv)\n\n134. Arrange the following words in English alphabetical order\nI. Tomato\nII. Turnip\nIII. Tangerine\nIV. Thyme\n(a) III, IV, I, II\n(b) IV, III, II, I\n(c) II, IV, I, III\n(d) I, III, IV, II\n\n135. Ajit moves towards South, walks some distance turns right and moves some steps. He again turns right. Which side is at the back of Ajit?\n(a) North\n(b) South\n(c) East\n(d) West\n\n136. In a park, four kids- Kohana, Lakshya, Manan and Niyati are sitting on four seats in a row. Kohana and Niyati are sitting beside Lakshya as neighbouring friends. Lakshya and Manan are sitting beside Niyati as neighbouring friends. Who is sitting next to Kohana?\n(a) Lakshya\n(b) Manan\n(c) Niyati\n(d) None of the above\n\n137. Find the missing number, if a certain rule is followed row-wise or column-wise.\n4 | 12 | 3\n20 | ? | 9\n5 | 15 | 3\n(a) 60\n(b) 420\n(c) 75\n(d) 180\n\n138. Cuboid is related to rectangle in the same way cone is related to .........\n(a) Line\n(b) Triangle\n(c) Square\n(d) Circle\n\n139. If 1st November 2024 was Friday, how many Monday were there in November 2024?\n(a) 4\n(b) 5\n(c) 3\n(d) Can't be determined\n\n140. A is B's brother. Ç is B's mother. D is C's father. E is D's mother. How is A related to E?\n(a) A is grand mother of E\n(b) A is grand daughter of E\n(c) A is grand son of E\n(d) A is great grandson of E\n\n141. Long is related to short in the same way as old is related to .........\n(a) Senior\n(b) Young\n(c) Women\n(d) Man",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "table_137",
+      "headers": [],
+      "rows": [
+        [
+          "4",
+          "12",
+          "3"
+        ],
+        [
+          "20",
+          "?",
+          "9"
+        ],
+        [
+          "5",
+          "15",
+          "3"
+        ]
+      ],
+      "markdown": "| 4 | 12 | 3 |\n| 20 | ? | 9 |\n| 5 | 15 | 3 |",
+      "caption": null
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p3_d_129_1",
+      "bounding_box_norm": [
+        159,
+        131,
+        246,
+        452
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "129",
+      "diagram_type": "illustration",
+      "visual_description": "Four visual operations illustrated: 1) 'The 1st and 3rd symbols change places', 2) 'All symbols reflect in the horizontal axis', 3) 'The middle symbol rotates 90° anti-clockwise', 4) 'All symbols change shading'."
+    },
+    {
+      "diagram_id": "p3_d_129_2",
+      "bounding_box_norm": [
+        280,
+        133,
+        355,
+        380
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "129",
+      "diagram_type": "illustration",
+      "visual_description": "Input symbols transition to output figures labeled (i), (ii), (iii), (iv) for choice selection."
+    },
+    {
+      "diagram_id": "p3_d_133_1",
+      "bounding_box_norm": [
+        680,
+        140,
+        815,
+        380
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "133",
+      "diagram_type": "grid",
+      "visual_description": "A square split into 4 quadrants with concentric circular quarter arcs and diagonal lines, with the bottom-right quadrant marked with a question mark '?', followed by four answer figure options (i), (ii), (iii), (iv)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "128",
+      "section_or_subject": null,
+      "question_text": "How many different pairs of 1 girl and 1 boy each can possibly be formed from 4 girls and 3 boys?",
+      "options": {
+        "a": "12",
+        "b": "7",
+        "c": "14",
+        "d": "11"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "129",
+      "section_or_subject": null,
+      "question_text": "You may need one or more of the following operations to answer this question.\n- The 1st and 3rd symbols change places\n- All symbols reflect in the horizontal axis\n- The middle symbol rotates 90° anti-clockwise\n- All symbols change shading\nWhich of the images (i) to (iv) will go in the empty box?",
+      "options": {
+        "a": "(i)",
+        "b": "(ii)",
+        "c": "(iii)",
+        "d": "(iv)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d_129_1",
+        "p3_d_129_2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "130",
+      "section_or_subject": null,
+      "question_text": "If the 9th day of a month is 4 days earlier than Wednesday, what will be 20 day of the month?",
+      "options": {
+        "a": "Wednesday",
+        "b": "Tuesday",
+        "c": "Thursday",
+        "d": "Monday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "131",
+      "section_or_subject": null,
+      "question_text": "A lady starts her journey facing the sun early in the morning. Given that the sun rises in the East, she then turns left and walks 2 km. After that, she turns left again and walks 3 km. Which direction is the lady facing now?",
+      "options": {
+        "a": "North",
+        "b": "West",
+        "c": "South",
+        "d": "East"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "132",
+      "section_or_subject": null,
+      "question_text": "Choose the odd pair.",
+      "options": {
+        "a": "Silver : Jewellery",
+        "b": "Leather : Shoes",
+        "c": "Cloth : Garments",
+        "d": "Tools : Iron"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "133",
+      "section_or_subject": null,
+      "question_text": "Select an image from the options which will replace the '?' in the given figure to complete the pattern.",
+      "options": {
+        "a": "(i)",
+        "b": "(ii)",
+        "c": "(iii)",
+        "d": "(iv)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p3_d_133_1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "134",
+      "section_or_subject": null,
+      "question_text": "Arrange the following words in English alphabetical order\nI. Tomato\nII. Turnip\nIII. Tangerine\nIV. Thyme",
+      "options": {
+        "a": "III, IV, I, II",
+        "b": "IV, III, II, I",
+        "c": "II, IV, I, III",
+        "d": "I, III, IV, II"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "135",
+      "section_or_subject": null,
+      "question_text": "Ajit moves towards South, walks some distance turns right and moves some steps. He again turns right. Which side is at the back of Ajit?",
+      "options": {
+        "a": "North",
+        "b": "South",
+        "c": "East",
+        "d": "West"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "136",
+      "section_or_subject": null,
+      "question_text": "In a park, four kids- Kohana, Lakshya, Manan and Niyati are sitting on four seats in a row. Kohana and Niyati are sitting beside Lakshya as neighbouring friends. Lakshya and Manan are sitting beside Niyati as neighbouring friends. Who is sitting next to Kohana?",
+      "options": {
+        "a": "Lakshya",
+        "b": "Manan",
+        "c": "Niyati",
+        "d": "None of the above"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "137",
+      "section_or_subject": null,
+      "question_text": "Find the missing number, if a certain rule is followed row-wise or column-wise.",
+      "options": {
+        "a": "60",
+        "b": "420",
+        "c": "75",
+        "d": "180"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "138",
+      "section_or_subject": null,
+      "question_text": "Cuboid is related to rectangle in the same way cone is related to .........",
+      "options": {
+        "a": "Line",
+        "b": "Triangle",
+        "c": "Square",
+        "d": "Circle"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "139",
+      "section_or_subject": null,
+      "question_text": "If 1st November 2024 was Friday, how many Monday were there in November 2024?",
+      "options": {
+        "a": "4",
+        "b": "5",
+        "c": "3",
+        "d": "Can't be determined"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "140",
+      "section_or_subject": null,
+      "question_text": "A is B's brother. Ç is B's mother. D is C's father. E is D's mother. How is A related to E?",
+      "options": {
+        "a": "A is grand mother of E",
+        "b": "A is grand daughter of E",
+        "c": "A is grand son of E",
+        "d": "A is great grandson of E"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "141",
+      "section_or_subject": null,
+      "question_text": "Long is related to short in the same way as old is related to .........",
+      "options": {
+        "a": "Senior",
+        "b": "Young",
+        "c": "Women",
+        "d": "Man"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

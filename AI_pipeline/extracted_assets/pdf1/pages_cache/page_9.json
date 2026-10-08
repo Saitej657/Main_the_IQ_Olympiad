@@ -1,0 +1,367 @@
+{
+  "page_number": 9,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_9.png",
+  "page_type": "questions",
+  "raw_text": "Number System / 07\n\n52. The sum of three consecutive, integers is 51. The middle one is RMS 2023\n(a) 14\n(b) 15\n(c) 16\n(d) 17\n\n53. The difference between the predecessor and the successor of one million is RMS 2023\n(a) 1\n(b) 2\n(c) 1000000\n(d) 1000001\n\n54. What is the difference between the place value and face value of 7 in 329075? RMS 2022\n(a) 63\n(b) 36\n(c) 49\n(d) 490\n\n55. Find the smallest 3-digits numbers which is completely divisible by 15? RMS 2022\n(a) 999\n(b) 101\n(c) 105\n(d) 909\n\n56. The smallest number of 5-digits formed with the digits 3, 0, 8, 4 and 1. RMS 2022\n(a) 10843\n(b) 10834\n(c) 10348\n(d) 18034\n\n57. The roman numeral of 67 is RMS 2022\n(a) XLVII\n(b) LXVII\n(c) XXVII\n(d) DXVII\n\n58. The least number of 5-digits, which has 123 as a factor is RMS 2022\n(a) 10037\n(b) 10086\n(c) 10081\n(d) 10063\n\n59. Sum of place values of the digit 8 in 896.368 is RMS 2022\n(a) 800.08\n(b) 800.008\n(c) 8/100\n(d) 8 + (8/100)\n\n60. There are XC students in Class 8th. XL students are absent today. How many students are present (in roman numeral)? RMS 2022\n(a) L\n(b) XL\n(c) LX\n(d) X\n\n61. Choose the correct option, if numbers are arranged in ascending order. RMS 2022\n52806, 52086, 52860, 52800, 58260\n(a) 52086, 52806, 52860, 52800, 58260\n(b) 52800, 52860, 52086, 58260, 52806\n(c) 52086, 52800, 52806, 52860, 58260\n(d) 52800, 52806, 52860, 52086, 58260\n\n62. Find the difference between the largest and smallest number of five digit? RMS 2022\n(a) 99999\n(b) 98999\n(c) 89899\n(d) 89999\n\n63. 50 times of century is equal to RMS 2022\n(a) 500\n(b) 5000\n(c) 50000\n(d) 50\n\n64. Find the sum of all numbers less than 27 which are divisible by 9. RMS 2021, RMS 2020, RMS 2019\n(a) 18\n(b) 54\n(c) 27\n(d) 36\n\n65. A number is reduced by 5 and then multiplied by 3, the result is 111. Find the number. RMS 2021\n(a) 40\n(b) 35\n(c) 45\n(d) 42\n\n66. Write roman numerals DXLIX in Arabic numerals. RMS 2021\n(a) 596\n(b) 549\n(c) 569\n(d) 469\n\n67. Which of the following option is correct? RMS 2021\n(i) If the number is divisible by 3, it must be divisible by 9.\n(ii) If the number is divisible by 8, it must be divisible by 4.\n(a) Both (i) and (ii) are true\n(b) (i) true and (ii) false\n(c) (i) false and (ii) true\n(d) Both (i) and (ii) are false\n\n68. If the divisor is 51, quotient is 16 and the dividend is 843, then find the remainder? RMS 2021\n(a) 17\n(b) 47\n(c) 37\n(d) 27\n\n69. On dividing a number by 19, the quotient was 5 and remainder is also 5. Find the number. RMS 2021\n(a) 90\n(b) 95\n(c) 105\n(d) 100\n\n70. Which of the numbers are twin prime? RMS 2021\n(a) (5, 7)\n(b) (18, 25)\n(c) (11, 17)\n(d) (23, 62)\n\n71. The sum of the smallest even and smallest odd prime number is RMS 2021, 2020, 2019, 2018\n(a) a composite number\n(b) an even number\n(c) a prime number\n(d) None of these\n\n72. What least value must be given to *, so that the number 3*63504 is divisible by 11? RMS 2021, 2018\n(a) 0\n(b) 2\n(c) 3\n(d) 4\n\n73. The sum of the smallest and greatest five digits numbers formed by the digits 5, 0, 8, 9, 2 is RMS 2021, 2020, 2018\n(a) 20589\n(b) 98520\n(c) 101109\n(d) 119109\n\n74. The place value of 5 in 678.765 is RMS 2021\n(a) 5/100\n(b) 5/10\n(c) 5/1000\n(d) 50",
+  "math_latex": [
+    "8 + (8/100)",
+    "\\frac{5}{100}",
+    "\\frac{5}{10}",
+    "\\frac{5}{1000}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "52",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of three consecutive, integers is 51. The middle one is",
+      "options": {
+        "a": "14",
+        "b": "15",
+        "c": "16",
+        "d": "17"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": "Mathematics",
+      "question_text": "The difference between the predecessor and the successor of one million is",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "1000000",
+        "d": "1000001"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the difference between the place value and face value of 7 in 329075?",
+      "options": {
+        "a": "63",
+        "b": "36",
+        "c": "49",
+        "d": "490"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the smallest 3-digits numbers which is completely divisible by 15?",
+      "options": {
+        "a": "999",
+        "b": "101",
+        "c": "105",
+        "d": "909"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": "Mathematics",
+      "question_text": "The smallest number of 5-digits formed with the digits 3, 0, 8, 4 and 1.",
+      "options": {
+        "a": "10843",
+        "b": "10834",
+        "c": "10348",
+        "d": "18034"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": "Mathematics",
+      "question_text": "The roman numeral of 67 is",
+      "options": {
+        "a": "XLVII",
+        "b": "LXVII",
+        "c": "XXVII",
+        "d": "DXVII"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": "Mathematics",
+      "question_text": "The least number of 5-digits, which has 123 as a factor is",
+      "options": {
+        "a": "10037",
+        "b": "10086",
+        "c": "10081",
+        "d": "10063"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": "Mathematics",
+      "question_text": "Sum of place values of the digit 8 in 896.368 is",
+      "options": {
+        "a": "800.08",
+        "b": "800.008",
+        "c": "8/100",
+        "d": "8 + (8/100)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 + (8/100)"
+      ]
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": "Mathematics",
+      "question_text": "There are XC students in Class 8th. XL students are absent today. How many students are present (in roman numeral)?",
+      "options": {
+        "a": "L",
+        "b": "XL",
+        "c": "LX",
+        "d": "X"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": "Mathematics",
+      "question_text": "Choose the correct option, if numbers are arranged in ascending order.\n52806, 52086, 52860, 52800, 58260",
+      "options": {
+        "a": "52086, 52806, 52860, 52800, 58260",
+        "b": "52800, 52860, 52086, 58260, 52806",
+        "c": "52086, 52800, 52806, 52860, 58260",
+        "d": "52800, 52806, 52860, 52086, 58260"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the difference between the largest and smallest number of five digit?",
+      "options": {
+        "a": "99999",
+        "b": "98999",
+        "c": "89899",
+        "d": "89999"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": "Mathematics",
+      "question_text": "50 times of century is equal to",
+      "options": {
+        "a": "500",
+        "b": "5000",
+        "c": "50000",
+        "d": "50"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the sum of all numbers less than 27 which are divisible by 9.",
+      "options": {
+        "a": "18",
+        "b": "54",
+        "c": "27",
+        "d": "36"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "65",
+      "section_or_subject": "Mathematics",
+      "question_text": "A number is reduced by 5 and then multiplied by 3, the result is 111. Find the number.",
+      "options": {
+        "a": "40",
+        "b": "35",
+        "c": "45",
+        "d": "42"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "66",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write roman numerals DXLIX in Arabic numerals.",
+      "options": {
+        "a": "596",
+        "b": "549",
+        "c": "569",
+        "d": "469"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "67",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following option is correct?\n(i) If the number is divisible by 3, it must be divisible by 9.\n(ii) If the number is divisible by 8, it must be divisible by 4.",
+      "options": {
+        "a": "Both (i) and (ii) are true",
+        "b": "(i) true and (ii) false",
+        "c": "(i) false and (ii) true",
+        "d": "Both (i) and (ii) are false"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "68",
+      "section_or_subject": "Mathematics",
+      "question_text": "If the divisor is 51, quotient is 16 and the dividend is 843, then find the remainder?",
+      "options": {
+        "a": "17",
+        "b": "47",
+        "c": "37",
+        "d": "27"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "69",
+      "section_or_subject": "Mathematics",
+      "question_text": "On dividing a number by 19, the quotient was 5 and remainder is also 5. Find the number.",
+      "options": {
+        "a": "90",
+        "b": "95",
+        "c": "105",
+        "d": "100"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "70",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the numbers are twin prime?",
+      "options": {
+        "a": "(5, 7)",
+        "b": "(18, 25)",
+        "c": "(11, 17)",
+        "d": "(23, 62)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "71",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of the smallest even and smallest odd prime number is",
+      "options": {
+        "a": "a composite number",
+        "b": "an even number",
+        "c": "a prime number",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "72",
+      "section_or_subject": "Mathematics",
+      "question_text": "What least value must be given to *, so that the number 3*63504 is divisible by 11?",
+      "options": {
+        "a": "0",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "73",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of the smallest and greatest five digits numbers formed by the digits 5, 0, 8, 9, 2 is",
+      "options": {
+        "a": "20589",
+        "b": "98520",
+        "c": "101109",
+        "d": "119109"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "74",
+      "section_or_subject": "Mathematics",
+      "question_text": "The place value of 5 in 678.765 is",
+      "options": {
+        "a": "\\frac{5}{100}",
+        "b": "\\frac{5}{10}",
+        "c": "\\frac{5}{1000}",
+        "d": "50"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{5}{100}",
+        "\\frac{5}{10}",
+        "\\frac{5}{1000}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4347 @@
+{
+  "paper_id": "3e259acbac334daf9b4bb750",
+  "title": "Test Olympiad Paper",
+  "target_audience": "Classes 7–12",
+  "total_questions": 50,
+  "total_marks": 100,
+  "duration_minutes": 90,
+  "marks_per_question": 2,
+  "questions": [
+    {
+      "question_id": "THINK_001",
+      "section": "THINK",
+      "cognitive_skill": "Spatial Rotation",
+      "construction_type": "Visual series with two simultaneous transforms",
+      "difficulty": "easy",
+      "question": "Each cross figure follows the same hidden rule relating the outer numbers to the centre.\n\nExample 1: outer numbers 9, 6, 5, 5 → centre 25\nExample 2: outer numbers 8, 6, 6, 9 → centre 29\n\nUsing the same rule, what is the centre number when the outer numbers are 8, 4, 2, 5?",
+      "options": {
+        "A": "18",
+        "B": "15",
+        "C": "19",
+        "D": "20"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: From the examples, the centre equals the sum of the outer numbers.\nStep 2: Sum = 19 = 19.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "pattern",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\THINK_001.png",
+        "description": "cross find-the-rule puzzle with examples and a question figure",
+        "alt_text": "Figure for question 1",
+        "labels": [],
+        "spec": {
+          "kind": "shape_number",
+          "data": {
+            "shape": "cross",
+            "examples": [
+              {
+                "corners": [
+                  9,
+                  6,
+                  5,
+                  5
+                ],
+                "centre": 25
+              },
+              {
+                "corners": [
+                  8,
+                  6,
+                  6,
+                  9
+                ],
+                "centre": 29
+              }
+            ],
+            "ask_corners": [
+              8,
+              4,
+              2,
+              5
+            ],
+            "centre": "?",
+            "answer_centre": 19
+          },
+          "title": "",
+          "ylabel": "",
+          "categories": [],
+          "values": []
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 55,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": false,
+            "multi_data": true,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "33266dde5fa9e4b735ffab3f5a9925f97c2c6ff1859410a9d70a56c7bd80f29c",
+      "q_number": 1,
+      "topic": "Shape-Number Puzzle (Hexagon)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:57.427348+00:00",
+      "text": "Each cross figure follows the same hidden rule relating the outer numbers to the centre.\n\nExample 1: outer numbers 9, 6, 5, 5 → centre 25\nExample 2: outer numbers 8, 6, 6, 9 → centre 29\n\nUsing the same rule, what is the centre number when the outer numbers are 8, 4, 2, 5?",
+      "questionText": "Each cross figure follows the same hidden rule relating the outer numbers to the centre.\n\nExample 1: outer numbers 9, 6, 5, 5 → centre 25\nExample 2: outer numbers 8, 6, 6, 9 → centre 29\n\nUsing the same rule, what is the centre number when the outer numbers are 8, 4, 2, 5?",
+      "explanation": "Step 1: From the examples, the centre equals the sum of the outer numbers.\nStep 2: Sum = 19 = 19.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "THINK_002",
+      "section": "THINK",
+      "cognitive_skill": "Two-Constraint Counting",
+      "construction_type": "Shape-number with undisclosed operator",
+      "difficulty": "medium",
+      "question": "A one-pass encoder multiplies an input by 3 and then adds 2. The final encoded output is 29. What value must the original input have been?",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "9",
+        "D": "11"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Reverse the add: 29 − 2 = 27.\nStep 2: Reverse the multiply: 27 ÷ 3 = 9.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "FAIL",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 26,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "FAIL",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 1 [Alignment]: Question content lacks core cognitive markers for section 'THINK'. Expected keywords related to ['pattern', 'sequence', 'next figure', 'logic'].",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "54cd3def0c570de7377aba6f9682141df4badd5a600036a2017b1be2cb45fea7",
+      "q_number": 2,
+      "topic": "Repeated Operations (Number Machine Inverse)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:57.436236+00:00",
+      "text": "A one-pass encoder multiplies an input by 3 and then adds 2. The final encoded output is 29. What value must the original input have been?",
+      "questionText": "A one-pass encoder multiplies an input by 3 and then adds 2. The final encoded output is 29. What value must the original input have been?",
+      "explanation": "Step 1: Reverse the add: 29 − 2 = 27.\nStep 2: Reverse the multiply: 27 ÷ 3 = 9.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "THINK_003",
+      "section": "THINK",
+      "cognitive_skill": "Visual Series Transform",
+      "construction_type": "Incomplete ranking with one missing relation",
+      "difficulty": "easy",
+      "question": "Find the next term in the number pattern:\n2, 4, 8, 14, 22, … ?",
+      "options": {
+        "A": "34",
+        "B": "32",
+        "C": "30",
+        "D": "33"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: The differences grow by 2 each time, starting at +2.\nStep 2: Next difference = 10; next term = 22 + 10 = 32.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 15,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": false,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but predicted 'easy'. Hard needs multi-condition / nested / non-obvious strategy (Class-7 math only).",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "c287a19b21ec57b0543d3e54162288ab20b797ab03f9a91067e0405a2e2e9154",
+      "q_number": 3,
+      "topic": "Number Sequences and Patterns",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:57.443448+00:00",
+      "text": "Find the next term in the number pattern:\n2, 4, 8, 14, 22, … ?",
+      "questionText": "Find the next term in the number pattern:\n2, 4, 8, 14, 22, … ?",
+      "explanation": "Step 1: The differences grow by 2 each time, starting at +2.\nStep 2: Next difference = 10; next term = 22 + 10 = 32.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "THINK_004",
+      "section": "THINK",
+      "cognitive_skill": "Pattern Deduction",
+      "construction_type": "Hidden growing-difference sequence (rule not stated)",
+      "difficulty": "medium",
+      "question": "A number leaves remainder 6 when divided by 7. If that number is 90, what remainder does (90 × 2 + 3) leave when divided by 7?",
+      "options": {
+        "A": "4",
+        "B": "1",
+        "C": "6",
+        "D": "2"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: 90 × 2 + 3 = 183.\nStep 2: 183 ÷ 7 leaves remainder 1.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "FAIL",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 3,
+            "has_nested": false,
+            "word_count": 27,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "FAIL",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 2 [Solvability]: Arithmetic error detected: '2 + 3 = 183' (actual value is 5.0, not 183.0)",
+            "Gate 2 [Arithmetic]: Arithmetic error detected: '2 + 3 = 183' (actual value is 5.0, not 183.0)",
+            "Independent verifier [Arithmetic]: Arithmetic error detected: '2 + 3 = 183' (actual value is 5.0, not 183.0)",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "b94a78bda9e6476bebb8b16dc70dbaef49be5fdcce4915792229f443830be0ee",
+      "q_number": 4,
+      "topic": "Number Properties (Divisibility and Remainders)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:57.449397+00:00",
+      "text": "A number leaves remainder 6 when divided by 7. If that number is 90, what remainder does (90 × 2 + 3) leave when divided by 7?",
+      "questionText": "A number leaves remainder 6 when divided by 7. If that number is 90, what remainder does (90 × 2 + 3) leave when divided by 7?",
+      "explanation": "Step 1: 90 × 2 + 3 = 183.\nStep 2: 183 ÷ 7 leaves remainder 1.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "THINK_005",
+      "section": "THINK",
+      "cognitive_skill": "Hidden Number Rule",
+      "construction_type": "Interleaved two-rule sequence",
+      "difficulty": "medium",
+      "question": "A club has 7 members including Sara and Pia. How many 3-member teams can be formed if Sara must be included and Pia must be excluded?",
+      "options": {
+        "A": "10",
+        "B": "14",
+        "C": "13",
+        "D": "7"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Fix Sara on the team and remove Pia from the pool → 5 members left to fill 2 seat(s).\nStep 2: Number of teams = C(5, 2) = 10.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 26,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "59da06a38ba2b4ef0051a59bf31dabc438d2bd009c9f084c28ae442d2862b2cb",
+      "q_number": 5,
+      "topic": "Counting and Combinations (With Restriction)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:57.457156+00:00",
+      "text": "A club has 7 members including Sara and Pia. How many 3-member teams can be formed if Sara must be included and Pia must be excluded?",
+      "questionText": "A club has 7 members including Sara and Pia. How many 3-member teams can be formed if Sara must be included and Pia must be excluded?",
+      "explanation": "Step 1: Fix Sara on the team and remove Pia from the pool → 5 members left to fill 2 seat(s).\nStep 2: Number of teams = C(5, 2) = 10.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "THINK_006",
+      "section": "THINK",
+      "cognitive_skill": "Figure Invariance",
+      "construction_type": "Counting with inclusion AND exclusion",
+      "difficulty": "medium",
+      "question": "Look at the figure: a square with both diagonals drawn. How many triangles are there? What value must the complete triangle-or-square count be?",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "9",
+        "D": "7"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: The diagonals make 4 small triangles meeting at the centre.\nStep 2: Adjacent pairs form 4 larger triangles.\nStep 3: Total = 4 + 4 = 8.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "pattern",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\THINK_006.png",
+        "description": "Counting figures diagram (square_diagonals)",
+        "alt_text": "Figure for question 6",
+        "labels": [],
+        "spec": {
+          "kind": "counting_figures",
+          "data": {
+            "style": "square_diagonals"
+          },
+          "title": "",
+          "ylabel": "",
+          "categories": [],
+          "values": []
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 3,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 23,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": true,
+            "multi_data": true,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "b03a7fc0d6c202912d1e89ba9d34d442cb030ffd3036d1a0337a78c31cb258ce",
+      "q_number": 6,
+      "topic": "Visual Puzzle: Counting Figures",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:57.791999+00:00",
+      "text": "Look at the figure: a square with both diagonals drawn. How many triangles are there? What value must the complete triangle-or-square count be?",
+      "questionText": "Look at the figure: a square with both diagonals drawn. How many triangles are there? What value must the complete triangle-or-square count be?",
+      "explanation": "Step 1: The diagonals make 4 small triangles meeting at the centre.\nStep 2: Adjacent pairs form 4 larger triangles.\nStep 3: Total = 4 + 4 = 8.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "THINK_007",
+      "section": "THINK",
+      "cognitive_skill": "Incomplete Ranking",
+      "construction_type": "Number machine applied twice",
+      "difficulty": "medium",
+      "question": "Three views of the same die are shown. Which number is on the face opposite 3? What value must lie on the hidden opposite face?",
+      "options": {
+        "A": "5",
+        "B": "3",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: From the three views, list faces adjacent to 3.\nStep 2: The only face never adjacent to 3 among 1–6 is 4.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "pattern",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\THINK_007.png",
+        "description": "Three orthographic views of the same die",
+        "alt_text": "Figure for question 7",
+        "labels": [],
+        "spec": {
+          "kind": "dice_views",
+          "data": {
+            "view1": {
+              "front": 1,
+              "top": 2,
+              "right": 3
+            },
+            "view2": {
+              "front": 6,
+              "top": 2,
+              "right": 4
+            },
+            "view3": {
+              "front": 1,
+              "top": 3,
+              "right": 5
+            },
+            "ask_opposite_of": 3
+          },
+          "title": "",
+          "ylabel": "",
+          "categories": [],
+          "values": []
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 25,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": true,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "f7f3fdf26c8b5fb68177d811d7d3db663fa1664eea17fbc24fcaa975572141a9",
+      "q_number": 7,
+      "topic": "Visual Puzzle: Dice",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:58.213840+00:00",
+      "text": "Three views of the same die are shown. Which number is on the face opposite 3? What value must lie on the hidden opposite face?",
+      "questionText": "Three views of the same die are shown. Which number is on the face opposite 3? What value must lie on the hidden opposite face?",
+      "explanation": "Step 1: From the three views, list faces adjacent to 3.\nStep 2: The only face never adjacent to 3 among 1–6 is 4.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "THINK_008",
+      "section": "THINK",
+      "cognitive_skill": "Spatial Rotation",
+      "construction_type": "Visual series with two simultaneous transforms",
+      "difficulty": "hard",
+      "question": "Bala finished first and Chetan finished last. Exactly one runner finished between Asha and Farah. Asha finished before Farah. Bala and Chetan must not be together in the middle two places. Who finished second?",
+      "options": {
+        "A": "Chetan",
+        "B": "Bala",
+        "C": "Farah",
+        "D": "Asha"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: The finishing order is Bala > Asha > Farah > Chetan (first to last).\nStep 2: Second place is Asha.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "hard",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 34,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": true,
+            "predicted": "hard"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "84cf7bcf2c65791ddb6644adea4427e6907950eac335734d555a3bda8faecfe2",
+      "q_number": 8,
+      "topic": "Ordering and Arrangement Logic",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:58.222375+00:00",
+      "text": "Bala finished first and Chetan finished last. Exactly one runner finished between Asha and Farah. Asha finished before Farah. Bala and Chetan must not be together in the middle two places. Who finished second?",
+      "questionText": "Bala finished first and Chetan finished last. Exactly one runner finished between Asha and Farah. Asha finished before Farah. Bala and Chetan must not be together in the middle two places. Who finished second?",
+      "explanation": "Step 1: The finishing order is Bala > Asha > Farah > Chetan (first to last).\nStep 2: Second place is Asha.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "THINK_009",
+      "section": "THINK",
+      "cognitive_skill": "Two-Constraint Counting",
+      "construction_type": "Shape-number with undisclosed operator",
+      "difficulty": "easy",
+      "question": "How many matchsticks are needed to make 4 equal squares placed side by side in a single row (as shown)?",
+      "options": {
+        "A": "10",
+        "B": "14",
+        "C": "13",
+        "D": "18"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: The first square needs 4 matchsticks.\nStep 2: Each extra square shares one side and needs 3 more.\nStep 3: Total = 4 + 3×(4-1) = 13.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "pattern",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\THINK_009.png",
+        "description": "Matchstick pattern: row with 4 squares",
+        "alt_text": "Figure for question 9",
+        "labels": [],
+        "spec": {
+          "kind": "matchstick",
+          "data": {
+            "squares": 4,
+            "layout": "row"
+          },
+          "title": "",
+          "ylabel": "",
+          "categories": [],
+          "values": []
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 3,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 20,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": false,
+            "multi_data": true,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "ee8cf08acfa845bdd6cc8a89e24d2e24435a0a50ce84d901c8b3ab5a305a5442",
+      "q_number": 9,
+      "topic": "Visual Puzzle: Matchstick Patterns",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:58.413385+00:00",
+      "text": "How many matchsticks are needed to make 4 equal squares placed side by side in a single row (as shown)?",
+      "questionText": "How many matchsticks are needed to make 4 equal squares placed side by side in a single row (as shown)?",
+      "explanation": "Step 1: The first square needs 4 matchsticks.\nStep 2: Each extra square shares one side and needs 3 more.\nStep 3: Total = 4 + 3×(4-1) = 13.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "THINK_010",
+      "section": "THINK",
+      "cognitive_skill": "Visual Series Transform",
+      "construction_type": "Incomplete ranking with one missing relation",
+      "difficulty": "medium",
+      "question": "A one-pass encoder multiplies an input by 4 and then adds 8. The final encoded output is 20. What value must the original input have been?",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "1",
+        "D": "6"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Reverse the add: 20 − 8 = 12.\nStep 2: Reverse the multiply: 12 ÷ 4 = 3.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "FAIL",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 26,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "FAIL",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 1 [Alignment]: Question content lacks core cognitive markers for section 'THINK'. Expected keywords related to ['pattern', 'sequence', 'next figure', 'logic'].",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "c6116423c9885425f789388edd763506782063909539ddebe7c9926809a7ac79",
+      "q_number": 10,
+      "topic": "Function Machine Inverse",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:58.418381+00:00",
+      "text": "A one-pass encoder multiplies an input by 4 and then adds 8. The final encoded output is 20. What value must the original input have been?",
+      "questionText": "A one-pass encoder multiplies an input by 4 and then adds 8. The final encoded output is 20. What value must the original input have been?",
+      "explanation": "Step 1: Reverse the add: 20 − 8 = 12.\nStep 2: Reverse the multiply: 12 ÷ 4 = 3.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "ANALYSE_011",
+      "section": "ANALYSE",
+      "cognitive_skill": "Conditional Comparison",
+      "construction_type": "Table → derived metric (not a raw cell lookup)",
+      "difficulty": "hard",
+      "question": "A collection of 74 items is classified as:\n\n| Type | Set A | Set B |\n| :--- | :---: | :---: |\n| Fiction | 35 | 10 |\n| Non-Fiction | 23 | 6 |\n\nIf 10 Fiction items are recategorised as Non-Fiction, what is the new Non-Fiction percentage of all items?",
+      "options": {
+        "A": "59 %",
+        "B": "53 %",
+        "C": "43 %",
+        "D": "48 %"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Original Non-Fiction = 29; after shift = 39.\nStep 2: Total stays 74; percentage = 39/74×100% ≈ 53%.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "FAIL",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "hard",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 55,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": true,
+            "hard_cues": true,
+            "predicted": "hard"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "FAIL",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 2 [Solver/verification-final]: computed 39.0, but no option matches.",
+            "Independent verifier [Solver/verification-final]: computed 39.0, but no option matches.",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "f81dfed8f9c4a66395e808c6b7289f88d1f51631a3c6753fb362804c8224703e",
+      "q_number": 11,
+      "topic": "Mean / distribution tables | skill=Conditional Comparison | construction=Table → derived metric (not a raw cell lookup)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:58.424280+00:00",
+      "text": "A collection of 74 items is classified as:\n\n| Type | Set A | Set B |\n| :--- | :---: | :---: |\n| Fiction | 35 | 10 |\n| Non-Fiction | 23 | 6 |\n\nIf 10 Fiction items are recategorised as Non-Fiction, what is the new Non-Fiction percentage of all items?",
+      "questionText": "A collection of 74 items is classified as:\n\n| Type | Set A | Set B |\n| :--- | :---: | :---: |\n| Fiction | 35 | 10 |\n| Non-Fiction | 23 | 6 |\n\nIf 10 Fiction items are recategorised as Non-Fiction, what is the new Non-Fiction percentage of all items?",
+      "explanation": "Step 1: Original Non-Fiction = 29; after shift = 39.\nStep 2: Total stays 74; percentage = 39/74×100% ≈ 53%.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "ANALYSE_012",
+      "section": "ANALYSE",
+      "cognitive_skill": "Multi-row Filter",
+      "construction_type": "Path table: net displacement, not last cell",
+      "difficulty": "medium",
+      "question": "A vehicle travels at 37 km/h for 3 h, then at 56 km/h for 2 h, then rests 1 h. What is the average speed for the whole time including the rest (nearest whole km/h)?",
+      "options": {
+        "A": "37 km/h",
+        "B": "47 km/h",
+        "C": "34 km/h",
+        "D": "43 km/h"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Distance = 223 km; total time = 6 h.\nStep 2: Average speed ≈ 37 km/h.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 35,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "8e7e714160381ba6d75789ed2514afe41b3d33c1ecf6a86b835f8f293d3f8217",
+      "q_number": 12,
+      "topic": "Bar/table derived comparison | skill=Multi-row Filter | construction=Path table: net displacement, not last cell",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:58.435075+00:00",
+      "text": "A vehicle travels at 37 km/h for 3 h, then at 56 km/h for 2 h, then rests 1 h. What is the average speed for the whole time including the rest (nearest whole km/h)?",
+      "questionText": "A vehicle travels at 37 km/h for 3 h, then at 56 km/h for 2 h, then rests 1 h. What is the average speed for the whole time including the rest (nearest whole km/h)?",
+      "explanation": "Step 1: Distance = 223 km; total time = 6 h.\nStep 2: Average speed ≈ 37 km/h.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "ANALYSE_013",
+      "section": "ANALYSE",
+      "cognitive_skill": "Path Aggregation",
+      "construction_type": "Read a chart then compute a gap or mean",
+      "difficulty": "medium",
+      "question": "The bar chart shows kits assembled in a weekend workshop for Chetan (20), Leela (11), Gita (5), and Pia (9).\n\nIf Pia is excluded, what is the whole-number mean of the remaining three?",
+      "options": {
+        "A": "22",
+        "B": "6",
+        "C": "18",
+        "D": "12"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Remaining values [20, 11, 5] sum to 36.\nStep 2: Mean = 12.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "chart",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\ANALYSE_013.png",
+        "description": "Bar chart of kits assembled for Chetan, Leela, Gita, Pia",
+        "alt_text": "Figure for question 13",
+        "labels": [
+          "Chetan",
+          "Leela",
+          "Gita",
+          "Pia"
+        ],
+        "spec": {
+          "kind": "chart_bar",
+          "data": {
+            "categories": [
+              "Chetan",
+              "Leela",
+              "Gita",
+              "Pia"
+            ],
+            "values": [
+              20,
+              11,
+              5,
+              9
+            ],
+            "title": "Kits Assembled — Weekend Workshop",
+            "ylabel": "Kits Assembled"
+          },
+          "title": "Kits Assembled — Weekend Workshop",
+          "ylabel": "Kits Assembled",
+          "categories": [
+            "Chetan",
+            "Leela",
+            "Gita",
+            "Pia"
+          ],
+          "values": [
+            20,
+            11,
+            5,
+            9
+          ]
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 33,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": true,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but predicted 'medium' without hard cues. Add an extra constraint, exclusion, or nested case.",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "c36d06521eae21db3d9685ebe473f16b9254f5d9b574fc933fc3dbabf36ee196",
+      "q_number": 13,
+      "topic": "Rate over intervals | skill=Path Aggregation | construction=Read a chart then compute a gap or mean",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:58.757263+00:00",
+      "text": "The bar chart shows kits assembled in a weekend workshop for Chetan (20), Leela (11), Gita (5), and Pia (9).\n\nIf Pia is excluded, what is the whole-number mean of the remaining three?",
+      "questionText": "The bar chart shows kits assembled in a weekend workshop for Chetan (20), Leela (11), Gita (5), and Pia (9).\n\nIf Pia is excluded, what is the whole-number mean of the remaining three?",
+      "explanation": "Step 1: Remaining values [20, 11, 5] sum to 36.\nStep 2: Mean = 12.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "ANALYSE_014",
+      "section": "ANALYSE",
+      "cognitive_skill": "Rate from Intervals",
+      "construction_type": "Filter rows by a compound condition",
+      "difficulty": "medium",
+      "question": "Score distribution of 17 students:\n\n| Score | Students |\n| :---: | :---: |\n| 2 | 2 |\n| 3 | 3 |\n| 4 | 5 |\n| 5 | 7 |\n\nWhat value must the mean score be?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "4",
+        "D": "6"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Total points = 68.\nStep 2: Mean = 68/17 = 4.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 42,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": true,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "484bd2a45362e0eac8e884d7e6d54fbe9417b62560f15a40c1c9d066af03926f",
+      "q_number": 14,
+      "topic": "Venn / set counts | skill=Rate from Intervals | construction=Filter rows by a compound condition",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:58.767821+00:00",
+      "text": "Score distribution of 17 students:\n\n| Score | Students |\n| :---: | :---: |\n| 2 | 2 |\n| 3 | 3 |\n| 4 | 5 |\n| 5 | 7 |\n\nWhat value must the mean score be?",
+      "questionText": "Score distribution of 17 students:\n\n| Score | Students |\n| :---: | :---: |\n| 2 | 2 |\n| 3 | 3 |\n| 4 | 5 |\n| 5 | 7 |\n\nWhat value must the mean score be?",
+      "explanation": "Step 1: Total points = 68.\nStep 2: Mean = 68/17 = 4.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "ANALYSE_015",
+      "section": "ANALYSE",
+      "cognitive_skill": "Derived Quantity",
+      "construction_type": "Compare two aggregates, not two cells",
+      "difficulty": "hard",
+      "question": "A courier bot starts at (2, 3) and follows these moves:\n\n| Move | Direction | Distance |\n| :---: | :---: | :---: |\n| Move 1 | Right | 4 units |\n| Move 2 | Left | 2 units |\n| Move 3 | Left | 5 units |\n| Move 4 | Up | 2 units |\n\nWhat single extra move returns it to the start? If none, choose 'Cannot return in one axis-aligned move'.",
+      "options": {
+        "A": "Down 2",
+        "B": "Left 3",
+        "C": "Right 3",
+        "D": "Cannot return in one axis-aligned move"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Net displacement from start is (-3, 2).\nStep 2: A single axis-aligned undo exists only if one of dx, dy is 0.\nStep 3: The matching extra move is Cannot return in one axis-aligned move.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "hard",
+          "difficulty_features": {
+            "step_count": 3,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 79,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": true,
+            "hard_cues": true,
+            "predicted": "hard"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "fa38e9c67b0744c09a35f7999f50ef55eda31bf99d64ca9d73cbb22f4c23960f",
+      "q_number": 15,
+      "topic": "Path / move aggregation | skill=Derived Quantity | construction=Compare two aggregates, not two cells",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:58.924508+00:00",
+      "text": "A courier bot starts at (2, 3) and follows these moves:\n\n| Move | Direction | Distance |\n| :---: | :---: | :---: |\n| Move 1 | Right | 4 units |\n| Move 2 | Left | 2 units |\n| Move 3 | Left | 5 units |\n| Move 4 | Up | 2 units |\n\nWhat single extra move returns it to the start? If none, choose 'Cannot return in one axis-aligned move'.",
+      "questionText": "A courier bot starts at (2, 3) and follows these moves:\n\n| Move | Direction | Distance |\n| :---: | :---: | :---: |\n| Move 1 | Right | 4 units |\n| Move 2 | Left | 2 units |\n| Move 3 | Left | 5 units |\n| Move 4 | Up | 2 units |\n\nWhat single extra move returns it to the start? If none, choose 'Cannot return in one axis-aligned move'.",
+      "explanation": "Step 1: Net displacement from start is (-3, 2).\nStep 2: A single axis-aligned undo exists only if one of dx, dy is 0.\nStep 3: The matching extra move is Cannot return in one axis-aligned move.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "ANALYSE_016",
+      "section": "ANALYSE",
+      "cognitive_skill": "Set Intersection",
+      "construction_type": "Table → derived metric (not a raw cell lookup)",
+      "difficulty": "medium",
+      "question": "The table records noise level (dB) across the day:\n\n| Time | Value |\n| :--- | :---: |\n| 8 AM | 14 |\n| 10 AM | 10 |\n| 12 PM | 11 |\n| 2 PM | 19 |\n| 4 PM | 17 |\n\nWhat value must the greatest 2-hour increase be, and during which interval did it occur? Choose the interval.",
+      "options": {
+        "A": "8 AM to 10 AM",
+        "B": "10 AM to 12 PM",
+        "C": "12 PM to 2 PM",
+        "D": "2 PM to 4 PM"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Changes = [-4, 1, 8, -2].\nStep 2: Largest increase is 8 during 12 PM to 2 PM.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 67,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": true,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "73123d23b073ecbbaaabc39d58ffa05355e662d4635b34cf57a8ca803f5be830",
+      "q_number": 16,
+      "topic": "Two-column conditional scan | skill=Set Intersection | construction=Table → derived metric (not a raw cell lookup)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.081848+00:00",
+      "text": "The table records noise level (dB) across the day:\n\n| Time | Value |\n| :--- | :---: |\n| 8 AM | 14 |\n| 10 AM | 10 |\n| 12 PM | 11 |\n| 2 PM | 19 |\n| 4 PM | 17 |\n\nWhat value must the greatest 2-hour increase be, and during which interval did it occur? Choose the interval.",
+      "questionText": "The table records noise level (dB) across the day:\n\n| Time | Value |\n| :--- | :---: |\n| 8 AM | 14 |\n| 10 AM | 10 |\n| 12 PM | 11 |\n| 2 PM | 19 |\n| 4 PM | 17 |\n\nWhat value must the greatest 2-hour increase be, and during which interval did it occur? Choose the interval.",
+      "explanation": "Step 1: Changes = [-4, 1, 8, -2].\nStep 2: Largest increase is 8 during 12 PM to 2 PM.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "ANALYSE_017",
+      "section": "ANALYSE",
+      "cognitive_skill": "Conditional Comparison",
+      "construction_type": "Path table: net displacement, not last cell",
+      "difficulty": "easy",
+      "question": "Refer to the figure of output index for four units (Summit=55, Nimbus=73, Pulse=54, Atlas=57). How many units scored strictly above the mean of the four values?",
+      "options": {
+        "A": "1",
+        "B": "5",
+        "C": "7",
+        "D": "11"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Mean = (55+73+54+57)/4 = 59.75.\nStep 2: Units above mean: Nimbus → count 1.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "chart",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\ANALYSE_017.png",
+        "description": "Bar chart of output index",
+        "alt_text": "Figure for question 17",
+        "labels": [
+          "Summit",
+          "Nimbus",
+          "Pulse",
+          "Atlas"
+        ],
+        "spec": {
+          "kind": "chart_bar",
+          "data": {
+            "categories": [
+              "Summit",
+              "Nimbus",
+              "Pulse",
+              "Atlas"
+            ],
+            "values": [
+              55,
+              73,
+              54,
+              57
+            ],
+            "title": "Output Index",
+            "ylabel": "Output Index"
+          },
+          "title": "Output Index",
+          "ylabel": "Output Index",
+          "categories": [
+            "Summit",
+            "Nimbus",
+            "Pulse",
+            "Atlas"
+          ],
+          "values": [
+            55,
+            73,
+            54,
+            57
+          ]
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "FAIL",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 26,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": false,
+            "multi_data": true,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "FAIL",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 2 [Solver/verification-final]: computed 59.75, but no option matches.",
+            "Independent verifier [Solver/verification-final]: computed 59.75, but no option matches.",
+            "Gate 4 [Depth]: Requested 'medium' but predicted 'easy' (2 step(s), 0 condition(s), 26 words, transform=False). Medium must combine information or infer something unstated (not a 1-step easy stem).",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "f4fca26ed1867622426a5e25c8981abd9f403ec4debe44bbb19db20af0066ab1",
+      "q_number": 17,
+      "topic": "Mean / distribution tables | skill=Conditional Comparison | construction=Path table: net displacement, not last cell",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.232645+00:00",
+      "text": "Refer to the figure of output index for four units (Summit=55, Nimbus=73, Pulse=54, Atlas=57). How many units scored strictly above the mean of the four values?",
+      "questionText": "Refer to the figure of output index for four units (Summit=55, Nimbus=73, Pulse=54, Atlas=57). How many units scored strictly above the mean of the four values?",
+      "explanation": "Step 1: Mean = (55+73+54+57)/4 = 59.75.\nStep 2: Units above mean: Nimbus → count 1.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "ANALYSE_018",
+      "section": "ANALYSE",
+      "cognitive_skill": "Multi-row Filter",
+      "construction_type": "Read a chart then compute a gap or mean",
+      "difficulty": "easy",
+      "question": "In a group of 36 students, 20 do chess, 16 do music, and 5 do neither. How many do both?",
+      "options": {
+        "A": "1",
+        "B": "7",
+        "C": "8",
+        "D": "5"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: At least one activity = 36-5 = 31.\nStep 2: Both = 20+16-31 = 5.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 20,
+            "calc_burden_score": 1,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": false,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Depth]: Requested 'medium' but predicted 'easy' (2 step(s), 1 condition(s), 20 words, transform=False). Medium must combine information or infer something unstated (not a 1-step easy stem).",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "33875cec0f99114fd92006d4e82f717cd7cfdbed09b0b9a26b9705604fdbe4e3",
+      "q_number": 18,
+      "topic": "Bar/table derived comparison | skill=Multi-row Filter | construction=Read a chart then compute a gap or mean",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.240898+00:00",
+      "text": "In a group of 36 students, 20 do chess, 16 do music, and 5 do neither. How many do both?",
+      "questionText": "In a group of 36 students, 20 do chess, 16 do music, and 5 do neither. How many do both?",
+      "explanation": "Step 1: At least one activity = 36-5 = 31.\nStep 2: Both = 20+16-31 = 5.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "ANALYSE_019",
+      "section": "ANALYSE",
+      "cognitive_skill": "Path Aggregation",
+      "construction_type": "Filter rows by a compound condition",
+      "difficulty": "medium",
+      "question": "A shop recorded orders over four weeks: Week 1 (87 orders), Week 2 (134 orders), Week 3 (85 orders). Week 4 is missing. The average of all four weeks must be 115 orders. What value must Week 4 have been?",
+      "options": {
+        "A": "154 orders",
+        "B": "160 orders",
+        "C": "162 orders",
+        "D": "153 orders"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Four-week total must be 115×4 = 460.\nStep 2: Week 4 = 460 − 306 = 154.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "FAIL",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 40,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "FAIL",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 2 [Solver/verification-final]: computed 460.0, but no option matches.",
+            "Independent verifier [Solver/verification-final]: computed 460.0, but no option matches.",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "e4cf5779d8485360161313780ef859bab966e687c412d0d0793334f2d1f81c62",
+      "q_number": 19,
+      "topic": "Rate over intervals | skill=Path Aggregation | construction=Filter rows by a compound condition",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.253073+00:00",
+      "text": "A shop recorded orders over four weeks: Week 1 (87 orders), Week 2 (134 orders), Week 3 (85 orders). Week 4 is missing. The average of all four weeks must be 115 orders. What value must Week 4 have been?",
+      "questionText": "A shop recorded orders over four weeks: Week 1 (87 orders), Week 2 (134 orders), Week 3 (85 orders). Week 4 is missing. The average of all four weeks must be 115 orders. What value must Week 4 have been?",
+      "explanation": "Step 1: Four-week total must be 115×4 = 460.\nStep 2: Week 4 = 460 − 306 = 154.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "ANALYSE_020",
+      "section": "ANALYSE",
+      "cognitive_skill": "Rate from Intervals",
+      "construction_type": "Compare two aggregates, not two cells",
+      "difficulty": "easy",
+      "question": "The table shows Solved and Attempted matches for four teams:\n\n| Team | Solved | Attempted |\n| :--- | :---: | :---: |\n| Vertex | 7 | 10 |\n| Pulse | 11 | 6 |\n| Nimbus | 8 | 5 |\n| Beacon | 4 | 9 |\n\nWhich team has the greatest lead of Solved over Attempted (largest Solved − Attempted)?",
+      "options": {
+        "A": "Vertex",
+        "B": "Pulse",
+        "C": "Nimbus",
+        "D": "Beacon"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Compute Solved − Attempted for each team: [-3, 5, 3, -5].\nStep 2: Largest lead is 5 for Pulse.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 66,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": false,
+            "multi_data": true,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "8dbbe97e84cf27a248e6db0289230402d48acb59f21b0ddc5dbf5aef9fd771cf",
+      "q_number": 20,
+      "topic": "Venn / set counts | skill=Rate from Intervals | construction=Compare two aggregates, not two cells",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.443430+00:00",
+      "text": "The table shows Solved and Attempted matches for four teams:\n\n| Team | Solved | Attempted |\n| :--- | :---: | :---: |\n| Vertex | 7 | 10 |\n| Pulse | 11 | 6 |\n| Nimbus | 8 | 5 |\n| Beacon | 4 | 9 |\n\nWhich team has the greatest lead of Solved over Attempted (largest Solved − Attempted)?",
+      "questionText": "The table shows Solved and Attempted matches for four teams:\n\n| Team | Solved | Attempted |\n| :--- | :---: | :---: |\n| Vertex | 7 | 10 |\n| Pulse | 11 | 6 |\n| Nimbus | 8 | 5 |\n| Beacon | 4 | 9 |\n\nWhich team has the greatest lead of Solved over Attempted (largest Solved − Attempted)?",
+      "explanation": "Step 1: Compute Solved − Attempted for each team: [-3, 5, 3, -5].\nStep 2: Largest lead is 5 for Pulse.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_021",
+      "section": "SOLVE",
+      "cognitive_skill": "Constraint Optimisation",
+      "construction_type": "Mixture then a second transform",
+      "difficulty": "medium",
+      "question": "A boat speed in still water is 18 km/h and the current is 3 km/h. Provided that the current assists the whole way, How long does it take to travel 42 km downstream?",
+      "options": {
+        "A": "3 hours",
+        "B": "2 hours",
+        "C": "7 hours",
+        "D": "4 hours"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Downstream speed = 18+3 = 21 km/h.\nStep 2: Time = 42/21 = 2 hours.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 33,
+            "calc_burden_score": 1,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "7b46401b0d2faa9d75e9d8e5b37eb5f98caa5d370362b55b9a4a955573da5d39",
+      "q_number": 21,
+      "topic": "Journeys with breaks | skill=Constraint Optimisation | construction=Mixture then a second transform",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.450835+00:00",
+      "text": "A boat speed in still water is 18 km/h and the current is 3 km/h. Provided that the current assists the whole way, How long does it take to travel 42 km downstream?",
+      "questionText": "A boat speed in still water is 18 km/h and the current is 3 km/h. Provided that the current assists the whole way, How long does it take to travel 42 km downstream?",
+      "explanation": "Step 1: Downstream speed = 18+3 = 21 km/h.\nStep 2: Time = 42/21 = 2 hours.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_022",
+      "section": "SOLVE",
+      "cognitive_skill": "Composed Modelling",
+      "construction_type": "Perimeter/area under a whole-number side constraint",
+      "difficulty": "easy",
+      "question": "In a meeting of 8 people, each person shakes hands once with every other person. How many handshakes occur?",
+      "options": {
+        "A": "36",
+        "B": "34",
+        "C": "28",
+        "D": "22"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Number of pairs = n(n-1)/2.\nStep 2: 8×7/2 = 28.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "FAIL",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 19,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": false,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "FAIL",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 2 [Solvability]: Arithmetic error detected: '7/2 = 28' (actual value is 3.5, not 28.0)",
+            "Gate 2 [Arithmetic]: Arithmetic error detected: '7/2 = 28' (actual value is 3.5, not 28.0)",
+            "Independent verifier [Arithmetic]: Arithmetic error detected: '7/2 = 28' (actual value is 3.5, not 28.0)",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "8a7da3993a93373fb70a43fd30cbe94fe4927b7137b804c7647b8ed60f22c036",
+      "q_number": 22,
+      "topic": "Combined work / rates | skill=Composed Modelling | construction=Perimeter/area under a whole-number side constraint",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.460491+00:00",
+      "text": "In a meeting of 8 people, each person shakes hands once with every other person. How many handshakes occur?",
+      "questionText": "In a meeting of 8 people, each person shakes hands once with every other person. How many handshakes occur?",
+      "explanation": "Step 1: Number of pairs = n(n-1)/2.\nStep 2: 8×7/2 = 28.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "SOLVE_023",
+      "section": "SOLVE",
+      "cognitive_skill": "Ratio then Remainder",
+      "construction_type": "Two-rate composition then a remainder/time leftover",
+      "difficulty": "medium",
+      "question": "You need 8 notebooks. A pack of 5 costs $15; singles cost $4 each. What value must the lowest total cost be?",
+      "options": {
+        "A": "$27",
+        "B": "$23",
+        "C": "$25",
+        "D": "$33"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Compare pack+singles vs extra packs.\nStep 2: Minimum cost = $27.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 22,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "dff42956d9f58368f61ba4bef0b66926f59c7efaffdd422f83615d16f7b1ee3f",
+      "q_number": 23,
+      "topic": "Current / still-water | skill=Ratio then Remainder | construction=Two-rate composition then a remainder/time leftover",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.474223+00:00",
+      "text": "You need 8 notebooks. A pack of 5 costs $15; singles cost $4 each. What value must the lowest total cost be?",
+      "questionText": "You need 8 notebooks. A pack of 5 costs $15; singles cost $4 each. What value must the lowest total cost be?",
+      "explanation": "Step 1: Compare pack+singles vs extra packs.\nStep 2: Minimum cost = $27.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "SOLVE_024",
+      "section": "SOLVE",
+      "cognitive_skill": "Journey with Break",
+      "construction_type": "Journey with a stop, then average speed",
+      "difficulty": "medium",
+      "question": "A container holds 50 litres of a 20% acid solution. What value must be added (litres of water) to make it 10% acid?",
+      "options": {
+        "A": "46 litres",
+        "B": "51 litres",
+        "C": "55 litres",
+        "D": "50 litres"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Acid amount = 10 litres (unchanged).\nStep 2: New total amount for 10% = 100 litres.\nStep 3: Water to add = 50 litres.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 3,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 23,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "d1db73d5b2cee642d3cc3b7db41a776ca4955f08c4fb8e3cc18fc2854d2fed0d",
+      "q_number": 24,
+      "topic": "Money / bundle optimisation | skill=Journey with Break | construction=Journey with a stop, then average speed",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.478652+00:00",
+      "text": "A container holds 50 litres of a 20% acid solution. What value must be added (litres of water) to make it 10% acid?",
+      "questionText": "A container holds 50 litres of a 20% acid solution. What value must be added (litres of water) to make it 10% acid?",
+      "explanation": "Step 1: Acid amount = 10 litres (unchanged).\nStep 2: New total amount for 10% = 100 litres.\nStep 3: Water to add = 50 litres.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "SOLVE_025",
+      "section": "SOLVE",
+      "cognitive_skill": "Mixture Transform",
+      "construction_type": "Share in a ratio, then a constraint on one share",
+      "difficulty": "easy",
+      "question": "A prize of $480 is shared in the ratio 3 : 4 : 5. What is the largest share?",
+      "options": {
+        "A": "$220",
+        "B": "$200",
+        "C": "$240",
+        "D": "$180"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Total parts = 12; each part = $40.\nStep 2: Largest = 5 parts = $200.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 19,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": false,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "46ac2506604ed94d468b2f7c4b9f9e14fe18ec8dcef8d5be3e5e99a55901b3b3",
+      "q_number": 25,
+      "topic": "Mixtures | skill=Mixture Transform | construction=Share in a ratio, then a constraint on one share",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.484783+00:00",
+      "text": "A prize of $480 is shared in the ratio 3 : 4 : 5. What is the largest share?",
+      "questionText": "A prize of $480 is shared in the ratio 3 : 4 : 5. What is the largest share?",
+      "explanation": "Step 1: Total parts = 12; each part = $40.\nStep 2: Largest = 5 parts = $200.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_026",
+      "section": "SOLVE",
+      "cognitive_skill": "Constraint Optimisation",
+      "construction_type": "Mixture then a second transform",
+      "difficulty": "hard",
+      "question": "A rectangular plot has perimeter 20 metres with whole-number sides. If one side must be at least 2 metres longer than the other, what value must the longer side be to maximise the area?",
+      "options": {
+        "A": "16 metres",
+        "B": "6 metres",
+        "C": "14 metres",
+        "D": "7 metres"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: length + width = 10 and length ≥ width + 2.\nStep 2: The closest allowed pair uses longer side 6.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "hard",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 2,
+            "has_nested": false,
+            "word_count": 34,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": true,
+            "predicted": "hard"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "0038f35eb9021181d0824ee2cdaf96a9b184082b008d257820f26b57b5077dfd",
+      "q_number": 26,
+      "topic": "Age / ratio with a future state | skill=Constraint Optimisation | construction=Mixture then a second transform",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.493277+00:00",
+      "text": "A rectangular plot has perimeter 20 metres with whole-number sides. If one side must be at least 2 metres longer than the other, what value must the longer side be to maximise the area?",
+      "questionText": "A rectangular plot has perimeter 20 metres with whole-number sides. If one side must be at least 2 metres longer than the other, what value must the longer side be to maximise the area?",
+      "explanation": "Step 1: length + width = 10 and length ≥ width + 2.\nStep 2: The closest allowed pair uses longer side 6.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_027",
+      "section": "SOLVE",
+      "cognitive_skill": "Composed Modelling",
+      "construction_type": "Perimeter/area under a whole-number side constraint",
+      "difficulty": "hard",
+      "question": "A coach leaves at 9:30 AM, travels 40 km at 25 km/h, stops 30 minutes, then travels 60 km at 45 km/h. If the stop is skipped, when does it arrive?",
+      "options": {
+        "A": "12:26 PM",
+        "B": "12:41 PM",
+        "C": "12:11 PM",
+        "D": "12:56 PM"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Full trip including stop ends at 12:56 PM.\nStep 2: Removing the 30-minute stop yields 12:26 PM.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "FAIL",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "hard",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 2,
+            "has_nested": false,
+            "word_count": 31,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": true,
+            "predicted": "hard"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "FAIL",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 1 [Alignment]: Question content lacks core cognitive markers for section 'SOLVE'. Expected keywords related to ['calculat', 'optim', 'constrain', 'cost'].",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "48cbd32347bf4343333c67e2f26ac4e37796122c23d45f1f5032b474ad9ec736",
+      "q_number": 27,
+      "topic": "Journeys with breaks | skill=Composed Modelling | construction=Perimeter/area under a whole-number side constraint",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.504023+00:00",
+      "text": "A coach leaves at 9:30 AM, travels 40 km at 25 km/h, stops 30 minutes, then travels 60 km at 45 km/h. If the stop is skipped, when does it arrive?",
+      "questionText": "A coach leaves at 9:30 AM, travels 40 km at 25 km/h, stops 30 minutes, then travels 60 km at 45 km/h. If the stop is skipped, when does it arrive?",
+      "explanation": "Step 1: Full trip including stop ends at 12:56 PM.\nStep 2: Removing the 30-minute stop yields 12:26 PM.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "SOLVE_028",
+      "section": "SOLVE",
+      "cognitive_skill": "Ratio then Remainder",
+      "construction_type": "Two-rate composition then a remainder/time leftover",
+      "difficulty": "medium",
+      "question": "A teacher is currently 3 times as old as a student. In 5 years, the teacher will be 2 times as old as the student. What value must the younger current age be?",
+      "options": {
+        "A": "5 years",
+        "B": "0 years",
+        "C": "8 years",
+        "D": "10 years"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Let the student's age be S; teacher is 3S.\nStep 2: 3S + 5 = 2(S + 5) → S = 5.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 33,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but predicted 'medium' without hard cues. Add an extra constraint, exclusion, or nested case.",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "7b3ec349712e25ce2a9828ec2da6a32489f8f8af54be612a52c80ab88d096c40",
+      "q_number": 28,
+      "topic": "Combined work / rates | skill=Ratio then Remainder | construction=Two-rate composition then a remainder/time leftover",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.509993+00:00",
+      "text": "A teacher is currently 3 times as old as a student. In 5 years, the teacher will be 2 times as old as the student. What value must the younger current age be?",
+      "questionText": "A teacher is currently 3 times as old as a student. In 5 years, the teacher will be 2 times as old as the student. What value must the younger current age be?",
+      "explanation": "Step 1: Let the student's age be S; teacher is 3S.\nStep 2: 3S + 5 = 2(S + 5) → S = 5.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "SOLVE_029",
+      "section": "SOLVE",
+      "cognitive_skill": "Journey with Break",
+      "construction_type": "Journey with a stop, then average speed",
+      "difficulty": "medium",
+      "question": "One printer finishes a job in 10 hours and another in 15 hours. They work together for 1 hour. How much of the job remains, measured as extra hours they would still need if they kept working together? (Remaining after they work together for 1 hour.)",
+      "options": {
+        "A": "9 hours",
+        "B": "5 hours",
+        "C": "15 hours",
+        "D": "6 hours"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Together they need 6 hours in total.\nStep 2: After 1 hour, 5 hours of together-work remain.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "FAIL",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 46,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "FAIL"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction.",
+            "Gate 7 [Clarity]: Question text does not end with a proper punctuation mark ('?', ':', or '.')."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "da54c7e5d3abb20f356ee056f2d0b9d69bbba03d72b8b367e0cdd61114276bea",
+      "q_number": 29,
+      "topic": "Current / still-water | skill=Journey with Break | construction=Journey with a stop, then average speed",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.525270+00:00",
+      "text": "One printer finishes a job in 10 hours and another in 15 hours. They work together for 1 hour. How much of the job remains, measured as extra hours they would still need if they kept working together? (Remaining after they work together for 1 hour.)",
+      "questionText": "One printer finishes a job in 10 hours and another in 15 hours. They work together for 1 hour. How much of the job remains, measured as extra hours they would still need if they kept working together? (Remaining after they work together for 1 hour.)",
+      "explanation": "Step 1: Together they need 6 hours in total.\nStep 2: After 1 hour, 5 hours of together-work remain.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_030",
+      "section": "SOLVE",
+      "cognitive_skill": "Mixture Transform",
+      "construction_type": "Share in a ratio, then a constraint on one share",
+      "difficulty": "easy",
+      "question": "A service charges $4 for the first 3 km and $1 for each extra km. What is the cost for 12 km?",
+      "options": {
+        "A": "$13",
+        "B": "$16",
+        "C": "$15",
+        "D": "$10"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Base = $4. Extra km = 9.\nStep 2: Extra cost = 9. Total = $13.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 22,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": false,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but predicted 'easy'. Hard needs multi-condition / nested / non-obvious strategy (Class-7 math only).",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "c94ce6e3391844e62604de22682d943fbe02fa7bd1769635f599f0f710c2c1d7",
+      "q_number": 30,
+      "topic": "Money / bundle optimisation | skill=Mixture Transform | construction=Share in a ratio, then a constraint on one share",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.535984+00:00",
+      "text": "A service charges $4 for the first 3 km and $1 for each extra km. What is the cost for 12 km?",
+      "questionText": "A service charges $4 for the first 3 km and $1 for each extra km. What is the cost for 12 km?",
+      "explanation": "Step 1: Base = $4. Extra km = 9.\nStep 2: Extra cost = 9. Total = $13.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "DECIDE_031",
+      "section": "DECIDE",
+      "cognitive_skill": "Method Validity",
+      "construction_type": "Detect an invalid algebraic move",
+      "difficulty": "medium",
+      "question": "To check whether 30 is divisible by 5, a student computes 30 ÷ 5 = 6 and concludes yes. Is the method valid under the order-of-operations constraint?",
+      "options": {
+        "A": "Invalid, because division is never allowed in exams.",
+        "B": "Invalid, because equations cannot be simplified.",
+        "C": "Valid, because dividing by a non-zero integer preserves the exact quotient.",
+        "D": "Invalid, because only multiplication can prove divisibility."
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Check whether the algebraic operation preserves the claimed relationship.\nStep 2: Valid, because dividing by a non-zero integer preserves the exact quotient.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 27,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "fa9236d906905ffee4764a708a3d351add1cd878b226dcc47e8d5bcdd105298e",
+      "q_number": 31,
+      "topic": "Fallacious generalisation | skill=Method Validity | construction=Detect an invalid algebraic move",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.542466+00:00",
+      "text": "To check whether 30 is divisible by 5, a student computes 30 ÷ 5 = 6 and concludes yes. Is the method valid under the order-of-operations constraint?",
+      "questionText": "To check whether 30 is divisible by 5, a student computes 30 ÷ 5 = 6 and concludes yes. Is the method valid under the order-of-operations constraint?",
+      "explanation": "Step 1: Check whether the algebraic operation preserves the claimed relationship.\nStep 2: Valid, because dividing by a non-zero integer preserves the exact quotient.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "DECIDE_032",
+      "section": "DECIDE",
+      "cognitive_skill": "Sufficiency Judgement",
+      "construction_type": "Judge whether given information is sufficient",
+      "difficulty": "medium",
+      "question": "A plan says: \"Distance = speed × time, so 8 km at 5 km/h takes 8/5 hours.\" What assumption required for the formula to apply is needed for this conclusion?",
+      "options": {
+        "A": "That multiplication is not commutative.",
+        "B": "That distance and speed use different units that need no conversion.",
+        "C": "That the trip includes an unstated rest of equal length.",
+        "D": "That the walking speed stays constant for the whole trip."
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: The formula uses a single speed value.\nStep 2: That assumes constant speed throughout.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 30,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "f5778834d12d3fb75369e611c454ad6a8e12488fc9c083cc9c7e5ce6fb69631d",
+      "q_number": 32,
+      "topic": "Strategy comparison | skill=Sufficiency Judgement | construction=Judge whether given information is sufficient",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.549273+00:00",
+      "text": "A plan says: \"Distance = speed × time, so 8 km at 5 km/h takes 8/5 hours.\" What assumption required for the formula to apply is needed for this conclusion?",
+      "questionText": "A plan says: \"Distance = speed × time, so 8 km at 5 km/h takes 8/5 hours.\" What assumption required for the formula to apply is needed for this conclusion?",
+      "explanation": "Step 1: The formula uses a single speed value.\nStep 2: That assumes constant speed throughout.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "DECIDE_033",
+      "section": "DECIDE",
+      "cognitive_skill": "Claim Evaluation",
+      "construction_type": "Identify a valid counterexample, not a true/false of a single fact",
+      "difficulty": "easy",
+      "question": "Diya, Leela, Bala, and Neha have different quiz scores. Who scored highest?\nStatement 1: Diya scored higher than Leela and Bala.\nStatement 2: Neha scored lower than Bala.\nWhich option is correct?",
+      "options": {
+        "A": "Statement 1 alone is sufficient, but Statement 2 alone is not.",
+        "B": "Both statements together are NOT sufficient.",
+        "C": "Statement 2 alone is sufficient, but Statement 1 alone is not.",
+        "D": "Both statements together are sufficient, but neither alone is sufficient."
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Statement 1 alone does not compare Diya with Neha.\nStep 2: Statement 2 alone is weak.\nStep 3: Together: Diya > Bala > Neha and Diya > Leela, so Diya is highest.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 3,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 32,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": false,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but predicted 'easy'. Hard needs multi-condition / nested / non-obvious strategy (Class-7 math only).",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "fe190963d9399b2364f88a0a3850a406be8d01106e01b9b984663c3bcfeeab94",
+      "q_number": 33,
+      "topic": "Sufficiency of data | skill=Claim Evaluation | construction=Identify a valid counterexample, not a true/false of a single fact",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.555217+00:00",
+      "text": "Diya, Leela, Bala, and Neha have different quiz scores. Who scored highest?\nStatement 1: Diya scored higher than Leela and Bala.\nStatement 2: Neha scored lower than Bala.\nWhich option is correct?",
+      "questionText": "Diya, Leela, Bala, and Neha have different quiz scores. Who scored highest?\nStatement 1: Diya scored higher than Leela and Bala.\nStatement 2: Neha scored lower than Bala.\nWhich option is correct?",
+      "explanation": "Step 1: Statement 1 alone does not compare Diya with Neha.\nStep 2: Statement 2 alone is weak.\nStep 3: Together: Diya > Bala > Neha and Diya > Leela, so Diya is highest.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "DECIDE_034",
+      "section": "DECIDE",
+      "cognitive_skill": "Best Plan under Constraints",
+      "construction_type": "Choose a plan that meets TWO constraints",
+      "difficulty": "medium",
+      "question": "Which number is a valid counterexample to the claim: \"Every integer divisible by 4 is also divisible by 8.\"? A counterexample must also satisfy the premise while breaking the conclusion.",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "16",
+        "D": "8"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: A counterexample must satisfy the premise but fail the conclusion.\nStep 2: 4 works for this claim.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 30,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but predicted 'medium' without hard cues. Add an extra constraint, exclusion, or nested case.",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "d40231aa64cb6405fa18f5d54bfa2f938ce2db9d29884fa64280b2b2165c5e43",
+      "q_number": 34,
+      "topic": "Best estimate vs exact | skill=Best Plan under Constraints | construction=Choose a plan that meets TWO constraints",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.562657+00:00",
+      "text": "Which number is a valid counterexample to the claim: \"Every integer divisible by 4 is also divisible by 8.\"? A counterexample must also satisfy the premise while breaking the conclusion.",
+      "questionText": "Which number is a valid counterexample to the claim: \"Every integer divisible by 4 is also divisible by 8.\"? A counterexample must also satisfy the premise while breaking the conclusion.",
+      "explanation": "Step 1: A counterexample must satisfy the premise but fail the conclusion.\nStep 2: 4 works for this claim.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "DECIDE_035",
+      "section": "DECIDE",
+      "cognitive_skill": "Counterexample Search",
+      "construction_type": "Evaluate a claim; student must find the flaw",
+      "difficulty": "medium",
+      "question": "Statement 1: Every multiple of 20 is even.\nStatement 2: There exists a multiple of 20 that is not a multiple of 40.\nEvaluate whether the universal claim holds for each statement. Which option is correct?",
+      "options": {
+        "A": "Both statements are true.",
+        "B": "Both statements are false.",
+        "C": "Only Statement 1 is true.",
+        "D": "Only Statement 2 is true."
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Evaluate Statement 1 → true.\nStep 2: Evaluate Statement 2 → true (e.g. 20 is a multiple of 20 but not of 40).\nStep 3: Therefore Both statements are true.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 3,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 36,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "ab74d8df840be4a67062592df61716b96d99df4f0d38862e04d02edfab01eb6b",
+      "q_number": 35,
+      "topic": "Mathematical claims | skill=Counterexample Search | construction=Evaluate a claim; student must find the flaw",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.569647+00:00",
+      "text": "Statement 1: Every multiple of 20 is even.\nStatement 2: There exists a multiple of 20 that is not a multiple of 40.\nEvaluate whether the universal claim holds for each statement. Which option is correct?",
+      "questionText": "Statement 1: Every multiple of 20 is even.\nStatement 2: There exists a multiple of 20 that is not a multiple of 40.\nEvaluate whether the universal claim holds for each statement. Which option is correct?",
+      "explanation": "Step 1: Evaluate Statement 1 → true.\nStep 2: Evaluate Statement 2 → true (e.g. 20 is a multiple of 20 but not of 40).\nStep 3: Therefore Both statements are true.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "DECIDE_036",
+      "section": "DECIDE",
+      "cognitive_skill": "Method Validity",
+      "construction_type": "Detect an invalid algebraic move",
+      "difficulty": "medium",
+      "question": "A student claims: \"The square of every odd number is odd.\"\n\nEvaluate whether the universal claim holds. Which statement correctly evaluates this claim?",
+      "options": {
+        "A": "The claim is correct; (2k+1)² = 4k(k+1)+1 is always odd.",
+        "B": "The claim is correct because the multiplier is a prime number.",
+        "C": "The claim cannot be judged without a calculator.",
+        "D": "The claim is correct because one positive example is enough to prove it."
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Treat the claim as a universal statement and search for counterexamples or a proof.\nStep 2: The claim is correct; (2k+1)² = 4k(k+1)+1 is always odd.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 23,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "1d7b4b8bc4c8097b16303150286d9efc0546ddcb0433bd42d77a0b56ad3cc784",
+      "q_number": 36,
+      "topic": "Fallacious generalisation | skill=Method Validity | construction=Detect an invalid algebraic move",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.577590+00:00",
+      "text": "A student claims: \"The square of every odd number is odd.\"\n\nEvaluate whether the universal claim holds. Which statement correctly evaluates this claim?",
+      "questionText": "A student claims: \"The square of every odd number is odd.\"\n\nEvaluate whether the universal claim holds. Which statement correctly evaluates this claim?",
+      "explanation": "Step 1: Treat the claim as a universal statement and search for counterexamples or a proof.\nStep 2: The claim is correct; (2k+1)² = 4k(k+1)+1 is always odd.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "DECIDE_037",
+      "section": "DECIDE",
+      "cognitive_skill": "Sufficiency Judgement",
+      "construction_type": "Judge whether given information is sufficient",
+      "difficulty": "medium",
+      "question": "A team must finish within 4 days and spend at most $120. Four plans are available — Plan P: 3 days, $116; Plan Q: 5 days, $81; Plan R: 2 days, $152; Plan S: 6 days, $141. Which plan meets both constraints at the lowest cost?",
+      "options": {
+        "A": "Plan Q",
+        "B": "Plan R",
+        "C": "Plan S",
+        "D": "Plan P"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Keep only plans with days ≤ 4 and cost ≤ $120.\nStep 2: Among feasible plans, choose the required optimum → Plan P.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 46,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "2e70755a930181b55b653d53b867f59c90f282a0429d7839165f40d5e881bb85",
+      "q_number": 37,
+      "topic": "Strategy comparison | skill=Sufficiency Judgement | construction=Judge whether given information is sufficient",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.584680+00:00",
+      "text": "A team must finish within 4 days and spend at most $120. Four plans are available — Plan P: 3 days, $116; Plan Q: 5 days, $81; Plan R: 2 days, $152; Plan S: 6 days, $141. Which plan meets both constraints at the lowest cost?",
+      "questionText": "A team must finish within 4 days and spend at most $120. Four plans are available — Plan P: 3 days, $116; Plan Q: 5 days, $81; Plan R: 2 days, $152; Plan S: 6 days, $141. Which plan meets both constraints at the lowest cost?",
+      "explanation": "Step 1: Keep only plans with days ≤ 4 and cost ≤ $120.\nStep 2: Among feasible plans, choose the required optimum → Plan P.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "DECIDE_038",
+      "section": "DECIDE",
+      "cognitive_skill": "Claim Evaluation",
+      "construction_type": "Identify a valid counterexample, not a true/false of a single fact",
+      "difficulty": "medium",
+      "question": "A student argues: \"5 is odd and 5² is odd, so the square of every odd number is odd — and my example proves it for all odds.\" Identify the main flaw in the argument.",
+      "options": {
+        "A": "It confuses area with perimeter.",
+        "B": "It assumes time can be negative.",
+        "C": "It treats one supporting example as if it proved a universal rule.",
+        "D": "It uses division by zero."
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: The conclusion may be true, but the argument cites only one example.\nStep 2: One example cannot prove a universal claim.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 35,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "19d957dc65cf6cd79ec1211631630c30813e21b907c8694c80e1b3c89e9f6675",
+      "q_number": 38,
+      "topic": "Sufficiency of data | skill=Claim Evaluation | construction=Identify a valid counterexample, not a true/false of a single fact",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.591318+00:00",
+      "text": "A student argues: \"5 is odd and 5² is odd, so the square of every odd number is odd — and my example proves it for all odds.\" Identify the main flaw in the argument.",
+      "questionText": "A student argues: \"5 is odd and 5² is odd, so the square of every odd number is odd — and my example proves it for all odds.\" Identify the main flaw in the argument.",
+      "explanation": "Step 1: The conclusion may be true, but the argument cites only one example.\nStep 2: One example cannot prove a universal claim.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "DECIDE_039",
+      "section": "DECIDE",
+      "cognitive_skill": "Best Plan under Constraints",
+      "construction_type": "Choose a plan that meets TWO constraints",
+      "difficulty": "hard",
+      "question": "A student must estimate 297 ÷ 6 without a calculator. Which extra constraint is needed for a valid nearest-hundred estimate?",
+      "options": {
+        "A": "Multiply the two numbers instead of dividing.",
+        "B": "Ignore the divisor and report the dividend.",
+        "C": "Round the dividend to a nearby multiple of 100, divide, then check the size of the rounding error.",
+        "D": "Always round both numbers up, because larger estimates are safer."
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Friendly form 300 ÷ 6 = 50.\nStep 2: The method must round the dividend and then account for error size.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "hard",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 20,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": true,
+            "predicted": "hard"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "6f6f04db5153ec5fd3ebabb5b66518cc281f823ce1020cb0cf1f100f328fc3df",
+      "q_number": 39,
+      "topic": "Best estimate vs exact | skill=Best Plan under Constraints | construction=Choose a plan that meets TWO constraints",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.596823+00:00",
+      "text": "A student must estimate 297 ÷ 6 without a calculator. Which extra constraint is needed for a valid nearest-hundred estimate?",
+      "questionText": "A student must estimate 297 ÷ 6 without a calculator. Which extra constraint is needed for a valid nearest-hundred estimate?",
+      "explanation": "Step 1: Friendly form 300 ÷ 6 = 50.\nStep 2: The method must round the dividend and then account for error size.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "DECIDE_040",
+      "section": "DECIDE",
+      "cognitive_skill": "Counterexample Search",
+      "construction_type": "Evaluate a claim; student must find the flaw",
+      "difficulty": "medium",
+      "question": "A student has a 55-minute study slot and three tasks: Task A needs 25 min, Task B needs 20 min, Task C needs 15 min. Which plan meets the time constraint? (A valid plan must skip Task A and do the other two within 55 minutes.)",
+      "options": {
+        "A": "Do only Task A, because it is longest.",
+        "B": "Double the slot length without changing the plan.",
+        "C": "Skip Task A and do the other two (35 minutes).",
+        "D": "Do all three tasks in the 55-minute slot."
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: All three need 60 > 55, so all-three is impossible.\nStep 2: Skipping Task A leaves 35 ≤ 55.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "FAIL",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 46,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "FAIL"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction.",
+            "Gate 7 [Clarity]: Question text does not end with a proper punctuation mark ('?', ':', or '.')."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "7f46d3f26b3aaf1456863826c35d4a7ecd9ffd69a0fd0aa0c127e0678eb88c5f",
+      "q_number": 40,
+      "topic": "Mathematical claims | skill=Counterexample Search | construction=Evaluate a claim; student must find the flaw",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.603404+00:00",
+      "text": "A student has a 55-minute study slot and three tasks: Task A needs 25 min, Task B needs 20 min, Task C needs 15 min. Which plan meets the time constraint? (A valid plan must skip Task A and do the other two within 55 minutes.)",
+      "questionText": "A student has a 55-minute study slot and three tasks: Task A needs 25 min, Task B needs 20 min, Task C needs 15 min. Which plan meets the time constraint? (A valid plan must skip Task A and do the other two within 55 minutes.)",
+      "explanation": "Step 1: All three need 60 > 55, so all-three is impossible.\nStep 2: Skipping Task A leaves 35 ≤ 55.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "CREATE_041",
+      "section": "CREATE",
+      "cognitive_skill": "Configuration Design",
+      "construction_type": "Pick an expression matching a stated process, with a distractor process",
+      "difficulty": "medium",
+      "question": "Four students Milan, Neha, Chetan, Asha must be split into two teams of equal size. Additionally, Milan and Neha must be together. The partition must also satisfy both constraints simultaneously. Which constructed partition satisfies both constraints?",
+      "options": {
+        "A": "{Milan, Neha, Chetan} and {Asha}",
+        "B": "{Milan, Neha} and {Chetan, Asha}",
+        "C": "{Milan, Chetan, Asha} and {Neha}",
+        "D": "{Milan} and {Neha, Chetan, Asha}"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Equal size ⇒ 2 vs 2.\nStep 2: Milan with Neha forces the other team to be {Chetan, Asha}.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 36,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "4f1f69dc269b15ff097baa5f4e6e36a0052783d314d6fc8ccb2918e932fadf55",
+      "q_number": 41,
+      "topic": "Expressions matching a process | skill=Configuration Design | construction=Pick an expression matching a stated process, with a distractor process",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.609389+00:00",
+      "text": "Four students Milan, Neha, Chetan, Asha must be split into two teams of equal size. Additionally, Milan and Neha must be together. The partition must also satisfy both constraints simultaneously. Which constructed partition satisfies both constraints?",
+      "questionText": "Four students Milan, Neha, Chetan, Asha must be split into two teams of equal size. Additionally, Milan and Neha must be together. The partition must also satisfy both constraints simultaneously. Which constructed partition satisfies both constraints?",
+      "explanation": "Step 1: Equal size ⇒ 2 vs 2.\nStep 2: Milan with Neha forces the other team to be {Chetan, Asha}.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_042",
+      "section": "CREATE",
+      "cognitive_skill": "Construct-then-Choose",
+      "construction_type": "Select the rule that generates the whole sequence",
+      "difficulty": "medium",
+      "question": "Which set of three lengths can be constructed into a triangle (satisfies the triangle inequality for every pairing)? The sides must also satisfy a perimeter of at most 40.",
+      "options": {
+        "A": "5, 6, 13",
+        "B": "5, 6, 11",
+        "C": "5, 6, 8",
+        "D": "1, 1, 11"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: For sides 5, 6, 8, check each pair-sum exceeds the third side.\nStep 2: The other options fail at least one inequality.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 29,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but predicted 'medium' without hard cues. Add an extra constraint, exclusion, or nested case.",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "77f15d80236f97f11176d79e5c84a329e0edef8960f16baded62bebee6ab2fa2",
+      "q_number": 42,
+      "topic": "Sequence-rule selection | skill=Construct-then-Choose | construction=Select the rule that generates the whole sequence",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.627662+00:00",
+      "text": "Which set of three lengths can be constructed into a triangle (satisfies the triangle inequality for every pairing)? The sides must also satisfy a perimeter of at most 40.",
+      "questionText": "Which set of three lengths can be constructed into a triangle (satisfies the triangle inequality for every pairing)? The sides must also satisfy a perimeter of at most 40.",
+      "explanation": "Step 1: For sides 5, 6, 8, check each pair-sum exceeds the third side.\nStep 2: The other options fail at least one inequality.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "CREATE_043",
+      "section": "CREATE",
+      "cognitive_skill": "Object Satisfying Invariants",
+      "construction_type": "Construct a mapping image then invert",
+      "difficulty": "medium",
+      "question": "Which expression constructs a value equal to 9 times a number x, then increased by 6, and must also satisfy that order of operations?",
+      "options": {
+        "A": "9(x - 6)",
+        "B": "9x + 6",
+        "C": "9x - 6",
+        "D": "6x + 9"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Translate the construction order into algebra.\nStep 2: Only 9x + 6 satisfies the constraints.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 24,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "fd80552d0fe62a4ab0373193097b25204b495e4a74d52290286f025a7282a188",
+      "q_number": 43,
+      "topic": "Arrangements with a restriction | skill=Object Satisfying Invariants | construction=Construct a mapping image then invert",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.634431+00:00",
+      "text": "Which expression constructs a value equal to 9 times a number x, then increased by 6, and must also satisfy that order of operations?",
+      "questionText": "Which expression constructs a value equal to 9 times a number x, then increased by 6, and must also satisfy that order of operations?",
+      "explanation": "Step 1: Translate the construction order into algebra.\nStep 2: Only 9x + 6 satisfies the constraints.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_044",
+      "section": "CREATE",
+      "cognitive_skill": "Mapping under Constraints",
+      "construction_type": "Count configurations that remain after a constraint (not n!)",
+      "difficulty": "medium",
+      "question": "Which mapping constructs the reflection of every point across the line y = x (so that (2, 5) must go to (5, 2) and must also satisfy that (2, 5) maps to (5, 2))?",
+      "options": {
+        "A": "(x, y) → (x + 1, y)",
+        "B": "(x, y) → (y, x)",
+        "C": "(x, y) → (2x, 2y)",
+        "D": "(x, y) → (x, −y)"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Reflection across y = x swaps coordinates.\nStep 2: Only (x, y) → (y, x) sends (2, 5) to (5, 2) for all such points.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 34,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "a37cdf7960d91a7dc92b518cec14f040fb7467f90112f79e12ba8fa317a020b7",
+      "q_number": 44,
+      "topic": "Set partitions under a constraint | skill=Mapping under Constraints | construction=Count configurations that remain after a constraint (not n!)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.640715+00:00",
+      "text": "Which mapping constructs the reflection of every point across the line y = x (so that (2, 5) must go to (5, 2) and must also satisfy that (2, 5) maps to (5, 2))?",
+      "questionText": "Which mapping constructs the reflection of every point across the line y = x (so that (2, 5) must go to (5, 2) and must also satisfy that (2, 5) maps to (5, 2))?",
+      "explanation": "Step 1: Reflection across y = x swaps coordinates.\nStep 2: Only (x, y) → (y, x) sends (2, 5) to (5, 2) for all such points.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_045",
+      "section": "CREATE",
+      "cognitive_skill": "Rule Invention",
+      "construction_type": "Choose the object that satisfies two constraints",
+      "difficulty": "medium",
+      "question": "Three seats in a row must be filled by Isha, Bala, and Leela so that Isha is at the left end and Leela is at the right end. Which constructed arrangement satisfies both constraints? The seating must also satisfy that the middle person sits between the other two.",
+      "options": {
+        "A": "Bala — Isha — Leela",
+        "B": "Isha — Leela — Bala",
+        "C": "Leela — Bala — Isha",
+        "D": "Isha — Bala — Leela"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Left end fixed as Isha; right end fixed as Leela.\nStep 2: Middle must be Bala → Isha — Bala — Leela.\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 48,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "70a2901ad8de156dd031ba87b3354e3bc92f7bf2ebd222cc6908a87eed5bbd7d",
+      "q_number": 45,
+      "topic": "Grid / symmetry constructions | skill=Rule Invention | construction=Choose the object that satisfies two constraints",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.661836+00:00",
+      "text": "Three seats in a row must be filled by Isha, Bala, and Leela so that Isha is at the left end and Leela is at the right end. Which constructed arrangement satisfies both constraints? The seating must also satisfy that the middle person sits between the other two.",
+      "questionText": "Three seats in a row must be filled by Isha, Bala, and Leela so that Isha is at the left end and Leela is at the right end. Which constructed arrangement satisfies both constraints? The seating must also satisfy that the middle person sits between the other two.",
+      "explanation": "Step 1: Left end fixed as Isha; right end fixed as Leela.\nStep 2: Middle must be Bala → Isha — Bala — Leela.\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "CREATE_046",
+      "section": "CREATE",
+      "cognitive_skill": "Configuration Design",
+      "construction_type": "Pick an expression matching a stated process, with a distractor process",
+      "difficulty": "hard",
+      "question": "A cipher sends BE → CG. Odd positions shift differently from even positions. Which constructed rule matches that example and correctly encrypts \"CODE\"?",
+      "options": {
+        "A": "Shift each letter forward by 2; \"CODE\" → EQFG",
+        "B": "Odd positions shift +1 and even positions shift +2; \"CODE\" → DQEG",
+        "C": "Shift each letter forward by 1; \"CODE\" → DPEF",
+        "D": "Reverse the word only; \"CODE\" → EDOC"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: B (odd) and E (even) imply +1 and +2 respectively.\nStep 2: Applying odd positions shift +1 / even +2 to CODE yields DQEG.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "hard",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 23,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": true,
+            "predicted": "hard"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "8796e06bd6624e4a42fb0ed129827ea9f06a268f9a21b5d5dc2b224c0ec9d618",
+      "q_number": 46,
+      "topic": "Coordinate maps | skill=Configuration Design | construction=Pick an expression matching a stated process, with a distractor process",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.668487+00:00",
+      "text": "A cipher sends BE → CG. Odd positions shift differently from even positions. Which constructed rule matches that example and correctly encrypts \"CODE\"?",
+      "questionText": "A cipher sends BE → CG. Odd positions shift differently from even positions. Which constructed rule matches that example and correctly encrypts \"CODE\"?",
+      "explanation": "Step 1: B (odd) and E (even) imply +1 and +2 respectively.\nStep 2: Applying odd positions shift +1 / even +2 to CODE yields DQEG.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_047",
+      "section": "CREATE",
+      "cognitive_skill": "Construct-then-Choose",
+      "construction_type": "Select the rule that generates the whole sequence",
+      "difficulty": "easy",
+      "question": "Which rule constructs the sequence 7, 13, 19, 25 and would correctly produce the next term as well?",
+      "options": {
+        "A": "Start at 7; subtract 6 each time",
+        "B": "Start at 7; add 6 each time",
+        "C": "Start at 6; add 7 each time",
+        "D": "Start at 7; multiply by 6 each time"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Inspect successive differences / structure of [7, 13, 19, 25].\nStep 2: Only \"Start at 7; add 6 each time\" reproduces the list.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 18,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": false,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Independent verifier [Trivial]: sequence is a constant-gap AP asking only for the next term. Use a hidden/growing/interleaved rule instead.",
+            "Gate 4 [Difficulty Verification]: Requested 'hard' but predicted 'easy'. Hard needs multi-condition / nested / non-obvious strategy (Class-7 math only).",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "32d7899f94dd4f2e7d35a184fade3c6d4d4ae3fe70c0770a1737bea9d18d80a7",
+      "q_number": 47,
+      "topic": "Expressions matching a process | skill=Construct-then-Choose | construction=Select the rule that generates the whole sequence",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.674282+00:00",
+      "text": "Which rule constructs the sequence 7, 13, 19, 25 and would correctly produce the next term as well?",
+      "questionText": "Which rule constructs the sequence 7, 13, 19, 25 and would correctly produce the next term as well?",
+      "explanation": "Step 1: Inspect successive differences / structure of [7, 13, 19, 25].\nStep 2: Only \"Start at 7; add 6 each time\" reproduces the list.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_048",
+      "section": "CREATE",
+      "cognitive_skill": "Object Satisfying Invariants",
+      "construction_type": "Construct a mapping image then invert",
+      "difficulty": "medium",
+      "question": "Which board can be completely covered by 1×2 dominoes with no gaps and no overlaps? (Each domino covers exactly two adjacent squares.) The board must also satisfy even total cells.",
+      "options": {
+        "A": "A 4×4 board with no squares removed",
+        "B": "A 5×5 board with no squares removed",
+        "C": "A 4×4 board with one corner square removed",
+        "D": "A 3×3 board with no squares removed"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Total cells must be even; 3×3 and 5×5 are odd → impossible.\nStep 2: 4×4 minus one cell is odd → impossible. Intact 4×4 has 16 cells → tileable.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "medium",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 30,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "medium"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "51f6725c1db2c37f1d1158b93bbf6fe57166cd7191b65aba669d20e0d7bc608d",
+      "q_number": 48,
+      "topic": "Sequence-rule selection | skill=Object Satisfying Invariants | construction=Construct a mapping image then invert",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.680026+00:00",
+      "text": "Which board can be completely covered by 1×2 dominoes with no gaps and no overlaps? (Each domino covers exactly two adjacent squares.) The board must also satisfy even total cells.",
+      "questionText": "Which board can be completely covered by 1×2 dominoes with no gaps and no overlaps? (Each domino covers exactly two adjacent squares.) The board must also satisfy even total cells.",
+      "explanation": "Step 1: Total cells must be even; 3×3 and 5×5 are odd → impossible.\nStep 2: 4×4 minus one cell is odd → impossible. Intact 4×4 has 16 cells → tileable.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "CREATE_049",
+      "section": "CREATE",
+      "cognitive_skill": "Mapping under Constraints",
+      "construction_type": "Count configurations that remain after a constraint (not n!)",
+      "difficulty": "hard",
+      "question": "On a 3×3 grid, construct a shading of exactly 4 cells such that no two shaded cells share an edge, and the centre must stay unshaded. Which configuration works?",
+      "options": {
+        "A": "A 2×2 block of cells in one corner",
+        "B": "Four edge-centres of a 3×3 grid",
+        "C": "Four corner cells of a 3×3 grid",
+        "D": "The centre plus three corners"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Edge-adjacent pairs are forbidden; corners do not share edges with each other.\nStep 2: Four corners use 4 cells with no shared edges. Edge-centres form a cycle of shared edges.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "hard",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 1,
+            "has_nested": false,
+            "word_count": 29,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": false,
+            "transform": true,
+            "multi_data": false,
+            "hard_cues": true,
+            "predicted": "hard"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "1007516f4d606e2dcd4164d59ba635a5dfffecd0a0d451ebee62ce3671deb38f",
+      "q_number": 49,
+      "topic": "Arrangements with a restriction | skill=Mapping under Constraints | construction=Count configurations that remain after a constraint (not n!)",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.687240+00:00",
+      "text": "On a 3×3 grid, construct a shading of exactly 4 cells such that no two shaded cells share an edge, and the centre must stay unshaded. Which configuration works?",
+      "questionText": "On a 3×3 grid, construct a shading of exactly 4 cells such that no two shaded cells share an edge, and the centre must stay unshaded. Which configuration works?",
+      "explanation": "Step 1: Edge-adjacent pairs are forbidden; corners do not share edges with each other.\nStep 2: Four corners use 4 cells with no shared edges. Edge-centres form a cycle of shared edges.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "CREATE_050",
+      "section": "CREATE",
+      "cognitive_skill": "Rule Invention",
+      "construction_type": "Choose the object that satisfies two constraints",
+      "difficulty": "easy",
+      "question": "Construct an equation that is true for every number x equal to 9 and that states \"a number plus 9 equals twice the number\". Which option works?",
+      "options": {
+        "A": "x - 9 = 18",
+        "B": "x + 9 = 18",
+        "C": "9*x = 9",
+        "D": "x/9 = 18"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Substitute x = 9 and match the wording.\nStep 2: Only x + 9 = 18 is true at x = 9 and matches the sentence.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_past_2023_p14",
+          "chk_past_2022_p08"
+        ],
+        "attempt": 3,
+        "generator_model": "deterministic_mock",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "FAIL",
+        "details": {
+          "predicted_difficulty": "easy",
+          "difficulty_features": {
+            "step_count": 2,
+            "condition_count": 0,
+            "has_nested": false,
+            "word_count": 27,
+            "calc_burden_score": 0,
+            "trivial_readout": false,
+            "always_easy_family": true,
+            "transform": false,
+            "multi_data": false,
+            "hard_cues": false,
+            "predicted": "easy"
+          },
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "FAIL",
+            "G5_Novelty": "FAIL",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [
+            "Gate 4 [Depth]: Requested 'medium' but predicted 'easy' (2 step(s), 0 condition(s), 27 words, transform=False). Medium must combine information or infer something unstated (not a 1-step easy stem).",
+            "Gate 5 [Novelty]: Question exhibits high similarity (0.950 >= 0.88) to knowledge-base item 'chk_past_2023_p14'. Must extract the rule and build a NEW construction."
+          ]
+        }
+      },
+      "is_fallback": true,
+      "fingerprint": "252a791aa4df71164d94962b4c9115756ee3af1730792efee038544e7152a048",
+      "q_number": 50,
+      "topic": "Set partitions under a constraint | skill=Rule Invention | construction=Choose the object that satisfies two constraints",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-29T04:28:59.698823+00:00",
+      "text": "Construct an equation that is true for every number x equal to 9 and that states \"a number plus 9 equals twice the number\". Which option works?",
+      "questionText": "Construct an equation that is true for every number x equal to 9 and that states \"a number plus 9 equals twice the number\". Which option works?",
+      "explanation": "Step 1: Substitute x = 9 and match the wording.\nStep 2: Only x + 9 = 18 is true at x = 9 and matches the sentence.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    }
+  ],
+  "answer_key": {
+    "1": "C",
+    "2": "C",
+    "3": "B",
+    "4": "B",
+    "5": "A",
+    "6": "B",
+    "7": "D",
+    "8": "D",
+    "9": "C",
+    "10": "B",
+    "11": "B",
+    "12": "A",
+    "13": "D",
+    "14": "C",
+    "15": "D",
+    "16": "C",
+    "17": "A",
+    "18": "D",
+    "19": "A",
+    "20": "B",
+    "21": "B",
+    "22": "C",
+    "23": "A",
+    "24": "D",
+    "25": "B",
+    "26": "B",
+    "27": "A",
+    "28": "A",
+    "29": "B",
+    "30": "A",
+    "31": "C",
+    "32": "D",
+    "33": "D",
+    "34": "A",
+    "35": "A",
+    "36": "A",
+    "37": "D",
+    "38": "C",
+    "39": "C",
+    "40": "C",
+    "41": "B",
+    "42": "C",
+    "43": "B",
+    "44": "B",
+    "45": "D",
+    "46": "B",
+    "47": "B",
+    "48": "A",
+    "49": "C",
+    "50": "B"
+  },
+  "section_counts": {
+    "THINK": 10,
+    "ANALYSE": 10,
+    "SOLVE": 10,
+    "DECIDE": 10,
+    "CREATE": 10
+  },
+  "validation_status": "FAILED",
+  "validation_report": {
+    "passed": false,
+    "total_questions": 50,
+    "section_counts": {
+      "THINK": 10,
+      "ANALYSE": 10,
+      "SOLVE": 10,
+      "DECIDE": 10,
+      "CREATE": 10
+    },
+    "difficulty_distribution": {
+      "easy": 12,
+      "medium": 30,
+      "hard": 8
+    },
+    "predicted_difficulty_distribution": {
+      "easy": 12,
+      "medium": 30,
+      "hard": 8
+    },
+    "answer_distribution": {
+      "A": 12,
+      "B": 16,
+      "C": 12,
+      "D": 10
+    },
+    "diagrams_included": 6,
+    "errors": [
+      "Question THINK_004 has failed independent math solver.",
+      "Question ANALYSE_011 has failed independent math solver.",
+      "Question ANALYSE_017 has failed independent math solver.",
+      "Question ANALYSE_019 has failed independent math solver.",
+      "Question SOLVE_022 has failed independent math solver.",
+      "Structural duplicate template: 2 questions share the same reasoning structure ('a one pass encoder multiplies an input by and then adds the final encoded o...'). One template per paper.",
+      "Template family 'function_machine_inverse' appears 2 times. One template per paper.",
+      "Paper difficulty distribution violation (PAPER_VALIDATION_FAIL): Expected exactly 13 Easy, 25 Medium, 12 Hard for entire paper. Got 12 Easy, 30 Medium, 8 Hard.",
+      "Predicted-difficulty distribution violation (PAPER_VALIDATION_FAIL): Independent classifier must yield 13 Easy / 25 Medium / 12 Hard. Got 12 Easy, 30 Medium, 8 Hard. Regenerating labels alone is insufficient.",
+      "Section 'THINK' difficulty distribution violation (PAPER_VALIDATION_FAIL): Expected exactly 3 Easy, 5 Medium, 2 Hard. Got 3 Easy, 6 Medium, 1 Hard.",
+      "Section 'DECIDE' difficulty distribution violation (PAPER_VALIDATION_FAIL): Expected exactly 2 Easy, 5 Medium, 3 Hard. Got 1 Easy, 8 Medium, 1 Hard.",
+      "Section 'CREATE' difficulty distribution violation (PAPER_VALIDATION_FAIL): Expected exactly 2 Easy, 5 Medium, 3 Hard. Got 2 Easy, 6 Medium, 2 Hard."
+    ],
+    "warnings": []
+  },
+  "is_fallback": true,
+  "created_at": "2026-09-29T04:28:59.782503Z"
+}

@@ -1,0 +1,420 @@
+{
+  "page_number": 53,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_53.png",
+  "page_type": "mixed",
+  "raw_text": "Measurement / 83\n\nRMS PYQs\n\n22. Ram drinks five 200 ml glasses of juice every day. How many litres of juice does he drink each day?\n(a) 1\n(b) 1.5\n(c) 2\n(d) 2.5\nRMS 2024\n\n23. A machine heats up to 151°F when it's being used. After being unused for an hour, the temperature drops to 136°F. How much did the machine cool off?\n(a) 10°F\n(b) 12°F\n(c) 15°F\n(d) 14°F\nRMS 2024\n\n24. Ramu opened a bottle containing 1 L 500 ml of juice. If he shared the juice equally with his uncle. How many millilitres of juice will each of them get?\n(a) 600\n(b) 650\n(c) 750\n(d) 715\nRMS 2024\n\n25. Find the sum of 4 L 45 ml and 5 L 500 ml.\n(a) 9.545 L\n(b) 9 L\n(c) 9.455 L\n(d) 8.450 L\nRMS 2024\n\n26. 5000 dag = ......... kg\n(a) 50\n(b) 5\n(c) 3\n(d) 100\nRMS 2021\n\n27. 10 km 6 dam will be equal to how many metres?\n(a) 10060 m\n(b) 10006 m\n(c) 10600 m\n(d) 16000 m\nRMS 2021\n\n28. Which relationship given below is true?\n(a) one hour is 1/365 of one year\n(b) one second is 1/365 of one hour\n(c) one second is 1/60 of one minute\n(d) one minute is 1/60 of one second\nRMS 2020, 2019\n\n29. ₹ 55 = ......... paisa\n(a) 5150 paisa\n(b) 5050 paisa\n(c) 5500 paisa\n(d) 5005 paisa\nRMS 2020\n\n30. How many seconds are there in 5 h?\n(a) 18000 sec\n(b) 18500 sec\n(c) 1800 sec\n(d) 20000 sec\nRMS 2019, 2018\n\nRight Answers\n1 (b) 2 (d) 3 (a) 4 (a) 5 (b) 6 (b) 7 (a) 8 (a) 9 (d) 10 (c)\n11 (b) 12 (a) 13 (b) 14 (d) 15 (a) 16 (c) 17 (c) 18 (a) 19 (b) 20 (b)\n21 (d) 22 (a) 23 (c) 24 (c) 25 (a) 26 (a) 27 (a) 28 (c) 29 (c) 30 (a)\n\nHints & Solutions\n\n1. (b) ∵ 1 m = 100 cm\n1 cm = 1/100 m\n∴ 107 cm = 107/100 m = 1.07 m\n\n2. (d) ∵ 1 km = 1000 m\n1 m = 1000 mm\n∴ 1 km = 1000 × 1000 = 1000000 mm\n\n3. (a) ∵ 1 kg = 1000 gm\n∴ 0.78 kg = 1000 × 0.78 gm = 780 gm\n\n4. (a) ∵ 1 L = 1000 mL\n∴ 4 L = 4 × 1000 = 4000 mL\n\n5. (b) ∵ 1 kg = 1000 gm\nNow, 3 kg = (3 × 1000) gm = 3000 gm\n\n6. (b) Required time = 2:30 pm - 3 h 40 min = 10:50 am\n\n7. (a) ∵ Total hours from 6:19 am to 6:19 pm = 12 h\nand total hours from 6:19 pm to 8:19 pm = 2 h\n∴ Total hours = (12 + 2) h = 14 h\n\n8. (a) Required time = 2:58 pm - 4 h 59 min = 9:59 am\n\n9. (d) Required weight = 2 kg 600 gm - 1 kg 450 gm\n= 2600 gm - 1450 gm\n[:. 1 kg = 1000 gm]\n= 1150 gm = 1 kg 150 gm\n\n10. (c) Total apples = 2(1/2) dozen = 5/2 × 12 = 30 apples\n∴ Total cost = ₹ (30 × 8) = ₹ 240\n\n11. (b) ∵ 250 mL juice is filled in 1 bottle.\n∴ 1 mL juice is filled in 1/250 bottle.\n∴ 1000 mL juice is filled in 1/250 × 1000, i.e. 4 bottles.\nNow, 2000 L juice is filled in 4 × 2000, i.e. 8000 bottles.\n∴ Number of cartons needed = 8000 / 8 = 1000",
+  "math_latex": [
+    "1\\text{ m} = 100\\text{ cm}",
+    "1\\text{ cm} = \\frac{1}{100}\\text{ m}",
+    "107\\text{ cm} = \\frac{107}{100}\\text{ m} = 1.07\\text{ m}",
+    "1\\text{ km} = 1000\\text{ m}",
+    "1\\text{ m} = 1000\\text{ mm}",
+    "1\\text{ km} = 1000 \\times 1000 = 1000000\\text{ mm}",
+    "1\\text{ kg} = 1000\\text{ gm}",
+    "0.78\\text{ kg} = 1000 \\times 0.78\\text{ gm} = 780\\text{ gm}",
+    "1\\text{ L} = 1000\\text{ mL}",
+    "4\\text{ L} = 4 \\times 1000 = 4000\\text{ mL}",
+    "3\\text{ kg} = (3 \\times 1000)\\text{ gm} = 3000\\text{ gm}",
+    "\\frac{1}{365}",
+    "\\frac{1}{60}",
+    "2\\frac{1}{2} = \\frac{5}{2} \\times 12 = 30",
+    "30 \\times 8 = 240",
+    "\\frac{1}{250}",
+    "\\frac{1}{250} \\times 1000 = 4",
+    "4 \\times 2000 = 8000",
+    "\\frac{8000}{8} = 1000"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1",
+          "(b)",
+          "2",
+          "(d)",
+          "3",
+          "(a)",
+          "4",
+          "(a)",
+          "5",
+          "(b)",
+          "6",
+          "(b)",
+          "7",
+          "(a)",
+          "8",
+          "(a)",
+          "9",
+          "(d)",
+          "10",
+          "(c)"
+        ],
+        [
+          "11",
+          "(b)",
+          "12",
+          "(a)",
+          "13",
+          "(b)",
+          "14",
+          "(d)",
+          "15",
+          "(a)",
+          "16",
+          "(c)",
+          "17",
+          "(c)",
+          "18",
+          "(a)",
+          "19",
+          "(b)",
+          "20",
+          "(b)"
+        ],
+        [
+          "21",
+          "(d)",
+          "22",
+          "(a)",
+          "23",
+          "(c)",
+          "24",
+          "(c)",
+          "25",
+          "(a)",
+          "26",
+          "(a)",
+          "27",
+          "(a)",
+          "28",
+          "(c)",
+          "29",
+          "(c)",
+          "30",
+          "(a)"
+        ]
+      ],
+      "markdown": "| Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | (b) | 2 | (d) | 3 | (a) | 4 | (a) | 5 | (b) | 6 | (b) | 7 | (a) | 8 | (a) | 9 | (d) | 10 | (c) |\n| 11 | (b) | 12 | (a) | 13 | (b) | 14 | (d) | 15 | (a) | 16 | (c) | 17 | (c) | 18 | (a) | 19 | (b) | 20 | (b) |\n| 21 | (d) | 22 | (a) | 23 | (c) | 24 | (c) | 25 | (a) | 26 | (a) | 27 | (a) | 28 | (c) | 29 | (c) | 30 | (a) |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "22",
+      "section_or_subject": "Measurement",
+      "question_text": "Ram drinks five 200 ml glasses of juice every day. How many litres of juice does he drink each day?",
+      "options": {
+        "a": "1",
+        "b": "1.5",
+        "c": "2",
+        "d": "2.5"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "200\\text{ ml}"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Measurement",
+      "question_text": "A machine heats up to 151°F when it's being used. After being unused for an hour, the temperature drops to 136°F. How much did the machine cool off?",
+      "options": {
+        "a": "10°F",
+        "b": "12°F",
+        "c": "15°F",
+        "d": "14°F"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "151^\\circ\\text{F}",
+        "136^\\circ\\text{F}"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Measurement",
+      "question_text": "Ramu opened a bottle containing 1 L 500 ml of juice. If he shared the juice equally with his uncle. How many millilitres of juice will each of them get?",
+      "options": {
+        "a": "600",
+        "b": "650",
+        "c": "750",
+        "d": "715"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ L } 500\\text{ ml}"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Measurement",
+      "question_text": "Find the sum of 4 L 45 ml and 5 L 500 ml.",
+      "options": {
+        "a": "9.545 L",
+        "b": "9 L",
+        "c": "9.455 L",
+        "d": "8.450 L"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4\\text{ L } 45\\text{ ml}",
+        "5\\text{ L } 500\\text{ ml}"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Measurement",
+      "question_text": "5000 dag = ......... kg",
+      "options": {
+        "a": "50",
+        "b": "5",
+        "c": "3",
+        "d": "100"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5000\\text{ dag} = \\dots\\dots\\text{ kg}"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Measurement",
+      "question_text": "10 km 6 dam will be equal to how many metres?",
+      "options": {
+        "a": "10060 m",
+        "b": "10006 m",
+        "c": "10600 m",
+        "d": "16000 m"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10\\text{ km } 6\\text{ dam}"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Measurement",
+      "question_text": "Which relationship given below is true?",
+      "options": {
+        "a": "one hour is \\frac{1}{365} of one year",
+        "b": "one second is \\frac{1}{365} of one hour",
+        "c": "one second is \\frac{1}{60} of one minute",
+        "d": "one minute is \\frac{1}{60} of one second"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{365}",
+        "\\frac{1}{60}"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Measurement",
+      "question_text": "₹ 55 = ......... paisa",
+      "options": {
+        "a": "5150 paisa",
+        "b": "5050 paisa",
+        "c": "5500 paisa",
+        "d": "5005 paisa"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{₹ } 55 = \\dots\\dots\\text{ paisa}"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Measurement",
+      "question_text": "How many seconds are there in 5 h?",
+      "options": {
+        "a": "18000 sec",
+        "b": "18500 sec",
+        "c": "1800 sec",
+        "d": "20000 sec"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5\\text{ h}"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "∵ 1 m = 100 cm\n1 cm = 1/100 m\n∴ 107 cm = 107/100 m = 1.07 m",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ m} = 100\\text{ cm}",
+        "1\\text{ cm} = \\frac{1}{100}\\text{ m}",
+        "107\\text{ cm} = \\frac{107}{100}\\text{ m} = 1.07\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "∵ 1 km = 1000 m\n1 m = 1000 mm\n∴ 1 km = 1000 × 1000 = 1000000 mm",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ km} = 1000\\text{ m}",
+        "1\\text{ m} = 1000\\text{ mm}",
+        "1\\text{ km} = 1000 \\times 1000 = 1000000\\text{ mm}"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "∵ 1 kg = 1000 gm\n∴ 0.78 kg = 1000 × 0.78 gm = 780 gm",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ kg} = 1000\\text{ gm}",
+        "0.78\\text{ kg} = 1000 \\times 0.78\\text{ gm} = 780\\text{ gm}"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "∵ 1 L = 1000 mL\n∴ 4 L = 4 × 1000 = 4000 mL",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ L} = 1000\\text{ mL}",
+        "4\\text{ L} = 4 \\times 1000 = 4000\\text{ mL}"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "∵ 1 kg = 1000 gm\nNow, 3 kg = (3 × 1000) gm = 3000 gm",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ kg} = 1000\\text{ gm}",
+        "3\\text{ kg} = (3 \\times 1000)\\text{ gm} = 3000\\text{ gm}"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Required time = 2:30 pm - 3 h 40 min = 10:50 am",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "∵ Total hours from 6:19 am to 6:19 pm = 12 h\nand total hours from 6:19 pm to 8:19 pm = 2 h\n∴ Total hours = (12 + 2) h = 14 h",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Required time = 2:58 pm - 4 h 59 min = 9:59 am",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Required weight = 2 kg 600 gm - 1 kg 450 gm = 2600 gm - 1450 gm [∵ 1 kg = 1000 gm] = 1150 gm = 1 kg 150 gm",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ kg} = 1000\\text{ gm}"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Total apples = 2(1/2) dozen = 5/2 × 12 = 30 apples\n∴ Total cost = ₹ (30 × 8) = ₹ 240",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2\\frac{1}{2} = \\frac{5}{2} \\times 12 = 30",
+        "30 \\times 8 = 240"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "∵ 250 mL juice is filled in 1 bottle.\n∴ 1 mL juice is filled in 1/250 bottle.\n∴ 1000 mL juice is filled in (1/250) × 1000, i.e. 4 bottles.\nNow, 2000 L juice is filled in 4 × 2000, i.e. 8000 bottles.\n∴ Number of cartons needed = 8000 / 8 = 1000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{250}",
+        "\\frac{1}{250} \\times 1000 = 4",
+        "4 \\times 2000 = 8000",
+        "\\frac{8000}{8} = 1000"
+      ]
+    }
+  ]
+}

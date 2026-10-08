@@ -1,0 +1,437 @@
+{
+  "page_number": 10,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_10.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 08\n\n75. Sum of all the prime numbers between 10 and 25 is RMS 2020\n(a) 72\n(b) 83\n(c) 66\n(d) 70\n\n76. If the divisor is 51, quotient is 16 and remainder is 27, the dividend is RMS 2020\n(a) 483\n(b) 94\n(c) 1393\n(d) 843\n\n77. What is the sum of prime numbers less than 25? RMS 2020\n(a) 100\n(b) 90\n(c) 50\n(d) None of these\n\n78. Write 98 in Roman numerals. RMS 2020, 2018\n(a) XCVII\n(b) XCVVI\n(c) XCVIII\n(d) XCVIV\n\n79. Which of the following will represent zero? RMS 2019\n(a) 0 + 1\n(b) 1 × 0\n(c) -1 - 1\n(d) None of these\n\n80. The sum of first eight prime numbers is RMS 2019\n(a) 76\n(b) 78\n(c) 77\n(d) 79\n\n81. The Roman numeral of 94 is RMS 2019\n(a) XCV\n(b) XCVI\n(c) XCIV\n(d) XCIII\n\n82. A number has 5 hundreds, 7 tens, 2 ones, 3 tenths, 6 hundredths and 5 thousandths. Write the number. RMS 2019\n(a) 572365\n(b) 57236.5\n(c) 5723.65\n(d) 572.365\n\n83. Which of the numbers are co-primes? RMS 2018\n(a) (14, 35)\n(b) (18, 25)\n(c) (31, 93)\n(d) (23, 69)\n\n84. The difference between a smallest (n + 1) digits number and the largest n digits number is RMS 2018\n(a) 10\n(b) 1\n(c) 100\n(d) 1000\n\nRight Answers\n1 (a) 2 (b) 3 (a) 4 (c) 5 (d) 6 (b) 7 (b) 8 (c) 9 (c) 10 (d)\n11 (b) 12 (c) 13 (c) 14 (a) 15 (a) 16 (d) 17 (a) 18 (c) 19 (a) 20 (c)\n21 (c) 22 (d) 23 (b) 24 (a) 25 (b) 26 (a) 27 (c) 28 (a) 29 (d) 30 (c)\n31 (a) 32 (a) 33 (a) 34 (c) 35 (b) 36 (a) 37 (b) 38 (b) 39 (a) 40 (b)\n41 (a) 42 (b) 43 (a) 44 (b) 45 (c) 46 (a) 47 (d) 48 (a) 49 (d) 50 (c)\n51 (b) 52 (d) 53 (b) 54 (a) 55 (c) 56 (c) 57 (b) 58 (b) 59 (b) 60 (a)\n61 (c) 62 (d) 63 (b) 64 (c) 65 (d) 66 (b) 67 (c) 68 (d) 69 (d) 70 (a)\n71 (c) 72 (d) 73 (d) 74 (c) 75 (b) 76 (d) 77 (a) 78 (c) 79 (b) 80 (c)\n81 (c) 82 (d) 83 (b) 84 (b)\n\nHints & Solutions\n1. (a) Two hundred forty three million one hundred eighty three thousand seventeen.\n2. (b) 225500783\n3. (a) 35102061\n4. (c) 9063\n   3 × 1 = 3\n   6 × 10 = 60\n   0 × 100 = 0\n   9 × 1000 = 9000\n   ∴ Place value of 9 = 9 × 1000 = 9000\n5. (d) Largest number of five digits = 99999\n   Least number of five digits = 10000\n   So, 99999 - 10000 = 89999\n6. (b) By options,\n   (a) -5 + 3 = -2 and 3 + (-5) = -2, which are equal.\n   (b) -8/12 = 10/(-15) ⇒ -2/3 = -2/3, which is true.\n   (c) 2 is a natural number\n   (d) 17 is also a prime number.\n7. (b) By options\n   (a) a + 0 = b (not correct)\n   (b) -a × b = b × (-a) (true)\n   (c) a - b = b - a (not correct)\n   (d) a/b = b/a (not correct)\n8. (c) 101 is not divisible by any of the prime numbers 2, 3, 5, 7, 11.\n   ∴ 101 is smallest three digit prime number.\n9. (c) Given number = 833749502\n   Place value of 4 in given number = 4 × 10000 = 40000\n   Place value of 2 in given number = 2 × 1 = 2\n   ∴ Required difference = 40000 - 2 = 39998\n10. (d) Given digits are 2, 9, 6 and 5.\n    Smallest number from these digits is 2569 and biggest number from these digits is 9652.",
+  "math_latex": [
+    "0 + 1",
+    "1 \\times 0",
+    "-1 - 1",
+    "(n + 1)",
+    "3 \\times 1 = 3",
+    "6 \\times 10 = 60",
+    "0 \\times 100 = 0",
+    "9 \\times 1000 = 9000",
+    "9 \\times 1000 = 9000",
+    "99999 - 10000 = 89999",
+    "-5 + 3 = -2",
+    "3 + (-5) = -2",
+    "\\frac{-8}{12} = \\frac{10}{-15} \\Rightarrow \\frac{-2}{3} = \\frac{-2}{3}",
+    "a + 0 = b",
+    "-a \\times b = b \\times (-a)",
+    "a - b = b - a",
+    "\\frac{a}{b} = \\frac{b}{a}",
+    "4 \\times 10000 = 40000",
+    "2 \\times 1 = 2",
+    "40000 - 2 = 39998"
+  ],
+  "tables": [
+    {
+      "table_id": "right_answers_table",
+      "headers": [
+        "Col 1",
+        "Col 2",
+        "Col 3",
+        "Col 4",
+        "Col 5",
+        "Col 6",
+        "Col 7",
+        "Col 8",
+        "Col 9",
+        "Col 10"
+      ],
+      "rows": [
+        [
+          "1 (a)",
+          "2 (b)",
+          "3 (a)",
+          "4 (c)",
+          "5 (d)",
+          "6 (b)",
+          "7 (b)",
+          "8 (c)",
+          "9 (c)",
+          "10 (d)"
+        ],
+        [
+          "11 (b)",
+          "12 (c)",
+          "13 (c)",
+          "14 (a)",
+          "15 (a)",
+          "16 (d)",
+          "17 (a)",
+          "18 (c)",
+          "19 (a)",
+          "20 (c)"
+        ],
+        [
+          "21 (c)",
+          "22 (d)",
+          "23 (b)",
+          "24 (a)",
+          "25 (b)",
+          "26 (a)",
+          "27 (c)",
+          "28 (a)",
+          "29 (d)",
+          "30 (c)"
+        ],
+        [
+          "31 (a)",
+          "32 (a)",
+          "33 (a)",
+          "34 (c)",
+          "35 (b)",
+          "36 (a)",
+          "37 (b)",
+          "38 (b)",
+          "39 (a)",
+          "40 (b)"
+        ],
+        [
+          "41 (a)",
+          "42 (b)",
+          "43 (a)",
+          "44 (b)",
+          "45 (c)",
+          "46 (a)",
+          "47 (d)",
+          "48 (a)",
+          "49 (d)",
+          "50 (c)"
+        ],
+        [
+          "51 (b)",
+          "52 (d)",
+          "53 (b)",
+          "54 (a)",
+          "55 (c)",
+          "56 (c)",
+          "57 (b)",
+          "58 (b)",
+          "59 (b)",
+          "60 (a)"
+        ],
+        [
+          "61 (c)",
+          "62 (d)",
+          "63 (b)",
+          "64 (c)",
+          "65 (d)",
+          "66 (b)",
+          "67 (c)",
+          "68 (d)",
+          "69 (d)",
+          "70 (a)"
+        ],
+        [
+          "71 (c)",
+          "72 (d)",
+          "73 (d)",
+          "74 (c)",
+          "75 (b)",
+          "76 (d)",
+          "77 (a)",
+          "78 (c)",
+          "79 (b)",
+          "80 (c)"
+        ],
+        [
+          "81 (c)",
+          "82 (d)",
+          "83 (b)",
+          "84 (b)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Col 1 | Col 2 | Col 3 | Col 4 | Col 5 | Col 6 | Col 7 | Col 8 | Col 9 | Col 10 |\n|---|---|---|---|---|---|---|---|---|---|\n| 1 (a) | 2 (b) | 3 (a) | 4 (c) | 5 (d) | 6 (b) | 7 (b) | 8 (c) | 9 (c) | 10 (d) |\n| 11 (b) | 12 (c) | 13 (c) | 14 (a) | 15 (a) | 16 (d) | 17 (a) | 18 (c) | 19 (a) | 20 (c) |\n| 21 (c) | 22 (d) | 23 (b) | 24 (a) | 25 (b) | 26 (a) | 27 (c) | 28 (a) | 29 (d) | 30 (c) |\n| 31 (a) | 32 (a) | 33 (a) | 34 (c) | 35 (b) | 36 (a) | 37 (b) | 38 (b) | 39 (a) | 40 (b) |\n| 41 (a) | 42 (b) | 43 (a) | 44 (b) | 45 (c) | 46 (a) | 47 (d) | 48 (a) | 49 (d) | 50 (c) |\n| 51 (b) | 52 (d) | 53 (b) | 54 (a) | 55 (c) | 56 (c) | 57 (b) | 58 (b) | 59 (b) | 60 (a) |\n| 61 (c) | 62 (d) | 63 (b) | 64 (c) | 65 (d) | 66 (b) | 67 (c) | 68 (d) | 69 (d) | 70 (a) |\n| 71 (c) | 72 (d) | 73 (d) | 74 (c) | 75 (b) | 76 (d) | 77 (a) | 78 (c) | 79 (b) | 80 (c) |\n| 81 (c) | 82 (d) | 83 (b) | 84 (b) | | | | | | |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "75",
+      "section_or_subject": "Mathematics",
+      "question_text": "Sum of all the prime numbers between 10 and 25 is",
+      "options": {
+        "(a)": "72",
+        "(b)": "83",
+        "(c)": "66",
+        "(d)": "70"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "76",
+      "section_or_subject": "Mathematics",
+      "question_text": "If the divisor is 51, quotient is 16 and remainder is 27, the dividend is",
+      "options": {
+        "(a)": "483",
+        "(b)": "94",
+        "(c)": "1393",
+        "(d)": "843"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "77",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the sum of prime numbers less than 25?",
+      "options": {
+        "(a)": "100",
+        "(b)": "90",
+        "(c)": "50",
+        "(d)": "None of these"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "78",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write 98 in Roman numerals.",
+      "options": {
+        "(a)": "XCVII",
+        "(b)": "XCVVI",
+        "(c)": "XCVIII",
+        "(d)": "XCVIV"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "79",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following will represent zero?",
+      "options": {
+        "(a)": "0 + 1",
+        "(b)": "1 × 0",
+        "(c)": "-1 - 1",
+        "(d)": "None of these"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0 + 1",
+        "1 \\times 0",
+        "-1 - 1"
+      ]
+    },
+    {
+      "item_number": "80",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of first eight prime numbers is",
+      "options": {
+        "(a)": "76",
+        "(b)": "78",
+        "(c)": "77",
+        "(d)": "79"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "81",
+      "section_or_subject": "Mathematics",
+      "question_text": "The Roman numeral of 94 is",
+      "options": {
+        "(a)": "XCV",
+        "(b)": "XCVI",
+        "(c)": "XCIV",
+        "(d)": "XCIII"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "82",
+      "section_or_subject": "Mathematics",
+      "question_text": "A number has 5 hundreds, 7 tens, 2 ones, 3 tenths, 6 hundredths and 5 thousandths. Write the number.",
+      "options": {
+        "(a)": "572365",
+        "(b)": "57236.5",
+        "(c)": "5723.65",
+        "(d)": "572.365"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "83",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the numbers are co-primes?",
+      "options": {
+        "(a)": "(14, 35)",
+        "(b)": "(18, 25)",
+        "(c)": "(31, 93)",
+        "(d)": "(23, 69)"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "84",
+      "section_or_subject": "Mathematics",
+      "question_text": "The difference between a smallest $(n + 1)$ digits number and the largest $n$ digits number is",
+      "options": {
+        "(a)": "10",
+        "(b)": "1",
+        "(c)": "100",
+        "(d)": "1000"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(n + 1)"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Two hundred forty three million one hundred eighty three thousand seventeen.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "225500783",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "35102061",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "9063\n3 × 1 = 3\n6 × 10 = 60\n0 × 100 = 0\n9 × 1000 = 9000\n∴ Place value of 9 = 9 × 1000 = 9000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 \\times 1 = 3",
+        "6 \\times 10 = 60",
+        "0 \\times 100 = 0",
+        "9 \\times 1000 = 9000",
+        "9 \\times 1000 = 9000"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Largest number of five digits = 99999\nLeast number of five digits = 10000\nSo, 99999 - 10000 = 89999",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "99999 - 10000 = 89999"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "By options,\n(a) -5 + 3 = -2 and 3 + (-5) = -2, which are equal.\n(b) \\frac{-8}{12} = \\frac{10}{-15} \\Rightarrow \\frac{-2}{3} = \\frac{-2}{3}, which is true.\n(c) 2 is a natural number\n(d) 17 is also a prime number.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "-5 + 3 = -2",
+        "3 + (-5) = -2",
+        "\\frac{-8}{12} = \\frac{10}{-15} \\Rightarrow \\frac{-2}{3} = \\frac{-2}{3}"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "By options\n(a) a + 0 = b (not correct)\n(b) -a \\times b = b \\times (-a) (true)\n(c) a - b = b - a (not correct)\n(d) \\frac{a}{b} = \\frac{b}{a} (not correct)",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a + 0 = b",
+        "-a \\times b = b \\times (-a)",
+        "a - b = b - a",
+        "\\frac{a}{b} = \\frac{b}{a}"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "101 is not divisible by any of the prime numbers 2, 3, 5, 7, 11.\n∴ 101 is smallest three digit prime number.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Given number = 833749502\nPlace value of 4 in given number = 4 × 10000 = 40000\nPlace value of 2 in given number = 2 × 1 = 2\n∴ Required difference = 40000 - 2 = 39998",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 \\times 10000 = 40000",
+        "2 \\times 1 = 2",
+        "40000 - 2 = 39998"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Given digits are 2, 9, 6 and 5.\nSmallest number from these digits is 2569 and biggest number from these digits is 9652.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

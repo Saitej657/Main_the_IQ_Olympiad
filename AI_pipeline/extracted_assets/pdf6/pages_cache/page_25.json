@@ -1,0 +1,188 @@
+{
+  "page_number": 25,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_25.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 05\nEmbedded Figure\n\nA figure is said to be hidden or embedded in an another figure when the another figure completely contains the first figure. In such type of questions, a question figure is given followed by four answer figures in such a way that question figure is hidden or embedded in one of the answer figures.\n\nThe students has to select such a figure in which question figure is hidden. This kind of tests are designed to test the students visual ability that how quickly he/she can recognise the figure that is hidden among other figures.\n\nDirections (Ex. Nos. 1-4) In the following questions, a question figure and a set of four answer figures (a), (b), (c) and (d) are given. Find out that answer figure in which the question figure is embedded.\n\nEx. 1 Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (b) Clearly, the question figure is embedded in answer figure (b). The portion of question figure occupies in the answer figure is shown in the below figure with dark lines.\n\nEx. 2 Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (d) Clearly, the question figure is embedded in answer figure (d). The portion which question figure occupies in the answer figure is shown in the below figure with dark lines.\n\nEx. 3 Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (a) Clearly, the question figure is embedded in answer figure (a). The portion which question figure occupies in the answer figure is shown in the below figure with dark lines.\n\nEx. 4 Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (d) Clearly, the question figure is embedded in answer figure (d). The portion which question figure occupies in the answer figure is shown in the below figure with dark lines.",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p25_d1",
+      "bounding_box_norm": [
+        463,
+        80,
+        510,
+        430
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing an inverted trapezoidal shape/notch and four answer options (a), (b), (c), (d) containing geometric figures."
+    },
+    {
+      "diagram_id": "p25_d1_sol",
+      "bounding_box_norm": [
+        586,
+        233,
+        638,
+        295
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Solution figure for Example 1 highlighting the embedded shape in option (b) with dark thick lines."
+    },
+    {
+      "diagram_id": "p25_d2",
+      "bounding_box_norm": [
+        661,
+        85,
+        706,
+        429
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 2",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing an angled step/Z-like line segment and four answer options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p25_d2_sol",
+      "bounding_box_norm": [
+        786,
+        240,
+        840,
+        318
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 2",
+      "diagram_type": "illustration",
+      "visual_description": "Solution figure for Example 2 showing the line pattern embedded within option (d) highlighted with dark lines."
+    },
+    {
+      "diagram_id": "p25_d3",
+      "bounding_box_norm": [
+        461,
+        550,
+        508,
+        897
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 3",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing a 'Z' shape and four answer figures (a), (b), (c), (d) containing complex intersecting line networks."
+    },
+    {
+      "diagram_id": "p25_d3_sol",
+      "bounding_box_norm": [
+        586,
+        701,
+        630,
+        759
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 3",
+      "diagram_type": "illustration",
+      "visual_description": "Solution figure for Example 3 showing the 'Z' shape highlighted with thick lines inside option (a)."
+    },
+    {
+      "diagram_id": "p25_d4",
+      "bounding_box_norm": [
+        658,
+        552,
+        703,
+        897
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 4",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing a square with a diagonal strip and four answer figures (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p25_d4_sol",
+      "bounding_box_norm": [
+        783,
+        681,
+        836,
+        764
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 4",
+      "diagram_type": "illustration",
+      "visual_description": "Solution figure for Example 4 showing the target figure highlighted with dark lines inside option (d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Directions (Ex. Nos. 1-4) In the following questions, a question figure and a set of four answer figures (a), (b), (c) and (d) are given. Find out that answer figure in which the question figure is embedded.\n\nEx. 1 Ques. Fig. Ans. Fig.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Sol. (b) Clearly, the question figure is embedded in answer figure (b). The portion of question figure occupies in the answer figure is shown in the below figure with dark lines.",
+      "associated_diagram_ids": [
+        "p25_d1",
+        "p25_d1_sol"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Ex. 2 Ques. Fig. Ans. Fig.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Sol. (d) Clearly, the question figure is embedded in answer figure (d). The portion which question figure occupies in the answer figure is shown in the below figure with dark lines.",
+      "associated_diagram_ids": [
+        "p25_d2",
+        "p25_d2_sol"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Ex. 3 Ques. Fig. Ans. Fig.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Sol. (a) Clearly, the question figure is embedded in answer figure (a). The portion which question figure occupies in the answer figure is shown in the below figure with dark lines.",
+      "associated_diagram_ids": [
+        "p25_d3",
+        "p25_d3_sol"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Ex. 4 Ques. Fig. Ans. Fig.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Sol. (d) Clearly, the question figure is embedded in answer figure (d). The portion which question figure occupies in the answer figure is shown in the below figure with dark lines.",
+      "associated_diagram_ids": [
+        "p25_d4",
+        "p25_d4_sol"
+      ],
+      "math_latex": []
+    }
+  ]
+}

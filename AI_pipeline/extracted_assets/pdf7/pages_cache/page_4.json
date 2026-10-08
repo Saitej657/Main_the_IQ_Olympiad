@@ -1,0 +1,320 @@
+{
+  "page_number": 4,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_4.png",
+  "page_type": "solutions",
+  "raw_text": "Hints & Solutions\nPractice Exercise\n\n1. (a) ∵ 25:35 = 25/35 = 5/7 or 5:7\n\n2. (c) ∵ One day = 24 h\n∴ 1 h : 24 h = 1 : 24\n\n3. (a) Given, A/B = 2/3, B/C = 4/5, C/D = 5/8\n∴ A/D = A/B × B/C × C/D = (2 × 4 × 5) / (3 × 5 × 8) = 1/3\n\n4. (c) Let the numbers be 2x, 3x and 4x.\n∴ (2x)² + (3x)² + (4x)² = 116\n⇒ 4x² + 9x² + 16x² = 116\n⇒ 29x² = 116 ⇒ x² = 4 ⇒ x = 2 (∵ x cannot be negative)\n2x = 2 × 2 = 4\n3x = 3 × 2 = 6\n4x = 4 × 2 = 8\nHence, required numbers are 4, 6 and 8.\n\n5. (a) a:b = 7:9\nb:c = 3:5 = 9:15\n∴ a:b:c = 7:9:15\n\n6. (a) Let the number to be added to each term be x.\nThen, (7+x)/(13+x) = 2/3\n⇒ 3(7 + x) = 2(13 + x)\n⇒ 21 + 3x = 26 + 2x\n⇒ 3x - 2x = 26 - 21\n⇒ x = 5\n\n7. (d) A : B = 5 : 7 or A/B = 5/7\nand B : C = 6 : 1 or B/C = 6/1\nNow, A/B = (5 × 6)/(7 × 6) = 30/42 and B/C = (6 × 7)/(1 × 7) = 42/7\nSo, A : B : C = 30 : 42 : 7 [∵ B = 42 in both ratios]\n\n8. (d) a/b = 2/3 and b/c = 4/5\nor a/b = (2 × 4)/(3 × 4) = 8/12 and b/c = (4 × 3)/(5 × 3) = 12/15\n∴ a : b : c = 8 : 12 : 15\n\n9. (b) a/c = (A/B × B/C) = 6/7 × 8/9 = 16/21 = 16:21\n\n10. (a) Given, 1/2 × A = 2/5 × B = 1/3 × C\nLet, A/2 = 2B/5 = C/3 = K\nThen, A = 2K, B = 5K/2, C = 3K\n∴ A : B : C = 2K : 5K/2 : 3K = 4 : 5 : 6\n\n11. (b) p/q = 3/4 and q/r = 8/9\np/q = (3 × 2)/(4 × 2) = 6/8 and q/r = 8/9\n∴ p : q : r = 6 : 8 : 9\n\n12. (a) Given ratios can be written as\n1:3 = 1/3, 3:5 = 3/5, 7:9 = 7/9 and 10:12 = 10/12\nNow, 1/3 = 0.33....; 3/5 = 0.6; 7/9 = 0.77....; 10/12 = 0.83...\nSo, 1/3 or 1:3 is the smallest ratio.\n\n13. (d) Let the number of girls is x.\nThen, 4:3 :: 480:x ⇒ 4/3 = 480/x\n⇒ x = (480 × 3)/4 = 360 girls\n\n14. (d) 3/7 = 33/x, where x is the consequent.\n∴ x = (7 × 33)/3 = 77\n\n15. (b) Ratio = 80/60 = 4/3 = 4:3\n\n16. (b) The cost of scooter = ₹ 9x\nThe cost of cycle = ₹ 5x\nAccording to the question,\n9x - 5x = 4200\n⇒ 4x = 4200\n⇒ x = 4200/4 = 1050\n∴ Cost of cycle = 5 × 1050 = ₹ 5250\n\n17. (d) Let numbers be 3x and 8x.\nAccording to the question,\n8x - 3x = 115 ⇒ 5x = 115\n⇒ x = 115/5 = 23\n∴ Largest number = 8 × 23 = 184\n\n18. (b) Let x is to be subtracted.\nThen, (3 - x)/(7 - x) = 2/5",
+  "math_latex": [
+    "25:35 = \\frac{25}{35} = \\frac{5}{7}",
+    "1\\text{ h} : 24\\text{ h} = 1 : 24",
+    "\\frac{A}{B} = \\frac{2}{3}, \\frac{B}{C} = \\frac{4}{5}, \\frac{C}{D} = \\frac{5}{8}",
+    "\\frac{A}{D} = \\frac{A}{B} \\times \\frac{B}{C} \\times \\frac{C}{D} = \\frac{2 \\times 4 \\times 5}{3 \\times 5 \\times 8} = \\frac{1}{3}",
+    "(2x)^2 + (3x)^2 + (4x)^2 = 116",
+    "4x^2 + 9x^2 + 16x^2 = 116",
+    "29x^2 = 116 \\Rightarrow x^2 = 4 \\Rightarrow x = 2",
+    "2x = 2 \\times 2 = 4",
+    "3x = 3 \\times 2 = 6",
+    "4x = 4 \\times 2 = 8",
+    "a:b = 7:9",
+    "b:c = 3:5 = 9:15",
+    "a:b:c = 7:9:15",
+    "\\frac{7+x}{13+x} = \\frac{2}{3}",
+    "3(7+x) = 2(13+x)",
+    "21 + 3x = 26 + 2x",
+    "3x - 2x = 26 - 21",
+    "x = 5",
+    "A:B = 5:7 \\text{ or } \\frac{A}{B} = \\frac{5}{7}",
+    "B:C = 6:1 \\text{ or } \\frac{B}{C} = \\frac{6}{1}",
+    "\\frac{A}{B} = \\frac{5 \\times 6}{7 \\times 6} = \\frac{30}{42}",
+    "\\frac{B}{C} = \\frac{6 \\times 7}{1 \\times 7} = \\frac{42}{7}",
+    "A:B:C = 30:42:7",
+    "\\frac{a}{b} = \\frac{2}{3}",
+    "\\frac{b}{c} = \\frac{4}{5}",
+    "\\frac{a}{b} = \\frac{2 \\times 4}{3 \\times 4} = \\frac{8}{12}",
+    "\\frac{b}{c} = \\frac{4 \\times 3}{5 \\times 3} = \\frac{12}{15}",
+    "a:b:c = 8:12:15",
+    "\\frac{a}{c} = \\left(\\frac{A}{B} \\times \\frac{B}{C}\\right) = \\frac{6}{7} \\times \\frac{8}{9} = \\frac{16}{21} = 16:21",
+    "\\frac{1}{2} \\times A = \\frac{2}{5} \\times B = \\frac{1}{3} \\times C",
+    "\\frac{A}{2} = \\frac{2B}{5} = \\frac{C}{3} = K",
+    "A = 2K, B = \\frac{5K}{2}, C = 3K",
+    "A:B:C = 2K : \\frac{5K}{2} : 3K = 4:5:6",
+    "\\frac{p}{q} = \\frac{3}{4}",
+    "\\frac{q}{r} = \\frac{8}{9}",
+    "\\frac{p}{q} = \\frac{3 \\times 2}{4 \\times 2} = \\frac{6}{8}",
+    "p:q:r = 6:8:9",
+    "1:3 = \\frac{1}{3}, 3:5 = \\frac{3}{5}, 7:9 = \\frac{7}{9}, 10:12 = \\frac{10}{12}",
+    "\\frac{1}{3} = 0.33....",
+    "\\frac{3}{5} = 0.6",
+    "\\frac{7}{9} = 0.77....",
+    "\\frac{10}{12} = 0.83...",
+    "4:3 :: 480:x \\Rightarrow \\frac{4}{3} = \\frac{480}{x}",
+    "x = \\frac{480 \\times 3}{4} = 360",
+    "\\frac{3}{7} = \\frac{33}{x}",
+    "x = \\frac{7 \\times 33}{3} = 77",
+    "\\text{Ratio} = \\frac{80}{60} = \\frac{4}{3} = 4:3",
+    "9x - 5x = 4200",
+    "4x = 4200",
+    "x = \\frac{4200}{4} = 1050",
+    "5 \\times 1050 = 5250",
+    "8x - 3x = 115 \\Rightarrow 5x = 115",
+    "x = \\frac{115}{5} = 23",
+    "8 \\times 23 = 184",
+    "\\frac{3-x}{7-x} = \\frac{2}{5}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "\\because 25:35 = \\frac{25}{35} = \\frac{5}{7} \\text{ or } 5:7",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "25:35 = \\frac{25}{35} = \\frac{5}{7}"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "\\because \\text{One day} = 24\\text{ h}\n\\therefore 1\\text{ h} : 24\\text{ h} = 1 : 24",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ h} : 24\\text{ h} = 1 : 24"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "\\text{Given, } \\frac{A}{B} = \\frac{2}{3}, \\frac{B}{C} = \\frac{4}{5}, \\frac{C}{D} = \\frac{5}{8}\n\\therefore \\frac{A}{D} = \\frac{A}{B} \\times \\frac{B}{C} \\times \\frac{C}{D} = \\frac{2 \\times 4 \\times 5}{3 \\times 5 \\times 8} = \\frac{1}{3}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{A}{B} = \\frac{2}{3}, \\frac{B}{C} = \\frac{4}{5}, \\frac{C}{D} = \\frac{5}{8}",
+        "\\frac{A}{D} = \\frac{A}{B} \\times \\frac{B}{C} \\times \\frac{C}{D} = \\frac{2 \\times 4 \\times 5}{3 \\times 5 \\times 8} = \\frac{1}{3}"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "\\text{Let the numbers be } 2x, 3x \\text{ and } 4x.\n\\therefore (2x)^2 + (3x)^2 + (4x)^2 = 116\n\\Rightarrow 4x^2 + 9x^2 + 16x^2 = 116\n\\Rightarrow 29x^2 = 116 \\Rightarrow x^2 = 4 \\Rightarrow x = 2 \\quad (\\because x \\text{ cannot be negative})\n2x = 2 \\times 2 = 4\n3x = 3 \\times 2 = 6\n4x = 4 \\times 2 = 8\n\\text{Hence, required numbers are 4, 6 and 8.}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(2x)^2 + (3x)^2 + (4x)^2 = 116",
+        "4x^2 + 9x^2 + 16x^2 = 116",
+        "29x^2 = 116 \\Rightarrow x^2 = 4 \\Rightarrow x = 2",
+        "2x = 2 \\times 2 = 4",
+        "3x = 3 \\times 2 = 6",
+        "4x = 4 \\times 2 = 8"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "a:b = 7:9\nb:c = 3:5 = 9:15\n\\therefore a:b:c = 7:9:15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a:b = 7:9",
+        "b:c = 3:5 = 9:15",
+        "a:b:c = 7:9:15"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "\\text{Let the number to be added to each term be } x.\n\\text{Then, } \\frac{7+x}{13+x} = \\frac{2}{3}\n\\Rightarrow 3(7+x) = 2(13+x)\n\\Rightarrow 21 + 3x = 26 + 2x\n\\Rightarrow 3x - 2x = 26 - 21\n\\Rightarrow x = 5",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{7+x}{13+x} = \\frac{2}{3}",
+        "3(7+x) = 2(13+x)",
+        "21 + 3x = 26 + 2x",
+        "3x - 2x = 26 - 21",
+        "x = 5"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "A:B = 5:7 \\text{ or } \\frac{A}{B} = \\frac{5}{7}\n\\text{and } B:C = 6:1 \\text{ or } \\frac{B}{C} = \\frac{6}{1}\n\\text{Now, } \\frac{A}{B} = \\frac{5 \\times 6}{7 \\times 6} = \\frac{30}{42} \\text{ and } \\frac{B}{C} = \\frac{6 \\times 7}{1 \\times 7} = \\frac{42}{7}\n\\text{So, } A:B:C = 30:42:7 \\quad [\\because B = 42 \\text{ in both ratios}]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "A:B = 5:7 \\text{ or } \\frac{A}{B} = \\frac{5}{7}",
+        "B:C = 6:1 \\text{ or } \\frac{B}{C} = \\frac{6}{1}",
+        "\\frac{A}{B} = \\frac{5 \\times 6}{7 \\times 6} = \\frac{30}{42}",
+        "\\frac{B}{C} = \\frac{6 \\times 7}{1 \\times 7} = \\frac{42}{7}",
+        "A:B:C = 30:42:7"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "\\frac{a}{b} = \\frac{2}{3} \\text{ and } \\frac{b}{c} = \\frac{4}{5}\n\\text{or } \\frac{a}{b} = \\frac{2 \\times 4}{3 \\times 4} = \\frac{8}{12} \\text{ and } \\frac{b}{c} = \\frac{4 \\times 3}{5 \\times 3} = \\frac{12}{15}\n\\therefore a:b:c = 8:12:15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{a}{b} = \\frac{2}{3}",
+        "\\frac{b}{c} = \\frac{4}{5}",
+        "\\frac{a}{b} = \\frac{2 \\times 4}{3 \\times 4} = \\frac{8}{12}",
+        "\\frac{b}{c} = \\frac{4 \\times 3}{5 \\times 3} = \\frac{12}{15}",
+        "a:b:c = 8:12:15"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "\\frac{a}{c} = \\left(\\frac{A}{B} \\times \\frac{B}{C}\\right) = \\frac{6}{7} \\times \\frac{8}{9} = \\frac{16}{21} = 16:21",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{a}{c} = \\left(\\frac{A}{B} \\times \\frac{B}{C}\\right) = \\frac{6}{7} \\times \\frac{8}{9} = \\frac{16}{21} = 16:21"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "\\text{Given, } \\frac{1}{2} \\times A = \\frac{2}{5} \\times B = \\frac{1}{3} \\times C\n\\text{Let, } \\frac{A}{2} = \\frac{2B}{5} = \\frac{C}{3} = K\n\\text{Then, } A = 2K, B = \\frac{5K}{2}, C = 3K\n\\therefore A:B:C = 2K : \\frac{5K}{2} : 3K = 4:5:6",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{2} \\times A = \\frac{2}{5} \\times B = \\frac{1}{3} \\times C",
+        "\\frac{A}{2} = \\frac{2B}{5} = \\frac{C}{3} = K",
+        "A = 2K, B = \\frac{5K}{2}, C = 3K",
+        "A:B:C = 2K : \\frac{5K}{2} : 3K = 4:5:6"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "\\frac{p}{q} = \\frac{3}{4} \\text{ and } \\frac{q}{r} = \\frac{8}{9}\n\\frac{p}{q} = \\frac{3 \\times 2}{4 \\times 2} = \\frac{6}{8} \\text{ and } \\frac{q}{r} = \\frac{8}{9}\n\\therefore p:q:r = 6:8:9",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{p}{q} = \\frac{3}{4}",
+        "\\frac{q}{r} = \\frac{8}{9}",
+        "\\frac{p}{q} = \\frac{3 \\times 2}{4 \\times 2} = \\frac{6}{8}",
+        "p:q:r = 6:8:9"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "\\text{Given ratios can be written as }\n1:3 = \\frac{1}{3}, 3:5 = \\frac{3}{5}, 7:9 = \\frac{7}{9} \\text{ and } 10:12 = \\frac{10}{12}\n\\text{Now, } \\frac{1}{3} = 0.33....; \\frac{3}{5} = 0.6; \\frac{7}{9} = 0.77....; \\frac{10}{12} = 0.83...\n\\text{So, } \\frac{1}{3} \\text{ or } 1:3 \\text{ is the smallest ratio.}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1:3 = \\frac{1}{3}, 3:5 = \\frac{3}{5}, 7:9 = \\frac{7}{9}, 10:12 = \\frac{10}{12}",
+        "\\frac{1}{3} = 0.33....",
+        "\\frac{3}{5} = 0.6",
+        "\\frac{7}{9} = 0.77....",
+        "\\frac{10}{12} = 0.83..."
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "\\text{Let the number of girls is } x.\n\\text{Then, } 4:3 :: 480:x \\Rightarrow \\frac{4}{3} = \\frac{480}{x}\n\\Rightarrow x = \\frac{480 \\times 3}{4} = 360 \\text{ girls}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4:3 :: 480:x \\Rightarrow \\frac{4}{3} = \\frac{480}{x}",
+        "x = \\frac{480 \\times 3}{4} = 360"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "\\frac{3}{7} = \\frac{33}{x}, \\text{ where } x \\text{ is the consequent.}\n\\therefore x = \\frac{7 \\times 33}{3} = 77",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{7} = \\frac{33}{x}",
+        "x = \\frac{7 \\times 33}{3} = 77"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "\\text{Ratio} = \\frac{80}{60} = \\frac{4}{3} = 4:3",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Ratio} = \\frac{80}{60} = \\frac{4}{3} = 4:3"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "\\text{The cost of scooter} = ₹ 9x\n\\text{The cost of cycle} = ₹ 5x\n\\text{According to the question,}\n9x - 5x = 4200\n\\Rightarrow 4x = 4200\n\\Rightarrow x = \\frac{4200}{4} = 1050\n\\therefore \\text{Cost of cycle} = 5 \\times 1050 = ₹ 5250",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9x - 5x = 4200",
+        "4x = 4200",
+        "x = \\frac{4200}{4} = 1050",
+        "5 \\times 1050 = 5250"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "\\text{Let numbers be } 3x \\text{ and } 8x.\n\\text{According to the question,}\n8x - 3x = 115 \\Rightarrow 5x = 115\n\\Rightarrow x = \\frac{115}{5} = 23\n\\therefore \\text{Largest number} = 8 \\times 23 = 184",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8x - 3x = 115 \\Rightarrow 5x = 115",
+        "x = \\frac{115}{5} = 23",
+        "8 \\times 23 = 184"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "\\text{Let } x \\text{ is to be subtracted.}\n\\text{Then, } \\frac{3-x}{7-x} = \\frac{2}{5}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3-x}{7-x} = \\frac{2}{5}"
+      ]
+    }
+  ]
+}

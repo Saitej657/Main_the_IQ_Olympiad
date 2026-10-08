@@ -1,0 +1,462 @@
+{
+  "page_number": 21,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_21.png",
+  "page_type": "questions",
+  "raw_text": "4 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nEx. 6 Which of the answer figures given below will complete the pattern of the question figure?\nQues. Fig. Ans. Fig.\n[Grid with arrows]\n(a) (b) (c) (d)\nSol. (c) The arrows in the lower left figure is the mirror image of the arrows in the upper right figure. So, answer figure (c) will complete the pattern.\n\nPractice Exercise\n\nDirections (Q. Nos. 1-58) In the following questions, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.\n\n1. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n2. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n3. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n4. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n5. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n6. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n7. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n8. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n9. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n10. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n11. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n12. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n13. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n14. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p21_d_ex6",
+      "bounding_box_norm": [
+        118,
+        137,
+        172,
+        453
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 6",
+      "diagram_type": "grid",
+      "visual_description": "2x2 matrix question figure where bottom-left quadrant has a question mark, surrounded by four 1x1 answer option boxes (a), (b), (c), (d) containing directed arrows."
+    },
+    {
+      "diagram_id": "p21_d1",
+      "bounding_box_norm": [
+        346,
+        120,
+        422,
+        489
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "grid",
+      "visual_description": "Pattern completion puzzle showing a 2x2 grid with scalloped arches inside three quadrants and a question mark in the bottom right, followed by options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p21_d2",
+      "bounding_box_norm": [
+        431,
+        120,
+        492,
+        486
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "grid",
+      "visual_description": "Pattern completion matrix with triangular and diagonal line segments, missing the bottom-right quadrant, accompanied by answer choices (a)-(d)."
+    },
+    {
+      "diagram_id": "p21_d3",
+      "bounding_box_norm": [
+        500,
+        118,
+        566,
+        483
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid with quarter-circle arcs drawn at the corners, missing the bottom-right piece marked '?', followed by answer options (a)-(d)."
+    },
+    {
+      "diagram_id": "p21_d4",
+      "bounding_box_norm": [
+        573,
+        118,
+        638,
+        486
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid containing arrow heads 'V', 'V', '^' and '?' in the bottom right quadrant, with four option choices (a)-(d) containing arrow directions."
+    },
+    {
+      "diagram_id": "p21_d5",
+      "bounding_box_norm": [
+        648,
+        118,
+        712,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid with patterns of 'x' and 'o' symbols, bottom-right quadrant missing with '?', alongside options (a)-(d)."
+    },
+    {
+      "diagram_id": "p21_d6",
+      "bounding_box_norm": [
+        720,
+        118,
+        775,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid showing wavy/scalloped lines, bottom-right quadrant has '?', along with option choices (a)-(d)."
+    },
+    {
+      "diagram_id": "p21_d7",
+      "bounding_box_norm": [
+        782,
+        118,
+        843,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid with circles containing inscribed triangles, bottom-right quadrant missing with '?', alongside choices (a)-(d)."
+    },
+    {
+      "diagram_id": "p21_d8",
+      "bounding_box_norm": [
+        346,
+        584,
+        422,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid containing small circles, bottom-right quadrant marked '?', followed by options (a)-(d) showing geometric shapes with central circles."
+    },
+    {
+      "diagram_id": "p21_d9",
+      "bounding_box_norm": [
+        425,
+        582,
+        489,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid containing diagonal envelope/zigzag folds, bottom-right quadrant is '?', followed by choices (a)-(d)."
+    },
+    {
+      "diagram_id": "p21_d10",
+      "bounding_box_norm": [
+        494,
+        582,
+        560,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid filled with intersecting diagonal and horizontal lines forming a mesh, bottom-left quadrant is '?', followed by options (a)-(d)."
+    },
+    {
+      "diagram_id": "p21_d11",
+      "bounding_box_norm": [
+        570,
+        582,
+        635,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid with diagonal and horizontal pattern lines, bottom-right has '?', followed by four answer figures (a)-(d)."
+    },
+    {
+      "diagram_id": "p21_d12",
+      "bounding_box_norm": [
+        643,
+        582,
+        710,
+        948
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid with intersecting arcs inside each quadrant, bottom-left quadrant has '?', followed by choices (a)-(d)."
+    },
+    {
+      "diagram_id": "p21_d13",
+      "bounding_box_norm": [
+        718,
+        582,
+        778,
+        948
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid with diagonal cross lines, bottom-right quadrant has '?', followed by four option figures (a)-(d)."
+    },
+    {
+      "diagram_id": "p21_d14",
+      "bounding_box_norm": [
+        785,
+        582,
+        850,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid containing concentric circular arcs, top-right quadrant has '?', followed by option choices (a)-(d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 6",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Which of the answer figures given below will complete the pattern of the question figure?",
+      "options": {
+        "(a)": "Arrow figure (a)",
+        "(b)": "Arrow figure (b)",
+        "(c)": "Arrow figure (c)",
+        "(d)": "Arrow figure (d)"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) The arrows in the lower left figure is the mirror image of the arrows in the upper right figure. So, answer figure (c) will complete the pattern.",
+      "associated_diagram_ids": [
+        "p21_d_ex6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In the following question, a question figure is given to the left, a part of which is missing and four answer figures marked (a), (b), (c) and (d) are given to the right. Identify the figure out of the answer figures which may fit into the missing part.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p21_d14"
+      ],
+      "math_latex": []
+    }
+  ]
+}

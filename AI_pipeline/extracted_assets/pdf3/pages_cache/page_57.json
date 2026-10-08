@@ -1,0 +1,432 @@
+{
+  "page_number": 57,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_57.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 102\n\nFigure Completion\nDirections (Q. Nos. 25-28) In each of the following problems, select the figure from the given four alternatives, which when placed in the blank space of question figure would complete the pattern.\n\n25. Question Figure Answer Figures\n(a) (b) (c) (d)\n\n26. Question Figure Answer Figures\n(a) (b) (c) (d)\n\n27. Question Figure Answer Figures\n(a) (b) (c) (d)\n\n28. Question Figure Answer Figures\n(a) (b) (c) (d)\n\nFormation of Figures\nDirections (Q. Nos. 29-31) From the answer figures, select the cut pieces from which the question figure is formed / made.\n\n29. Question Figure Answer Figures\n(a) (b) (c) (d)\n\n30. Question Figure Answer Figures\n(a) (b) (c) (d)\n\n31. Question Figure Answer Figures\n(a) (b) (c) (d)\n\nEmbedded Figures\nDirections (Q. Nos. 32-35) In the following problems, choose the alternative figure in which the question figure is embedded.\n\n32. Question Figure Answer Figures\n(a) (b) (c) (d)\n\n33. Question Figure Answer Figures\n(a) (b) (c) (d)\n\n34. Question Figure Answer Figures\n(a) (b) (c) (d)\n\n35. Question Figure Answer Figures\n(a) (b) (c) (d)\n\nPaper Folding and Cutting\nDirections (Q. Nos. 36-40) In each of the following questions, a transparent sheet is folded in the manner shown in the question figure(s). Select the figure out of the answer choices showing the unfolded pattern after the punches (cut).\n\n36. Question Figures Answer Figures\nX Y (a) (b) (c) (d)\n\n37. Question Figures Answer Figures\nX Y Z\nAnswer Figures\n(a) (b) (c) (d)\n\n38. Question Figures Answer Figures\nX Y (a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p57_d25",
+      "bounding_box_norm": [
+        173,
+        90,
+        238,
+        477
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure is a square divided into four quadrants with geometric symbols; bottom-right quadrant contains a question mark. Answer figures (a), (b), (c), (d) show different orientations of completing symbols."
+    },
+    {
+      "diagram_id": "p57_d26",
+      "bounding_box_norm": [
+        273,
+        92,
+        337,
+        476
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure is a square grid pattern with stars and arcs, with the bottom-right quadrant marked '?'. Answer figures (a)-(d) show options to complete the circular pattern."
+    },
+    {
+      "diagram_id": "p57_d27",
+      "bounding_box_norm": [
+        378,
+        92,
+        437,
+        478
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure is a square with diagonal and arc lines in three quadrants, missing the bottom-left pattern. Answer figures (a)-(d) present line patterns."
+    },
+    {
+      "diagram_id": "p57_d28",
+      "bounding_box_norm": [
+        468,
+        91,
+        529,
+        479
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure is a 4x4 grid missing the bottom-left quadrant. Answer figures (a)-(d) show 2x2 grid patterns with diagonal lines."
+    },
+    {
+      "diagram_id": "p57_d29",
+      "bounding_box_norm": [
+        630,
+        89,
+        690,
+        478
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains a vertical line with a horizontal bar and a circle with a dot. Answer figures (a)-(d) show decomposed line segments and dots."
+    },
+    {
+      "diagram_id": "p57_d30",
+      "bounding_box_norm": [
+        716,
+        90,
+        771,
+        478
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows concentric circles and dots inside a square. Answer figures (a)-(d) show constituent lines, circles, and dots."
+    },
+    {
+      "diagram_id": "p57_d31",
+      "bounding_box_norm": [
+        797,
+        90,
+        856,
+        477
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows two crossing loops with dots. Answer figures (a)-(d) show combinations of curved arcs and dots."
+    },
+    {
+      "diagram_id": "p57_d32",
+      "bounding_box_norm": [
+        150,
+        560,
+        212,
+        948
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a 'Z' shape inside a square. Answer figures (a)-(d) show complex geometric shapes containing various embedded lines."
+    },
+    {
+      "diagram_id": "p57_d33",
+      "bounding_box_norm": [
+        230,
+        558,
+        289,
+        946
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a diamond with diagonals inside a square. Answer figures (a)-(d) show square grids with diagonal lines."
+    },
+    {
+      "diagram_id": "p57_d34",
+      "bounding_box_norm": [
+        312,
+        560,
+        374,
+        944
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an letter 'A' shape inside a square. Answer figures (a)-(d) show various geometric patterns containing intersecting lines."
+    },
+    {
+      "diagram_id": "p57_d35",
+      "bounding_box_norm": [
+        400,
+        560,
+        461,
+        945
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a diagonal line with horizontal lines in a square. Answer figures (a)-(d) show geometric line patterns."
+    },
+    {
+      "diagram_id": "p57_d36",
+      "bounding_box_norm": [
+        568,
+        558,
+        621,
+        955
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding sequence X, Y showing a triangle folded along dashed lines with circular punches, followed by answer choices (a)-(d) showing circular dot arrangements."
+    },
+    {
+      "diagram_id": "p57_d37",
+      "bounding_box_norm": [
+        638,
+        553,
+        769,
+        810
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding sequence X, Y, Z showing a circular paper folded twice and cut at the edges, followed by answer choices (a)-(d) showing notched outer edge patterns with triangles."
+    },
+    {
+      "diagram_id": "p57_d38",
+      "bounding_box_norm": [
+        788,
+        556,
+        853,
+        955
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding sequence X, Y showing a square folded along diagonal with a square and arc punch, followed by answer choices (a)-(d) with various unfolded patterns of squares and circles/arcs."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "25",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Directions (Q. Nos. 25-28) In each of the following problems, select the figure from the given four alternatives, which when placed in the blank space of question figure would complete the pattern.\n\n25. Select the correct option to complete the question figure pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d25"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "General Intelligence",
+      "question_text": "26. Select the correct option to complete the question figure pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d26"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "General Intelligence",
+      "question_text": "27. Select the correct option to complete the question figure pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d27"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "General Intelligence",
+      "question_text": "28. Select the correct option to complete the question figure pattern.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d28"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Directions (Q. Nos. 29-31) From the answer figures, select the cut pieces from which the question figure is formed / made.\n\n29. Select the option containing the cut pieces of the question figure.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d29"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "General Intelligence",
+      "question_text": "30. Select the option containing the cut pieces of the question figure.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d30"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "General Intelligence",
+      "question_text": "31. Select the option containing the cut pieces of the question figure.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Directions (Q. Nos. 32-35) In the following problems, choose the alternative figure in which the question figure is embedded.\n\n32. Select the figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d32"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "General Intelligence",
+      "question_text": "33. Select the figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d33"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "General Intelligence",
+      "question_text": "34. Select the figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d34"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "General Intelligence",
+      "question_text": "35. Select the figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d35"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Directions (Q. Nos. 36-40) In each of the following questions, a transparent sheet is folded in the manner shown in the question figure(s). Select the figure out of the answer choices showing the unfolded pattern after the punches (cut).\n\n36. Select the unfolded pattern after punching as shown in X and Y.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d36"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "General Intelligence",
+      "question_text": "37. Select the unfolded pattern after punching as shown in X, Y and Z.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d37"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "General Intelligence",
+      "question_text": "38. Select the unfolded pattern after punching as shown in X and Y.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p57_d38"
+      ],
+      "math_latex": []
+    }
+  ]
+}

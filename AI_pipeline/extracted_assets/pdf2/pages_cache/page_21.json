@@ -1,0 +1,149 @@
+{
+  "page_number": 21,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_21.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 08 Percentage\n\nThe term per cent means 'for every hundred'. We define it as follows.\n\"A per cent is a fraction whose denominator is 100 and the numerator of fraction is called rate per cent.\" Per cent is denoted by sign '%', which means per hundred.\n\nConversion of Percentage into Fraction\nTo convert a per cent into a fraction, we divide it by 100 and remove the per cent (%) sign.\nAs, a% = a/100 e.g., 5% = 5/100 = 1/20\n\nEx. 1 What is the fraction form of 12 3/4 %?\n(a) 51/400\n(b) 53/400\n(c) 49/400\n(d) 48/299\nSol. (a) 12 3/4 % = 51/4 % = 51/4 × 1/100 = 51/400\n\nConversion of Fraction into Percentage\nTo convert a fraction into a per cent, we multiply it by 100 and apply the per cent (%) sign.\ne.g., 3/4 = 3/4 × 100 % = 75%\nAnd 0.4 = (0.4 × 100)% = 40%\n\nEx. 2 Express 7/25 in percentage form.\n(a) 25%\n(b) 26%\n(c) 28%\n(d) 30%\nSol. (c) 7/25 = (7/25 × 100)% = 28%\n\nEx. 3 What is 15% of ₹ 500?\n(a) - 74\n(b) 65\n(c) 75\n(d) 60\nSol. (a) 15/100 × 500 = 75\n\nToppers Formulae\n■ If 'A' be a number, then p% of A = A × p/100\n■ If a quantity x is to be expressed as percentage of quantity y, then\nRequired per cent = (x/y × 100)%\n■ If an amount is increased or decreased by some quantity, then\nIncrease/Decrease per cent = (Increase or decrease / Original amount) × 100%\n■ If a quantity is x and it increases or decreases by y%, then\nNew quantity = (x × (100 ± y)) / 100\nNote: Take '+' for increment and '-' for decrement.\n\nEx. 4 What per cent of ₹ 280 is ₹ 21?\n(a) 7 1/2 %\n(b) 3 3/4 %\n(c) 3 1/4 %\n(d) 4 5/3 %\nSol. (a) Required percentage = (21/280 × 100) % = 15/2 % = 7 1/2 %\n\nEx. 5 The price of an article is ₹ 120 after increment it becomes ₹ 150. Find the increased percentage.\n(a) 35%\n(b) 30%\n(c) 25%\n(d) 21%\nSol. (c) Original price = ₹ 120\nPrice after increment = ₹ 150\nIncrement = ₹ (150 - 120) = ₹ 30\n∴ Increased percentage = (30/120 × 100) = 25%\n\nEx. 6 The price of sugar increases by 25%. If the initial price was ₹ 40 per kg, then find the current price per kg of sugar.\n(a) ₹ 45\n(b) ₹ 50\n(c) ₹ 54\n(d) ₹ 55\nSol. (b) Initial price = ₹ 40; Increase = 25%\nCurrent price of sugar = (40 × (100 + 25)) / 100 = (40 × 125) / 100 = ₹ 50",
+  "math_latex": [
+    "a\\% = \\frac{a}{100}",
+    "5\\% = \\frac{5}{100} = \\frac{1}{20}",
+    "12\\frac{3}{4}\\%",
+    "\\frac{51}{400}",
+    "\\frac{53}{400}",
+    "\\frac{49}{400}",
+    "\\frac{48}{299}",
+    "12\\frac{3}{4}\\% = \\frac{51}{4}\\% = \\frac{51}{4} \\times \\frac{1}{100} = \\frac{51}{400}",
+    "\\frac{3}{4} = \\frac{3}{4} \\times 100\\% = 75\\%",
+    "0.4 = (0.4 \\times 100)\\% = 40\\%",
+    "\\frac{7}{25}",
+    "\\frac{7}{25} = \\left(\\frac{7}{25} \\times 100\\right)\\% = 28\\%",
+    "15\\% \\text{ of } \\text{₹ } 500",
+    "\\frac{15}{100} \\times 500 = 75",
+    "p\\% \\text{ of } A = A \\times \\frac{p}{100}",
+    "\\text{Required per cent} = \\left(\\frac{x}{y} \\times 100\\right)\\%",
+    "\\text{Increase/Decrease per cent} = \\frac{\\text{Increase or decrease}}{\\text{Original amount}} \\times 100\\%",
+    "\\text{New quantity} = \\frac{x \\times (100 \\pm y)}{100}",
+    "7\\frac{1}{2}\\%",
+    "3\\frac{3}{4}\\%",
+    "3\\frac{1}{4}\\%",
+    "4\\frac{5}{3}\\%",
+    "\\text{Required percentage} = \\left(\\frac{21}{280} \\times 100\\right)\\% = \\frac{15}{2}\\% = 7\\frac{1}{2}\\%",
+    "\\text{Increased percentage} = \\left(\\frac{30}{120} \\times 100\\right) = 25\\%",
+    "\\text{Current price of sugar} = \\frac{40 \\times (100 + 25)}{100} = \\frac{40 \\times 125}{100} = \\text{₹ } 50"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the fraction form of $12\\frac{3}{4}\\%$?",
+      "options": {
+        "a": "$\\frac{51}{400}$",
+        "b": "$\\frac{53}{400}$",
+        "c": "$\\frac{49}{400}$",
+        "d": "$\\frac{48}{299}$"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (a) $12\\frac{3}{4}\\% = \\frac{51}{4}\\% = \\frac{51}{4} \\times \\frac{1}{100} = \\frac{51}{400}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12\\frac{3}{4}\\%",
+        "\\frac{51}{400}",
+        "\\frac{53}{400}",
+        "\\frac{49}{400}",
+        "\\frac{48}{299}",
+        "12\\frac{3}{4}\\% = \\frac{51}{4}\\% = \\frac{51}{4} \\times \\frac{1}{100} = \\frac{51}{400}"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Express $\\frac{7}{25}$ in percentage form.",
+      "options": {
+        "a": "25%",
+        "b": "26%",
+        "c": "28%",
+        "d": "30%"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Sol. (c) $\\frac{7}{25} = \\left(\\frac{7}{25} \\times 100\\right)\\% = 28\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{7}{25}",
+        "\\frac{7}{25} = \\left(\\frac{7}{25} \\times 100\\right)\\% = 28\\%"
+      ]
+    },
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is 15% of ₹ 500?",
+      "options": {
+        "a": "- 74",
+        "b": "65",
+        "c": "75",
+        "d": "60"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Sol. (a) $\\frac{15}{100} \\times 500 = 75$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{15}{100} \\times 500 = 75"
+      ]
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Mathematics",
+      "question_text": "What per cent of ₹ 280 is ₹ 21?",
+      "options": {
+        "a": "$7\\frac{1}{2}\\%$",
+        "b": "$3\\frac{3}{4}\\%$",
+        "c": "$3\\frac{1}{4}\\%$",
+        "d": "$4\\frac{5}{3}\\%$"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (a) Required percentage = $\\left(\\frac{21}{280} \\times 100\\right) \\% = \\frac{15}{2} \\% = 7\\frac{1}{2}\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7\\frac{1}{2}\\%",
+        "3\\frac{3}{4}\\%",
+        "3\\frac{1}{4}\\%",
+        "4\\frac{5}{3}\\%",
+        "\\text{Required percentage} = \\left(\\frac{21}{280} \\times 100\\right)\\% = \\frac{15}{2}\\% = 7\\frac{1}{2}\\%"
+      ]
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Mathematics",
+      "question_text": "The price of an article is ₹ 120 after increment it becomes ₹ 150. Find the increased percentage.",
+      "options": {
+        "a": "35%",
+        "b": "30%",
+        "c": "25%",
+        "d": "21%"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Sol. (c) Original price = ₹ 120\nPrice after increment = ₹ 150\nIncrement = ₹ (150 - 120) = ₹ 30\n∴ Increased percentage = $\\left(\\frac{30}{120} \\times 100\\right) = 25\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Increased percentage} = \\left(\\frac{30}{120} \\times 100\\right) = 25\\%"
+      ]
+    },
+    {
+      "item_number": "Ex. 6",
+      "section_or_subject": "Mathematics",
+      "question_text": "The price of sugar increases by 25%. If the initial price was ₹ 40 per kg, then find the current price per kg of sugar.",
+      "options": {
+        "a": "₹ 45",
+        "b": "₹ 50",
+        "c": "₹ 54",
+        "d": "₹ 55"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) Initial price = ₹ 40; Increase = 25%\nCurrent price of sugar = $\\frac{40 \\times (100 + 25)}{100} = \\frac{40 \\times 125}{100} = \\text{₹ } 50$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Current price of sugar} = \\frac{40 \\times (100 + 25)}{100} = \\frac{40 \\times 125}{100} = \\text{₹ } 50"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "page_number": 27,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_27.png",
+  "page_type": "questions",
+  "raw_text": "Simple and Decimal Fractions / 25\n\n9. Choose the correct sign, which suits the below options.\n(i) 3/10 ☐ 2/5\n(ii) 7/5 ☐ 11/9\n(a) >, <\n(b) >, >\n(c) <, <\n(d) <, >\n\n10. Simplify 3034 - (1002 - 20.04).\n(a) 2052.04\n(b) 1052.04\n(c) 5012.04\n(d) 3052.52\n\n11. Simplify the decimal fraction 1088.88 + 1800.08 + 1880.80.\n(a) 8790.86\n(b) 15185.86\n(c) 5588.80\n(d) 4769.76\n\n12. Simplify 0.8697 + 0.249 + 0.09 + 0.9.\n(a) 2.1025\n(b) 2.1087\n(c) 1.1081\n(d) 2.5087\n\n13. Find the sum of 3/10 + 5/100 + 8/1000 in decimal form.\n(a) 0.853\n(b) 3.58\n(c) 8.35\n(d) 0.358\n\n14. (1.1 + 1.1 + 1.1 + 1.1) x 1.1 x 1.1 = ? x 0.121, find the value of question mark (?).\n(a) 50\n(b) 45\n(c) 56\n(d) 44\n\n15. The product of 7.2 x 9.69 x 0.0 x 4.2 is\n(a) 0.4762\n(b) 63.4246\n(c) 0\n(d) 1\n\n16. The decimal form of 71 7/2 is\n(a) 71.50\n(b) 74.50\n(c) 73.50\n(d) 42.50\n\n17. The equivalent form of 7.24 is\n(a) 724/10\n(b) 724/90\n(c) 7 6/25\n(d) 8 4/90\n\n18. Which of the following decimals are arranged in ascending order?\n(a) 0.05, 0.06, 0.13, 0.01\n(b) 0.9, 0.4, 0.5, 0.2\n(c) 0.4, 0.09, 0.02, 0.01\n(d) 0.13, 0.16, 0.25, 0.5\n\n19. Evaluate 82.5 / 0.75 and choose the correct option.\n(a) 11\n(b) 111\n(c) 11.1\n(d) 110\n\n20. Four friends shared 5 pancakes. How much did each one get?\n(a) 4/5\n(b) 1/5\n(c) 5/4\n(d) 1/4\n\n21. A bottle of orange juice is 1.5 L and a bottle of apple juice is 1.35 L. How many total liters of juice is in the two bottles?\n(a) 2.35 L\n(b) 2.50 L\n(c) 2.85 L\n(d) 2.90 L\n\n22. Sapna bought two oranges having 10 pieces in each one. She distributed it among 6 people equally including herself. What fraction of pieces does each one got?\n(a) 1 1/3\n(b) 3 1/3\n(c) 3\n(d) 3 5/6\n\n23. Meenakshi served 1/4 of a dish to each guest at her party. If she expects 32 guests, then how much of such dish will she need?\n(a) 6\n(b) 8\n(c) 32\n(d) 128\n\nRMS PYQs\n\n24. If 2/7 is equivalent to 18/x, then x is equal to\n(a) 50\n(b) 15\n(c) 14\n(d) 63\n\n25. 0 ÷ 27523 gives\n(a) 1\n(b) 0\n(c) 275\n(d) None of these\n\n26. Observe the fraction given (9/16) ...... (15/8) which symbol must be placed in the blank area to make the statement correct?\n(a) <\n(b) >\n(c) =\n(d) Either (b) or (c)\n\n27. 67.395 x 7 = ......\n(a) 47.1765\n(b) 47176.5\n(c) 4717.65\n(d) 471.765\n\n28. The decimal form of 30 + 7 + 2 / 100 is\n(a) 307.2\n(b) 37.002\n(c) 37.2\n(d) 37.02\n\n29. Find the product 8.680 x 12.\n(a) 104.06\n(b) 104.16\n(c) 104.26\n(d) 104.36\n\n30. Solve (1/2 + 2/3) in a single fraction.\n(a) 3/5\n(b) 7/6\n(c) 5/6\n(d) None of these",
+  "math_latex": [
+    "\\frac{3}{10} \\square \\frac{2}{5}",
+    "\\frac{7}{5} \\square \\frac{11}{9}",
+    "3034 - (1002 - 20.04)",
+    "1088.88 + 1800.08 + 1880.80",
+    "0.8697 + 0.249 + 0.09 + 0.9",
+    "\\frac{3}{10} + \\frac{5}{100} + \\frac{8}{1000}",
+    "(1.1 + 1.1 + 1.1 + 1.1) \\times 1.1 \\times 1.1 = ? \\times 0.121",
+    "7.2 \\times 9.69 \\times 0.0 \\times 4.2",
+    "71\\frac{7}{2}",
+    "7.24",
+    "\\frac{724}{10}",
+    "\\frac{724}{90}",
+    "7\\frac{6}{25}",
+    "8\\frac{4}{90}",
+    "\\frac{82.5}{0.75}",
+    "\\frac{4}{5}",
+    "\\frac{1}{5}",
+    "\\frac{5}{4}",
+    "\\frac{1}{4}",
+    "1\\frac{1}{3}",
+    "3\\frac{1}{3}",
+    "3\\frac{5}{6}",
+    "\\frac{2}{7} = \\frac{18}{x}",
+    "0 \\div 27523",
+    "\\left(\\frac{9}{16}\\right) \\dots\\dots \\left(\\frac{15}{8}\\right)",
+    "67.395 \\times 7",
+    "30 + 7 + \\frac{2}{100}",
+    "8.680 \\times 12",
+    "\\left(\\frac{1}{2} + \\frac{2}{3}\\right)",
+    "\\frac{3}{5}",
+    "\\frac{7}{6}",
+    "\\frac{5}{6}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "9",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "Choose the correct sign, which suits the below options.\n(i) $\\frac{3}{10} \\square \\frac{2}{5}$\n(ii) $\\frac{7}{5} \\square \\frac{11}{9}$",
+      "options": {
+        "a": ">, <",
+        "b": ">, >",
+        "c": "<, <",
+        "d": "<, >"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{10} \\square \\frac{2}{5}",
+        "\\frac{7}{5} \\square \\frac{11}{9}"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "Simplify $3034 - (1002 - 20.04)$.",
+      "options": {
+        "a": "2052.04",
+        "b": "1052.04",
+        "c": "5012.04",
+        "d": "3052.52"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3034 - (1002 - 20.04)"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "Simplify the decimal fraction $1088.88 + 1800.08 + 1880.80$.",
+      "options": {
+        "a": "8790.86",
+        "b": "15185.86",
+        "c": "5588.80",
+        "d": "4769.76"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1088.88 + 1800.08 + 1880.80"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "Simplify $0.8697 + 0.249 + 0.09 + 0.9$.",
+      "options": {
+        "a": "2.1025",
+        "b": "2.1087",
+        "c": "1.1081",
+        "d": "2.5087"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0.8697 + 0.249 + 0.09 + 0.9"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "Find the sum of $\\frac{3}{10} + \\frac{5}{100} + \\frac{8}{1000}$ in decimal form.",
+      "options": {
+        "a": "0.853",
+        "b": "3.58",
+        "c": "8.35",
+        "d": "0.358"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{10} + \\frac{5}{100} + \\frac{8}{1000}"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "$(1.1 + 1.1 + 1.1 + 1.1) \\times 1.1 \\times 1.1 = ? \\times 0.121$, find the value of question mark (?).",
+      "options": {
+        "a": "50",
+        "b": "45",
+        "c": "56",
+        "d": "44"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(1.1 + 1.1 + 1.1 + 1.1) \\times 1.1 \\times 1.1 = ? \\times 0.121"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "The product of $7.2 \\times 9.69 \\times 0.0 \\times 4.2$ is",
+      "options": {
+        "a": "0.4762",
+        "b": "63.4246",
+        "c": "0",
+        "d": "1"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7.2 \\times 9.69 \\times 0.0 \\times 4.2"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "The decimal form of $71\\frac{7}{2}$ is",
+      "options": {
+        "a": "71.50",
+        "b": "74.50",
+        "c": "73.50",
+        "d": "42.50"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "71\\frac{7}{2}"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "The equivalent form of $7.24$ is",
+      "options": {
+        "a": "\\frac{724}{10}",
+        "b": "\\frac{724}{90}",
+        "c": "7\\frac{6}{25}",
+        "d": "8\\frac{4}{90}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7.24",
+        "\\frac{724}{10}",
+        "\\frac{724}{90}",
+        "7\\frac{6}{25}",
+        "8\\frac{4}{90}"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "Which of the following decimals are arranged in ascending order?",
+      "options": {
+        "a": "0.05, 0.06, 0.13, 0.01",
+        "b": "0.9, 0.4, 0.5, 0.2",
+        "c": "0.4, 0.09, 0.02, 0.01",
+        "d": "0.13, 0.16, 0.25, 0.5"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "Evaluate $\\frac{82.5}{0.75}$ and choose the correct option.",
+      "options": {
+        "a": "11",
+        "b": "111",
+        "c": "11.1",
+        "d": "110"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{82.5}{0.75}"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "Four friends shared 5 pancakes. How much did each one get?",
+      "options": {
+        "a": "\\frac{4}{5}",
+        "b": "\\frac{1}{5}",
+        "c": "\\frac{5}{4}",
+        "d": "\\frac{1}{4}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{4}{5}",
+        "\\frac{1}{5}",
+        "\\frac{5}{4}",
+        "\\frac{1}{4}"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "A bottle of orange juice is 1.5 L and a bottle of apple juice is 1.35 L. How many total liters of juice is in the two bottles?",
+      "options": {
+        "a": "2.35 L",
+        "b": "2.50 L",
+        "c": "2.85 L",
+        "d": "2.90 L"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "Sapna bought two oranges having 10 pieces in each one. She distributed it among 6 people equally including herself. What fraction of pieces does each one got?",
+      "options": {
+        "a": "1\\frac{1}{3}",
+        "b": "3\\frac{1}{3}",
+        "c": "3",
+        "d": "3\\frac{5}{6}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\frac{1}{3}",
+        "3\\frac{1}{3}",
+        "3\\frac{5}{6}"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Simple and Decimal Fractions",
+      "question_text": "Meenakshi served $\\frac{1}{4}$ of a dish to each guest at her party. If she expects 32 guests, then how much of such dish will she need?",
+      "options": {
+        "a": "6",
+        "b": "8",
+        "c": "32",
+        "d": "128"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{4}"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "If $\\frac{2}{7}$ is equivalent to $\\frac{18}{x}$, then $x$ is equal to",
+      "options": {
+        "a": "50",
+        "b": "15",
+        "c": "14",
+        "d": "63"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{2}{7} = \\frac{18}{x}"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "$0 \\div 27523$ gives",
+      "options": {
+        "a": "1",
+        "b": "0",
+        "c": "275",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0 \\div 27523"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Observe the fraction given $\\left(\\frac{9}{16}\\right) \\dots\\dots \\left(\\frac{15}{8}\\right)$ which symbol must be placed in the blank area to make the statement correct?",
+      "options": {
+        "a": "<",
+        "b": ">",
+        "c": "=",
+        "d": "Either (b) or (c)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\left(\\frac{9}{16}\\right) \\dots\\dots \\left(\\frac{15}{8}\\right)"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "$67.395 \\times 7 = \\dots\\dots$",
+      "options": {
+        "a": "47.1765",
+        "b": "47176.5",
+        "c": "4717.65",
+        "d": "471.765"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "67.395 \\times 7"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "The decimal form of $30 + 7 + 2 / 100$ is",
+      "options": {
+        "a": "307.2",
+        "b": "37.002",
+        "c": "37.2",
+        "d": "37.02"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "30 + 7 + \\frac{2}{100}"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Find the product $8.680 \\times 12$.",
+      "options": {
+        "a": "104.06",
+        "b": "104.16",
+        "c": "104.26",
+        "d": "104.36"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8.680 \\times 12"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Solve $\\left(\\frac{1}{2} + \\frac{2}{3}\\right)$ in a single fraction.",
+      "options": {
+        "a": "\\frac{3}{5}",
+        "b": "\\frac{7}{6}",
+        "c": "\\frac{5}{6}",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\left(\\frac{1}{2} + \\frac{2}{3}\\right)",
+        "\\frac{3}{5}",
+        "\\frac{7}{6}",
+        "\\frac{5}{6}"
+      ]
+    }
+  ]
+}

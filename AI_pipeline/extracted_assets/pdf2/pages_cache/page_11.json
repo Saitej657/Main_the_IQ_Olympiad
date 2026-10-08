@@ -1,0 +1,389 @@
+{
+  "page_number": 11,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_11.png",
+  "page_type": "solutions",
+  "raw_text": "Average / 41\n\nRight Answers\n1 (a) 2 (b) 3 (c) 4 (b) 5 (a) 6 (d) 7 (b) 8 (c) 9 (d) 10 (a)\n11 (b) 12 (a) 13 (b) 14 (b) 15 (d) 16 (b) 17 (d) 18 (c) 19 (d) 20 (c)\n21 (b) 22 (c) 23 (b) 24 (a) 25 (a) 26 (b) 27 (c) 28 (b) 29 (c) 30 (c)\n31 (b) 32 (d) 33 (c) 34 (a) 35 (b)\n\nHints & Solutions\n\n1. (a) Average = (9 + 11 + 13 + 15 + 17) / 5 = 65 / 5 = 13\n\n2. (b) Sum of all the observations\n= 94 + 84 + 88 + 90 + 80 + 86 + 87\n= 609\nNumber of observations = 7\n∴ Average = 609 / 7 = 87\n\n3. (c) ∵ 1 kg = 1000 g, 2 kg = 2000 g\n∴ Average = [(2000 + 200 + 500) / 3] = [2700 / 3] = 900 g\n\n4. (b) ∵ Average = (a + b + c) / 3\n\n5. (a) ∴ Required average = (51 + 54 + 60 + 65 + 49 + 55 + 45 + 62) / 8 = 441 / 8 = 55.125 kg\n\n6. (d) ∴ Required average = (41 + 39.5 + 40 + 37.5 + 36 + 35.5 + 40) / 7 = 269.5 / 7 = 38.5°C\n\n7. (b) Sum of the given number\n= 1/2 + 1/3 + 1/4 + 1/6\n= (6 + 4 + 3 + 2) / 12 = 15 / 12 = 5 / 4\nNumber of observations = 4\n∴ Average = 5/4 ÷ 4 = 5/4 × 1/4 = 5/16\n\n8. (c) Sum of first ten counting numbers\n= (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10) = 55\nNumber of observations = 10\n∴ Average = 55 / 10 = 5.5\n\n9. (d) First six multiples of 3 are 3, 6, 9, 12, 15, 18.\nSum of these numbers = 3 + 6 + 9 + 12 + 15 + 18 = 63\nNumber of observations = 6\n∴ Average = 63 / 6 = 10.5\n\n10. (a) Prime numbers in between 20 and 40 are 23, 29, 31 and 37\n∴ Required average = (23 + 29 + 31 + 37) / 4 = 120 / 4 = 30\n\n11. (b) Sum of the prices of 6 tables\n= ₹ (732 + 750 + 690 + 793 + 700 + 745) = ₹ 4410\nNumber of tables = 6\n∴ Required average = ₹ 4410 / 6 = ₹ 735\n\n12. (a) Let five consecutive numbers be x, x + 1, x + 2, x + 3 and x + 4, respectively.\nTotal sum of five consecutive numbers = 5 × 57 = 285\nAccording to the question,\nx + x + 1 + x + 2 + x + 3 + x + 4 = 285\n⇒ 5x + 10 = 285 ⇒ 5x = 275 ⇒ x = 275 / 5 = 55\n∴ The biggest of these numbers = x + 4 = 55 + 4 = 59\nAlternate Method\nThe numbers are consecutive, so, the middle number is the average.\n∴ 3rd number = 57\n∴ The biggest number = (57 + 2) = 59\n\n13. (b) Prime numbers between 11 and 30 = 13, 17, 19, 23, 29\n∴ Required average\n\n14. (b) Given, average of six numbers i.e 35, 39, 41, 46, 27 and x = 38\nSo, average = Sum of total observations / Total Number of observations\n38 = (35 + 39 + 41 + 46 + 27 + x) / 6\n⇒ 228 = 188 + x ⇒ x = 40\n\n15. (d) Average = (7.5 + 3.2 + 11.3 + 20.5 + x) / 5 = 10\n⇒ (42.5 + x) / 5 = 10 ⇒ x = 50 - 42.5 ⇒ x = 7.5\n\n16. (b) Let the average price of a pen is ₹ x.\n∴ Total cost of 30 pens = ₹ 30x\nand total cost of 75 pencils = ₹ 75 × 2 = ₹ 150\nAccording to the question,\n30x + 150 = 510\n⇒ 30x = 510 - 150 ⇒ 30x = 360\n⇒ x = 360 / 30 = 12\n∴ Average price of a pen = ₹ 12\n\n17. (d) Given, average of two numbers = 26\nand one number = 12\nLet the other number = x\nAccording to the question,\nSum of two numbers = 12 + x\n⇒ 12 + x = 26 × 2\n⇒ 12 + x = 52\n∴ x = 52 - 12 = 40\n\n18. (c) The value of 5 quantities = 5 × 6 = 30",
+  "math_latex": [
+    "\\text{Average} = \\frac{9 + 11 + 13 + 15 + 17}{5} = \\frac{65}{5} = 13",
+    "\\text{Sum of all the observations} = 94 + 84 + 88 + 90 + 80 + 86 + 87 = 609",
+    "\\text{Average} = \\frac{609}{7} = 87",
+    "1\\text{ kg} = 1000\\text{ g}, 2\\text{ kg} = 2000\\text{ g}",
+    "\\text{Average} = \\left[ \\frac{2000 + 200 + 500}{3} \\right] = \\left[ \\frac{2700}{3} \\right] = 900\\text{ g}",
+    "\\text{Average} = \\frac{a + b + c}{3}",
+    "\\text{Required average} = \\frac{51 + 54 + 60 + 65 + 49 + 55 + 45 + 62}{8} = \\frac{441}{8} = 55.125\\text{ kg}",
+    "\\text{Required average} = \\frac{41 + 39.5 + 40 + 37.5 + 36 + 35.5 + 40}{7} = \\frac{269.5}{7} = 38.5^\\circ\\text{C}",
+    "\\frac{1}{2} + \\frac{1}{3} + \\frac{1}{4} + \\frac{1}{6} = \\frac{6 + 4 + 3 + 2}{12} = \\frac{15}{12} = \\frac{5}{4}",
+    "\\text{Average} = \\frac{5}{4} \\div 4 = \\frac{5}{4} \\times \\frac{1}{4} = \\frac{5}{16}",
+    "1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55",
+    "\\text{Average} = \\frac{55}{10} = 5.5",
+    "3 + 6 + 9 + 12 + 15 + 18 = 63",
+    "\\text{Average} = \\frac{63}{6} = 10.5",
+    "\\text{Required average} = \\frac{23 + 29 + 31 + 37}{4} = \\frac{120}{4} = 30",
+    "\\text{₹}(732 + 750 + 690 + 793 + 700 + 745) = \\text{₹ } 4410",
+    "\\text{Required average} = \\text{₹ } \\frac{4410}{6} = \\text{₹ } 735",
+    "5 \\times 57 = 285",
+    "x + x + 1 + x + 2 + x + 3 + x + 4 = 285",
+    "5x + 10 = 285 \\Rightarrow 5x = 275 \\Rightarrow x = \\frac{275}{5} = 55",
+    "x + 4 = 55 + 4 = 59",
+    "38 = \\frac{35 + 39 + 41 + 46 + 27 + x}{6}",
+    "228 = 188 + x \\Rightarrow x = 40",
+    "\\text{Average} = \\frac{7.5 + 3.2 + 11.3 + 20.5 + x}{5} = 10",
+    "\\frac{42.5 + x}{5} = 10 \\Rightarrow x = 50 - 42.5 \\Rightarrow x = 7.5",
+    "30x + 150 = 510",
+    "30x = 510 - 150 \\Rightarrow 30x = 360",
+    "x = \\frac{360}{30} = 12",
+    "12 + x = 26 \\times 2",
+    "12 + x = 52 \\Rightarrow x = 52 - 12 = 40",
+    "5 \\times 6 = 30"
+  ],
+  "tables": [
+    {
+      "table_id": "right_answers_table",
+      "headers": [
+        "Q#",
+        "Ans",
+        "Q#",
+        "Ans",
+        "Q#",
+        "Ans",
+        "Q#",
+        "Ans",
+        "Q#",
+        "Ans",
+        "Q#",
+        "Ans",
+        "Q#",
+        "Ans",
+        "Q#",
+        "Ans",
+        "Q#",
+        "Ans",
+        "Q#",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1",
+          "(a)",
+          "2",
+          "(b)",
+          "3",
+          "(c)",
+          "4",
+          "(b)",
+          "5",
+          "(a)",
+          "6",
+          "(d)",
+          "7",
+          "(b)",
+          "8",
+          "(c)",
+          "9",
+          "(d)",
+          "10",
+          "(a)"
+        ],
+        [
+          "11",
+          "(b)",
+          "12",
+          "(a)",
+          "13",
+          "(b)",
+          "14",
+          "(b)",
+          "15",
+          "(d)",
+          "16",
+          "(b)",
+          "17",
+          "(d)",
+          "18",
+          "(c)",
+          "19",
+          "(d)",
+          "20",
+          "(c)"
+        ],
+        [
+          "21",
+          "(b)",
+          "22",
+          "(c)",
+          "23",
+          "(b)",
+          "24",
+          "(a)",
+          "25",
+          "(a)",
+          "26",
+          "(b)",
+          "27",
+          "(c)",
+          "28",
+          "(b)",
+          "29",
+          "(c)",
+          "30",
+          "(c)"
+        ],
+        [
+          "31",
+          "(b)",
+          "32",
+          "(d)",
+          "33",
+          "(c)",
+          "34",
+          "(a)",
+          "35",
+          "(b)",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "markdown": "| Q# | Ans | Q# | Ans | Q# | Ans | Q# | Ans | Q# | Ans | Q# | Ans | Q# | Ans | Q# | Ans | Q# | Ans | Q# | Ans |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | (a) | 2 | (b) | 3 | (c) | 4 | (b) | 5 | (a) | 6 | (d) | 7 | (b) | 8 | (c) | 9 | (d) | 10 | (a) |\n| 11 | (b) | 12 | (a) | 13 | (b) | 14 | (b) | 15 | (d) | 16 | (b) | 17 | (d) | 18 | (c) | 19 | (d) | 20 | (c) |\n| 21 | (b) | 22 | (c) | 23 | (b) | 24 | (a) | 25 | (a) | 26 | (b) | 27 | (c) | 28 | (b) | 29 | (c) | 30 | (c) |\n| 31 | (b) | 32 | (d) | 33 | (c) | 34 | (a) | 35 | (b) | - | - | - | - | - | - | - | - | - | - |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) Average = \\frac{9 + 11 + 13 + 15 + 17}{5} = \\frac{65}{5} = 13",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Average} = \\frac{9 + 11 + 13 + 15 + 17}{5} = \\frac{65}{5} = 13"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Sum of all the observations = 94 + 84 + 88 + 90 + 80 + 86 + 87 = 609\nNumber of observations = 7\n∴ Average = \\frac{609}{7} = 87",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "94 + 84 + 88 + 90 + 80 + 86 + 87 = 609",
+        "\\text{Average} = \\frac{609}{7} = 87"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) ∵ 1 kg = 1000 g, 2 kg = 2000 g\n∴ Average = [\\frac{2000 + 200 + 500}{3}] = [\\frac{2700}{3}] = 900 g",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ kg} = 1000\\text{ g}, 2\\text{ kg} = 2000\\text{ g}",
+        "\\text{Average} = \\left[ \\frac{2000 + 200 + 500}{3} \\right] = \\left[ \\frac{2700}{3} \\right] = 900\\text{ g}"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) ∵ Average = \\frac{a + b + c}{3}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Average} = \\frac{a + b + c}{3}"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) ∴ Required average = \\frac{51 + 54 + 60 + 65 + 49 + 55 + 45 + 62}{8} = \\frac{441}{8} = 55.125 kg",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required average} = \\frac{51 + 54 + 60 + 65 + 49 + 55 + 45 + 62}{8} = \\frac{441}{8} = 55.125\\text{ kg}"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) ∴ Required average = \\frac{41 + 39.5 + 40 + 37.5 + 36 + 35.5 + 40}{7} = \\frac{269.5}{7} = 38.5°C",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required average} = \\frac{41 + 39.5 + 40 + 37.5 + 36 + 35.5 + 40}{7} = \\frac{269.5}{7} = 38.5^\\circ\\text{C}"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Sum of the given number = \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{4} + \\frac{1}{6} = \\frac{6 + 4 + 3 + 2}{12} = \\frac{15}{12} = \\frac{5}{4}\nNumber of observations = 4\n∴ Average = \\frac{5}{4} ÷ 4 = \\frac{5}{4} × \\frac{1}{4} = \\frac{5}{16}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{2} + \\frac{1}{3} + \\frac{1}{4} + \\frac{1}{6} = \\frac{6 + 4 + 3 + 2}{12} = \\frac{15}{12} = \\frac{5}{4}",
+        "\\text{Average} = \\frac{5}{4} \\div 4 = \\frac{5}{4} \\times \\frac{1}{4} = \\frac{5}{16}"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) Sum of first ten counting numbers = (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10) = 55\nNumber of observations = 10\n∴ Average = \\frac{55}{10} = 5.5",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55",
+        "\\text{Average} = \\frac{55}{10} = 5.5"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) First six multiples of 3 are 3, 6, 9, 12, 15, 18.\nSum of these numbers = 3 + 6 + 9 + 12 + 15 + 18 = 63\nNumber of observations = 6\n∴ Average = \\frac{63}{6} = 10.5",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 + 6 + 9 + 12 + 15 + 18 = 63",
+        "\\text{Average} = \\frac{63}{6} = 10.5"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) Prime numbers in between 20 and 40 are 23, 29, 31 and 37\n∴ Required average = \\frac{23 + 29 + 31 + 37}{4} = \\frac{120}{4} = 30",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required average} = \\frac{23 + 29 + 31 + 37}{4} = \\frac{120}{4} = 30"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Sum of the prices of 6 tables = ₹ (732 + 750 + 690 + 793 + 700 + 745) = ₹ 4410\nNumber of tables = 6\n∴ Required average = ₹ \\frac{4410}{6} = ₹ 735",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{₹}(732 + 750 + 690 + 793 + 700 + 745) = \\text{₹ } 4410",
+        "\\text{Required average} = \\text{₹ } \\frac{4410}{6} = \\text{₹ } 735"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) Let five consecutive numbers be x, x + 1, x + 2, x + 3 and x + 4, respectively.\nTotal sum of five consecutive numbers = 5 × 57 = 285\nAccording to the question,\nx + x + 1 + x + 2 + x + 3 + x + 4 = 285\n⇒ 5x + 10 = 285 ⇒ 5x = 275 ⇒ x = \\frac{275}{5} = 55\n∴ The biggest of these numbers = x + 4 = 55 + 4 = 59\nAlternate Method:\nThe numbers are consecutive, so, the middle number is the average.\n∴ 3rd number = 57\n∴ The biggest number = (57 + 2) = 59",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\times 57 = 285",
+        "x + x + 1 + x + 2 + x + 3 + x + 4 = 285",
+        "5x + 10 = 285 \\Rightarrow 5x = 275 \\Rightarrow x = \\frac{275}{5} = 55",
+        "x + 4 = 55 + 4 = 59"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Prime numbers between 11 and 30 = 13, 17, 19, 23, 29\n∴ Required average",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Given, average of six numbers i.e 35, 39, 41, 46, 27 and x = 38\nSo, average = \\frac{\\text{Sum of total observations}}{\\text{Total Number of observations}}\n38 = \\frac{35 + 39 + 41 + 46 + 27 + x}{6}\n⇒ 228 = 188 + x ⇒ x = 40",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "38 = \\frac{35 + 39 + 41 + 46 + 27 + x}{6}",
+        "228 = 188 + x \\Rightarrow x = 40"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) Average = \\frac{7.5 + 3.2 + 11.3 + 20.5 + x}{5} = 10\n⇒ \\frac{42.5 + x}{5} = 10 ⇒ x = 50 - 42.5\n∴ x = 7.5",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Average} = \\frac{7.5 + 3.2 + 11.3 + 20.5 + x}{5} = 10",
+        "\\frac{42.5 + x}{5} = 10 \\Rightarrow x = 50 - 42.5 \\Rightarrow x = 7.5"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Let the average price of a pen is ₹ x.\n∴ Total cost of 30 pens = ₹ 30x\nand total cost of 75 pencils = ₹ 75 × 2 = ₹ 150\nAccording to the question,\n30x + 150 = 510\n⇒ 30x = 510 - 150 ⇒ 30x = 360\n⇒ x = \\frac{360}{30} = 12\n∴ Average price of a pen = ₹ 12",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "30x + 150 = 510",
+        "30x = 510 - 150 \\Rightarrow 30x = 360",
+        "x = \\frac{360}{30} = 12"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) Given, average of two numbers = 26\nand one number = 12\nLet the other number = x\nAccording to the question,\nSum of two numbers = 12 + x\n⇒ 12 + x = 26 × 2\n⇒ 12 + x = 52\n∴ x = 52 - 12 = 40",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 + x = 26 \\times 2",
+        "12 + x = 52 \\Rightarrow x = 52 - 12 = 40"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Average",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) The value of 5 quantities = 5 × 6 = 30",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\times 6 = 30"
+      ]
+    }
+  ]
+}

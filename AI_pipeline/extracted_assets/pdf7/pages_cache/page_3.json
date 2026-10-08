@@ -1,0 +1,347 @@
+{
+  "page_number": 3,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_3.png",
+  "page_type": "questions",
+  "raw_text": "Ratio 73\n\n23. A bag contains ₹ 102 in the form of one rupee, 50 paise and 10 paise coins in the ratio 3 : 4 : 10. The number of 10 paise coins is\n(a) 340\n(b) 60\n(c) 80\n(d) 170\n\n24. I have ₹ 1 coins, 50 paise coins and 25 paise coins. The number of coins are in the ratio of 2.5 : 3 : 4. If the total amount is ₹ 210. The number of ₹ 1 coin is\n(a) 90\n(b) 85\n(c) 100\n(d) 105\n\nCorrect Options\n1. (a) | 2. (c) | 3. (a) | 4. (c) | 5. (a) | 6. (a) | 7. (d) | 8. (d) | 9. (b) | 10. (a)\n11. (b) | 12. (a) | 13. (d) | 14. (d) | 15. (b) | 16. (b) | 17. (d) | 18. (b) | 19. (a) | 20. (c)\n21. (a) | 22. (a) | 23. (d) | 24. (d)\n\nJNV PYQs Section\n\n1. Two numbers are in the ratio 2 : 3. If 9 is added to each, they will be in the ratio 3 : 4 the numbers are JNV 2017, 2009\n(a) 12, 28\n(b) 18, 27\n(c) 8, 12\n(d) 10, 15\n\n2. A, B and C divide an amount of ₹ 9861 amongst themselves in the ratio of 3 : 11 : 5, respectively. What is the B's share in the amount? JNV 2017\n(a) ₹ 4671\n(b) ₹ 5709\n(c) ₹ 6228\n(d) ₹ 7266\n\n3. If a : b = 5 : 14 and b : c = 7 : 3, then find a : b : c. JNV 2012\n(a) 7 : 3 : 6\n(b) 5 : 14 : 6\n(c) 8 : 3 : 5\n(d) 5 : 6 : 9\n\n4. The ratio of the ages of Seema, Kiran and Usha is 2 : 3 : 4 and the difference between the ages of Kiran and Usha is 5 yr, then what will be the age of Seema? JNV 2011\n(a) 10 yr\n(b) 15 yr\n(c) 20 yr\n(d) 25 yr\n\n5. The ratio of two numbers is 4 : 5. If 5 is subtracted from both the numbers, then their ratio becomes 3 : 4. Find the sum of the squares of these two numbers. JNV 2011\n(a) 825\n(b) 925\n(c) 1025\n(d) 1125\n\n6. The sum of the present ages of Ram and Shyam is 45 yr and the ratio of their ages 6 yr ago was 5 : 6 respectively, then what is the present age of Ram? JNV 2011\n(a) 19 yr\n(b) 21 yr\n(c) 24 yr\n(d) 31 yr\n\n7. Divide ₹ 1000 in the ratio 7 : 3. JNV 2000\n(a) ₹ 300, ₹ 700\n(b) ₹ 200, ₹ 400\n(c) ₹ 700, ₹ 300\n(d) ₹ 100, ₹ 700\n\n8. What must be added to each term of the ratio 49 : 68, so that it becomes 3 : 4? JNV 2000\n(a) 8\n(b) 9\n(c) 10\n(d) 11\n\nCorrect Options\n1. (b) | 2. (b) | 3. (b) | 4. (a) | 5. (c) | 6. (b) | 7. (c) | 8. (a)",
+  "math_latex": [
+    "3 : 4 : 10",
+    "2.5 : 3 : 4",
+    "2 : 3",
+    "3 : 4",
+    "3 : 11 : 5",
+    "a : b = 5 : 14",
+    "b : c = 7 : 3",
+    "a : b : c",
+    "7 : 3 : 6",
+    "5 : 14 : 6",
+    "8 : 3 : 5",
+    "5 : 6 : 9",
+    "2 : 3 : 4",
+    "4 : 5",
+    "5 : 6",
+    "7 : 3",
+    "49 : 68"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1.",
+          "(a)",
+          "2.",
+          "(c)",
+          "3.",
+          "(a)",
+          "4.",
+          "(c)",
+          "5.",
+          "(a)",
+          "6.",
+          "(a)",
+          "7.",
+          "(d)",
+          "8.",
+          "(d)",
+          "9.",
+          "(b)",
+          "10.",
+          "(a)"
+        ],
+        [
+          "11.",
+          "(b)",
+          "12.",
+          "(a)",
+          "13.",
+          "(d)",
+          "14.",
+          "(d)",
+          "15.",
+          "(b)",
+          "16.",
+          "(b)",
+          "17.",
+          "(d)",
+          "18.",
+          "(b)",
+          "19.",
+          "(a)",
+          "20.",
+          "(c)"
+        ],
+        [
+          "21.",
+          "(a)",
+          "22.",
+          "(a)",
+          "23.",
+          "(d)",
+          "24.",
+          "(d)",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "markdown": "| Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1. | (a) | 2. | (c) | 3. | (a) | 4. | (c) | 5. | (a) | 6. | (a) | 7. | (d) | 8. | (d) | 9. | (b) | 10. | (a) |\n| 11. | (b) | 12. | (a) | 13. | (d) | 14. | (d) | 15. | (b) | 16. | (b) | 17. | (d) | 18. | (b) | 19. | (a) | 20. | (c) |\n| 21. | (a) | 22. | (a) | 23. | (d) | 24. | (d) | - | - | - | - | - | - | - | - | - | - | - | - |",
+      "caption": "Correct Options (Practice Exercise)"
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1.",
+          "(b)",
+          "2.",
+          "(b)",
+          "3.",
+          "(b)",
+          "4.",
+          "(a)",
+          "5.",
+          "(c)",
+          "6.",
+          "(b)",
+          "7.",
+          "(c)",
+          "8.",
+          "(a)"
+        ]
+      ],
+      "markdown": "| Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1. | (b) | 2. | (b) | 3. | (b) | 4. | (a) | 5. | (c) | 6. | (b) | 7. | (c) | 8. | (a) |",
+      "caption": "Correct Options (JNV PYQs Section)"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "23",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "A bag contains ₹ 102 in the form of one rupee, 50 paise and 10 paise coins in the ratio $3 : 4 : 10$. The number of 10 paise coins is",
+      "options": {
+        "a": "340",
+        "b": "60",
+        "c": "80",
+        "d": "170"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 4 : 10"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "I have ₹ 1 coins, 50 paise coins and 25 paise coins. The number of coins are in the ratio of $2.5 : 3 : 4$. If the total amount is ₹ 210. The number of ₹ 1 coin is",
+      "options": {
+        "a": "90",
+        "b": "85",
+        "c": "100",
+        "d": "105"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2.5 : 3 : 4"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Two numbers are in the ratio $2 : 3$. If 9 is added to each, they will be in the ratio $3 : 4$ the numbers are",
+      "options": {
+        "a": "12, 28",
+        "b": "18, 27",
+        "c": "8, 12",
+        "d": "10, 15"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 : 3",
+        "3 : 4"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "$A$, $B$ and $C$ divide an amount of ₹ 9861 amongst themselves in the ratio of $3 : 11 : 5$, respectively. What is the $B$'s share in the amount?",
+      "options": {
+        "a": "₹ 4671",
+        "b": "₹ 5709",
+        "c": "₹ 6228",
+        "d": "₹ 7266"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 11 : 5"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "If $a : b = 5 : 14$ and $b : c = 7 : 3$, then find $a : b : c$.",
+      "options": {
+        "a": "$7 : 3 : 6$",
+        "b": "$5 : 14 : 6$",
+        "c": "$8 : 3 : 5$",
+        "d": "$5 : 6 : 9$"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a : b = 5 : 14",
+        "b : c = 7 : 3",
+        "a : b : c",
+        "7 : 3 : 6",
+        "5 : 14 : 6",
+        "8 : 3 : 5",
+        "5 : 6 : 9"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "The ratio of the ages of Seema, Kiran and Usha is $2 : 3 : 4$ and the difference between the ages of Kiran and Usha is $5\\text{ yr}$, then what will be the age of Seema?",
+      "options": {
+        "a": "$10\\text{ yr}$",
+        "b": "$15\\text{ yr}$",
+        "c": "$20\\text{ yr}$",
+        "d": "$25\\text{ yr}$"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 : 3 : 4"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "The ratio of two numbers is $4 : 5$. If 5 is subtracted from both the numbers, then their ratio becomes $3 : 4$. Find the sum of the squares of these two numbers.",
+      "options": {
+        "a": "825",
+        "b": "925",
+        "c": "1025",
+        "d": "1125"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 : 5",
+        "3 : 4"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "The sum of the present ages of Ram and Shyam is $45\\text{ yr}$ and the ratio of their ages $6\\text{ yr}$ ago was $5 : 6$ respectively, then what is the present age of Ram?",
+      "options": {
+        "a": "$19\\text{ yr}$",
+        "b": "$21\\text{ yr}$",
+        "c": "$24\\text{ yr}$",
+        "d": "$31\\text{ yr}$"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 : 6"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Divide ₹ 1000 in the ratio $7 : 3$.",
+      "options": {
+        "a": "₹ 300, ₹ 700",
+        "b": "₹ 200, ₹ 400",
+        "c": "₹ 700, ₹ 300",
+        "d": "₹ 100, ₹ 700"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 : 3"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "What must be added to each term of the ratio $49 : 68$, so that it becomes $3 : 4$?",
+      "options": {
+        "a": "8",
+        "b": "9",
+        "c": "10",
+        "d": "11"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "49 : 68",
+        "3 : 4"
+      ]
+    }
+  ]
+}

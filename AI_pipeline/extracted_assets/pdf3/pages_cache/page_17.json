@@ -1,0 +1,109 @@
+{
+  "page_number": 17,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_17.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 10\nDirection Sense Test\n\nDirection is the general position of one thing with respect to another thing and displacement is the measurement of distance between the starting point and final point.\nIn this chapter, candidate is required to find the final direction or distance between the two points.\n\nConcept of Directions\nMain Directions\nThere are four main directions viz. East, West, North and South as shown in the figure given below\n\nMain directions\n\nAbbreviations for these directions are E (East), W (West), N (North) and S (South).\n\nSub Directions\nA direction between two adjacent main directions is called subdirection, i.e. N-E (North-East), NW (North-West), SE (South-East) and S-W (South-West).\n\nCandidate are advised to use above diagram for the purpose of sensing directions.\nNote Angle between two main adjacent directions is 90°. Angle between two adjacent sub-directions is 45°.\n\nAngle of Movement\n(i) Movement towards the right is called the clockwise (CW) movement.\n(ii) Movement towards the left is called anti-clockwise (ACW) movement.\n\nQuestions based on direction test are of following three types.\nFinding Direction\nIn this type, the candidate has to find the final direction, when initial directions of movements are given.\n\nEx. 1 Vandana is going Northwards. She turns right, moves some distance and again turns to her right. After moving some distance, she turns to her left. In which direction is Vandana going now?\n(a) North (b) South-West (c) South (d) West\nSol. (a) According to the question, the direction diagram can be drawn as\nClearly, Vandana is going towards North direction.\n\nEx. 2 After starting from a point, a man walks 4 km towards West, then turning to his right he moves 4 km. After this, he again turns right and moves 4 km. Which choice given below indicates the correct direction in which he is from his starting point?\n(a) North (b) East (c) South (d) West",
+  "math_latex": [
+    "90^\\circ",
+    "45^\\circ",
+    "360^\\circ",
+    "0^\\circ",
+    "135^\\circ",
+    "180^\\circ",
+    "225^\\circ",
+    "270^\\circ",
+    "315^\\circ",
+    "4\\text{ km}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p17_d1",
+      "bounding_box_norm": [
+        468,
+        122,
+        574,
+        404
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Main directions diagram showing North (up), South (down), West (left with Sunset symbol), and East (right with Sunrise symbol). Left and Right turns are labeled for each direction."
+    },
+    {
+      "diagram_id": "p17_d2",
+      "bounding_box_norm": [
+        690,
+        190,
+        786,
+        335
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Sub-directions compass showing main directions N, S, E, W and sub-directions N-E, S-E, S-W, N-W with angles 45° and 90° indicated."
+    },
+    {
+      "diagram_id": "p17_d3",
+      "bounding_box_norm": [
+        330,
+        545,
+        452,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Angle of Movement diagram showing two circular degree charts (0° to 360° at 45° intervals). The left circle shows Clockwise movement (CW) and the right circle shows Anti-clockwise movement (ACW)."
+    },
+    {
+      "diagram_id": "p17_d4",
+      "bounding_box_norm": [
+        680,
+        580,
+        755,
+        888
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Direction path diagram for Vandana starting from initial position, turning Right, Right, Left, alongside a standard N-S-E-W compass grid."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Finding Direction",
+      "question_text": "Vandana is going Northwards. She turns right, moves some distance and again turns to her right. After moving some distance, she turns to her left. In which direction is Vandana going now?",
+      "options": {
+        "a": "North",
+        "b": "South-West",
+        "c": "South",
+        "d": "West"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) According to the question, the direction diagram can be drawn as shown. Clearly, Vandana is going towards North direction.",
+      "associated_diagram_ids": [
+        "p17_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Finding Direction",
+      "question_text": "After starting from a point, a man walks 4 km towards West, then turning to his right he moves 4 km. After this, he again turns right and moves 4 km. Which choice given below indicates the correct direction in which he is from his starting point?",
+      "options": {
+        "a": "North",
+        "b": "East",
+        "c": "South",
+        "d": "West"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4\\text{ km}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "page_number": 13,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_13.png",
+  "page_type": "solutions",
+  "raw_text": "Number System / 11\n\n65. (d) Let the number be x.\nAccording to the question,\n(x - 5) × 3 = 111\n⇒ 3x - 15 = 111\n⇒ 3x = 111 + 15 = 126\n∴ x = 126 / 3 = 42\n\n66. (b) Since, 500 = D, XL = 50 - 10 = 40\nand IX = 10 - 1 = 9\n∴ DXLIX = 500 + 40 + 9 = 549\n\n67. (c) Since 6 is divisible by 3 but 6 is not divisible by 9.\nTherefore statement (i) is false.\nAll the numbers divisible by 8, must be divisible by 4 because 8 is the multiple of 4. So, statement (ii) is true.\n\n68. (d) We know that,\nDividend = Divisor × Quotient + Remainder\n∴ 843 = 51 × 16 + Remainder\n∴ Remainder = 843 - 816 = 27\n\n69. (d) We know that,\nDividend = Divisor × Quotient + Remainder\nRequired number (Dividend)\n= 19 × 5 + 5 = 95 + 5 = 100\n\n70. (a) Two prime numbers are called twin primes, if there is present only one composite number between them.\nTherefore, (5, 7) are twin prime.\n\n71. (c) We know, smallest even number = 2\nSmallest odd prime number = 3\n∴ Sum = 2 + 3 = 5, which is a prime number.\n\n72. (d) If the difference of the sum of the digits at odd places and the sum of the digits at even places of the number is either 0 or divisible by 11, then the given number is also divisible by 11.\nRequired difference\n= (3 + 6 + 5 + 4) - (3 + 0)\n= 18 - 3 = 15\nSo, for divisibility by 11, 4 must be subtracted from 15.\nRequired digits = * = 4\n\n73. (d) Given digits, 5, 0, 8, 9, 2\nGreatest 5-digits number = 98520\nSmallest 5-digits number = 20589\n∴ Required sum\n= 98520 + 20589 = 119109\n\n74. (c) Place value of 5 in 678.765\n= 0.005 = 5 / 1000\n\n75. (b) The prime numbers between 10 and 25 are 11, 13, 17, 19 and 23\nSum = 11 + 13 + 17 + 19 + 23 = 83\n∴ Option (b) is correct answer.\n\n76. (d) Given data\nDivisor = 51, Quotient = 16,\nRemainder = 27\nDividend = Quotient × Divisor + Remainder\n= 16 × 51 + 27 = 843\nSo, option (d) is correct answer.\n\n77. (a) Prime numbers less than 25 are\n2, 3, 5, 7, 11, 13, 17, 19 and 23\nSum = 2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23\n= 100\n\n78. (c) Roman numerals of 98 is XCVIII.\nHence, option (c) is correct answer.\n\n79. (b) We know that, to multiply by zero of any number get the product zero.\n∴ 1 × 0 = 0, i.e., 1 × 0, will represent zero.\n\n80. (c) Sum of first eight prime numbers\n= 2 + 3 + 5 + 7 + 11 + 13 + 17 + 19\n= 77\n\n81. (c) Roman numeral of 94 is XCIV.\n[∵ C = 100, X = 10, IX = 4]\n\n82. (d) Required number\n= 5 × 100 + 7 × 10 + 2 + 3/10 + 6/100 + 5/1000\n= 500 + 70 + 2 + 0.3 + 0.06 + 0.005\n= 572.365\n\n83. (b) Two numbers having only 1 as a common factor are called co-prime numbers.\nWe have to check option by option,\n(a) (14, 35)\nFactors of 14 = 1, 2, 7, 14\nFactors of 35 = 1, 5, 7, 35\nIt has more than one common factor, therefore they are not co-prime numbers.\n(b) (18, 25)\nFactors of 18 = 1, 2, 3, 6, 9, 18\nFactors of 25 = 1, 5, 25\nIt has only one common factors, therefore they are co-prime numbers.\nHence, option (b) is correct answer.\n\n84. (b) The smallest n+1 digits number can be written as a 1 followed by n zeros.\nThe largest n-digits number can be written as n 9's subtracting\n(10000...000) - (9999..... 999) = 1\nFor example, Let n be 3\nSmallest 3 + 1 = 4-digits number would be 1000 and largest 3-digits number would be 999\nHence, 1000 - 999 = 1\n∴ Option (b) is correct answer.",
+  "math_latex": [
+    "(x - 5) \\times 3 = 111",
+    "3x - 15 = 111",
+    "3x = 111 + 15 = 126",
+    "x = \\frac{126}{3} = 42",
+    "500 = \\text{D}",
+    "\\text{XL} = 50 - 10 = 40",
+    "\\text{IX} = 10 - 1 = 9",
+    "\\text{DXLIX} = 500 + 40 + 9 = 549",
+    "\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}",
+    "843 = 51 \\times 16 + \\text{Remainder}",
+    "\\text{Remainder} = 843 - 816 = 27",
+    "19 \\times 5 + 5 = 95 + 5 = 100",
+    "(3 + 6 + 5 + 4) - (3 + 0)",
+    "18 - 3 = 15",
+    "98520 + 20589 = 119109",
+    "0.005 = \\frac{5}{1000}",
+    "11 + 13 + 17 + 19 + 23 = 83",
+    "16 \\times 51 + 27 = 843",
+    "2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23 = 100",
+    "1 \\times 0 = 0",
+    "2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 = 77",
+    "\\text{C} = 100, \\text{X} = 10, \\text{IX} = 4",
+    "5 \\times 100 + 7 \\times 10 + 2 + \\frac{3}{10} + \\frac{6}{100} + \\frac{5}{1000}",
+    "500 + 70 + 2 + 0.3 + 0.06 + 0.005 = 572.365",
+    "n + 1",
+    "(10000\\dots000) - (9999\\dots999) = 1",
+    "1000 - 999 = 1"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "65",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Let the number be $x$.\nAccording to the question,\n$$(x - 5) \\times 3 = 111$$\n$$\\Rightarrow 3x - 15 = 111$$\n$$\\Rightarrow 3x = 111 + 15 = 126$$\n$$\\therefore x = \\frac{126}{3} = 42$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(x - 5) \\times 3 = 111",
+        "3x - 15 = 111",
+        "3x = 111 + 15 = 126",
+        "x = \\frac{126}{3} = 42"
+      ]
+    },
+    {
+      "item_number": "66",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Since, $500 = \\text{D}$, $\\text{XL} = 50 - 10 = 40$ and $\\text{IX} = 10 - 1 = 9$\n$$\\therefore \\text{DXLIX} = 500 + 40 + 9 = 549$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "500 = \\text{D}",
+        "\\text{XL} = 50 - 10 = 40",
+        "\\text{IX} = 10 - 1 = 9",
+        "\\text{DXLIX} = 500 + 40 + 9 = 549"
+      ]
+    },
+    {
+      "item_number": "67",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Since 6 is divisible by 3 but 6 is not divisible by 9.\nTherefore statement (i) is false.\nAll the numbers divisible by 8, must be divisible by 4 because 8 is the multiple of 4. So, statement (ii) is true.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "68",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "We know that,\n$$\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}$$\n$$\\therefore 843 = 51 \\times 16 + \\text{Remainder}$$\n$$\\therefore \\text{Remainder} = 843 - 816 = 27$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}",
+        "843 = 51 \\times 16 + \\text{Remainder}",
+        "\\text{Remainder} = 843 - 816 = 27"
+      ]
+    },
+    {
+      "item_number": "69",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "We know that,\n$$\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}$$\n$$\\text{Required number (Dividend)} = 19 \\times 5 + 5 = 95 + 5 = 100$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}",
+        "19 \\times 5 + 5 = 95 + 5 = 100"
+      ]
+    },
+    {
+      "item_number": "70",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Two prime numbers are called twin primes, if there is present only one composite number between them.\nTherefore, (5, 7) are twin prime.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "71",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "We know, smallest even number $= 2$\nSmallest odd prime number $= 3$\n$$\\therefore \\text{Sum} = 2 + 3 = 5, \\text{ which is a prime number.}$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 + 3 = 5"
+      ]
+    },
+    {
+      "item_number": "72",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "If the difference of the sum of the digits at odd places and the sum of the digits at even places of the number is either 0 or divisible by 11, then the given number is also divisible by 11.\n$$\\text{Required difference} = (3 + 6 + 5 + 4) - (3 + 0) = 18 - 3 = 15$$\nSo, for divisibility by 11, 4 must be subtracted from 15.\n$$\\text{Required digits} = * = 4$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(3 + 6 + 5 + 4) - (3 + 0)",
+        "18 - 3 = 15"
+      ]
+    },
+    {
+      "item_number": "73",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Given digits: 5, 0, 8, 9, 2\nGreatest 5-digits number $= 98520$\nSmallest 5-digits number $= 20589$\n$$\\therefore \\text{Required sum} = 98520 + 20589 = 119109$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "98520 + 20589 = 119109"
+      ]
+    },
+    {
+      "item_number": "74",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Place value of 5 in 678.765\n$$= 0.005 = \\frac{5}{1000}$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0.005 = \\frac{5}{1000}"
+      ]
+    },
+    {
+      "item_number": "75",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "The prime numbers between 10 and 25 are 11, 13, 17, 19 and 23\n$$\\text{Sum} = 11 + 13 + 17 + 19 + 23 = 83$$\n$$\\therefore \\text{Option (b) is correct answer.}$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "11 + 13 + 17 + 19 + 23 = 83"
+      ]
+    },
+    {
+      "item_number": "76",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Given data:\n$$\\text{Divisor} = 51, \\text{Quotient} = 16, \\text{Remainder} = 27$$\n$$\\text{Dividend} = \\text{Quotient} \\times \\text{Divisor} + \\text{Remainder}$$\n$$= 16 \\times 51 + 27 = 843$$\nSo, option (d) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "16 \\times 51 + 27 = 843"
+      ]
+    },
+    {
+      "item_number": "77",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Prime numbers less than 25 are 2, 3, 5, 7, 11, 13, 17, 19 and 23\n$$\\text{Sum} = 2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23 = 100$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23 = 100"
+      ]
+    },
+    {
+      "item_number": "78",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Roman numerals of 98 is XCVIII.\nHence, option (c) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "79",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "We know that, to multiply by zero of any number get the product zero.\n$$\\therefore 1 \\times 0 = 0\\text{, i.e., } 1 \\times 0\\text{, will represent zero.}$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 \\times 0 = 0"
+      ]
+    },
+    {
+      "item_number": "80",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Sum of first eight prime numbers\n$$= 2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 = 77$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 = 77"
+      ]
+    },
+    {
+      "item_number": "81",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Roman numeral of 94 is XCIV.\n$$[\\because \\text{C} = 100, \\text{X} = 10, \\text{IX} = 4]$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{C} = 100, \\text{X} = 10, \\text{IX} = 4"
+      ]
+    },
+    {
+      "item_number": "82",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Required number\n$$= 5 \\times 100 + 7 \\times 10 + 2 + \\frac{3}{10} + \\frac{6}{100} + \\frac{5}{1000}$$\n$$= 500 + 70 + 2 + 0.3 + 0.06 + 0.005 = 572.365$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\times 100 + 7 \\times 10 + 2 + \\frac{3}{10} + \\frac{6}{100} + \\frac{5}{1000}",
+        "500 + 70 + 2 + 0.3 + 0.06 + 0.005 = 572.365"
+      ]
+    },
+    {
+      "item_number": "83",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Two numbers having only 1 as a common factor are called co-prime numbers.\nWe have to check option by option,\n(a) (14, 35)\nFactors of 14 = 1, 2, 7, 14\nFactors of 35 = 1, 5, 7, 35\nIt has more than one common factor, therefore they are not co-prime numbers.\n(b) (18, 25)\nFactors of 18 = 1, 2, 3, 6, 9, 18\nFactors of 25 = 1, 5, 25\nIt has only one common factor, therefore they are co-prime numbers.\nHence, option (b) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "84",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "The smallest $n+1$ digits number can be written as a 1 followed by $n$ zeros.\nThe largest $n$-digits number can be written as $n$ 9's subtracting\n$$(10000\\dots000) - (9999\\dots999) = 1$$\nFor example, Let $n$ be 3\nSmallest $3 + 1 = 4$-digits number would be 1000 and largest 3-digits number would be 999\nHence, $$1000 - 999 = 1$$\n$$\\therefore \\text{Option (b) is correct answer.}$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "n+1",
+        "(10000\\dots000) - (9999\\dots999) = 1",
+        "1000 - 999 = 1"
+      ]
+    }
+  ]
+}

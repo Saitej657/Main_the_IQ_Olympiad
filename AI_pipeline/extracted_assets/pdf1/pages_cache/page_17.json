@@ -1,0 +1,196 @@
+{
+  "page_number": 17,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_17.png",
+  "page_type": "mixed",
+  "raw_text": "HCF and LCM / 15\n\nEx. 8 Find the greatest number of 4-digits such that they are exactly divisible by 12, 15, 20 and 35.\n(a) 9880\n(b) 9660\n(c) 9980\n(d) 9600\n\nSol. (b)\n2 | 12, 15, 20, 35\n2 | 6, 15, 10, 35\n3 | 3, 15, 5, 35\n5 | 1, 5, 5, 35\n7 | 1, 1, 1, 7\n  | 1, 1, 1, 1\n\nLCM of 12, 15, 20 and 35 = 2 × 2 × 3 × 5 × 7 = 420\nGreatest 4-digits number = 9999\n420) 9999 (23\n     840\n    -----\n     1599\n     1260\n    -----\n      339\n\n∴ Required number = 9999 - 339 = 9660.\n\nEx. 9 Find the least number which when divided by 27, 35, 45 and 49 leaves the remainder 6 in each case.\n(a) 6615\n(b) 6621\n(c) 6651\n(d) 6561\n\nSol. (b)\n3 | 27, 35, 45, 49\n3 | 9, 35, 15, 49\n3 | 3, 35, 5, 49\n5 | 1, 35, 5, 49\n7 | 1, 7, 1, 49\n7 | 1, 1, 1, 7\n  | 1, 1, 1, 1\n\nLCM of 27, 35, 45 and 49\n= 3 × 3 × 3 × 5 × 7 × 7 = 6615\n\n∴ Required number = 6615 + 6 = 6621.\n\nCheck Points\n\nA. 1. Write the first 3 common multiples of 4 and 6 and also find the LCM.\na [ ] b [ ] c [ ] LCM d [ ]\n\n2. Find the sum of HCF of 45 and 9 and the HCF of 4 and 12.\nHCF of 45 and 9 a [ ], HCF of 4 and 12 b [ ], sum c [ ]\n\n3. Find the product of LCM of 15 and 10 and the LCM of 6 and 20.\nLCM of 15 and 10 a [ ], LCM of 6 and 20 b [ ], product c [ ]\n\n4. Find the HCF by listing factors 20 and 28\nFactors of 20 a [ ], factors of 28 b [ ], HCF c [ ]\n\n5. What would you get on dividing LCM of 18 and 6 by their HCF?\nLCM of 18 and 6 a [ ], HCF of 6 and 18 b [ ], Quotient c [ ]\n\nB. Match the following\nColumn I | Column II\n(i) 35 | (a) LCM of 15, 24 and 72\n(ii) 12 | (b) Multiple of 7\n(iii) 360 | (c) LCM of 8, 15, 24\n(iv) 20 | (d) HCF of 144, 180 and 192\n(v) 25 | (e) Factor of 50\n       | (f) Factor of 20\n\nAnswers\nA. 1. a → 12  b → 24  c → 36  d → 72\n2. a → 9  b → 4  c → 13\n3. a → 30  b → 60  c → 1800\n4. a → 1, 2, 4, 5, 10, 20  b → 1, 2, 4, 7, 14, 28  c → 4\n5. a → 18  b → 6  c → 3\n\nB. (i) → (b)\n(ii) → (d)\n(iii) → (a)\n(iv) → (f)\n(v) → (e)",
+  "math_latex": [
+    "2 \\times 2 \\times 3 \\times 5 \\times 7 = 420",
+    "9999 - 339 = 9660",
+    "3 \\times 3 \\times 3 \\times 5 \\times 7 \\times 7 = 6615",
+    "6615 + 6 = 6621",
+    "a \\rightarrow 12",
+    "b \\rightarrow 24",
+    "c \\rightarrow 36",
+    "d \\rightarrow 72",
+    "a \\rightarrow 9",
+    "b \\rightarrow 4",
+    "c \\rightarrow 13",
+    "a \\rightarrow 30",
+    "b \\rightarrow 60",
+    "c \\rightarrow 1800",
+    "a \\rightarrow 1, 2, 4, 5, 10, 20",
+    "b \\rightarrow 1, 2, 4, 7, 14, 28",
+    "c \\rightarrow 4",
+    "a \\rightarrow 18",
+    "b \\rightarrow 6",
+    "c \\rightarrow 3",
+    "(i) \\rightarrow (b)",
+    "(ii) \\rightarrow (d)",
+    "(iii) \\rightarrow (a)",
+    "(iv) \\rightarrow (f)",
+    "(v) \\rightarrow (e)"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Column I",
+        "Column II"
+      ],
+      "rows": [
+        [
+          "(i) 35",
+          "(a) LCM of 15, 24 and 72"
+        ],
+        [
+          "(ii) 12",
+          "(b) Multiple of 7"
+        ],
+        [
+          "(iii) 360",
+          "(c) LCM of 8, 15, 24"
+        ],
+        [
+          "(iv) 20",
+          "(d) HCF of 144, 180 and 192"
+        ],
+        [
+          "(v) 25",
+          "(e) Factor of 50"
+        ],
+        [
+          "",
+          "(f) Factor of 20"
+        ]
+      ],
+      "markdown": "| Column I | Column II |\n|---|---|\n| (i) 35 | (a) LCM of 15, 24 and 72 |\n| (ii) 12 | (b) Multiple of 7 |\n| (iii) 360 | (c) LCM of 8, 15, 24 |\n| (iv) 20 | (d) HCF of 144, 180 and 192 |\n| (v) 25 | (e) Factor of 50 |\n| | (f) Factor of 20 |",
+      "caption": "Match the following"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 8",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the greatest number of 4-digits such that they are exactly divisible by 12, 15, 20 and 35.",
+      "options": {
+        "a": "9880",
+        "b": "9660",
+        "c": "9980",
+        "d": "9600"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "LCM of 12, 15, 20 and 35 = 2 × 2 × 3 × 5 × 7 = 420\nGreatest 4-digits number = 9999\nDividing 9999 by 420, quotient is 23 and remainder is 339.\n∴ Required number = 9999 - 339 = 9660.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 2 \\times 3 \\times 5 \\times 7 = 420",
+        "9999 - 339 = 9660"
+      ]
+    },
+    {
+      "item_number": "Ex. 9",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the least number which when divided by 27, 35, 45 and 49 leaves the remainder 6 in each case.",
+      "options": {
+        "a": "6615",
+        "b": "6621",
+        "c": "6651",
+        "d": "6561"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "LCM of 27, 35, 45 and 49 = 3 × 3 × 3 × 5 × 7 × 7 = 6615\n∴ Required number = 6615 + 6 = 6621.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 \\times 3 \\times 3 \\times 5 \\times 7 \\times 7 = 6615",
+        "6615 + 6 = 6621"
+      ]
+    },
+    {
+      "item_number": "A.1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write the first 3 common multiples of 4 and 6 and also find the LCM.",
+      "options": null,
+      "correct_answer": "a → 12, b → 24, c → 36, d → 72 (or LCM)",
+      "solution_or_explanation": "First 3 common multiples of 4 and 6 are 12, 24, 36. The LCM is 12.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a \\rightarrow 12",
+        "b \\rightarrow 24",
+        "c \\rightarrow 36",
+        "d \\rightarrow 72"
+      ]
+    },
+    {
+      "item_number": "A.2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the sum of HCF of 45 and 9 and the HCF of 4 and 12.",
+      "options": null,
+      "correct_answer": "a → 9, b → 4, c → 13",
+      "solution_or_explanation": "HCF of 45 and 9 is 9. HCF of 4 and 12 is 4. Sum = 9 + 4 = 13.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a \\rightarrow 9",
+        "b \\rightarrow 4",
+        "c \\rightarrow 13"
+      ]
+    },
+    {
+      "item_number": "A.3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the product of LCM of 15 and 10 and the LCM of 6 and 20.",
+      "options": null,
+      "correct_answer": "a → 30, b → 60, c → 1800",
+      "solution_or_explanation": "LCM of 15 and 10 = 30. LCM of 6 and 20 = 60. Product = 30 × 60 = 1800.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a \\rightarrow 30",
+        "b \\rightarrow 60",
+        "c \\rightarrow 1800"
+      ]
+    },
+    {
+      "item_number": "A.4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the HCF by listing factors 20 and 28.",
+      "options": null,
+      "correct_answer": "a → 1, 2, 4, 5, 10, 20; b → 1, 2, 4, 7, 14, 28; c → 4",
+      "solution_or_explanation": "Factors of 20 = 1, 2, 4, 5, 10, 20. Factors of 28 = 1, 2, 4, 7, 14, 28. HCF = 4.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a \\rightarrow 1, 2, 4, 5, 10, 20",
+        "b \\rightarrow 1, 2, 4, 7, 14, 28",
+        "c \\rightarrow 4"
+      ]
+    },
+    {
+      "item_number": "A.5",
+      "section_or_subject": "Mathematics",
+      "question_text": "What would you get on dividing LCM of 18 and 6 by their HCF?",
+      "options": null,
+      "correct_answer": "a → 18, b → 6, c → 3",
+      "solution_or_explanation": "LCM of 18 and 6 = 18. HCF of 18 and 6 = 6. Quotient = 18 / 6 = 3.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a \\rightarrow 18",
+        "b \\rightarrow 6",
+        "c \\rightarrow 3"
+      ]
+    },
+    {
+      "item_number": "B",
+      "section_or_subject": "Mathematics",
+      "question_text": "Match the following:\n(i) 35\n(ii) 12\n(iii) 360\n(iv) 20\n(v) 25\nwith\n(a) LCM of 15, 24 and 72\n(b) Multiple of 7\n(c) LCM of 8, 15, 24\n(d) HCF of 144, 180 and 192\n(e) Factor of 50\n(f) Factor of 20",
+      "options": null,
+      "correct_answer": "(i) → (b), (ii) → (d), (iii) → (a), (iv) → (f), (v) → (e)",
+      "solution_or_explanation": "(i) 35 is a Multiple of 7 (b)\n(ii) 12 is HCF of 144, 180 and 192 (d)\n(iii) 360 is LCM of 15, 24 and 72 (a)\n(iv) 20 is Factor of 20 (f)\n(v) 25 is Factor of 50 (e)",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(i) \\rightarrow (b)",
+        "(ii) \\rightarrow (d)",
+        "(iii) \\rightarrow (a)",
+        "(iv) \\rightarrow (f)",
+        "(v) \\rightarrow (e)"
+      ]
+    }
+  ]
+}

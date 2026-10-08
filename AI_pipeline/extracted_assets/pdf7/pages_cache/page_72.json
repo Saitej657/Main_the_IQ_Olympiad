@@ -1,0 +1,33 @@
+{
+  "page_number": 72,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_72.png",
+  "page_type": "text",
+  "raw_text": "Chapter 02\n\nFour Fundamental Operations on Whole Numbers\n\nJNV Syllabus: Whole Numbers | Test of Divisibility | Unit Digits\n\nWhole Numbers\nAll natural numbers together with 0 (zero) are called whole numbers. Addition as well as multiplication of two whole numbers must be a whole number but same is not true while having the operation like subtraction and division on whole numbers.\n\nFundamental Operations\n\nClosure Law\nFor addition:\n1+2=3\n4+5=9\nFor multiplication:\n2×3=6\n4×5=20\n\nCommutative Law\nFor addition:\n2+3 = 3+2\n11+7 = 7+11\nFor multiplication:\n2×3 = 3×2\n11×7 = 7×11\n\nAssociative Law\nFor addition:\n1+(2+3) = (1+2)+3\n5+(9+11) = (5+9)+11\nFor multiplication:\n1×(2×3) = (1×2)×3\n5×(9×11) = (5×9)×11\n\nDistributive Law\n2×(4+5) = 2×4 + 2×5\n(11+7)×5 = 11×5 + 7×5\n\nIdentity Elements\nZero is the identity element for addition and 1 is the identity element for multiplication.\n\nProperties of Zero\n• When zero is added or subtracted from any number, the result is the number itself.\ne.g. 4 + 0 = 4, 18 + 0 = 18 and 6 - 0 = 6, 24 - 0 = 24\n• Product of any whole number and zero is zero.\ne.g. 4 × 0 = 0\n• If we divide zero by any whole number, the result is zero. e.g. 0 ÷ 10 = 0, 0 ÷ 4 = 0\n• If power of any number is zero, then the value of that number will be 1. e.g., 1^0 = 1, 4^0 = 1\n\nProperties of One\n• The product of any whole number and 1 is the whole number itself. e.g. 18 × 1 = 18, 5 × 1 = 5\n• If we divide any whole number by 1, the result is the whole number itself.\ne.g., 5 ÷ 1 = 5, 6 ÷ 1 = 6, 13 ÷ 1 = 13\n• If n is even, then (-1)^n = +1\n• If n is odd, then (-1)^n = -1\n\nTest of Divisibility\nTest of divisibility may be derived from the properties of multiples of specific divisors.\n\nDivisibility by 2\nAny number having last digit is either 2, 4, 6, 8 (even) or zero is divisible by 2.\ne.g., 12, 86, 130, 242 and 306 are divisible by 2.",
+  "math_latex": [
+    "1+2=3",
+    "4+5=9",
+    "2 \\times 3 = 6",
+    "4 \\times 5 = 20",
+    "2+3 = 3+2",
+    "11+7 = 7+11",
+    "2 \\times 3 = 3 \\times 2",
+    "11 \\times 7 = 7 \\times 11",
+    "1+(2+3) = (1+2)+3",
+    "5+(9+11) = (5+9)+11",
+    "1 \\times (2 \\times 3) = (1 \\times 2) \\times 3",
+    "5 \\times (9 \\times 11) = (5 \\times 9) \\times 11",
+    "2 \\times (4+5) = 2 \\times 4 + 2 \\times 5",
+    "(11+7) \\times 5 = 11 \\times 5 + 7 \\times 5",
+    "4 + 0 = 4, 18 + 0 = 18 \\text{ and } 6 - 0 = 6, 24 - 0 = 24",
+    "4 \\times 0 = 0",
+    "0 \\div 10 = 0, 0 \\div 4 = 0",
+    "1^0 = 1, 4^0 = 1",
+    "18 \\times 1 = 18, 5 \\times 1 = 5",
+    "5 \\div 1 = 5, 6 \\div 1 = 6, 13 \\div 1 = 13",
+    "(-1)^n = +1",
+    "(-1)^n = -1"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": []
+}

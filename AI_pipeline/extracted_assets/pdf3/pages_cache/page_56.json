@@ -1,0 +1,342 @@
+{
+  "page_number": 56,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_56.png",
+  "page_type": "questions",
+  "raw_text": "Non-Verbal Reasoning / 101\n\n12. Question Figures\n[Figure 1] [Figure 2] [Figure 3] [Figure 4] [?]\nAnswer Figures\n(a) [Figure a] (b) [Figure b] (c) [Figure c] (d) [Figure d]\n\nMirror Image\nDirections (Q. Nos. 13-16) In each of the following questions, you are given a combination of alphabets and for numbers followed by four alternatives (a), (b), (c) and (d). Choose the alternative which most closely resembles the mirror image of the given combination.\n\n13. Question Figure\nWATER | AB (Mirror)\nAnswer Figures\n(a) ЯETAW\n(b) RETAW\n(c) R3TAW\n(d) R3LAW\n\n14. Question Figure\nMISSION | AB (Mirror)\nAnswer Figures\n(a) NOI22IM\n(b) MOISSIN\n(c) NOI22IW\n(d) NOI22IM\n\n15. Question Figure\nSFQ8PG | PQ (Mirror)\nAnswer Figures\n(a) Ꝩ P 8 Q Ⅎ Ƨ\n(b) Ꝩ ꟼ 8 Q F Ƨ\n(c) G ꟼ 8 Q Ⅎ Ƨ\n(d) Ꝩ ꟼ 8 Q Ⅎ Ƨ\n\n16. Question Figure\nhikgezn | PQ (Mirror)\nAnswer Figures\n(a) nzegkid\n(b) usegkid\n(c) nsegkid\n(d) nsegkid\n\nDirections (Q. Nos. 17 and 18) Which of the answer figure is exactly the mirror image of the problem figure.\n\n17. Question Figure\n[Stick figure facing right with mirror AB on right]\nAnswer Figures\n(a) [Figure a] (b) [Figure b] (c) [Figure c] (d) [Figure d]\n\n18. Question Figure\n[Geometrical shape with mirror on right]\nAnswer Figures\n(a) [Figure a] (b) [Figure b] (c) [Figure c] (d) [Figure d]\n\nWater Image\nDirections (Q. Nos. 19-22) In each of the following questions, choose the alternative which is the correct water image of the given word / group of letters or numbers or both.\n\n19. 521834\n(a) ƨƾƖϴƐᔭ\n(b) ƨƽϴƖƐᔭ\n(c) ƾƨƖϴƐᔭ\n(d) ƨƽƖϴƐᔭ\n\n20. TERMINATE\n(a) LƎƎWIИ∀⊥Ǝ\n(b) TƎЯMIИ∀⊥Ǝ\n(c) LƎЯWIИ∀⊥Ǝ\n(d) LƎЯMIИ∀⊥Ǝ\n\n21. 213765\n(a) ƾƖƐangleƏƨ\n(b) ƨƖƐangleƏƨ\n(c) ƨƏtauƐƖS\n(d) ƾƖƐangleƏƨ\n\n22. QUESTION\n(a) OИEƧ⊥IOИ\n(b) QUEƧTIOИ\n(c) OИEƧ⊥IOИ\n(d) NOIS⊥ƎUQ\n\nDirections (Q. Nos. 23 and 24) In each of the following questions, choose the correct water image of the figure (A) out of the given four alternatives.\n\n23. Question Figure\n(A) [Stick figure standing]\nAnswer Figures\n(a) [Figure a] (b) [Figure b] (c) [Figure c] (d) [Figure d]\n\n24. Question Figure\n(A) [Box with arrow and square]\nAnswer Figures\n(a) [Figure a] (b) [Figure b] (c) [Figure c] (d) [Figure d]",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p56_d12",
+      "bounding_box_norm": [
+        80,
+        108,
+        198,
+        360
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Series of figures showing rotated and shaded triangles/shapes with horizontal/vertical lines, followed by four choice figures (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p56_d13",
+      "bounding_box_norm": [
+        326,
+        172,
+        381,
+        192
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Vertical mirror labeled AB next to the word WATER."
+    },
+    {
+      "diagram_id": "p56_d14",
+      "bounding_box_norm": [
+        441,
+        185,
+        495,
+        207
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Vertical mirror labeled AB next to the word MISSION."
+    },
+    {
+      "diagram_id": "p56_d15",
+      "bounding_box_norm": [
+        576,
+        203,
+        635,
+        216
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Vertical mirror labeled PQ next to the character sequence SFQ8PG."
+    },
+    {
+      "diagram_id": "p56_d16",
+      "bounding_box_norm": [
+        711,
+        186,
+        758,
+        201
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Vertical mirror labeled PQ next to the string hikgezn."
+    },
+    {
+      "diagram_id": "p56_d17",
+      "bounding_box_norm": [
+        108,
+        576,
+        175,
+        977
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Stick figure with a circle head, arms holding dots, mirror line AB, and four answer choices showing different flipped versions."
+    },
+    {
+      "diagram_id": "p56_d18",
+      "bounding_box_norm": [
+        201,
+        576,
+        263,
+        960
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Geometric zig-zag line figure next to a vertical mirror line, with four options (a)-(d)."
+    },
+    {
+      "diagram_id": "p56_d23",
+      "bounding_box_norm": [
+        658,
+        581,
+        722,
+        974
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure (A) showing a stick figure standing, and four water image options (a)-(d) flipped vertically."
+    },
+    {
+      "diagram_id": "p56_d24",
+      "bounding_box_norm": [
+        744,
+        582,
+        810,
+        974
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure (A) with a square divided into triangles containing an arrow pointing right, and four vertical water image answer choices (a)-(d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "12",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer figures that replaces the question mark (?) in the question figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p56_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mirror Image",
+      "question_text": "Choose the alternative which most closely resembles the mirror image of the given combination WATER with vertical mirror AB.",
+      "options": {
+        "a": "ЯETAW",
+        "b": "RETAW",
+        "c": "R3TAW",
+        "d": "R3LAW"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p56_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mirror Image",
+      "question_text": "Choose the alternative which most closely resembles the mirror image of the word MISSION with mirror AB.",
+      "options": {
+        "a": "NOI22IM",
+        "b": "MOISSIN",
+        "c": "NOI22IW",
+        "d": "NOI22IM"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p56_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mirror Image",
+      "question_text": "Choose the alternative which most closely resembles the mirror image of the combination SFQ8PG with mirror PQ.",
+      "options": {
+        "a": "Ꝩ P 8 Q Ⅎ Ƨ",
+        "b": "Ꝩ ꟼ 8 Q F Ƨ",
+        "c": "G ꟼ 8 Q Ⅎ Ƨ",
+        "d": "Ꝩ ꟼ 8 Q Ⅎ Ƨ"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p56_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mirror Image",
+      "question_text": "Choose the alternative which most closely resembles the mirror image of the given string hikgezn with mirror PQ.",
+      "options": {
+        "a": "nzegkid",
+        "b": "usegkid",
+        "c": "nsegkid",
+        "d": "nsegkid"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p56_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mirror Image",
+      "question_text": "Which of the answer figure is exactly the mirror image of the problem figure?",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p56_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mirror Image",
+      "question_text": "Which of the answer figure is exactly the mirror image of the problem figure?",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p56_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Water Image",
+      "question_text": "Choose the alternative which is the correct water image of the given number: 521834",
+      "options": {
+        "a": "ƨƾƖϴƐᔭ",
+        "b": "ƨƽϴƖƐᔭ",
+        "c": "ƾƨƖϴƐᔭ",
+        "d": "ƨƽƖϴƐᔭ"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Water Image",
+      "question_text": "Choose the alternative which is the correct water image of the given word: TERMINATE",
+      "options": {
+        "a": "LƎƎWIИ∀⊥Ǝ",
+        "b": "TƎЯMIИ∀⊥Ǝ",
+        "c": "LƎЯWIИ∀⊥Ǝ",
+        "d": "LƎЯMIИ∀⊥Ǝ"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Water Image",
+      "question_text": "Choose the alternative which is the correct water image of the given number: 213765",
+      "options": {
+        "a": "513762 upside down",
+        "b": "213765 upside down (b)",
+        "c": "207615 upside down (c)",
+        "d": "513762 upside down (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Water Image",
+      "question_text": "Choose the alternative which is the correct water image of the given word: QUESTION",
+      "options": {
+        "a": "OИEƧ⊥IOИ",
+        "b": "QUEƧTIOИ",
+        "c": "OИEƧ⊥IOИ",
+        "d": "NOIS⊥ƎUQ"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Water Image",
+      "question_text": "Choose the correct water image of the figure (A) out of the given four alternatives.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p56_d23"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Water Image",
+      "question_text": "Choose the correct water image of the figure (A) out of the given four alternatives.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p56_d24"
+      ],
+      "math_latex": []
+    }
+  ]
+}

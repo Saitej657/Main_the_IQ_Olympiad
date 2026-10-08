@@ -1,0 +1,46 @@
+{
+  "page_number": 23,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_23.png",
+  "page_type": "text",
+  "raw_text": "Chapter 03\nSimple and Decimal Fractions\n\nFraction\nA fraction can be defined as part of the whole.\nThe number of the form \\frac{p}{q}, where p and q are whole numbers, q \\neq 0, is known as fraction.\nHere, p and q are respectively known as numerator and denominator of fraction e.g., \\frac{1}{2}, \\frac{3}{5}, \\frac{7}{10} etc.\n\nThe figure is given below to understand the fraction in a better way.\n\nFraction representing the shaded portion\n= \\frac{\\text{Number of shaded parts}}{\\text{Total number of equal parts}} = \\frac{2}{5} \\text{ (two-fifth)}\n\nTypes of Fraction\n• Like Fraction Fractions having the same denominator is known as like fractions.\ne.g., \\frac{5}{8}, \\frac{3}{8}, \\frac{1}{8}, \\frac{7}{8} etc. are like fractions.\n\n• Unlike Fraction Fractions having different denominators is known as unlike fractions.\ne.g., \\frac{3}{8}, \\frac{5}{7}, \\frac{2}{9}, \\frac{3}{4} etc. are unlike fractions.\n\n• Proper Fraction In a fraction when numerator is less than the denominator, i.e., Numerator < Denominator, it is called a proper fraction.\ne.g., \\frac{4}{7} is a proper fraction.\n\n• Improper Fraction In a fraction when numerator is greater than the denominator, it is called an improper fraction. i.e., Numerator > Denominator\ne.g., \\frac{7}{4} is an improper fraction.\n\n• Mixed Fraction A fraction with a whole part and a fractional part is called a mixed fraction.\ne.g., 4\\frac{2}{3} is a mixed fraction.\n\n• Equivalent Fractions When two fractions represent the same amount of a whole, they are called equivalent fractions.\nWe can convert a fraction into an equivalent fraction by multiplying numerator and denominator by the same number.\ne.g., \\frac{2}{3} = \\frac{4}{6} = \\frac{8}{12} = \\frac{6}{9} etc.\n\nFraction in Lowest Form\nWhen a fraction has no common factor between numerator and denominator except 1, it is known as the lowest (or simplest) form of a given fraction.\ne.g., \\frac{2}{5}, \\frac{3}{8}, \\frac{5}{7} etc.\n\nOperations on Fractions\nThere are specific rules for fundamental operations like addition, subtraction, multiplication and division in fractions.\n\nAddition of Fractions\n(i) Addition/Subtraction of like fractions To add or subtract like fractions, add or subtract the numerators and keep the denominator the same.\n\\frac{a}{c} \\pm \\frac{b}{c} = \\frac{a \\pm b}{c}\ne.g., \\frac{1}{2} - \\frac{5}{2} + \\frac{7}{2} = \\frac{1-5+7}{2} = \\frac{8-5}{2} = \\frac{3}{2}\n\n(ii) Addition/Subtraction of unlike fractions\nIf denominators are not equal\n• Take LCM of all denominators.",
+  "math_latex": [
+    "\\frac{p}{q}",
+    "q \\neq 0",
+    "\\frac{1}{2}",
+    "\\frac{3}{5}",
+    "\\frac{7}{10}",
+    "\\frac{2}{5}",
+    "\\frac{5}{8}",
+    "\\frac{3}{8}",
+    "\\frac{1}{8}",
+    "\\frac{7}{8}",
+    "\\frac{5}{7}",
+    "\\frac{2}{9}",
+    "\\frac{3}{4}",
+    "\\text{Numerator} < \\text{Denominator}",
+    "\\frac{4}{7}",
+    "\\text{Numerator} > \\text{Denominator}",
+    "\\frac{7}{4}",
+    "4\\frac{2}{3}",
+    "\\frac{2}{3} = \\frac{4}{6} = \\frac{8}{12} = \\frac{6}{9}",
+    "\\frac{a}{c} \\pm \\frac{b}{c} = \\frac{a \\pm b}{c}",
+    "\\frac{1}{2} - \\frac{5}{2} + \\frac{7}{2} = \\frac{1-5+7}{2} = \\frac{8-5}{2} = \\frac{3}{2}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p23_d1",
+      "bounding_box_norm": [
+        472,
+        105,
+        495,
+        362
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "A rectangle divided horizontally into five equal parts/boxes. The first two boxes on the left are shaded in gray, and the remaining three boxes are unshaded/white, visually representing the fraction 2/5."
+    }
+  ],
+  "items": []
+}

@@ -1,0 +1,150 @@
+{
+  "page_number": 40,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_40.png",
+  "page_type": "mixed",
+  "raw_text": "50 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nQuestions Based on Bells\nTo solve the problems based on ringing bells at different intervals, the student has to take LCM of different intervals.\n\nEx 3 Six bells commence ringing together and ring at intervals of 2, 4, 6, 8, 10 and 12 s, respectively. After what interval of time will they ring again together?\n(a) 100 s\n(b) 80 s\n(c) 140 s\n(d) 120 s\n\nSol. (d) According to the question,\nFirst we take the LCM of intervals.\nLCM of 2, 4, 6, 8, 10 and 12.\n\n2 | 2, 4, 6, 8, 10, 12\n2 | 1, 2, 3, 4, 5, 6\n2 | 1, 1, 3, 2, 5, 3\n3 | 1, 1, 3, 1, 5, 3\n  | 1, 1, 1, 1, 5, 1\n\n∴ Required LCM = 2 × 2 × 2 × 3 × 5 = 120\nSo, after each 120 s, they would ring together.\n\nHCF\nHCF (Highest Common Factor) is the greatest number that divides both the given numbers or more numbers. i.e., HCF is a greatest common factor of all the given numbers.\nIt is also known as Greatest Common Divisor (GCD).\ne.g. 15 is the greatest number that divides both 30 and 75. So, 15 is the HCF of 30 and 75.\n\nMethods for Finding HCF\nThere are two methods for finding HCF\n1. Prime factorisation method\n2. Division method\n\nPrime Factorisation Method\nStep I Write each number as product of its prime factors.\nStep II Multiply the factors with lowest powers which are common to all numbers.\n\nEx 4 Find the HCF of 140, 168 and 224.\n(a) 25\n(b) 28\n(c) 38\n(d) 20\n\nSol. (b) Factorising the given numbers\n140 = 2 × 2 × 5 × 7 = 2² × 5¹ × 7¹,\nand 168 = 2 × 2 × 2 × 3 × 7 = 2³ × 3¹ × 7¹\n224 = 2 × 2 × 2 × 2 × 2 × 7 = 2⁵ × 7¹\nCommon prime factors are 2² × 7¹\n∴ HCF = 2 × 2 × 7 = 28\n\nDivision Method\nStep I Divide the greater number by the smaller number.\nStep II Next, divide the preceding divisor by the remainder. Continue until you get zero as remainder. The last divisor is the required HCF.\n\nEx 5 Find the HCF of 45 and 108.\n(a) 12\n(b) 7\n(c) 9\n(d) 10\n\nSol. (c) 45 < 108\n45 ) 108 ( 2\n     90\n    ----\n     18 ) 45 ( 2\n          36\n         ----\n           9 ) 18 ( 2\n               18\n              ----\n                X\n\n∴ Required HCF is 9.\n\nEx 6 Find the HCF of 24 and 30.\n(a) 6\n(b) 7\n(c) 8\n(d) 5\n\nSol. (a) By prime factorisation method,\n24 = 2 × 2 × 2 × 3 and 30 = 2 × 3 × 5\n∴ Required HCF = 2 × 3 = 6\n\nAlternate Method\nBy Division method,\n24 ) 30 ( 1\n     24\n    ----\n      6 ) 24 ( 4\n          24\n         ----\n           X\n\n∴ HCF = The last divisor = 6\n\nRemember This !\n• The HCF of two co-prime numbers is 1.\n• The HCF of two or more prime numbers is always 1.\n• The HCF of consecutive even numbers is always 2.\nNote Two numbers whose HCF is 1 are said to be co-prime.\ne.g., (3, 5), (7, 9), etc.\n\nRelation between HCF and LCM of two numbers\nFirst number × Second number = HCF × LCM\n\nEx 7 The HCF of two numbers is 38 and their LCM is 4.674. If one of the number is 1558. The other number is\n(a) 119\n(b) 114\n(c) 456\n(d) 238\n\nSol. (b) We know that,\nFirst number × Second number = HCF × LCM\n1558 × Second number = 38 × 4674\nSecond number = (38 × 4674) / 1558 = 114",
+  "math_latex": [
+    "2 \\times 2 \\times 2 \\times 3 \\times 5 = 120",
+    "140 = 2 \\times 2 \\times 5 \\times 7 = 2^2 \\times 5^1 \\times 7^1",
+    "168 = 2 \\times 2 \\times 2 \\times 3 \\times 7 = 2^3 \\times 3^1 \\times 7^1",
+    "224 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 7 = 2^5 \\times 7^1",
+    "2^2 \\times 7^1",
+    "\\text{HCF} = 2 \\times 2 \\times 7 = 28",
+    "45 < 108",
+    "24 = 2 \\times 2 \\times 2 \\times 3",
+    "30 = 2 \\times 3 \\times 5",
+    "\\text{Required HCF} = 2 \\times 3 = 6",
+    "\\text{First number} \\times \\text{Second number} = \\text{HCF} \\times \\text{LCM}",
+    "1558 \\times \\text{Second number} = 38 \\times 4674",
+    "\\text{Second number} = \\frac{38 \\times 4674}{1558} = 114"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Divisor",
+        "Numbers"
+      ],
+      "rows": [
+        [
+          "2",
+          "2, 4, 6, 8, 10, 12"
+        ],
+        [
+          "2",
+          "1, 2, 3, 4, 5, 6"
+        ],
+        [
+          "2",
+          "1, 1, 3, 2, 5, 3"
+        ],
+        [
+          "3",
+          "1, 1, 3, 1, 5, 3"
+        ],
+        [
+          "",
+          "1, 1, 1, 1, 5, 1"
+        ]
+      ],
+      "markdown": "| Divisor | Numbers |\n|---|---|\n| 2 | 2, 4, 6, 8, 10, 12 |\n| 2 | 1, 2, 3, 4, 5, 6 |\n| 2 | 1, 1, 3, 2, 5, 3 |\n| 3 | 1, 1, 3, 1, 5, 3 |\n| | 1, 1, 1, 1, 5, 1 |",
+      "caption": "LCM calculation table"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Six bells commence ringing together and ring at intervals of 2, 4, 6, 8, 10 and 12 s, respectively. After what interval of time will they ring again together?",
+      "options": {
+        "(a)": "100 s",
+        "(b)": "80 s",
+        "(c)": "140 s",
+        "(d)": "120 s"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "According to the question, First we take the LCM of intervals.\nLCM of 2, 4, 6, 8, 10 and 12.\nRequired LCM = 2 × 2 × 2 × 3 × 5 = 120\nSo, after each 120 s, they would ring together.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 2 \\times 2 \\times 3 \\times 5 = 120"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the HCF of 140, 168 and 224.",
+      "options": {
+        "(a)": "25",
+        "(b)": "28",
+        "(c)": "38",
+        "(d)": "20"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Factorising the given numbers\n140 = 2 × 2 × 5 × 7 = 2² × 5¹ × 7¹,\nand 168 = 2 × 2 × 2 × 3 × 7 = 2³ × 3¹ × 7¹\n224 = 2 × 2 × 2 × 2 × 2 × 7 = 2⁵ × 7¹\nCommon prime factors are 2² × 7¹\n∴ HCF = 2 × 2 × 7 = 28",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "140 = 2 \\times 2 \\times 5 \\times 7 = 2^2 \\times 5^1 \\times 7^1",
+        "168 = 2 \\times 2 \\times 2 \\times 3 \\times 7 = 2^3 \\times 3^1 \\times 7^1",
+        "224 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 7 = 2^5 \\times 7^1",
+        "2^2 \\times 7^1",
+        "\\text{HCF} = 2 \\times 2 \\times 7 = 28"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the HCF of 45 and 108.",
+      "options": {
+        "(a)": "12",
+        "(b)": "7",
+        "(c)": "9",
+        "(d)": "10"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "45 < 108\nBy long division:\n108 divided by 45 gives remainder 18.\n45 divided by 18 gives remainder 9.\n18 divided by 9 gives remainder 0.\n∴ Required HCF is 9.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45 < 108"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the HCF of 24 and 30.",
+      "options": {
+        "(a)": "6",
+        "(b)": "7",
+        "(c)": "8",
+        "(d)": "5"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "By prime factorisation method,\n24 = 2 × 2 × 2 × 3 and 30 = 2 × 3 × 5\n∴ Required HCF = 2 × 3 = 6\n\nAlternate Method\nBy Division method,\n30 divided by 24 gives remainder 6.\n24 divided by 6 gives remainder 0.\n∴ HCF = The last divisor = 6",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24 = 2 \\times 2 \\times 2 \\times 3",
+        "30 = 2 \\times 3 \\times 5",
+        "\\text{Required HCF} = 2 \\times 3 = 6"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "The HCF of two numbers is 38 and their LCM is 4.674. If one of the number is 1558. The other number is",
+      "options": {
+        "(a)": "119",
+        "(b)": "114",
+        "(c)": "456",
+        "(d)": "238"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "We know that,\nFirst number × Second number = HCF × LCM\n1558 × Second number = 38 × 4674\nSecond number = (38 × 4674) / 1558 = 114",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{First number} \\times \\text{Second number} = \\text{HCF} \\times \\text{LCM}",
+        "1558 \\times \\text{Second number} = 38 \\times 4674",
+        "\\text{Second number} = \\frac{38 \\times 4674}{1558} = 114"
+      ]
+    }
+  ]
+}

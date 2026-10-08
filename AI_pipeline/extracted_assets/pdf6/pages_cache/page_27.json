@@ -1,0 +1,612 @@
+{
+  "page_number": 27,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_27.png",
+  "page_type": "questions",
+  "raw_text": "Embedded Figure 53\n\n19. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n20. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n21. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n22. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n23. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n24. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n25. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n26. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n27. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n28. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n29. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n30. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n31. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n32. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n33. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n34. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n35. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n36. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n37. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n38. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p27_d19",
+      "bounding_box_norm": [
+        80,
+        50,
+        165,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a square containing an inverted V shape connected with a horizontal line. Answer options (a)-(d) show various square grids with embedded geometric shapes."
+    },
+    {
+      "diagram_id": "p27_d20",
+      "bounding_box_norm": [
+        175,
+        50,
+        245,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a Sigma (Σ)-like symbol. Answer options (a)-(d) show square frames containing crossed lines and geometric patterns."
+    },
+    {
+      "diagram_id": "p27_d21",
+      "bounding_box_norm": [
+        250,
+        50,
+        315,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a shirt/shield-like outline inside a square. Answer options (a)-(d) show figures composed of repeated vertical strokes or peaks."
+    },
+    {
+      "diagram_id": "p27_d22",
+      "bounding_box_norm": [
+        320,
+        50,
+        390,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a V-shape with a horizontal top tail on the left. Answer options (a)-(d) present various diagonal and triangular division patterns."
+    },
+    {
+      "diagram_id": "p27_d23",
+      "bounding_box_norm": [
+        400,
+        50,
+        465,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a four-petaled flower/star shape inside a square. Answer options (a)-(d) show square grids with diagonal and cross lines."
+    },
+    {
+      "diagram_id": "p27_d24",
+      "bounding_box_norm": [
+        470,
+        50,
+        540,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a Z-like shape or bent line segment inside a square. Answer options (a)-(d) show square frames with intersecting diagonals and lines."
+    },
+    {
+      "diagram_id": "p27_d25",
+      "bounding_box_norm": [
+        545,
+        50,
+        615,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a kite-shaped/diamond polygon with an inner triangle. Answer options (a)-(d) feature complex line-segmented grids."
+    },
+    {
+      "diagram_id": "p27_d26",
+      "bounding_box_norm": [
+        620,
+        50,
+        685,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a vertical hourglass/diamond shape inside a square. Answer options (a)-(d) feature textured or patterned geometric squares."
+    },
+    {
+      "diagram_id": "p27_d27",
+      "bounding_box_norm": [
+        695,
+        50,
+        765,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an irregular pentagonal shape. Answer options (a)-(d) show various irregular polygonal figures within square outlines."
+    },
+    {
+      "diagram_id": "p27_d28",
+      "bounding_box_norm": [
+        770,
+        50,
+        845,
+        480
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an umbrella symbol. Answer options (a)-(d) show various stylized faces and geometric symbols."
+    },
+    {
+      "diagram_id": "p27_d29",
+      "bounding_box_norm": [
+        80,
+        520,
+        160,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a trapezoidal polygon inside a square. Answer options (a)-(d) show square boxes containing X-lines and internal divisions."
+    },
+    {
+      "diagram_id": "p27_d30",
+      "bounding_box_norm": [
+        170,
+        520,
+        235,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a Z-shape with top and bottom parallel bars. Answer options (a)-(d) show square frames with diagonal lines."
+    },
+    {
+      "diagram_id": "p27_d31",
+      "bounding_box_norm": [
+        240,
+        520,
+        310,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an inverted V with a horizontal base line inside a square. Answer options (a)-(d) show square frames with diagonals and inner diamonds."
+    },
+    {
+      "diagram_id": "p27_d32",
+      "bounding_box_norm": [
+        315,
+        520,
+        380,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a stylized sideways arrow or angled bracket. Answer options (a)-(d) show various line segment configurations."
+    },
+    {
+      "diagram_id": "p27_d33",
+      "bounding_box_norm": [
+        390,
+        520,
+        460,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a T-like or goalpost-like line structure. Answer options (a)-(d) show various blocky outline figures."
+    },
+    {
+      "diagram_id": "p27_d34",
+      "bounding_box_norm": [
+        465,
+        520,
+        535,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a diagonal sloped slash line inside a box. Answer options (a)-(d) show divided square frames."
+    },
+    {
+      "diagram_id": "p27_d35",
+      "bounding_box_norm": [
+        540,
+        520,
+        610,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a Z-shape with a small circle next to it. Answer options (a)-(d) show geometric designs with small circles."
+    },
+    {
+      "diagram_id": "p27_d36",
+      "bounding_box_norm": [
+        615,
+        520,
+        680,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a lightning/Z-shaped line inside a square. Answer options (a)-(d) show circular, square, and hexagonal figures with internal lines."
+    },
+    {
+      "diagram_id": "p27_d37",
+      "bounding_box_norm": [
+        690,
+        520,
+        760,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a staircase-like stepped line motif. Answer options (a)-(d) show geometric frames containing rectangular block lines."
+    },
+    {
+      "diagram_id": "p27_d38",
+      "bounding_box_norm": [
+        765,
+        520,
+        835,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an 'N' shape inside a rectangular frame. Answer options (a)-(d) show square boxes containing diagonal crosses and lines."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "19",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d21"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d22"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d23"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d24"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d25"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d26"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d27"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d28"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d29"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d30"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d32"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d33"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d34"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d35"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d36"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d37"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "Select the answer figure in which the question figure is embedded/hidden.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d38"
+      ],
+      "math_latex": []
+    }
+  ]
+}

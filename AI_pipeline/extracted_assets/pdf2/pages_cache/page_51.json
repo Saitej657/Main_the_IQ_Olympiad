@@ -1,0 +1,145 @@
+{
+  "page_number": 51,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_51.png",
+  "page_type": "mixed",
+  "raw_text": "Measurement / 81\n\n• 1 decilitre (dL) = 10 centilitre (cL)\n• 1 centilitre (cL) = 10 millilitre (mL)\n\nConversion from Capacity into Volume\n1 litre (L) | 1000 cubic centimetre (cm³)\n1 litre (L) | 1/1000 cubic metre (m³)\n1 litre (L) | 1 cubic decimetre (dm³)\n\nEx. 3 Convert 4 L into millilitres?\n(a) 4000 mL (b) 2000 mL (c) 1000 mL (d) 400 mL\nSol. (a) ∵ 1 L = 1000 mL\n∴ 4 L = 1000 × 4 mL = 4000 mL\n\nMeasurement of Time\nAll works are done in a definite period of time. We can measure this period in minute, hour etc.\nLarger units of time are day, week, month and year etc.\n\nUnits of Time\nThe smallest unit of time is second, which is 1/60th part of 1 minute.\ni.e., 1 minute (min) = 60 seconds (sec)\nand 1 hour (h) = 60 minutes (min)\n\nMeasures of Time\n• 60 sec = 1 min\n• 60 min = 1 h\n• 24 h = 1 day\n• 7 days = 1 week\n• 30/31 days = 1 month\n• 365 days = 1 yr\n• 366 days = 1 leap yr\n• 12 months = 1 yr\n• 100 yr = 1 centuary\n\nEx. 4 Which of the following part is 1 sec of 1 h?\n(a) 0.00028 h (b) 0.0827 h\n(c) 0.0027 h (d) 0.0072 h\nSol. (a) 1 sec = 1/60 min = 1/(60 × 60) h = 1/3600 h = 0.00028 h (approx.)\n\nIndian Currency\nIndian rupee is the official currency of the republic of India. The issuance of the currency is controlled by the Reserve Bank of India.\n• The modern rupee is subdivided into 100 paise and the symbol of Indian rupee is '₹'.\n• To convert rupees into paise, we multiply by 100 and to convert paise into rupees, we divide by 100.\n\nEx. 5 Convert ₹ 25 into paise.\n(a) 2450 paise (b) 2300 paise\n(c) 2500 paise (d) 2400 paise\nSol. (c) ₹ 25 = 25 × 100 paise = 2500 paise\n\nTemperature\nThere are two main temperature scale.\n(i) Fahrenheit scale (Its denoted by F)\n(ii) Celsius scale (Its denoted by C)\n\nConversion of Temperature\n• Celsius to Fahrenheit F = C × 9/5 + 32\n• Fahrenheit to Celsius C = (F - 32) × 5/9\n\nEx. 6 Convert 26° C to fahrenheit.\n(a) 75° F (b) 60° F (c) 78.8° F (d) 79.92° F\nSol. (c) F = C × 9/5 + 32\nF = 26 × 9/5 + 32\nF = 46.8 + 32 = 78.8° F\n\nCheck Points\n1. Use greater than (>), less than (<) or equal (=) to compare the amounts.\n(a) 1 L [ ] 2000 mL (b) 20 mm [ ] 2 cm\n(c) 1200 gm [ ] 1.5 kg (d) 1445 min [ ] 24 h\n(e) 100 hg [ ] 20 kg (f) 55 weeks [ ] 1 yr\n2. How many cubic centimetre in a litre?\n3. How many cubic metre in a litre?\n\nAnswers\n1. (a) < (b) = (c) < (d) > (e) < (f) >\n2. 1000\n3. 1/1000",
+  "math_latex": [
+    "1\\text{ L} = 1000\\text{ mL}",
+    "4\\text{ L} = 1000 \\times 4\\text{ mL} = 4000\\text{ mL}",
+    "1\\text{ sec} = \\frac{1}{60}\\text{ min} = \\frac{1}{60 \\times 60}\\text{ h} = \\frac{1}{3600}\\text{ h} = 0.00028\\text{ h}",
+    "\\text{₹ } 25 = 25 \\times 100\\text{ paise} = 2500\\text{ paise}",
+    "F = C \\times \\frac{9}{5} + 32",
+    "C = (F - 32) \\times \\frac{5}{9}",
+    "F = 26 \\times \\frac{9}{5} + 32 = 46.8 + 32 = 78.8^\\circ\\text{ F}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Capacity",
+        "Volume"
+      ],
+      "rows": [
+        [
+          "1 litre (L)",
+          "1000 cubic centimetre (cm³)"
+        ],
+        [
+          "1 litre (L)",
+          "1/1000 cubic metre (m³)"
+        ],
+        [
+          "1 litre (L)",
+          "1 cubic decimetre (dm³)"
+        ]
+      ],
+      "markdown": "| Capacity | Volume |\n|---|---|\n| 1 litre (L) | 1000 cubic centimetre (cm³) |\n| 1 litre (L) | 1/1000 cubic metre (m³) |\n| 1 litre (L) | 1 cubic decimetre (dm³) |",
+      "caption": "Conversion from Capacity into Volume"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Measurement of Capacity",
+      "question_text": "Convert 4 L into millilitres?",
+      "options": {
+        "a": "4000 mL",
+        "b": "2000 mL",
+        "c": "1000 mL",
+        "d": "400 mL"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "∵ 1 L = 1000 mL\n∴ 4 L = 1000 × 4 mL = 4000 mL",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ L} = 1000\\text{ mL}",
+        "4\\text{ L} = 1000 \\times 4\\text{ mL} = 4000\\text{ mL}"
+      ]
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Measurement of Time",
+      "question_text": "Which of the following part is 1 sec of 1 h?",
+      "options": {
+        "a": "0.00028 h",
+        "b": "0.0827 h",
+        "c": "0.0027 h",
+        "d": "0.0072 h"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "1 sec = 1/60 min = 1/(60 × 60) h = 1/3600 h = 0.00028 h (approx.)",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ sec} = \\frac{1}{60}\\text{ min} = \\frac{1}{60 \\times 60}\\text{ h} = \\frac{1}{3600}\\text{ h} = 0.00028\\text{ h}"
+      ]
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Indian Currency",
+      "question_text": "Convert ₹ 25 into paise.",
+      "options": {
+        "a": "2450 paise",
+        "b": "2300 paise",
+        "c": "2500 paise",
+        "d": "2400 paise"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "₹ 25 = 25 × 100 paise = 2500 paise",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{₹ } 25 = 25 \\times 100\\text{ paise} = 2500\\text{ paise}"
+      ]
+    },
+    {
+      "item_number": "Ex. 6",
+      "section_or_subject": "Temperature",
+      "question_text": "Convert 26° C to fahrenheit.",
+      "options": {
+        "a": "75° F",
+        "b": "60° F",
+        "c": "78.8° F",
+        "d": "79.92° F"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "F = C × 9/5 + 32\nF = 26 × 9/5 + 32\nF = 46.8 + 32 = 78.8° F",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "F = C \\times \\frac{9}{5} + 32",
+        "F = 26 \\times \\frac{9}{5} + 32 = 46.8 + 32 = 78.8^\\circ\\text{ F}"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "Use greater than (>), less than (<) or equal (=) to compare the amounts.\n(a) 1 L [ ] 2000 mL\n(b) 20 mm [ ] 2 cm\n(c) 1200 gm [ ] 1.5 kg\n(d) 1445 min [ ] 24 h\n(e) 100 hg [ ] 20 kg\n(f) 55 weeks [ ] 1 yr",
+      "options": null,
+      "correct_answer": "(a) <, (b) =, (c) <, (d) >, (e) <, (f) >",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "How many cubic centimetre in a litre?",
+      "options": null,
+      "correct_answer": "1000",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Check Points",
+      "question_text": "How many cubic metre in a litre?",
+      "options": null,
+      "correct_answer": "1/1000",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{1000}"
+      ]
+    }
+  ]
+}

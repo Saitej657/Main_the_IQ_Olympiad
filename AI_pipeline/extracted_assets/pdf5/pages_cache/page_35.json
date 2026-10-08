@@ -1,0 +1,282 @@
+{
+  "page_number": 35,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_35.png",
+  "page_type": "questions",
+  "raw_text": "18 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n31. Question Figures Answer Figures\n? (a) (b) (c) (d)\n\n32. ? (a) (b) (c) (d)\n\n33. ? (a) (b) (c) (d)\n\n34. ? (a) (b) (c) (d)\n\n35. S L T P ? P T S P L S\n(a) S P T L L P (b) P S T L (c) S L R S (d) T P T\n\n36. ↑ □ X P X N Z N ? X P P Δ Δ T\n(a) Δ P S T N O T (b) O O Z O T C S (c) T S Z C T (d) O Z P\n\n37. . ⊠ ⊠ . ☒ . ?\n(a) . ☒ (b) ☒ . (c) ☒ . (d) ☒ .\n\n38. ○  ◎ ◯◯ ?\n(a) ◯◯◯ (b) ◯◯ (c) ⊙ (d) ⚇\n\n39. X O X Δ Δ Δ O O X ?\n(a) O X Δ (b) Δ X O (c) Δ X O (d) O Δ X",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p35_d31",
+      "bounding_box_norm": [
+        80,
+        105,
+        170,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "illustration",
+      "visual_description": "Series of stick figures/shapes rotating and changing orientation, followed by four multiple choice options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p35_d32",
+      "bounding_box_norm": [
+        175,
+        105,
+        255,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "illustration",
+      "visual_description": "Series of circles with radial line segments extending outwards at various positions, followed by four choice options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p35_d33",
+      "bounding_box_norm": [
+        260,
+        105,
+        340,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "illustration",
+      "visual_description": "Series of circles with dots inside increasing in number (1, 2, 3 dots), followed by four answer figures (a), (b), (c), (d) showing various dot arrangements."
+    },
+    {
+      "diagram_id": "p35_d34",
+      "bounding_box_norm": [
+        345,
+        105,
+        425,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "illustration",
+      "visual_description": "Series of squares containing geometric shapes (triangles, rectangles), followed by four answer options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p35_d35",
+      "bounding_box_norm": [
+        428,
+        105,
+        508,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "grid",
+      "visual_description": "Letter matrix series (2x2 blocks containing letters S, L, T, P) with the 4th block as '?', followed by four answer option matrices labeled (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p35_d36",
+      "bounding_box_norm": [
+        510,
+        105,
+        590,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "grid",
+      "visual_description": "3x3 symbol matrix pattern progression puzzle, followed by answer figures labeled (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p35_d37",
+      "bounding_box_norm": [
+        595,
+        105,
+        675,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "Rectangles containing a small dot and a square with an 'X' inside at various corners moving systematically, followed by answer options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p35_d38",
+      "bounding_box_norm": [
+        680,
+        105,
+        760,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Concentric circles increasing in number from 1 to 2 to 3, followed by options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p35_d39",
+      "bounding_box_norm": [
+        765,
+        105,
+        845,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "illustration",
+      "visual_description": "Divided circles containing 'X', 'O', and 'Δ' symbols rotating position, followed by four choice options (a), (b), (c), (d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "31",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the Answer Figures that replaces the question mark (?) in the Question Figures series.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the Answer Figures that replaces the question mark (?) in the Question Figures series.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d32"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the Answer Figures that replaces the question mark (?) in the Question Figures series.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d33"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the Answer Figures that replaces the question mark (?) in the Question Figures series.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d34"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the Answer Figures that replaces the question mark (?) in the Question Figures series.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d35"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the Answer Figures that replaces the question mark (?) in the Question Figures series.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d36"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the Answer Figures that replaces the question mark (?) in the Question Figures series.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d37"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the Answer Figures that replaces the question mark (?) in the Question Figures series.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d38"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the Answer Figures that replaces the question mark (?) in the Question Figures series.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p35_d39"
+      ],
+      "math_latex": []
+    }
+  ]
+}

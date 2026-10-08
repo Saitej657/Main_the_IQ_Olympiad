@@ -1,0 +1,172 @@
+{
+  "page_number": 42,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_42.png",
+  "page_type": "mixed",
+  "raw_text": "Cube and Dice / 87\n\ne.g.\n2 3 1\n4 5 1\n\nHere, 1 is common in both positions. So, move in clockwise direction starting from 1.\nWe get, 1 -> 2 -> 3\n1 -> 5 -> 4\nSo, 3 is opposite to 4, 2 is opposite to 5 and 1 is opposite to 6.\n\n(d) When two digits are common\ne.g.\n2 4 3\n2 3 6\n\nHere, uncommon digits in each dice are opposite to each other.\nSo, 4 is opposite to 6 and 3/2 is opposite to 1/5.\n\nEx. 1 The figures given below show the two different positions of a dice. Which number will appear opposite to number 2?\n(i) 4, 2, 3\n(ii) 5, 4, 6\n\n(a) 3\n(b) 4\n(c) 5\n(d) 6\n\nSol. (c) In the given positions of a dice, number 4 is common. Now, Write all the numbers in clockwise direction starting from 4. We get,\n(i) 4 -> 2 -> 3\n(ii) 4 -> 5 -> 6\nCommon Opposite Opposite\nClearly, 5 is opposite to 2.\n\nEx. 2 Three different positions (X, Y and Z) of same dice are shown. Which symbol is on the face opposite to the face having the symbol '!'?\nPositions X, Y, Z:\nX: #, %, @\nY: @, %, $, !\nZ: %, *, !\n\n(a) %\n(b) $\n(c) @\n(d) #\n\nSol. (d) From positions Y and Z symbols @, $, * and % appear on the surfaces adjacent to the symbol !. Hence, # will be opposite to symbol !.\n\nUnfolded Cube\nIn an unfolded cube all six faces of the dice are shown. The following figure is an unfolded form of a dice.\n\nThis cube has been unfolded by supposing front as base. The unfolded form of the cube looks like as the figure given below\n\nSome unfolded patterns of a dice are given below\nUnfolded Faces | Opposite Faces\n1 and 6 are opposite to each other\n2 and 5 are opposite to each other\n3 and 4 are opposite to each other",
+  "math_latex": [
+    "1 \\rightarrow 2 \\rightarrow 3",
+    "1 \\rightarrow 5 \\rightarrow 4",
+    "3/2",
+    "1/5",
+    "4 \\rightarrow 2 \\rightarrow 3",
+    "4 \\rightarrow 5 \\rightarrow 6"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Unfolded Faces",
+        "Opposite Faces"
+      ],
+      "rows": [
+        [
+          "[Pattern 1: Vertically stacked 1, 3, 2, 6, 5 with side face 4 attached to 2]",
+          "1 and 6 are opposite to each other\n2 and 5 are opposite to each other\n3 and 4 are opposite to each other"
+        ],
+        [
+          "[Pattern 2: Vertically stacked 3, 1, 2, 6, 5 with side face 4 attached to 5]",
+          "1 and 6 are opposite to each other\n2 and 5 are opposite to each other\n3 and 4 are opposite to each other"
+        ],
+        [
+          "[Pattern 3: Vertically stacked 1, 3, 2, 6, 5 with side face 4 attached to 5]",
+          "1 and 6 are opposite to each other\n2 and 5 are opposite to each other\n3 and 4 are opposite to each other"
+        ]
+      ],
+      "markdown": "| Unfolded Faces | Opposite Faces |\n|---|---|\n| [Pattern 1] | 1 and 6 are opposite to each other<br>2 and 5 are opposite to each other<br>3 and 4 are opposite to each other |\n| [Pattern 2] | 1 and 6 are opposite to each other<br>2 and 5 are opposite to each other<br>3 and 4 are opposite to each other |\n| [Pattern 3] | 1 and 6 are opposite to each other<br>2 and 5 are opposite to each other<br>3 and 4 are opposite to each other |",
+      "caption": "Some unfolded patterns of a dice are given below"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p42_d1",
+      "bounding_box_norm": [
+        80,
+        208,
+        137,
+        376
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Two positions of a 3D cube/dice. Position 1 shows faces 1 (front), 2 (top), 3 (right). Position 2 shows faces 1 (right), 4 (top), 5 (front)."
+    },
+    {
+      "diagram_id": "p42_d2",
+      "bounding_box_norm": [
+        267,
+        208,
+        323,
+        368
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Two positions of a cube showing common digits 2 and 3: First cube shows faces 2 (top), 4 (right), 3 (front). Second cube shows faces 2 (top), 3 (right), 6 (front)."
+    },
+    {
+      "diagram_id": "p42_d3",
+      "bounding_box_norm": [
+        432,
+        150,
+        483,
+        345
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Two dice labeled (i) and (ii). Dice (i) has numbers 4 (top), 2 (right), 3 (front). Dice (ii) has numbers 5 (top), 6 (right), 4 (front)."
+    },
+    {
+      "diagram_id": "p42_d4",
+      "bounding_box_norm": [
+        555,
+        147,
+        610,
+        410
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Clockwise mapping diagram: (i) 4 -> 2 -> 3, (ii) 4 -> 5 -> 6, with vertical arrows showing 4 is Common, 2 is opposite to 5, 3 is opposite to 6."
+    },
+    {
+      "diagram_id": "p42_d5",
+      "bounding_box_norm": [
+        678,
+        137,
+        736,
+        437
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 2",
+      "diagram_type": "illustration",
+      "visual_description": "Three positions of a dice labeled X, Y, Z. Dice X shows # (top), % (right), @ (front). Dice Y shows @ (top), ! (right), $ (front). Dice Z shows % (top), ! (right), * (front)."
+    },
+    {
+      "diagram_id": "p42_d6",
+      "bounding_box_norm": [
+        138,
+        542,
+        326,
+        927
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Diagram demonstrating how a cube unfolds relative to faces (Top, Front, Right, Left, Bottom, Back) and corners labeled E, F, G, H, A, B, C, D."
+    },
+    {
+      "diagram_id": "p42_d7",
+      "bounding_box_norm": [
+        386,
+        603,
+        513,
+        891
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "A cross-shaped unfolded cube net with face labels: Top, Left, Front, Right, Back, Bottom, surrounded by vertex labels A, B, C, D, E, F, G, H."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "General Intelligence",
+      "question_text": "The figures given below show the two different positions of a dice. Which number will appear opposite to number 2?",
+      "options": {
+        "a": "3",
+        "b": "4",
+        "c": "5",
+        "d": "6"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) In the given positions of a dice, number 4 is common. Now, Write all the numbers in clockwise direction starting from 4. We get,\n(i) 4 -> 2 -> 3\n(ii) 4 -> 5 -> 6\nClearly, 5 is opposite to 2.",
+      "associated_diagram_ids": [
+        "p42_d3",
+        "p42_d4"
+      ],
+      "math_latex": [
+        "4 \\rightarrow 2 \\rightarrow 3",
+        "4 \\rightarrow 5 \\rightarrow 6"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Three different positions (X, Y and Z) of same dice are shown. Which symbol is on the face opposite to the face having the symbol '!'?",
+      "options": {
+        "a": "%",
+        "b": "$",
+        "c": "@",
+        "d": "#"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) From positions Y and Z symbols @, $, * and % appear on the surfaces adjacent to the symbol !. Hence, # will be opposite to symbol !.",
+      "associated_diagram_ids": [
+        "p42_d5"
+      ],
+      "math_latex": []
+    }
+  ]
+}

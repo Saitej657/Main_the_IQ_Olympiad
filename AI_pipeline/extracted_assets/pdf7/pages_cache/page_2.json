@@ -1,0 +1,450 @@
+{
+  "page_number": 2,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_2.png",
+  "page_type": "questions",
+  "raw_text": "Practice Exercise\n\n1. Write the ratio in the simplest form 25 : 35.\n(a) 5 : 7\n(b) 7 : 5\n(c) 25 : 35\n(d) None of these\n\n2. The ratio between the 1h to 1 day\n(a) 1 : 6\n(b) 1 : 1\n(c) 1 : 24\n(d) 24 : 1\n\n3. If A, B, C and D are four numbers such that A : B = 2 : 3, B : C = 4 : 5, C : D = 5 : 8. Then, A : D is equal to\n(a) 1 : 3\n(b) 3 : 1\n(c) 2 : 3\n(d) 3 : 2\n\n4. The sum of the squares of three numbers is 116 and their ratio is 2 : 3 : 4. The numbers are\n(a) 2, 3, 4\n(b) 4, 9, 16\n(c) 4, 6, 8\n(d) 8, 12, 6\n\n5. If a/b = 7/9 and b/c = 3/5. Then, the value of a : b : c is\n(a) 7 : 9 : 15\n(b) 7 : 9 : 5\n(c) 21 : 35 : 45\n(d) 7 : 3 : 15\n\n6. What must be added to each term of the ratio 7 : 13 so, that the ratio becomes 2 : 3?\n(a) 5\n(b) 1\n(c) 2\n(d) 3\n\n7. If A : B = 5 : 7 and B : C = 6 : 1. So, A : B : C is\n(a) 5 : 7 : 6\n(b) 5 : 7 : 1\n(c) 30 : 7 : 42\n(d) 30 : 42 : 7\n\n8. If a : b = 2 : 3 and b : c = 4 : 5, the ratio a : b : c is equal to\n(a) 8 : 13 : 17\n(b) 8 : 14 : 16\n(c) 8 : 13 : 18\n(d) 8 : 12 : 15\n\n9. If A : B = 6 : 7 and B : C = 8 : 9, then find A : C.\n(a) 13 : 15\n(b) 16 : 21\n(c) 13 : 14\n(d) 18 : 21\n\n10. If 1/2 of A = 2/5 of B = 1/3 of C, then A : B : C is equal to\n(a) 4 : 5 : 6\n(b) 6 : 4 : 5\n(c) 5 : 4 : 6\n(d) 4 : 6 : 5\n\n11. If p : q = 3 : 4 and q : r = 8 : 9. Find p : q : r.\n(a) 6 : 7 : 8\n(b) 6 : 8 : 9\n(c) 6 : 9 : 10\n(d) 7 : 9 : 11\n\n12. Which of the following is smallest?\n(a) 1 : 3\n(b) 3 : 5\n(c) 7 : 9\n(d) 10 : 12\n\n13. The ratio of number of boys and girls in a school is 4 : 3. If there are 480 boys in the school, find the number of girls in the school.\n(a) 300\n(b) 320\n(c) 340\n(d) 360\n\n14. In a ratio which is equal to 3 : 7, if the antecedent is 33, what is the consequent?\n(a) 75\n(b) 76\n(c) 80\n(d) 77\n\n15. Speed of one bus is 80 km/h and other is 60 km/h. What is the ratio of the speeds of two buses?\n(a) 3 : 4\n(b) 4 : 3\n(c) 5 : 6\n(d) 6 : 5\n\n16. The prices of a scooter and a cycle are the ratio of 9 : 5. If a scooter costs ₹ 4200 more than a cycle, what is the price of cycle?\n(a) ₹ 5160\n(b) ₹ 5250\n(c) ₹ 6000\n(d) ₹ 6230\n\n17. The ratio of two numbers is 3 : 8 and their difference is 115. What is the largest number?\n(a) 181\n(b) 182\n(c) 183\n(d) 184\n\n18. What must be subtracted from each term of the ratio 3 : 7. So, that the ratio becomes 2 : 5?\n(a) 1/2\n(b) 1/3\n(c) 1/4\n(d) 1/5\n\n19. Divide ₹ 4000 among A, B and C, so that their shares may be in the ratio of 5 : 7 : 8.\n(a) ₹ 1000, ₹ 1400, ₹ 1600\n(b) ₹ 3000, ₹ 6000, ₹ 9000\n(c) ₹ 2000, ₹ 4000, ₹ 6000\n(d) ₹ 1000, ₹ 2000, ₹ 3000\n\n20. A sum of money is to be distributed between Ajay and Sanjay in the proportion of 7 : 11, respectively. Sanjay gets ₹ 6000 more than Ajay. How much did Ajay get?\n(a) ₹ 3818.18\n(b) ₹ 8400\n(c) ₹ 10500\n(d) Cannot be determined\n\n21. The ratio between boys and girls in a school is 4 : 6, respectively. If the number of boys is increased by 200 the ratio becomes 5 : 6, respectively. How many girls are there in the school?\n(a) 1200\n(b) 800\n(c) 1000\n(d) Cannot be determined\n\n22. The total number of students in a school is 1224. If the number of girls in the school is 600, then what is the respective ratio of the total number of boys to the total number of girls in the school?\n(a) 26 : 25\n(b) 21 : 17\n(c) 18 : 13\n(d) 5 : 4",
+  "math_latex": [
+    "25 : 35",
+    "A : B = 2 : 3",
+    "B : C = 4 : 5",
+    "C : D = 5 : 8",
+    "A : D",
+    "2 : 3 : 4",
+    "\\frac{a}{b} = \\frac{7}{9}",
+    "\\frac{b}{c} = \\frac{3}{5}",
+    "a : b : c",
+    "7 : 13",
+    "2 : 3",
+    "A : B = 5 : 7",
+    "B : C = 6 : 1",
+    "A : B : C",
+    "a : b = 2 : 3",
+    "b : c = 4 : 5",
+    "a : b : c",
+    "A : B = 6 : 7",
+    "B : C = 8 : 9",
+    "A : C",
+    "\\frac{1}{2}",
+    "\\frac{2}{5}",
+    "\\frac{1}{3}",
+    "A : B : C",
+    "p : q = 3 : 4",
+    "q : r = 8 : 9",
+    "p : q : r",
+    "1 : 3",
+    "3 : 5",
+    "7 : 9",
+    "10 : 12",
+    "4 : 3",
+    "3 : 7",
+    "9 : 5",
+    "3 : 8",
+    "2 : 5",
+    "\\frac{1}{2}",
+    "\\frac{1}{3}",
+    "\\frac{1}{4}",
+    "\\frac{1}{5}",
+    "5 : 7 : 8",
+    "7 : 11",
+    "4 : 6",
+    "5 : 6"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "Write the ratio in the simplest form $25 : 35$.",
+      "options": {
+        "(a)": "5 : 7",
+        "(b)": "7 : 5",
+        "(c)": "25 : 35",
+        "(d)": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "25 : 35"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "The ratio between the 1h to 1 day",
+      "options": {
+        "(a)": "1 : 6",
+        "(b)": "1 : 1",
+        "(c)": "1 : 24",
+        "(d)": "24 : 1"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "If $A, B, C$ and $D$ are four numbers such that $A : B = 2 : 3$, $B : C = 4 : 5$, $C : D = 5 : 8$. Then, $A : D$ is equal to",
+      "options": {
+        "(a)": "1 : 3",
+        "(b)": "3 : 1",
+        "(c)": "2 : 3",
+        "(d)": "3 : 2"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "A : B = 2 : 3",
+        "B : C = 4 : 5",
+        "C : D = 5 : 8",
+        "A : D"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "The sum of the squares of three numbers is 116 and their ratio is $2 : 3 : 4$. The numbers are",
+      "options": {
+        "(a)": "2, 3, 4",
+        "(b)": "4, 9, 16",
+        "(c)": "4, 6, 8",
+        "(d)": "8, 12, 6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 : 3 : 4"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "If $\\frac{a}{b} = \\frac{7}{9}$ and $\\frac{b}{c} = \\frac{3}{5}$. Then, the value of $a : b : c$ is",
+      "options": {
+        "(a)": "7 : 9 : 15",
+        "(b)": "7 : 9 : 5",
+        "(c)": "21 : 35 : 45",
+        "(d)": "7 : 3 : 15"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{a}{b} = \\frac{7}{9}",
+        "\\frac{b}{c} = \\frac{3}{5}",
+        "a : b : c"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "What must be added to each term of the ratio $7 : 13$ so, that the ratio becomes $2 : 3$?",
+      "options": {
+        "(a)": "5",
+        "(b)": "1",
+        "(c)": "2",
+        "(d)": "3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 : 13",
+        "2 : 3"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "If $A : B = 5 : 7$ and $B : C = 6 : 1$. So, $A : B : C$ is",
+      "options": {
+        "(a)": "5 : 7 : 6",
+        "(b)": "5 : 7 : 1",
+        "(c)": "30 : 7 : 42",
+        "(d)": "30 : 42 : 7"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "A : B = 5 : 7",
+        "B : C = 6 : 1",
+        "A : B : C"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "If $a : b = 2 : 3$ and $b : c = 4 : 5$, the ratio $a : b : c$ is equal to",
+      "options": {
+        "(a)": "8 : 13 : 17",
+        "(b)": "8 : 14 : 16",
+        "(c)": "8 : 13 : 18",
+        "(d)": "8 : 12 : 15"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a : b = 2 : 3",
+        "b : c = 4 : 5",
+        "a : b : c"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "If $A : B = 6 : 7$ and $B : C = 8 : 9$, then find $A : C$.",
+      "options": {
+        "(a)": "13 : 15",
+        "(b)": "16 : 21",
+        "(c)": "13 : 14",
+        "(d)": "18 : 21"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "A : B = 6 : 7",
+        "B : C = 8 : 9",
+        "A : C"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "If $\\frac{1}{2}$ of $A$ = $\\frac{2}{5}$ of $B$ = $\\frac{1}{3}$ of $C$, then $A : B : C$ is equal to",
+      "options": {
+        "(a)": "4 : 5 : 6",
+        "(b)": "6 : 4 : 5",
+        "(c)": "5 : 4 : 6",
+        "(d)": "4 : 6 : 5"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{2}",
+        "\\frac{2}{5}",
+        "\\frac{1}{3}",
+        "A : B : C"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "If $p : q = 3 : 4$ and $q : r = 8 : 9$. Find $p : q : r$.",
+      "options": {
+        "(a)": "6 : 7 : 8",
+        "(b)": "6 : 8 : 9",
+        "(c)": "6 : 9 : 10",
+        "(d)": "7 : 9 : 11"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "p : q = 3 : 4",
+        "q : r = 8 : 9",
+        "p : q : r"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "Which of the following is smallest?",
+      "options": {
+        "(a)": "1 : 3",
+        "(b)": "3 : 5",
+        "(c)": "7 : 9",
+        "(d)": "10 : 12"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 : 3",
+        "3 : 5",
+        "7 : 9",
+        "10 : 12"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "The ratio of number of boys and girls in a school is $4 : 3$. If there are 480 boys in the school, find the number of girls in the school.",
+      "options": {
+        "(a)": "300",
+        "(b)": "320",
+        "(c)": "340",
+        "(d)": "360"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 : 3"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "In a ratio which is equal to $3 : 7$, if the antecedent is 33, what is the consequent?",
+      "options": {
+        "(a)": "75",
+        "(b)": "76",
+        "(c)": "80",
+        "(d)": "77"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 7"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "Speed of one bus is 80 km/h and other is 60 km/h. What is the ratio of the speeds of two buses?",
+      "options": {
+        "(a)": "3 : 4",
+        "(b)": "4 : 3",
+        "(c)": "5 : 6",
+        "(d)": "6 : 5"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "The prices of a scooter and a cycle are the ratio of $9 : 5$. If a scooter costs ₹ 4200 more than a cycle, what is the price of cycle?",
+      "options": {
+        "(a)": "₹ 5160",
+        "(b)": "₹ 5250",
+        "(c)": "₹ 6000",
+        "(d)": "₹ 6230"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9 : 5"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "The ratio of two numbers is $3 : 8$ and their difference is 115. What is the largest number?",
+      "options": {
+        "(a)": "181",
+        "(b)": "182",
+        "(c)": "183",
+        "(d)": "184"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 8"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "What must be subtracted from each term of the ratio $3 : 7$. So, that the ratio becomes $2 : 5$?",
+      "options": {
+        "(a)": "\\frac{1}{2}",
+        "(b)": "\\frac{1}{3}",
+        "(c)": "\\frac{1}{4}",
+        "(d)": "\\frac{1}{5}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 7",
+        "2 : 5",
+        "\\frac{1}{2}",
+        "\\frac{1}{3}",
+        "\\frac{1}{4}",
+        "\\frac{1}{5}"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "Divide ₹ 4000 among $A, B$ and $C$, so that their shares may be in the ratio of $5 : 7 : 8$.",
+      "options": {
+        "(a)": "₹ 1000, ₹ 1400, ₹ 1600",
+        "(b)": "₹ 3000, ₹ 6000, ₹ 9000",
+        "(c)": "₹ 2000, ₹ 4000, ₹ 6000",
+        "(d)": "₹ 1000, ₹ 2000, ₹ 3000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 : 7 : 8"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "A sum of money is to be distributed between Ajay and Sanjay in the proportion of $7 : 11$, respectively. Sanjay gets ₹ 6000 more than Ajay. How much did Ajay get?",
+      "options": {
+        "(a)": "₹ 3818.18",
+        "(b)": "₹ 8400",
+        "(c)": "₹ 10500",
+        "(d)": "Cannot be determined"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 : 11"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "The ratio between boys and girls in a school is $4 : 6$, respectively. If the number of boys is increased by 200 the ratio becomes $5 : 6$, respectively. How many girls are there in the school?",
+      "options": {
+        "(a)": "1200",
+        "(b)": "800",
+        "(c)": "1000",
+        "(d)": "Cannot be determined"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 : 6",
+        "5 : 6"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "The total number of students in a school is 1224. If the number of girls in the school is 600, then what is the respective ratio of the total number of boys to the total number of girls in the school?",
+      "options": {
+        "(a)": "26 : 25",
+        "(b)": "21 : 17",
+        "(c)": "18 : 13",
+        "(d)": "5 : 4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

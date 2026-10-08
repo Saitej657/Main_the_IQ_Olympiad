@@ -1,0 +1,162 @@
+{
+  "page_number": 43,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_43.png",
+  "page_type": "questions",
+  "raw_text": "Section Test 02\nMental Ability Test\n\nPart - 1\nDirections (Q. Nos. 1-4) There is a question figure, a part of which is missing. Observe the answer figure (a), (b), (c) and (d) and find out the answer figure which without changing the direction fits in the missing part of the question figure in order to complete the pattern in the question figure.\n\n1. Question Figure\n?\nAnswer Figures\n(a) (b) (c) (d)\n\n2. Question Figure\n?\nAnswer Figures\n(a) (b) (c) (d)\n\n3. Question Figure\n?\nAnswer Figures\n(a) (b) (c) (d)\n\n4. Question Figure\n?\nAnswer Figures\n(a) (b) (c) (d)\n\nPart - 2\nDirections (Q. Nos. 5-8) There are three question figures on the left hand side and the space for the fourth figure is left blank. The question figures are in a series. Find out one figure among the answer figures given on the right hand side, which occupies the blank space for the fourth figure on the left hand side and completes the series.\n\n5. Question Figures\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p43_d1",
+      "bounding_box_norm": [
+        293,
+        101,
+        461,
+        426
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Question 1 grid: A square divided into 4 quadrants containing intersecting diagonal lines forming diamond and square patterns. The bottom-left quadrant is marked with '?'. Below are four candidate answer figures labeled (a), (b), (c), and (d) showing various diagonal line configurations inside a square."
+    },
+    {
+      "diagram_id": "p43_d2",
+      "bounding_box_norm": [
+        468,
+        100,
+        638,
+        426
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Question 2 grid: A square divided into 4 quadrants. Top-left has a solid filled dark corner square, bottom-left has partial border lines, bottom-right has vertical lines. Top-right is missing and labeled '?'. Below are four candidate answer figures labeled (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p43_d3",
+      "bounding_box_norm": [
+        293,
+        552,
+        462,
+        880
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Question 3 grid: A 2x2 grid containing vertical capsule shapes with three dots in the top-left and bottom-right positions, and a horizontal capsule with three dots in the bottom-left position. The top-right box is missing ('?'). Four answer figures (a), (b), (c), and (d) show horizontal and vertical capsules with dots."
+    },
+    {
+      "diagram_id": "p43_d4",
+      "bounding_box_norm": [
+        471,
+        552,
+        638,
+        888
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Question 4 grid: A circle inscribed in a square, divided into four quadrants with arc and radial lines pattern. The bottom-right quadrant is missing and labeled '?'. Four answer options (a), (b), (c), and (d) depict different combinations of quadrant arcs and lines."
+    },
+    {
+      "diagram_id": "p43_d5",
+      "bounding_box_norm": [
+        721,
+        100,
+        818,
+        876
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Question 5 series: Left side shows three question frames containing letter-like shapes 'A', inverted 'A', 'Y', and a 4th blank frame. Right side shows four answer choices: (a) inverted Y / stick figure, (b) Y-shape turned right, (c) Y-shape turned left, (d) Z-like angular line shape."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "There is a question figure, a part of which is missing. Observe the answer figure (a), (b), (c) and (d) and find out the answer figure which without changing the direction fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "There is a question figure, a part of which is missing. Observe the answer figure (a), (b), (c) and (d) and find out the answer figure which without changing the direction fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "There is a question figure, a part of which is missing. Observe the answer figure (a), (b), (c) and (d) and find out the answer figure which without changing the direction fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "There is a question figure, a part of which is missing. Observe the answer figure (a), (b), (c) and (d) and find out the answer figure which without changing the direction fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "There are three question figures on the left hand side and the space for the fourth figure is left blank. The question figures are in a series. Find out one figure among the answer figures given on the right hand side, which occupies the blank space for the fourth figure on the left hand side and completes the series.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d5"
+      ],
+      "math_latex": []
+    }
+  ]
+}

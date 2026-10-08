@@ -1,0 +1,527 @@
+{
+  "page_number": 1,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_1.png",
+  "page_type": "questions",
+  "raw_text": "Exam Style MCQs\n\n1. The value of 5^3 × 5^4 × 5^2 = ?\n(a) 5^9 (b) 5^7 (c) 5^6 (d) 5^5\n\n2. Evaluate (6^3 / 2^0) × (6^-2 / 5^0)\n(a) 2 (b) 5 (c) 4 (d) 6\n\n3. 8312 - 4352 - 3362 + 4529 = ?\n(a) 5127 (b) 5215 (c) 5642 (d) 5015\n\n4. 222 × 22 × 2 = ?\n(a) 9568 (b) 7698 (c) 8768 (d) 9768\n\n5. 52000 ÷ 60 × 30 = ? × 40\n(a) 550 (b) 650 (c) 601 (d) 652\n\n6. Find the value of question (?) mark.\n15 - 2 + 4 ÷ (1/2) × 8 = ?\n(a) 77 (b) 86 (c) 64 (d) 67\n\n7. Simplify the expression\n3 + (9 × 0.1) + (7 × 0.01) + (5 × 0.001)\n(a) 2.965 (b) 3.875 (c) 3.975 (d) 4.275\n\n8. Find the value of x\n63 × (1/6) = 9 + (2x + x - x)\n(a) 4/5 (b) 1/3 (c) 3/4 (d) 2/3\n\n9. Find the value of question (?) mark.\n35 - [23 - {19 - (15 - ?)}] = 12 × 2 ÷ (1/2)\n(a) 39 (b) 42 (c) 32 (d) 43\n\n10. Simplify the expression 2 + 2 ÷ 2 + 2 × 2 + 2 - 2 is\n(a) 5 (b) 7 (c) 3 (d) 2\n\n11. What is the value of expression 7 ÷ 7 + 9 × 7 - 45 = ?\n(a) 19 (b) 20 (c) 18 (d) 21\n\n12. Simplify the expression 21 × 7 + 25 ÷ 5 - 24 × (1/8) is\n(a) 151 (b) 147 (c) 150 (d) 149\n\n13. What is the value of expression [{(6 ÷ 2) × 3} × 2] = ?\n(a) 17 (b) 19 (c) 18 (d) 16\n\n14. What is the value of expression 162 ÷ 18 + 9 × 6 = ?\n(a) 63 (b) 65 (c) 67 (d) 66\n\n15. Simplify the expression ((3/2) - (1/2)) / ((1/2) ÷ (3/2))\n(a) 3 (b) 1/3 (c) 1 (d) 9\n\n16. 56235 × 9999 = (.........)\n(a) 572393765 (b) 562293765 (c) 432394765 (d) 562392705\n\n17. Simplify the expression 8 ÷ 3 + 4 ÷ 2 + 5 - 6 is\n(a) 3(1/3) (b) 3(2/3) (c) 3(2/4) (d) 3(5/2)\n\n18. Simplify the expression ((3 + 3 + 3 + 3) ÷ 3) / ((5 + 5 + 5 + 5) ÷ 5) is\n(a) 3 (b) 5 (c) 7 (d) 1\n\n19. Find the value of question mark (?).\n(7125 × 4 + 21) ÷ 100\n(a) 3.16 (b) 306 (c) 3.06 (d) 36\n\n20. Find the value of question mark (?).\n12 × 9 + ? × 5 = 45 ÷ 9 × 40\n(a) 16.4 (b) 18.4 (c) 18.2 (d) 9.4\n\n21. Find the value of question mark (?).\n9 - 7 + 3 × 8 ÷ 2 - 3 = ?\n(a) 9 (b) 8 (c) 11 (d) 10\n\n22. Find the approximate value of question mark (?).\n4329 ÷ 19 + 6464 ÷ 13 = ?\n(a) 625 (b) 725 (c) 925 (d) 525\n\n23. Simplify the expression 13 × 13 + 13 - 13 ÷ 13 of 13\n(a) 1 (b) 181 (c) 169 (d) 0\n\n24. 8 + 4 + (3 - 2 + 6 ÷ 3) = ?\n(a) 11 (b) 23 (c) 15 (d) 135\n\nRMS PYQs\n25. Subtract -1470 from the difference of 2396 and 4796. RMS 2024\n(a) -930 (b) 930 (c) 1456 (d) 1457\n\n26. The value of -(3 - (2 - 3) + 5 - 7) is RMS 2023\n(a) -2 (b) 3 (c) 4 (d) -4\n\n27. (16 ÷ 4) ÷ 4 is equal to RMS 2023\n(a) 4 (b) 3 (c) 2 (d) 1",
+  "math_latex": [
+    "5^3 \\times 5^4 \\times 5^2",
+    "5^9",
+    "5^7",
+    "5^6",
+    "5^5",
+    "\\frac{6^3}{2^0} \\times \\frac{6^{-2}}{5^0}",
+    "8312 - 4352 - 3362 + 4529 = ?",
+    "222 \\times 22 \\times 2 = ?",
+    "52000 \\div 60 \\times 30 = ? \\times 40",
+    "15 - 2 + 4 \\div \\frac{1}{2} \\times 8 = ?",
+    "3 + (9 \\times 0.1) + (7 \\times 0.01) + (5 \\times 0.001)",
+    "63 \\times \\frac{1}{6} = 9 + (2x + x - x)",
+    "\\frac{4}{5}",
+    "\\frac{1}{3}",
+    "\\frac{3}{4}",
+    "\\frac{2}{3}",
+    "35 - [23 - \\{19 - (15 - ?)\\}] = 12 \\times 2 \\div \\frac{1}{2}",
+    "2 + 2 \\div 2 + 2 \\times 2 + 2 - 2",
+    "7 \\div 7 + 9 \\times 7 - 45 = ?",
+    "21 \\times 7 + 25 \\div 5 - 24 \\times \\frac{1}{8}",
+    "[\\{(6 \\div 2) \\times 3\\} \\times 2] = ?",
+    "162 \\div 18 + 9 \\times 6 = ?",
+    "\\frac{\\frac{3}{2} - \\frac{1}{2}}{\\frac{1}{2} \\div \\frac{3}{2}}",
+    "56235 \\times 9999 = (..........)",
+    "8 \\div 3 + 4 \\div 2 + 5 - 6",
+    "3\\frac{1}{3}",
+    "3\\frac{2}{3}",
+    "3\\frac{2}{4}",
+    "3\\frac{5}{2}",
+    "\\frac{(3 + 3 + 3 + 3) \\div 3}{(5 + 5 + 5 + 5) \\div 5}",
+    "(7125 \\times 4 + 21) \\div 100",
+    "12 \\times 9 + ? \\times 5 = 45 \\div 9 \\times 40",
+    "9 - 7 + 3 \\times 8 \\div 2 - 3 = ?",
+    "4329 \\div 19 + 6464 \\div 13 = ?",
+    "13 \\times 13 + 13 - 13 \\div 13 \\text{ of } 13",
+    "8 + 4 + (\\overline{3 - 2} + 6 \\div 3) = ?",
+    "-1470",
+    "-(3 - (2 - 3) + 5 - 7)",
+    "(16 \\div 4) \\div 4"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of $5^3 \\times 5^4 \\times 5^2 = ?$",
+      "options": {
+        "a": "$5^9$",
+        "b": "$5^7$",
+        "c": "$5^6$",
+        "d": "$5^5$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5^3 \\times 5^4 \\times 5^2 = ?",
+        "5^9",
+        "5^7",
+        "5^6",
+        "5^5"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Evaluate $\\frac{6^3}{2^0} \\times \\frac{6^{-2}}{5^0}$",
+      "options": {
+        "a": "2",
+        "b": "5",
+        "c": "4",
+        "d": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{6^3}{2^0} \\times \\frac{6^{-2}}{5^0}"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "$8312 - 4352 - 3362 + 4529 = ?$",
+      "options": {
+        "a": "5127",
+        "b": "5215",
+        "c": "5642",
+        "d": "5015"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8312 - 4352 - 3362 + 4529 = ?"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "$222 \\times 22 \\times 2 = ?$",
+      "options": {
+        "a": "9568",
+        "b": "7698",
+        "c": "8768",
+        "d": "9768"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "222 \\times 22 \\times 2 = ?"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "$52000 \\div 60 \\times 30 = ? \\times 40$",
+      "options": {
+        "a": "550",
+        "b": "650",
+        "c": "601",
+        "d": "652"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "52000 \\div 60 \\times 30 = ? \\times 40"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of question (?) mark.\n$15 - 2 + 4 \\div \\frac{1}{2} \\times 8 = ?$",
+      "options": {
+        "a": "77",
+        "b": "86",
+        "c": "64",
+        "d": "67"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 - 2 + 4 \\div \\frac{1}{2} \\times 8 = ?"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression\n$3 + (9 \\times 0.1) + (7 \\times 0.01) + (5 \\times 0.001)$",
+      "options": {
+        "a": "2.965",
+        "b": "3.875",
+        "c": "3.975",
+        "d": "4.275"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 + (9 \\times 0.1) + (7 \\times 0.01) + (5 \\times 0.001)"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of $x$\n$63 \\times \\frac{1}{6} = 9 + (2x + x - x)$",
+      "options": {
+        "a": "$\\frac{4}{5}$",
+        "b": "$\\frac{1}{3}$",
+        "c": "$\\frac{3}{4}$",
+        "d": "$\\frac{2}{3}$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "63 \\times \\frac{1}{6} = 9 + (2x + x - x)",
+        "\\frac{4}{5}",
+        "\\frac{1}{3}",
+        "\\frac{3}{4}",
+        "\\frac{2}{3}"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of question (?) mark.\n$35 - [23 - \\{19 - (15 - ?)\\}] = 12 \\times 2 \\div \\frac{1}{2}$",
+      "options": {
+        "a": "39",
+        "b": "42",
+        "c": "32",
+        "d": "43"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "35 - [23 - \\{19 - (15 - ?)\\}] = 12 \\times 2 \\div \\frac{1}{2}"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression $2 + 2 \\div 2 + 2 \\times 2 + 2 - 2$ is",
+      "options": {
+        "a": "5",
+        "b": "7",
+        "c": "3",
+        "d": "2"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 + 2 \\div 2 + 2 \\times 2 + 2 - 2"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the value of expression $7 \\div 7 + 9 \\times 7 - 45 = ?$",
+      "options": {
+        "a": "19",
+        "b": "20",
+        "c": "18",
+        "d": "21"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 \\div 7 + 9 \\times 7 - 45 = ?"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression $21 \\times 7 + 25 \\div 5 - 24 \\times \\frac{1}{8}$ is",
+      "options": {
+        "a": "151",
+        "b": "147",
+        "c": "150",
+        "d": "149"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "21 \\times 7 + 25 \\div 5 - 24 \\times \\frac{1}{8}"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the value of expression $[\\{(6 \\div 2) \\times 3\\} \\times 2] = ?$",
+      "options": {
+        "a": "17",
+        "b": "19",
+        "c": "18",
+        "d": "16"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "[\\{(6 \\div 2) \\times 3\\} \\times 2] = ?"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the value of expression $162 \\div 18 + 9 \\times 6 = ?$",
+      "options": {
+        "a": "63",
+        "b": "65",
+        "c": "67",
+        "d": "66"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "162 \\div 18 + 9 \\times 6 = ?"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression $\\frac{\\frac{3}{2} - \\frac{1}{2}}{\\frac{1}{2} \\div \\frac{3}{2}}$",
+      "options": {
+        "a": "3",
+        "b": "$\\frac{1}{3}$",
+        "c": "1",
+        "d": "9"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{\\frac{3}{2} - \\frac{1}{2}}{\\frac{1}{2} \\div \\frac{3}{2}}",
+        "\\frac{1}{3}"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "$56235 \\times 9999 = (..........)$",
+      "options": {
+        "a": "572393765",
+        "b": "562293765",
+        "c": "432394765",
+        "d": "562392705"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "56235 \\times 9999 = (..........)"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression $8 \\div 3 + 4 \\div 2 + 5 - 6$ is",
+      "options": {
+        "a": "$3\\frac{1}{3}$",
+        "b": "$3\\frac{2}{3}$",
+        "c": "$3\\frac{2}{4}$",
+        "d": "$3\\frac{5}{2}$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 \\div 3 + 4 \\div 2 + 5 - 6",
+        "3\\frac{1}{3}",
+        "3\\frac{2}{3}",
+        "3\\frac{2}{4}",
+        "3\\frac{5}{2}"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression $\\frac{(3 + 3 + 3 + 3) \\div 3}{(5 + 5 + 5 + 5) \\div 5}$ is",
+      "options": {
+        "a": "3",
+        "b": "5",
+        "c": "7",
+        "d": "1"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{(3 + 3 + 3 + 3) \\div 3}{(5 + 5 + 5 + 5) \\div 5}"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of question mark (?).\n$(7125 \\times 4 + 21) \\div 100$",
+      "options": {
+        "a": "3.16",
+        "b": "306",
+        "c": "3.06",
+        "d": "36"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(7125 \\times 4 + 21) \\div 100"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of question mark (?).\n$12 \\times 9 + ? \\times 5 = 45 \\div 9 \\times 40$",
+      "options": {
+        "a": "16.4",
+        "b": "18.4",
+        "c": "18.2",
+        "d": "9.4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 \\times 9 + ? \\times 5 = 45 \\div 9 \\times 40"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of question mark (?).\n$9 - 7 + 3 \\times 8 \\div 2 - 3 = ?$",
+      "options": {
+        "a": "9",
+        "b": "8",
+        "c": "11",
+        "d": "10"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9 - 7 + 3 \\times 8 \\div 2 - 3 = ?"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the approximate value of question mark (?).\n$4329 \\div 19 + 6464 \\div 13 = ?$",
+      "options": {
+        "a": "625",
+        "b": "725",
+        "c": "925",
+        "d": "525"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4329 \\div 19 + 6464 \\div 13 = ?"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression $13 \\times 13 + 13 - 13 \\div 13 \\text{ of } 13$",
+      "options": {
+        "a": "1",
+        "b": "181",
+        "c": "169",
+        "d": "0"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "13 \\times 13 + 13 - 13 \\div 13 \\text{ of } 13"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "$8 + 4 + (\\overline{3 - 2} + 6 \\div 3) = ?$",
+      "options": {
+        "a": "11",
+        "b": "23",
+        "c": "15",
+        "d": "135"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 + 4 + (\\overline{3 - 2} + 6 \\div 3) = ?"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Subtract $-1470$ from the difference of 2396 and 4796.",
+      "options": {
+        "a": "$-930$",
+        "b": "930",
+        "c": "1456",
+        "d": "1457"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "-1470",
+        "-930"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "The value of $-(3 - (2 - 3) + 5 - 7)$ is",
+      "options": {
+        "a": "$-2$",
+        "b": "3",
+        "c": "4",
+        "d": "$-4$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "-(3 - (2 - 3) + 5 - 7)",
+        "-2",
+        "-4"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "$(16 \\div 4) \\div 4$ is equal to",
+      "options": {
+        "a": "4",
+        "b": "3",
+        "c": "2",
+        "d": "1"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(16 \\div 4) \\div 4"
+      ]
+    }
+  ]
+}

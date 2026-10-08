@@ -1,0 +1,352 @@
+{
+  "page_number": 60,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_60.png",
+  "page_type": "questions",
+  "raw_text": "Non-Verbal Reasoning / 105\n\n58. Question Figure Answer Figures RMS 2022\n(X) (a) (b) (c) (d)\n\n59. Spot out the embedded figures. RMS 2022\nQuestion Figure Answer Figures\n(X) (a) (b) (c) (d)\n\n60. Complete the following given pattern. RMS 2022\nQuestion Figure Answer Figures\n? (a) (b) (c) (d)\n\n61. In the following question figure (X), find the one which resembles the pattern formed when the transparent sheet, carrying a design is folded along the dotted line along the direction shown by the arrow. RMS 2022\nQuestion Figure Answer Figures\n(X) (A) (B) (C) (D)\n(a) A (b) B (c) C (d) D\n\n62. Consider the following matrix. RMS 2022\n2 | 5 | 7 | 8 | ? | 1\n2 | 20 | 42 | 56 | 72 | 0\nWhat is the missing number in the given matrix?\n(a) 5 (b) 0 (c) 7 (d) 9\n\n63. Choose the correct mirror-image of the figure (X) from amongst the four alternatives (a), (b), (c) and (d) given along with it. RMS 2022\nQuestion Figure Answer Figures\n(X) (a) (b) (c) (d)\n\n64. Find out the alternative figure which contains figure (I) as its part. RMS 2022\nQuestion Figure Answer Figures\n(I) (a) (b) (c) (d)\n\n65. Which answer figure replaces the question mark? RMS 2022\nQuestion Figures\n? \nAnswer Figures\n(a) (b) (c) (d)\n\n66. Find out from amongst the four alternatives as to how the pattern would appear, when the transparent sheet is folded at the dotted line. RMS 2022\nQuestion Figure Answer Figures\n(X) (a) (b) (c) (d)\n\n67. Among the five given figures, four figures follow the same pattern and one figure is different from these four. Mark this figure (which is different from the other four) as your answer. RMS 2022\nQuestion Figures\n(A) (B) (C) (D)\n(a) A (b) B (c) C (d) D\n\n68. In the following question, choose the correct mirror image from the alternatives (a), (b), (c) and (d), when mirror is placed on the line AB. RMS 2022\nQuestion Figure Answer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "table_q62",
+      "headers": [],
+      "rows": [
+        [
+          "2",
+          "5",
+          "7",
+          "8",
+          "?",
+          "1"
+        ],
+        [
+          "2",
+          "20",
+          "42",
+          "56",
+          "72",
+          "0"
+        ]
+      ],
+      "markdown": "| 2 | 5 | 7 | 8 | ? | 1 |\n|---|---|---|---|---|---|\n| 2 | 20 | 42 | 56 | 72 | 0 |",
+      "caption": null
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p60_d58",
+      "bounding_box_norm": [
+        94,
+        102,
+        178,
+        495
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "58",
+      "diagram_type": "grid",
+      "visual_description": "Question figure (X) shows a square grid divided into four quadrants with arcs and diagonals, lower-right missing with a question mark. Answer figures (a), (b), (c), (d) show different arc patterns to complete the grid."
+    },
+    {
+      "diagram_id": "p60_d59",
+      "bounding_box_norm": [
+        223,
+        106,
+        281,
+        493
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "59",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure (X) shows an embedded shape (a line segment inside a angle bracket). Answer figures (a), (b), (c), (d) show various geometric figures containing or not containing this embedded shape."
+    },
+    {
+      "diagram_id": "p60_d60",
+      "bounding_box_norm": [
+        326,
+        107,
+        399,
+        513
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "60",
+      "diagram_type": "grid",
+      "visual_description": "Pattern completion problem showing a 2x2 grid where three cells are filled with designs containing triangles and diamonds, and top-left cell is '?'."
+    },
+    {
+      "diagram_id": "p60_d61",
+      "bounding_box_norm": [
+        492,
+        110,
+        555,
+        501
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "61",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding design on a square sheet with vertical dotted line and folding direction arrow, along with four option patterns A, B, C, D."
+    },
+    {
+      "diagram_id": "p60_d63",
+      "bounding_box_norm": [
+        735,
+        117,
+        788,
+        506
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "63",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing shapes inside (triangle, circle, dots) for mirror image reflection, with answer options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p60_d64",
+      "bounding_box_norm": [
+        123,
+        570,
+        178,
+        955
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "64",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure (I) shows a trapezoid shape. Answer figures (a), (b), (c), (d) show complex line figures containing various geometric forms."
+    },
+    {
+      "diagram_id": "p60_d65",
+      "bounding_box_norm": [
+        245,
+        575,
+        370,
+        936
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "65",
+      "diagram_type": "illustration",
+      "visual_description": "A sequence of pentagons containing circles/dots rotating or shifting position across figures, with option figures (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p60_d66",
+      "bounding_box_norm": [
+        444,
+        577,
+        501,
+        966
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "66",
+      "diagram_type": "illustration",
+      "visual_description": "Transparent sheet with horizontal dotted fold line and diagonal lines, along with four folded pattern options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p60_d67",
+      "bounding_box_norm": [
+        592,
+        581,
+        655,
+        832
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "67",
+      "diagram_type": "grid",
+      "visual_description": "Four 3x3 grids labeled (A), (B), (C), (D) containing symbols like dots, triangles, and squares inside."
+    },
+    {
+      "diagram_id": "p60_d68",
+      "bounding_box_norm": [
+        737,
+        582,
+        792,
+        971
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "68",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror reflection problem with object containing characters/symbols next to mirror AB, along with reflected options (a), (b), (c), (d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "58",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the answer figure that completes the pattern in the question figure (X).",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p60_d58"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Spot out the embedded figures.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p60_d59"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Complete the following given pattern.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p60_d60"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "In the following question figure (X), find the one which resembles the pattern formed when the transparent sheet, carrying a design is folded along the dotted line along the direction shown by the arrow.",
+      "options": {
+        "a": "A",
+        "b": "B",
+        "c": "C",
+        "d": "D"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p60_d61"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Consider the following matrix.\n\nWhat is the missing number in the given matrix?",
+      "options": {
+        "a": "5",
+        "b": "0",
+        "c": "7",
+        "d": "9"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Choose the correct mirror-image of the figure (X) from amongst the four alternatives (a), (b), (c) and (d) given along with it.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p60_d63"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Find out the alternative figure which contains figure (I) as its part.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p60_d64"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "65",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Which answer figure replaces the question mark?",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p60_d65"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "66",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Find out from amongst the four alternatives as to how the pattern would appear, when the transparent sheet is folded at the dotted line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p60_d66"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "67",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Among the five given figures, four figures follow the same pattern and one figure is different from these four. Mark this figure (which is different from the other four) as your answer.",
+      "options": {
+        "a": "A",
+        "b": "B",
+        "c": "C",
+        "d": "D"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p60_d67"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "68",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "In the following question, choose the correct mirror image from the alternatives (a), (b), (c) and (d), when mirror is placed on the line AB.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p60_d68"
+      ],
+      "math_latex": []
+    }
+  ]
+}

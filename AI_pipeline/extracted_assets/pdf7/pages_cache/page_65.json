@@ -1,0 +1,356 @@
+{
+  "page_number": 65,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_65.png",
+  "page_type": "questions",
+  "raw_text": "Number and Numeric System 07\n\n14. The difference between the largest and the smallest numbers of three digits is\n(a) 999\n(b) 998\n(c) 899\n(d) 888\n\n15. Using digits 1, 0, 5 and 7, the greatest 4-digit number formed is\n(a) 1075\n(b) 1057\n(c) 5017\n(d) 7510\n\n16. The smallest 4-digit even number formed by the digits 0, 1, 2 and 3 is\n(a) 1023\n(b) 1032\n(c) 3201\n(d) 3210\n\n17. The sum of the greatest and the smallest number of four digits is\n(a) 8999\n(b) 10999\n(c) 11110\n(d) 11111\n\n18. Find the difference between largest and smallest 5-digit number which are formed from digits 0, 2, 5, 6 and 8.\n(a) 65925\n(b) 69552\n(c) 65952\n(d) 65592\n\n19. The smallest number of four digits is\n(a) 1001\n(b) 0001\n(c) 0010\n(d) 1000\n\n20. Find the difference between the largest and least number of five digits.\n(a) 99999\n(b) 98999\n(c) 89899\n(d) 89999\n\n21. What is the difference between largest number of four digits and least number of three digits?\n(a) 9899\n(b) 9989\n(c) 9998\n(d) 8999\n\n22. The greatest number of five digit which starts from 8 and ends with 7 is\n(a) 89997\n(b) 88997\n(c) 88887\n(d) 87987\n\n23. The sum of the greatest and smallest number of 3 digits is\n(a) 1099\n(b) 1100\n(c) 1999\n(d) 1090\n\n24. Find the largest number which can be formed by 5, 7, 8, 6.\n(a) 8765\n(b) 7865\n(c) 8756\n(d) 7856\n\n25. Find the smallest number which can be formed by 3, 8, 7, 9.\n(a) 8973\n(b) 3789\n(c) 9783\n(d) 7398\n\n26. The positive difference between the greatest number of four digits and the smallest number of five digits is\n(a) 1\n(b) 11\n(c) 1111\n(d) 8999\n\n27. In number 36490, when the digits 6 and 9 are interchanged, then the positive difference between the original and the new number is\n(a) 2870\n(b) 2960\n(c) 2970\n(d) 3970\n\n28. Find the smallest number which by adding or subtracting from an even number will be an odd number.\n(a) 0\n(b) 1\n(c) 2\n(d) 3\n\n29. The smallest odd number formed by using the digits 1, 0, 3, 4 and 5 is\n(a) 10345\n(b) 10453\n(c) 10543\n(d) 10534\n\n30. How many prime numbers are there between 80 and 100?\n(a) 6\n(b) 7\n(c) 8\n(d) 3\n\n31. The number which when multiplied by 13 is increased by 180 is\n(a) 15\n(b) 5\n(c) 12\n(d) 25\n\n32. Sum of all prime numbers between 1 and 20 is\n(a) 100\n(b) 77\n(c) 80\n(d) 75\n\n33. How many prime numbers between 1 and 15?\n(a) 5\n(b) 8\n(c) 7\n(d) 6\n\n34. The sum of all even numbers below 10 is\n(a) 20\n(b) 10\n(c) 19\n(d) 24\n\n35. Which one of the following statements is true?\n(a) All even numbers are composite numbers\n(b) All odd numbers are prime numbers\n(c) There are infinite prime numbers\n(d) A prime number can be written as the product of more than two natural number\n\n36. The smallest even number formed by using the digits 1, 2, 3, 4 and 5 is\n(a) 12345\n(b) 12435\n(c) 12354\n(d) 12453",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "14",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The difference between the largest and the smallest numbers of three digits is",
+      "options": {
+        "a": "999",
+        "b": "998",
+        "c": "899",
+        "d": "888"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "Using digits 1, 0, 5 and 7, the greatest 4-digit number formed is",
+      "options": {
+        "a": "1075",
+        "b": "1057",
+        "c": "5017",
+        "d": "7510"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The smallest 4-digit even number formed by the digits 0, 1, 2 and 3 is",
+      "options": {
+        "a": "1023",
+        "b": "1032",
+        "c": "3201",
+        "d": "3210"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The sum of the greatest and the smallest number of four digits is",
+      "options": {
+        "a": "8999",
+        "b": "10999",
+        "c": "11110",
+        "d": "11111"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "Find the difference between largest and smallest 5-digit number which are formed from digits 0, 2, 5, 6 and 8.",
+      "options": {
+        "a": "65925",
+        "b": "69552",
+        "c": "65952",
+        "d": "65592"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The smallest number of four digits is",
+      "options": {
+        "a": "1001",
+        "b": "0001",
+        "c": "0010",
+        "d": "1000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "Find the difference between the largest and least number of five digits.",
+      "options": {
+        "a": "99999",
+        "b": "98999",
+        "c": "89899",
+        "d": "89999"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "What is the difference between largest number of four digits and least number of three digits?",
+      "options": {
+        "a": "9899",
+        "b": "9989",
+        "c": "9998",
+        "d": "8999"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The greatest number of five digit which starts from 8 and ends with 7 is",
+      "options": {
+        "a": "89997",
+        "b": "88997",
+        "c": "88887",
+        "d": "87987"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The sum of the greatest and smallest number of 3 digits is",
+      "options": {
+        "a": "1099",
+        "b": "1100",
+        "c": "1999",
+        "d": "1090"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "Find the largest number which can be formed by 5, 7, 8, 6.",
+      "options": {
+        "a": "8765",
+        "b": "7865",
+        "c": "8756",
+        "d": "7856"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "Find the smallest number which can be formed by 3, 8, 7, 9.",
+      "options": {
+        "a": "8973",
+        "b": "3789",
+        "c": "9783",
+        "d": "7398"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The positive difference between the greatest number of four digits and the smallest number of five digits is",
+      "options": {
+        "a": "1",
+        "b": "11",
+        "c": "1111",
+        "d": "8999"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "In number 36490, when the digits 6 and 9 are interchanged, then the positive difference between the original and the new number is",
+      "options": {
+        "a": "2870",
+        "b": "2960",
+        "c": "2970",
+        "d": "3970"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "Find the smallest number which by adding or subtracting from an even number will be an odd number.",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "2",
+        "d": "3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The smallest odd number formed by using the digits 1, 0, 3, 4 and 5 is",
+      "options": {
+        "a": "10345",
+        "b": "10453",
+        "c": "10543",
+        "d": "10534"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "How many prime numbers are there between 80 and 100?",
+      "options": {
+        "a": "6",
+        "b": "7",
+        "c": "8",
+        "d": "3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The number which when multiplied by 13 is increased by 180 is",
+      "options": {
+        "a": "15",
+        "b": "5",
+        "c": "12",
+        "d": "25"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "Sum of all prime numbers between 1 and 20 is",
+      "options": {
+        "a": "100",
+        "b": "77",
+        "c": "80",
+        "d": "75"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "How many prime numbers between 1 and 15?",
+      "options": {
+        "a": "5",
+        "b": "8",
+        "c": "7",
+        "d": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The sum of all even numbers below 10 is",
+      "options": {
+        "a": "20",
+        "b": "10",
+        "c": "19",
+        "d": "24"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "Which one of the following statements is true?",
+      "options": {
+        "a": "All even numbers are composite numbers",
+        "b": "All odd numbers are prime numbers",
+        "c": "There are infinite prime numbers",
+        "d": "A prime number can be written as the product of more than two natural number"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Number and Numeric System",
+      "question_text": "The smallest even number formed by using the digits 1, 2, 3, 4 and 5 is",
+      "options": {
+        "a": "12345",
+        "b": "12435",
+        "c": "12354",
+        "d": "12453"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

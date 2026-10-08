@@ -1,0 +1,160 @@
+{
+  "page_number": 9,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_9.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 03\n\nGeometrical Figure Completion\n\nGeometrical figure completion test is based on formation of a square/circle/triangle by joining the piece given in the question figure with another piece given in one of the options.\n\nDirections (Ex. Nos. 1-4) In these questions, one part of a geometrical figure (Triangle, Square and Circle) is on the left side as question figure and other one is among the four answer (a), (b), (c) and (d) on the right side. Find the figure on the right side that completes the geometrical figure.\n\nEx. 1 Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (d) Answer figure (d) will complete the question figure of square.\n\nEx. 2 Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (b) Answer figure (b) will complete the question figure of square.\n\nEx. 3 Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (b) Answer figure (b) will complete the question figure of circle.\n\nEx. 4 Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\nSol. (b) Answer figure (b) will complete the question figure of triangle.",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p9_d1",
+      "bounding_box_norm": [
+        425,
+        100,
+        480,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "geometry",
+      "visual_description": "Ex. 1 figures: Question figure showing an incomplete square with a tapered cutout on the right side. Four answer figures labeled (a), (b), (c), (d) containing geometric pieces to complete the square."
+    },
+    {
+      "diagram_id": "p9_d2",
+      "bounding_box_norm": [
+        520,
+        245,
+        565,
+        310
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "geometry",
+      "visual_description": "Solution figure for Ex. 1 showing the complete square formed by combining the question figure with option (d)."
+    },
+    {
+      "diagram_id": "p9_d3",
+      "bounding_box_norm": [
+        600,
+        100,
+        655,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "geometry",
+      "visual_description": "Ex. 2 figures: Question figure showing an incomplete square frame with a stepped notch cut into its right side. Four answer options (a), (b), (c), (d) showing various smaller shapes."
+    },
+    {
+      "diagram_id": "p9_d4",
+      "bounding_box_norm": [
+        400,
+        575,
+        480,
+        935
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "geometry",
+      "visual_description": "Ex. 3 figures: Question figure showing an incomplete circle missing a sector/wedge shape on the right. Four answer options (a), (b), (c), (d) showing shape fragments."
+    },
+    {
+      "diagram_id": "p9_d5",
+      "bounding_box_norm": [
+        520,
+        720,
+        565,
+        780
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "geometry",
+      "visual_description": "Solution figure for Ex. 3 showing the complete circle formed by inserting piece (b) into the incomplete circle."
+    },
+    {
+      "diagram_id": "p9_d6",
+      "bounding_box_norm": [
+        600,
+        575,
+        650,
+        945
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "geometry",
+      "visual_description": "Ex. 4 figures: Question figure showing an incomplete triangle missing its right side. Four answer choices (a), (b), (c), (d) representing geometric pieces."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Ex. 1 Que. Fig. and Ans. Fig. (Select the option that completes the square)",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Sol. (d) Answer figure (d) will complete the question figure of square.",
+      "associated_diagram_ids": [
+        "p9_d1",
+        "p9_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Ex. 2 Que. Fig. and Ans. Fig. (Select the option that completes the square)",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) Answer figure (b) will complete the question figure of square.",
+      "associated_diagram_ids": [
+        "p9_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Ex. 3 Que. Fig. and Ans. Fig. (Select the option that completes the circle)",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) Answer figure (b) will complete the question figure of circle.",
+      "associated_diagram_ids": [
+        "p9_d4",
+        "p9_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Ex. 4 Que. Fig. and Ans. Fig. (Select the option that completes the triangle)",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) Answer figure (b) will complete the question figure of triangle.",
+      "associated_diagram_ids": [
+        "p9_d6"
+      ],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "page_number": 45,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_45.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 90\n\n10. A cube is made by folding the given sheet. In the cube so formed, how many dots lie opposite to the face having 4 dots?\n(a) 2\n(b) 5\n(c) 6\n(d) 1\n\n11. A cube is made by folding the B given sheet. In the cube so formed, what would be the symbol on the opposite side of '+'?\n(a) &\n(b) $\n(c) %\n(d) #\n\n12. A cube is made by folding the given sheet. In the cube so formed, which of the following pairs of letters would be opposite to each other?\n(a) D and F\n(b) A and D\n(c) E and B\n(d) E and C\n\n13. Choose the cube which will be formed on folding the given question figure.\nQuestion Figure\n\nAnswer Figures\n(a) L\n(b) K\n(c) T\n(d) K L\n\nRMS PYQs\n\n14. Two positions of a cube are as follows,\nPoint out which number will be on the top, if number 3 is at the bottom?\nRMS 2022\n(a) 4\n(b) 5\n(c) 1\n(d) 6\n\n15. Choose the box that is similar to the box formed from the given sheet of paper (X).\nRMS 2022\n\n16. Which number is on the face opposite to face having number 1 ?\nRMS 2020\n(a) 2\n(b) 3\n(c) 4\n(d) 5\n\nRight Answers\n1 (d)\t2 (a)\t3 (c)\t4 (c)\t5 (d)\t6 (d)\t7 (c)\t8 (b)\t9 (c)\t10 (c)\n11 (a)\t12 (a)\t13 (a)\t14 (d)\t15 (c)\t16 (d)",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "right_answers_table",
+      "headers": [
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1",
+          "(d)",
+          "2",
+          "(a)",
+          "3",
+          "(c)",
+          "4",
+          "(c)",
+          "5",
+          "(d)"
+        ],
+        [
+          "6",
+          "(d)",
+          "7",
+          "(c)",
+          "8",
+          "(b)",
+          "9",
+          "(c)",
+          "10",
+          "(c)"
+        ],
+        [
+          "11",
+          "(a)",
+          "12",
+          "(a)",
+          "13",
+          "(a)",
+          "14",
+          "(d)",
+          "15",
+          "(c)"
+        ],
+        [
+          "16",
+          "(d)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans |\n|---|---|---|---|---|---|---|---|---|---|\n| 1 | (d) | 2 | (a) | 3 | (c) | 4 | (c) | 5 | (d) |\n| 6 | (d) | 7 | (c) | 8 | (b) | 9 | (c) | 10 | (c) |\n| 11 | (a) | 12 | (a) | 13 | (a) | 14 | (d) | 15 | (c) |\n| 16 | (d) | | | | | | | | |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p45_d1",
+      "bounding_box_norm": [
+        130,
+        255,
+        230,
+        360
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Unfolded cube sheet with dots: top face has 2 dots, second face has 1 dot, third has 2 dots, fourth has 3 dots, fifth has 6 dots, and an attached face on the right of the fifth face has 3 dots."
+    },
+    {
+      "diagram_id": "p45_d2",
+      "bounding_box_norm": [
+        105,
+        570,
+        150,
+        860
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Four isometric cubes labeled (a), (b), (c), (d) showing letter faces L, K, T, K L."
+    },
+    {
+      "diagram_id": "p45_d3",
+      "bounding_box_norm": [
+        280,
+        245,
+        395,
+        355
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Unfolded cube sheet containing symbols: top row %, *, #; vertical column attached below * containing &, $, +."
+    },
+    {
+      "diagram_id": "p45_d4",
+      "bounding_box_norm": [
+        468,
+        205,
+        518,
+        380
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Unfolded net showing two rows of three squares: top row containing E, F, A; bottom row containing C, D, B."
+    },
+    {
+      "diagram_id": "p45_d5",
+      "bounding_box_norm": [
+        590,
+        98,
+        650,
+        160
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figure net: vertical column with O, K, L, M, U, and face H attached to the left of L."
+    },
+    {
+      "diagram_id": "p45_d6",
+      "bounding_box_norm": [
+        228,
+        665,
+        275,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Two positions of a cube: position 1 shows faces with numbers 4 (top), 1 (left), 3 (right); position 2 shows faces with 5 (top), 3 (left), 2 (right)."
+    },
+    {
+      "diagram_id": "p45_d7",
+      "bounding_box_norm": [
+        372,
+        555,
+        540,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Unfolded sheet X with a black dot, + sign, diamond, and shaded section, along with four response cubes labeled (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p45_d8",
+      "bounding_box_norm": [
+        585,
+        608,
+        622,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Three positions of a cube: position 1 shows 3 (top), 2 (left), 5 (right); position 2 shows 2 (top), 1 (left), 4 (right); position 3 shows 3 (top), 6 (left), 1 (right)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "10",
+      "section_or_subject": "General Intelligence",
+      "question_text": "A cube is made by folding the given sheet. In the cube so formed, how many dots lie opposite to the face having 4 dots?",
+      "options": {
+        "a": "2",
+        "b": "5",
+        "c": "6",
+        "d": "1"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "General Intelligence",
+      "question_text": "A cube is made by folding the B given sheet. In the cube so formed, what would be the symbol on the opposite side of '+'?",
+      "options": {
+        "a": "&",
+        "b": "$",
+        "c": "%",
+        "d": "#"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "General Intelligence",
+      "question_text": "A cube is made by folding the given sheet. In the cube so formed, which of the following pairs of letters would be opposite to each other?",
+      "options": {
+        "a": "D and F",
+        "b": "A and D",
+        "c": "E and B",
+        "d": "E and C"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Choose the cube which will be formed on folding the given question figure.",
+      "options": {
+        "a": "Cube (a)",
+        "b": "Cube (b)",
+        "c": "Cube (c)",
+        "d": "Cube (d)"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d2",
+        "p45_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Two positions of a cube are as follows,\nPoint out which number will be on the top, if number 3 is at the bottom?",
+      "options": {
+        "a": "4",
+        "b": "5",
+        "c": "1",
+        "d": "6"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Choose the box that is similar to the box formed from the given sheet of paper (X).",
+      "options": {
+        "a": "Box (a)",
+        "b": "Box (b)",
+        "c": "Box (c)",
+        "d": "Box (d)"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Which number is on the face opposite to face having number 1 ?",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "5"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d8"
+      ],
+      "math_latex": []
+    }
+  ]
+}

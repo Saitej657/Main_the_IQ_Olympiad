@@ -1,0 +1,324 @@
+{
+  "page_number": 12,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_12.png",
+  "page_type": "solutions",
+  "raw_text": "Rashtriya Military School - Class 6 / 10\n\n41. (a) Let 3 consecutive odd numbers are x - 2, x and x + 2\n∴ Sum of 3 consecutive odd numbers.\n∴ x - 2 + x + x + 2 = 3x\nSum of 3 consecutive odd numbers is always divisible by 3.\nHence, option (a) is correct.\n\n42. (b) Prime number is one, which is only divisible by 1 and itself.\nAccording to the options,\n(29 - 1) / 9 = 28 / 9 = Not divisible\n(19 - 1) / 9 = 18 / 9 = Divisible\n(17 - 1) / 9 = 16 / 9 = Not divisible\n(11 - 1) / 9 = 10 / 9 = Not divisible\nSo, option (b) is correct answer.\n\n43. (a) So, 4 is least composite number, because its divisors are 1, 2 and 4.\nHence, option (a) is correct.\n\n44. (b) The smallest 4-digits number is 1000.\nWhen 1000 is divided by 7 leaves 6 as remainder, so 1 must be added to 1000, so that it get exactly divisible by 7.\n∴ Number will be 1001.\nSo, option (b) is correct answer.\n\n45. (c) Only 59, 61 and 67 are prime numbers between 58 and 68.\nSo, sum of numbers between 58 and 68 = 59 + 61 + 67 = 187\nSo, option (c) is correct answer.\n\n46. (a) Sum of two numbers = 11009\nOne number is 9999\nLet another number be x.\nSo, x + 9999 = 11009 ⇒ x = 1010\nThe other number = 1010\nSo, option (a) is correct answer.\n\n47. (d) Smallest 3-digits number = 100\nBut, after reversing it become = 001 which has not significant as it become 1-digit number.\nSo, the smallest 3-digits number which will not change on reversing the digits = 101\n\n48. (a) As we know, the 3-digits numbers are from 100 to 999 excluding 1-digit, 2-digits and 1000 (as it is four digits) from the list\n= 1000 - 99 - 1 = 900\n∴ Option (a) is correct answer.\n\n49. (d) The numbers are 5,8,7,5,2,0,6 and 1.\nFor greatest 8-digits number, the number must be written in descending order.\n∴ 87655210\nHence, option (d) is correct answer.\n\n50. (c) Given data a = 18, b = 10, c = 6\nValue of abc = 18 × 10 × 6 = 1080\nHence, option (c) is correct answer.\n\n51. (b) The smallest 5-digits number is 10000.\nWhen 10000 is divided by 19 leaves 13 as remainder\nSo, 13 must be added to 10000, so that it get exactly divisible by 19.\n∴ Number will be 10013.\nSo, option (b) is correct answer.\n\n52. (d) Let the 3 consecutive integers be x, x + 1, x + 2\nSum of integers = 51\n⇒ x + x + 1 + x + 2 = 51 ⇒ 3x = 48\n⇒ x = 48 / 3 = 16\nSo, the numbers be 16, 17, 18.\nThe middle one = 17\nHence, option (d) is correct answer.\n\n53. (b) One million = 10 lakh = 1000000\nPredecessor of 1000000 is 999999\nSuccessor of 1000000 is 1000001\nDifference between predecessor and successor\n= 1000001 - 999999 = 2\nSo, option (b) is correct answer.\n\n54. (a) In 329075,\nPlace value of 7 = 7 × 10 = 70\nFace value of 7 = 7\n∴ Required difference = 70 - 7 = 63\n\n55. (c) Smallest three digits number = 100\n15)100(6\n-90\n---\n 10\nSo, smallest three digits number completely divisible by 15 = 100 + (15 - 10) = 105\n\n56. (c) Smallest number of 5-digits formed with the digits 3, 0, 8, 4 and 1 = 10348\n\n57. (b) 67 = 50 + 10 + 5 + 1 + 1\n= L + X + V + I + I\n= LXVII\n\n58. (b) The smallest number of 5-digits = 10000\n123)10000(81\n 984\n ----\n  160\n  123\n  ---\n   37\n∴ Required number = 10000 + (123 - 37)\n= 10000 + 86 = 10086\n\n59. (b) 896 . 368\n↓ ↓\n800 + 0.008\n∴ Required sum = 8 / 1000 + 800 = 0.008 + 800 = 800.008\n\n60. (a) Number of students in class 8th = XC = 90\nNumber of absent students = XL = 40\nNumber of students present = 90 - 40 = 50 = L\n\n61. (c) Given numbers\n52806, 52086, 52860, 52820\n∴ Number in ascending order\n= 52086, 52806, 52820, 52860\n\n62. (d) We know that, largest 5-digits number = 99999\nand smallest 5-digits number = 10000\n∴ Their difference = 99999 - 10000 = 89999\n\n63. (b) Since, 1 century = 100\n∴ 50 times of century = 50 × 100 = 5000\n\n64. (c) Numbers less than 27 and are divisible by 9 = 9 and 18\n∴ Required sum = 9 + 18 = 27",
+  "math_latex": [
+    "x - 2, x, x + 2",
+    "x - 2 + x + x + 2 = 3x",
+    "\\frac{29 - 1}{9} = \\frac{28}{9}",
+    "\\frac{19 - 1}{9} = \\frac{18}{9}",
+    "\\frac{17 - 1}{9} = \\frac{16}{9}",
+    "\\frac{11 - 1}{9} = \\frac{10}{9}",
+    "59 + 61 + 67 = 187",
+    "x + 9999 = 11009 \\Rightarrow x = 1010",
+    "1000 - 99 - 1 = 900",
+    "a = 18, b = 10, c = 6",
+    "abc = 18 \\times 10 \\times 6 = 1080",
+    "x + x + 1 + x + 2 = 51 \\Rightarrow 3x = 48",
+    "x = \\frac{48}{3} = 16",
+    "1000001 - 999999 = 2",
+    "7 \\times 10 = 70",
+    "70 - 7 = 63",
+    "100 + (15 - 10) = 105",
+    "67 = 50 + 10 + 5 + 1 + 1",
+    "\\text{LXVII}",
+    "10000 + (123 - 37) = 10000 + 86 = 10086",
+    "\\frac{8}{1000} + 800 = 0.008 + 800 = 800.008",
+    "\\text{XC} = 90",
+    "\\text{XL} = 40",
+    "90 - 40 = 50 = \\text{L}",
+    "99999 - 10000 = 89999",
+    "50 \\times 100 = 5000",
+    "9 + 18 = 27"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "41",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Let 3 consecutive odd numbers are x - 2, x and x + 2\n∴ Sum of 3 consecutive odd numbers.\n∴ x - 2 + x + x + 2 = 3x\nSum of 3 consecutive odd numbers is always divisible by 3.\nHence, option (a) is correct.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x - 2, x, x + 2",
+        "x - 2 + x + x + 2 = 3x"
+      ]
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Prime number is one, which is only divisible by 1 and itself.\nAccording to the options,\n\\frac{29 - 1}{9} = \\frac{28}{9} = \\text{Not divisible}\n\\frac{19 - 1}{9} = \\frac{18}{9} = \\text{Divisible}\n\\frac{17 - 1}{9} = \\frac{16}{9} = \\text{Not divisible}\n\\frac{11 - 1}{9} = \\frac{10}{9} = \\text{Not divisible}\nSo, option (b) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{29 - 1}{9} = \\frac{28}{9}",
+        "\\frac{19 - 1}{9} = \\frac{18}{9}",
+        "\\frac{17 - 1}{9} = \\frac{16}{9}",
+        "\\frac{11 - 1}{9} = \\frac{10}{9}"
+      ]
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "So, 4 is least composite number, because its divisors are 1, 2 and 4.\nHence, option (a) is correct.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "The smallest 4-digits number is 1000.\nWhen 1000 is divided by 7 leaves 6 as remainder, so 1 must be added to 1000, so that it get exactly divisible by 7.\n∴ Number will be 1001.\nSo, option (b) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Only 59, 61 and 67 are prime numbers between 58 and 68.\nSo, sum of numbers between 58 and 68 = 59 + 61 + 67 = 187\nSo, option (c) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "59 + 61 + 67 = 187"
+      ]
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Sum of two numbers = 11009\nOne number is 9999\nLet another number be x.\nSo, x + 9999 = 11009 ⇒ x = 1010\nThe other number = 1010\nSo, option (a) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x + 9999 = 11009 \\Rightarrow x = 1010"
+      ]
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Smallest 3-digits number = 100\nBut, after reversing it become = 001 which has not significant as it become 1-digit number.\nSo, the smallest 3-digits number which will not change on reversing the digits = 101",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "As we know, the 3-digits numbers are from 100 to 999 excluding 1-digit, 2-digits and 1000 (as it is four digits) from the list\n= 1000 - 99 - 1 = 900\n∴ Option (a) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1000 - 99 - 1 = 900"
+      ]
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "The numbers are 5,8,7,5,2,0,6 and 1.\nFor greatest 8-digits number, the number must be written in descending order.\n∴ 87655210\nHence, option (d) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Given data a = 18, b = 10, c = 6\nValue of abc = 18 × 10 × 6 = 1080\nHence, option (c) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a = 18, b = 10, c = 6",
+        "abc = 18 \\times 10 \\times 6 = 1080"
+      ]
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "The smallest 5-digits number is 10000.\nWhen 10000 is divided by 19 leaves 13 as remainder\nSo, 13 must be added to 10000, so that it get exactly divisible by 19.\n∴ Number will be 10013.\nSo, option (b) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Let the 3 consecutive integers be x, x + 1, x + 2\nSum of integers = 51\n⇒ x + x + 1 + x + 2 = 51 ⇒ 3x = 48\n⇒ x = 48 / 3 = 16\nSo, the numbers be 16, 17, 18.\nThe middle one = 17\nHence, option (d) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x, x + 1, x + 2",
+        "x + x + 1 + x + 2 = 51 \\Rightarrow 3x = 48",
+        "x = \\frac{48}{3} = 16"
+      ]
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "One million = 10 lakh = 1000000\nPredecessor of 1000000 is 999999\nSuccessor of 1000000 is 1000001\nDifference between predecessor and successor\n= 1000001 - 999999 = 2\nSo, option (b) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1000001 - 999999 = 2"
+      ]
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "In 329075,\nPlace value of 7 = 7 × 10 = 70\nFace value of 7 = 7\n∴ Required difference = 70 - 7 = 63",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 \\times 10 = 70",
+        "70 - 7 = 63"
+      ]
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Smallest three digits number = 100\n15)100(6\n-90\n---\n 10\nSo, smallest three digits number completely divisible by 15 = 100 + (15 - 10) = 105",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "100 + (15 - 10) = 105"
+      ]
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Smallest number of 5-digits formed with the digits 3, 0, 8, 4 and 1 = 10348",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "67 = 50 + 10 + 5 + 1 + 1\n= L + X + V + I + I\n= LXVII",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "67 = 50 + 10 + 5 + 1 + 1",
+        "\\text{LXVII}"
+      ]
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "The smallest number of 5-digits = 10000\n123)10000(81\n 984\n ----\n  160\n  123\n  ---\n   37\n∴ Required number = 10000 + (123 - 37)\n= 10000 + 86 = 10086",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10000 + (123 - 37) = 10000 + 86 = 10086"
+      ]
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "896 . 368\n↓ ↓\n800 + 0.008\n∴ Required sum = 8 / 1000 + 800 = 0.008 + 800 = 800.008",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{8}{1000} + 800 = 0.008 + 800 = 800.008"
+      ]
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Number of students in class 8th = XC = 90\nNumber of absent students = XL = 40\nNumber of students present = 90 - 40 = 50 = L",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{XC} = 90",
+        "\\text{XL} = 40",
+        "90 - 40 = 50 = \\text{L}"
+      ]
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Given numbers\n52806, 52086, 52860, 52820\n∴ Number in ascending order\n= 52086, 52806, 52820, 52860",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "We know that, largest 5-digits number = 99999\nand smallest 5-digits number = 10000\n∴ Their difference = 99999 - 10000 = 89999",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "99999 - 10000 = 89999"
+      ]
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Since, 1 century = 100\n∴ 50 times of century = 50 × 100 = 5000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50 \\times 100 = 5000"
+      ]
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Numbers less than 27 and are divisible by 9 = 9 and 18\n∴ Required sum = 9 + 18 = 27",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9 + 18 = 27"
+      ]
+    }
+  ]
+}

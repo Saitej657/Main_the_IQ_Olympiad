@@ -1,0 +1,248 @@
+{
+  "page_number": 31,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_31.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 76\n\nFacing Opposite to Centre\nA\nB\nLeft\nG C Right\nF D\nE\n\nEx. 3 Five students are standing in a circle facing inside. Abhinav is between Alok and Ankur. Apurva is to the left of Abhishek. Alok is to the left of Apurva. Who is sitting next to Abhinav to his right?\n(a) Apurva\n(b) Ankur\n(c) Abhishek\n(d) Alok\nSol. (d) We arrange the following students in a circle based on the information given in the question,\nAbhishek -> Apurva -> Alok -> Abhinav -> Ankur\nClearly, Alok is sitting next to Abhinav to his right.\n\nCheck Points\nDirections (Q. Nos. 1-5) Read the following information and fill the blanks given below.\nAkansh, Binod, Chandana, Danesh, Isha and Farhad are seated in a semi-circular table facing centre. Chandana is third to the right of Farhad and Binod is sitting second to the right of Chandana. Danesh is not sitting next to Chandana and Akansh is not sitting next to Binod.\n1. Isha is sitting between _ and Binod.\n2. If Farhad is at the Northern most point of the table, then _ is sitting North-West direction.\n3. Only one person is sitting between _ and Isha.\n4. _ is sitting diagonally opposite to Farhad.\n5. _ is left of Farhad.\n\nAnwers Sol. (Q. Nos. 1-3) According to the question, the arrangement is as follows,\nDanesh, Farhad, Akansh, Chandana, Isha, Binod\n1. Chandana 2. Danesh 3. Akansh 4. Chandana 5. Binod\n\nExam Style MCQs\n1. Five friends P, Q, R, S and T are sitting in a row facing North. Here, S is between T and Q and Q is to the immediate left of R. P is to the immediate left of T. Who is in the middle?\n(a) S (b) T (c) Q (d) R\n\n2. Five boys A, B, C, D and E are sitting in a row facing South. A is to the right of B and E is to the left of B but to the right of C. A is to the left of D. Who is second from the left end?\n(a) D (b) A (c) E (d) B\n\n3. There are five different houses, A to E, in a row. A is to the right of B and E is to the left of C and right of A, B is to the right of D. Which of the houses is in the middle?\n(a) A (b) B (c) C (d) D\n\n4. There are five books A, B, C, D and E. Book C lies above D. Book E is below A, D is above A and B is below E. Which book is at the bottom?\n(a) E (b) B (c) A (d) C\n\n5. P, Q, R, S and T are sitting in a line facing East. P and Q are sitting together. R is sitting at North end and S is sitting at South end. T is neighbour of Q and R. Who is sitting in the middle?\n(a) P (b) Q (c) R (d) S\n\n6. At a birthday party, 5 friends are sitting in a row. 'M' is to the left of 'O' and to the right of 'P'. 'S' is sitting to the right of 'T', but to the left of 'P'. Who is sitting in the middle?\n(a) M (b) O (c) P (d) S\n\n7. Five girls are sitting in a row. Kalpita is to the left of Mridula. Megha is to the right of Arpana. Sangeeta is in the middle of Megha and Kalpita. Who among the following is to the extreme right of the row?\n(a) Mridula (b) Arpana (c) Kalpita (d) Cannot be determined\n\n8. Five boys A, B, C, D and E are standing in a row, D is on the right of E. B is on the left of E, but on the right of A, B is on the left of C, who is standing on the extreme right. Who is standing in the middle?\n(a) B (b) C (c) D (d) E",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p31_d1",
+      "bounding_box_norm": [
+        100,
+        180,
+        210,
+        420
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "A circular diagram showing points A, B, C, D, E, F, G placed on a circle with arrows pointing outwards from the centre, illustrating direction for 'Facing Opposite to Centre' with 'Left' and 'Right' indicated."
+    },
+    {
+      "diagram_id": "p31_d2",
+      "bounding_box_norm": [
+        340,
+        230,
+        430,
+        360
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 3",
+      "diagram_type": "illustration",
+      "visual_description": "A circular arrangement diagram showing five positions facing inward: Abhishek, Apurva, Alok, Abhinav, and Ankur."
+    },
+    {
+      "diagram_id": "p31_d3",
+      "bounding_box_norm": [
+        330,
+        660,
+        435,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Check Points 1-5",
+      "diagram_type": "illustration",
+      "visual_description": "A semi-circular table seating arrangement with directions marked (N, N-E, E, S-E, S, S-W, W, N-W) showing positions of Danesh, Farhad, Akansh, Chandana, Isha, and Binod."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": null,
+      "question_text": "Five students are standing in a circle facing inside. Abhinav is between Alok and Ankur. Apurva is to the left of Abhishek. Alok is to the left of Apurva. Who is sitting next to Abhinav to his right?",
+      "options": {
+        "a": "Apurva",
+        "b": "Ankur",
+        "c": "Abhishek",
+        "d": "Alok"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "We arrange the following students in a circle based on the information given in the question. Clearly, Alok is sitting next to Abhinav to his right.",
+      "associated_diagram_ids": [
+        "p31_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "Isha is sitting between _ and Binod.",
+      "options": {},
+      "correct_answer": "Chandana",
+      "solution_or_explanation": "According to the question, the arrangement is as follows: Danesh, Farhad, Akansh, Chandana, Isha, Binod. Thus, Chandana is sitting between Isha and Akansh/Farhad, and Isha is between Chandana and Binod.",
+      "associated_diagram_ids": [
+        "p31_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "If Farhad is at the Northern most point of the table, then _ is sitting North-West direction.",
+      "options": {},
+      "correct_answer": "Danesh",
+      "solution_or_explanation": "Danesh is situated in the North-West direction.",
+      "associated_diagram_ids": [
+        "p31_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Check Points",
+      "question_text": "Only one person is sitting between _ and Isha.",
+      "options": {},
+      "correct_answer": "Akansh",
+      "solution_or_explanation": "Akansh is separated from Isha by Chandana.",
+      "associated_diagram_ids": [
+        "p31_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Check Points",
+      "question_text": "_ is sitting diagonally opposite to Farhad.",
+      "options": {},
+      "correct_answer": "Chandana",
+      "solution_or_explanation": "Chandana is diagonally opposite to Farhad.",
+      "associated_diagram_ids": [
+        "p31_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Check Points",
+      "question_text": "_ is left of Farhad.",
+      "options": {},
+      "correct_answer": "Binod",
+      "solution_or_explanation": "Binod is to the left of Farhad.",
+      "associated_diagram_ids": [
+        "p31_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Five friends P, Q, R, S and T are sitting in a row facing North. Here, S is between T and Q and Q is to the immediate left of R. P is to the immediate left of T. Who is in the middle?",
+      "options": {
+        "a": "S",
+        "b": "T",
+        "c": "Q",
+        "d": "R"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Five boys A, B, C, D and E are sitting in a row facing South. A is to the right of B and E is to the left of B but to the right of C. A is to the left of D. Who is second from the left end?",
+      "options": {
+        "a": "D",
+        "b": "A",
+        "c": "E",
+        "d": "B"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "There are five different houses, A to E, in a row. A is to the right of B and E is to the left of C and right of A, B is to the right of D. Which of the houses is in the middle?",
+      "options": {
+        "a": "A",
+        "b": "B",
+        "c": "C",
+        "d": "D"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "There are five books A, B, C, D and E. Book C lies above D. Book E is below A, D is above A and B is below E. Which book is at the bottom?",
+      "options": {
+        "a": "E",
+        "b": "B",
+        "c": "A",
+        "d": "C"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "P, Q, R, S and T are sitting in a line facing East. P and Q are sitting together. R is sitting at North end and S is sitting at South end. T is neighbour of Q and R. Who is sitting in the middle?",
+      "options": {
+        "a": "P",
+        "b": "Q",
+        "c": "R",
+        "d": "S"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "At a birthday party, 5 friends are sitting in a row. 'M' is to the left of 'O' and to the right of 'P'. 'S' is sitting to the right of 'T', but to the left of 'P'. Who is sitting in the middle?",
+      "options": {
+        "a": "M",
+        "b": "O",
+        "c": "P",
+        "d": "S"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Five girls are sitting in a row. Kalpita is to the left of Mridula. Megha is to the right of Arpana. Sangeeta is in the middle of Megha and Kalpita. Who among the following is to the extreme right of the row?",
+      "options": {
+        "a": "Mridula",
+        "b": "Arpana",
+        "c": "Kalpita",
+        "d": "Cannot be determined"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Five boys A, B, C, D and E are standing in a row, D is on the right of E. B is on the left of E, but on the right of A, B is on the left of C, who is standing on the extreme right. Who is standing in the middle?",
+      "options": {
+        "a": "B",
+        "b": "C",
+        "c": "D",
+        "d": "E"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

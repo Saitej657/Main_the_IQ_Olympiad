@@ -1,0 +1,372 @@
+{
+  "page_number": 43,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_43.png",
+  "page_type": "questions",
+  "raw_text": "JNV PYQs Section\n\n1. Which of the following numbers is divisible by 3, 4, 5 and 6?\nJNV 2023\n(a) 36\n(b) 60\n(c) 80\n(d) 90\n\n2. The HCF of 2^2 \\times 3^3 \\times 5^5, 2^3 \\times 3^2 \\times 5^2 \\times 7 and 2^4 \\times 3^4 \\times 5 \\times 7^2 \\times 13 is\nJNV 2023\n(a) 2^2 \\times 3^2 \\times 5 \\times 7 \\times 13\n(b) 2^4 \\times 3^4 \\times 5^5\n(c) 2^4 \\times 3^4 \\times 5^2 \\times 7 \\times 11\n(d) 2^2 \\times 3^2 \\times 5\n\n3. If the HCF of 72 and 180 is 36, then their LCM is\nJNV 2022\n(a) 180\n(b) 360\n(c) 540\n(d) 720\n\n4. The LCM of 25, 45 and 75 is\nJNV 2022\n(a) 450\n(b) 125\n(c) 175\n(d) 225\n\n5. Which number is a multiple of all the three number 4, 8 and 6?\nJNV 2021\n(a) 396\n(b) 664\n(c) 696\n(d) 5432\n\n6. The sum of HCF and LCM of 45, 60 and 75 is\nJNV 2020\n(a) 330\n(b) 960\n(c) 915\n(d) 630\n\n7. The number of numbers which are multiples of both 3 and 5 in the first 100 natural numbers is\nJNV 2019\n(a) 10\n(b) 9\n(c) 7\n(d) 6\n\n8. The HCF of two numbers 14 and 28 is 14. Then, LCM is\nJNV 2019\n(a) 28\n(b) 196\n(c) 298\n(d) 98\n\n9. What is the four-digit smallest number which is completely divided by 2,3,8,10?\nJNV 2018\n(a) 1020\n(b) 1060\n(c) 1080\n(d) 1120\n\n10. The HCF of two numbers is 38 and their LCM is 98154. If one of the number is 1558. The other number is\nJNV 2017, 2009\n(a) 1197\n(b) 2394\n(c) 4932\n(d) 2384\n\n11. HCF of 128, 288 and 160 is\nJNV 2016\n(a) 16\n(b) 24\n(c) 32\n(d) 48\n\n12. If the product of two co-prime numbers is 117, their LCM will be\nJNV 2016\n(a) 9\n(b) 13\n(c) 39\n(d) 117\n\n13. The greatest number which will divide 1277 and 1368 leaving 3 as the remainder in each case is\nJNV 2015\n(a) 68\n(b) 77\n(c) 91\n(d) 97\n\n14. LCM of 114 and 95 is\nJNV 2015\n(a) 570\n(b) 950\n(c) 1140\n(d) 5700\n\n15. Three bells ring at intervals of 12, 15 and 18 min, respectively. They started ringing simultaneously at 9 : 00 am. What will be the next time when they all ring simultaneously?\nJNV 2014\n(a) 10 : 00 am\n(b) 11 : 00 am\n(c) 12 : 00 pm\n(d) 1 : 00 pm\n\n16. Greatest number, which is to be divided by 280 and 1245 leaves the remainder 4 and 3 respectively, is\nJNV 2014\n(a) 138\n(b) 148\n(c) 145\n(d) 178\n\n17. The HCF of 45, 75 and 165 is\nJNV 2013\n(a) 15\n(b) 45\n(c) 75\n(d) 2475\n\n18. Find the smallest number divided by 42, 98 and 70.\nJNV 2013\n(a) 1470\n(b) 1740\n(c) 1070\n(d) 980\n\n19. The LCM of 12,18 and 24 is\nJNV 2012\n(a) 72\n(b) 48\n(c) 60\n(d) 84\n\n20. LCM of 42, 70, 98 and 126 is\nJNV 2011\n(a) 126\n(b) 2205\n(c) 4410\n(d) 8820\n\n21. The common factor of 12 and 15 is\nJNV 2010\n(a) 1, 2, 4\n(b) 1, 3, 5\n(c) 1, 12\n(d) 1, 3\n\n22. What is the greatest number that divides both 16 and 20 exactly?\nJNV 2008\n(a) 40\n(b) 32\n(c) 80\n(d) 4\n\n23. The least number which is divisible by 15 and 18.\nJNV 2008\n(a) 60\n(b) 54\n(c) 90\n(d) 100",
+  "math_latex": [
+    "2^2 \\times 3^3 \\times 5^5",
+    "2^3 \\times 3^2 \\times 5^2 \\times 7",
+    "2^4 \\times 3^4 \\times 5 \\times 7^2 \\times 13",
+    "2^2 \\times 3^2 \\times 5 \\times 7 \\times 13",
+    "2^4 \\times 3^4 \\times 5^5",
+    "2^4 \\times 3^4 \\times 5^2 \\times 7 \\times 11",
+    "2^2 \\times 3^2 \\times 5"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following numbers is divisible by 3, 4, 5 and 6?",
+      "options": {
+        "a": "36",
+        "b": "60",
+        "c": "80",
+        "d": "90"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "The HCF of $2^2 \\times 3^3 \\times 5^5$, $2^3 \\times 3^2 \\times 5^2 \\times 7$ and $2^4 \\times 3^4 \\times 5 \\times 7^2 \\times 13$ is",
+      "options": {
+        "a": "$2^2 \\times 3^2 \\times 5 \\times 7 \\times 13$",
+        "b": "$2^4 \\times 3^4 \\times 5^5$",
+        "c": "$2^4 \\times 3^4 \\times 5^2 \\times 7 \\times 11$",
+        "d": "$2^2 \\times 3^2 \\times 5$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2^2 \\times 3^3 \\times 5^5",
+        "2^3 \\times 3^2 \\times 5^2 \\times 7",
+        "2^4 \\times 3^4 \\times 5 \\times 7^2 \\times 13",
+        "2^2 \\times 3^2 \\times 5 \\times 7 \\times 13",
+        "2^4 \\times 3^4 \\times 5^5",
+        "2^4 \\times 3^4 \\times 5^2 \\times 7 \\times 11",
+        "2^2 \\times 3^2 \\times 5"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "If the HCF of 72 and 180 is 36, then their LCM is",
+      "options": {
+        "a": "180",
+        "b": "360",
+        "c": "540",
+        "d": "720"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 25, 45 and 75 is",
+      "options": {
+        "a": "450",
+        "b": "125",
+        "c": "175",
+        "d": "225"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which number is a multiple of all the three number 4, 8 and 6?",
+      "options": {
+        "a": "396",
+        "b": "664",
+        "c": "696",
+        "d": "5432"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of HCF and LCM of 45, 60 and 75 is",
+      "options": {
+        "a": "330",
+        "b": "960",
+        "c": "915",
+        "d": "630"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "The number of numbers which are multiples of both 3 and 5 in the first 100 natural numbers is",
+      "options": {
+        "a": "10",
+        "b": "9",
+        "c": "7",
+        "d": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "The HCF of two numbers 14 and 28 is 14. Then, LCM is",
+      "options": {
+        "a": "28",
+        "b": "196",
+        "c": "298",
+        "d": "98"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the four-digit smallest number which is completely divided by 2,3,8,10?",
+      "options": {
+        "a": "1020",
+        "b": "1060",
+        "c": "1080",
+        "d": "1120"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "The HCF of two numbers is 38 and their LCM is 98154. If one of the number is 1558. The other number is",
+      "options": {
+        "a": "1197",
+        "b": "2394",
+        "c": "4932",
+        "d": "2384"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "HCF of 128, 288 and 160 is",
+      "options": {
+        "a": "16",
+        "b": "24",
+        "c": "32",
+        "d": "48"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "If the product of two co-prime numbers is 117, their LCM will be",
+      "options": {
+        "a": "9",
+        "b": "13",
+        "c": "39",
+        "d": "117"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "The greatest number which will divide 1277 and 1368 leaving 3 as the remainder in each case is",
+      "options": {
+        "a": "68",
+        "b": "77",
+        "c": "91",
+        "d": "97"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "LCM of 114 and 95 is",
+      "options": {
+        "a": "570",
+        "b": "950",
+        "c": "1140",
+        "d": "5700"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "Three bells ring at intervals of 12, 15 and 18 min, respectively. They started ringing simultaneously at 9 : 00 am. What will be the next time when they all ring simultaneously?",
+      "options": {
+        "a": "10 : 00 am",
+        "b": "11 : 00 am",
+        "c": "12 : 00 pm",
+        "d": "1 : 00 pm"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "Greatest number, which is to be divided by 280 and 1245 leaves the remainder 4 and 3 respectively, is",
+      "options": {
+        "a": "138",
+        "b": "148",
+        "c": "145",
+        "d": "178"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "The HCF of 45, 75 and 165 is",
+      "options": {
+        "a": "15",
+        "b": "45",
+        "c": "75",
+        "d": "2475"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the smallest number divided by 42, 98 and 70.",
+      "options": {
+        "a": "1470",
+        "b": "1740",
+        "c": "1070",
+        "d": "980"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 12,18 and 24 is",
+      "options": {
+        "a": "72",
+        "b": "48",
+        "c": "60",
+        "d": "84"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "LCM of 42, 70, 98 and 126 is",
+      "options": {
+        "a": "126",
+        "b": "2205",
+        "c": "4410",
+        "d": "8820"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "The common factor of 12 and 15 is",
+      "options": {
+        "a": "1, 2, 4",
+        "b": "1, 3, 5",
+        "c": "1, 12",
+        "d": "1, 3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the greatest number that divides both 16 and 20 exactly?",
+      "options": {
+        "a": "40",
+        "b": "32",
+        "c": "80",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "The least number which is divisible by 15 and 18.",
+      "options": {
+        "a": "60",
+        "b": "54",
+        "c": "90",
+        "d": "100"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

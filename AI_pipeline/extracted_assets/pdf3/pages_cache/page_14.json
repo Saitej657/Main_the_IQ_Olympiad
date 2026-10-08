@@ -1,0 +1,299 @@
+{
+  "page_number": 14,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_14.png",
+  "page_type": "solutions",
+  "raw_text": "Rashtriya Military School - Class 6 / 62\n\n14. (c) According to the question,\n+C --Brother--> A^- --Sister--> B^-\n|                            |\nAunt                         Daughter  [+ -> Male]\n+D <--Brother-- -E                      [- -> Female]\nSo, A is the aunt of D.\n\n15. (b) According to the question,\nE^+\n|\n[+ -> Male]\n[- -> Female]\nA^+ --Brother--> B^+ --Brother--> C^+ <--Married couple--> D^-\nHence, D, who is wife of C, is the daughter-in-law of E.\n\n16. (a) According to the question,\nAbahi^+ <--Brother-- My Mother^-\n|\nAnnu Daughter      Myself\n|                 |\n                  Daughter\n                  Pari\n[+ -> Male]\n[- -> Female]\nGranddaughter\nSo, Pari should call Annu her maternal aunt.\n\n17. (c) According to the question,\nSushma^-\n|      \\\n|       Sister -> Satish^+\nSon     Son      [+ -> Male]\n|       |        [- -> Female]\nRamesh^+ <--Brother-- Amit^+\nSo, Ramesh is the son of Sushma.\n\n18. (a) Let us draw the family diagram,\nF^- <--Married Couple--> T^+\n|                         |\nMother                    Father\n[+ -> Male]\n[- -> Female]\nR^+ <--Brother-- M <--Sister-- K <--Brother-- D^+\nClearly, F and T have at least two sons i.e. R and D.\n\n19. (b) Varun is Sarika's brother, so he is Rahul's maternal uncle and Ritesh is Rahul's maternal uncle's son, so he is his cousin.\nThis can be represented as\nVarun --Sister--> Sarika --Brother--> Sahil\n|                |\nSon              Son                     [+ -> Male]\n|                |                       [- -> Female]\nRitesh           Riya <--Siblings--> Rahul\nMaternal uncle\nSo, Ritesh is the cousin of Rahul.\n\n20. (b) Let us draw the family diagram,\nA's uncle --Brother--> A's father\n|                      |\nSon                    Son\n|                      |\nC^+                    A^+ --Brother--> E^+ --Sister--> F^- --Sister--> D^- --Sister--> B^-\n[+ -> Male]\n[- -> Female]\nClearly, D is A's sister.\n\nSol. (Q. Nos. 21 and 22) Let us draw the family diagram,\nF^-\n|\nMother\n|\nBrother\nC^+ <--Married couple--> A^+ --Sister--> B^-\n|\nSon\n|\nD^- --Sister--> E^-\n[+ -> Male]\n[- -> Female]\n\n21. (b) Thus, F is C's mother\n\n22. (c) C is B's brother-in-law.\n\n23. (d) According to the question,\nMahipal^+ --Father-in-law--> Neena^-\n|\nFather\n|\nRaman^+ <--Couple--> Neena^-\n|\nFather\n|\nAnita^- --Sister--> Bindu^-\n[+ -> Male]\n[- -> Female]\nGranddaughter\nSo, Bindu is the granddaughter of Mahipal.\n\n24. (a) According to the question,\nSara^- <--Couple--> Harry^+ --Brother--> George^+ --Brother--> Peter^+\nBrothr-in-law\n[+ -> Male]\n[- -> Female]\nHence, 'Peter' is the 'brother-in-law' of Sara.\n\n25. (d) According to the question,\n_A --Sisters--> _B\n|\nDaughter\n|\n_E --Sister--> _R --Brother--> _S\n[+ -> Male]\n[- -> Female]\nClearly, B is the aunt of S.",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p14_d1",
+      "bounding_box_norm": [
+        108,
+        102,
+        172,
+        437
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree flowchart showing relationships between C, A, B, D, and E with gender keys."
+    },
+    {
+      "diagram_id": "p14_d2",
+      "bounding_box_norm": [
+        215,
+        142,
+        275,
+        437
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree flowchart showing relationship between E, A, B, C, and D with married couple link."
+    },
+    {
+      "diagram_id": "p14_d3",
+      "bounding_box_norm": [
+        315,
+        95,
+        400,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree tree diagram showing relationships among Abahi, My Mother, Annu, Myself, and Pari."
+    },
+    {
+      "diagram_id": "p14_d4",
+      "bounding_box_norm": [
+        440,
+        95,
+        530,
+        416
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree flowchart showing Sushma, Satish, Ramesh, and Amit."
+    },
+    {
+      "diagram_id": "p14_d5",
+      "bounding_box_norm": [
+        560,
+        80,
+        638,
+        428
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree showing married couple F and T, and their children R, M, K, D."
+    },
+    {
+      "diagram_id": "p14_d6",
+      "bounding_box_norm": [
+        716,
+        102,
+        800,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree showing relationships among Varun, Sarika, Sahil, Ritesh, Riya, and Rahul."
+    },
+    {
+      "diagram_id": "p14_d7",
+      "bounding_box_norm": [
+        108,
+        550,
+        188,
+        936
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree showing A's uncle, A's father, C, A, E, F, D, and B."
+    },
+    {
+      "diagram_id": "p14_d8",
+      "bounding_box_norm": [
+        228,
+        590,
+        340,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree diagram associated with Sol Q. Nos. 21 and 22 showing F, C, A, B, D, E."
+    },
+    {
+      "diagram_id": "p14_d9",
+      "bounding_box_norm": [
+        410,
+        595,
+        535,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree diagram for Mahipal, Raman, Neena, Anita, Bindu."
+    },
+    {
+      "diagram_id": "p14_d10",
+      "bounding_box_norm": [
+        590,
+        532,
+        695,
+        888
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree flowchart showing Sara, Harry, George, and Peter."
+    },
+    {
+      "diagram_id": "p14_d11",
+      "bounding_box_norm": [
+        738,
+        615,
+        805,
+        885
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree flowchart showing A, B, E, R, and S."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question, A is the aunt of D.",
+      "associated_diagram_ids": [
+        "p14_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "According to the question, D, who is wife of C, is the daughter-in-law of E.",
+      "associated_diagram_ids": [
+        "p14_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question, Pari should call Annu her maternal aunt.",
+      "associated_diagram_ids": [
+        "p14_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question, Ramesh is the son of Sushma.",
+      "associated_diagram_ids": [
+        "p14_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Let us draw the family diagram, F and T have at least two sons i.e. R and D.",
+      "associated_diagram_ids": [
+        "p14_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Varun is Sarika's brother, so he is Rahul's maternal uncle and Ritesh is Rahul's maternal uncle's son, so he is his cousin. So, Ritesh is the cousin of Rahul.",
+      "associated_diagram_ids": [
+        "p14_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Let us draw the family diagram, D is A's sister.",
+      "associated_diagram_ids": [
+        "p14_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Thus, F is C's mother",
+      "associated_diagram_ids": [
+        "p14_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "C is B's brother-in-law.",
+      "associated_diagram_ids": [
+        "p14_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question, Bindu is the granddaughter of Mahipal.",
+      "associated_diagram_ids": [
+        "p14_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question, 'Peter' is the 'brother-in-law' of Sara.",
+      "associated_diagram_ids": [
+        "p14_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question, B is the aunt of S.",
+      "associated_diagram_ids": [
+        "p14_d11"
+      ],
+      "math_latex": []
+    }
+  ]
+}

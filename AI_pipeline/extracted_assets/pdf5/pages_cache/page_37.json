@@ -1,0 +1,282 @@
+{
+  "page_number": 37,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_37.png",
+  "page_type": "questions",
+  "raw_text": "20 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n49. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n?\n\n50.\n?\n(a) (b) (c) (d)\n\n51.\n?\n(a) (b) (c) (d)\n\n52.\n?\n(a) (b) (c) (d)\n\n53.\n?\n(a) (b) (c) (d)\n\n54.\nL N P ?\nQ R M S\n(a) (b) (c) (d)\n\n55.\n?\n(a) (b) (c) (d)\n\n56.\n?\n(a) (b) (c) (d)\n\n57.\n?\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p37_d49",
+      "bounding_box_norm": [
+        88,
+        92,
+        172,
+        853
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "49",
+      "diagram_type": "illustration",
+      "visual_description": "Sequence puzzle. Question figures: 1 line segment -> V-shape (2 lines) -> Y-shape (3 lines) -> [?]. Answer figures: (a) Y-shape with extended vertical line, (b) X-shape, (c) Double V-shape, (d) Inverted Y-shape."
+    },
+    {
+      "diagram_id": "p37_d50",
+      "bounding_box_norm": [
+        177,
+        92,
+        258,
+        852
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "50",
+      "diagram_type": "illustration",
+      "visual_description": "Dice sequence puzzle showing visible dot configurations on three faces of a die across frames. Answer options show different 3D dice with dots."
+    },
+    {
+      "diagram_id": "p37_d51",
+      "bounding_box_norm": [
+        263,
+        93,
+        344,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "51",
+      "diagram_type": "geometry",
+      "visual_description": "Sequence puzzle involving additions to a square base: square with vertical stub -> square with triangular roof -> square with roof and vertical line -> [?]. Answer options (a)-(d) show variations of modified square shapes with roofs/lines."
+    },
+    {
+      "diagram_id": "p37_d52",
+      "bounding_box_norm": [
+        349,
+        93,
+        431,
+        847
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "52",
+      "diagram_type": "illustration",
+      "visual_description": "Pattern sequence showing squares with a black circle and a white circle moving position inside the square frame. Answer figures show options (a) through (d)."
+    },
+    {
+      "diagram_id": "p37_d53",
+      "bounding_box_norm": [
+        435,
+        90,
+        517,
+        848
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "53",
+      "diagram_type": "illustration",
+      "visual_description": "Grid of dots sequence: Frame 1 has 9 dots (3x3), Frame 2 has 8 dots, Frame 3 has 7 dots, Frame 4 is [?]. Answer options show configurations with different numbers of dots."
+    },
+    {
+      "diagram_id": "p37_d54",
+      "bounding_box_norm": [
+        521,
+        88,
+        600,
+        847
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "54",
+      "diagram_type": "illustration",
+      "visual_description": "Alphabet sequence: L, N, P, ?. Options are Q, R, M, S."
+    },
+    {
+      "diagram_id": "p37_d55",
+      "bounding_box_norm": [
+        605,
+        87,
+        683,
+        847
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "55",
+      "diagram_type": "geometry",
+      "visual_description": "Nested geometric shapes sequence (hexagon, triangle, square, circle). Options (a)-(d) show triangles with nested circles and squares."
+    },
+    {
+      "diagram_id": "p37_d56",
+      "bounding_box_norm": [
+        689,
+        87,
+        768,
+        847
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "56",
+      "diagram_type": "illustration",
+      "visual_description": "Divided circle with shaded half and small black dots rotating across positions in successive frames. Options (a)-(d) show various rotation positions."
+    },
+    {
+      "diagram_id": "p37_d57",
+      "bounding_box_norm": [
+        773,
+        85,
+        852,
+        846
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "57",
+      "diagram_type": "illustration",
+      "visual_description": "Symmetrical bent-line figure with arrows pointing in different directions changing orientation in sequence. Options (a)-(d) present four directional variations."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "49",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that continues the series established by the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d49"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the pattern series.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d50"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the series.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d51"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": null,
+      "question_text": "Select the correct figure from the Answer Figures that replaces the question mark (?).",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d52"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": null,
+      "question_text": "Select the option that continues the series in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d53"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": null,
+      "question_text": "Find the missing letter in the series: L, N, P, ?",
+      "options": {
+        "(a)": "Q",
+        "(b)": "R",
+        "(c)": "M",
+        "(d)": "S"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d54"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": null,
+      "question_text": "Select the figure from Answer Figures that replaces the question mark (?).",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d55"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that continues the sequence.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d56"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that replaces the question mark (?).",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d57"
+      ],
+      "math_latex": []
+    }
+  ]
+}

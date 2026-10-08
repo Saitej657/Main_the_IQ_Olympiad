@@ -1,0 +1,235 @@
+{
+  "page_number": 42,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_42.png",
+  "page_type": "solutions",
+  "raw_text": "Hints & Solutions\n\n1. (a) Let the linear equations in one variable be\n2x = 6, y + 5 = 10, ......\nHere, maximum power of variable must be 1.\n\n2. (a) A linear equatin in one variable has only one solution.\n\n3. (a) We have,\n3x + 2(x + 5) = 75\n⇒ 3x + 2x + 10 = 75\n⇒ 5x = 65\n∴ x = 13\n\n4. (c) From option (a),\n6x - 3 = 3x - 5\n⇒ 3x = -2\nx = -2/3\nFrom option (b), x - 3 = x + 4, No solution.\nFrom option (c),\n5x - 3 = 3x - 7\n⇒ 2x = -4\n∴ x = -2\nFrom option (d), 7x - 6 = 6x - 5\n⇒ x = 1\n\n5. (a) Given, 7x/63 = 1/9\n⇒ x = 63 / (7 × 9)\n⇒ x = 1\n∴ Hence, option (a) is correct answer.\n\n6. (b) We know, the first 4 odd numbers are 1, 3, 5, 7\n∴ Smallest number is 1.\n\n7. (a) Let the one number be x and number be 3x.\nAccording to the given condition,\nx + 3x = 20 ⇒ x = 5\n∴ Other number is (3x) = 3 × 5 = 15\n\n8. (d) According to the question,\n2/7 = 18/x\n⇒ 2x = 18 × 7\n∴ x = 63\n\n9. (d) As per the question, 3/4 = x/24\n⇒ x = 3/4 × 24 = 18\n\n10. (a) 17 2/3 = 17 + (a + a)\n⇒ 53/3 = 17 + 2a ⇒ 2a = 53/3 - 17\n⇒ 2a = (53 - 51)/3 ⇒ 2a = 2/3\n⇒ a = 1/3\n\n11. (b) Given,\n3(3x - 6) + 4(4x + 3) = 45x - 166\n⇒ 9x - 18 + 16x + 12 = 45x - 166\n⇒ 25x - 6 = 45x - 166\n⇒ 45x - 25x = 166 - 6\n⇒ 20x = 160\n∴ x = 160/20 = 8\n\n12. (b) As, x - 15 = -10\n⇒ x = 15 - 10 = 5\n\n13. (b) Let the number be x.\nThen, 4x/5 - 2x/3 = 8\n⇒ (12x - 10x)/15 = 8\n⇒ 2x/15 = 8\n∴ x = (8 × 15)/2 = 60",
+  "math_latex": [
+    "2x = 6",
+    "y + 5 = 10",
+    "3x + 2(x + 5) = 75",
+    "3x + 2x + 10 = 75",
+    "5x = 65",
+    "x = 13",
+    "6x - 3 = 3x - 5",
+    "3x = -2",
+    "x = -\\frac{2}{3}",
+    "x - 3 = x + 4",
+    "5x - 3 = 3x - 7",
+    "2x = -4",
+    "x = -2",
+    "7x - 6 = 6x - 5",
+    "x = 1",
+    "\\frac{7x}{63} = \\frac{1}{9}",
+    "x = \\frac{63}{7 \\times 9}",
+    "x = 1",
+    "x + 3x = 20 \\Rightarrow x = 5",
+    "(3x) = 3 \\times 5 = 15",
+    "\\frac{2}{7} = \\frac{18}{x}",
+    "2x = 18 \\times 7",
+    "x = 63",
+    "\\frac{3}{4} = \\frac{x}{24}",
+    "x = \\frac{3}{4} \\times 24 = 18",
+    "17\\frac{2}{3} = 17 + (a + a)",
+    "\\frac{53}{3} = 17 + 2a \\Rightarrow 2a = \\frac{53}{3} - 17",
+    "2a = \\frac{53 - 51}{3} \\Rightarrow 2a = \\frac{2}{3}",
+    "a = \\frac{1}{3}",
+    "3(3x - 6) + 4(4x + 3) = 45x - 166",
+    "9x - 18 + 16x + 12 = 45x - 166",
+    "25x - 6 = 45x - 166",
+    "45x - 25x = 166 - 6",
+    "20x = 160",
+    "x = \\frac{160}{20} = 8",
+    "x - 15 = -10",
+    "x = 15 - 10 = 5",
+    "\\frac{4x}{5} - \\frac{2x}{3} = 8",
+    "\\left(\\frac{12x - 10x}{15}\\right) = 8",
+    "\\frac{2x}{15} = 8",
+    "x = \\frac{8 \\times 15}{2} = 60"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Let the linear equations in one variable be\n$2x = 6$, $y + 5 = 10$, ......\nHere, maximum power of variable must be 1.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2x = 6",
+        "y + 5 = 10"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "A linear equatin in one variable has only one solution.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "We have,\n$3x + 2(x + 5) = 75$\n$\\Rightarrow 3x + 2x + 10 = 75$\n$\\Rightarrow 5x = 65$\n$\\therefore x = 13$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3x + 2(x + 5) = 75",
+        "3x + 2x + 10 = 75",
+        "5x = 65",
+        "x = 13"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "From option (a),\n$6x - 3 = 3x - 5$\n$\\Rightarrow 3x = -2$\n$x = -\\frac{2}{3}$\nFrom option (b), $x - 3 = x + 4$, No solution.\nFrom option (c),\n$5x - 3 = 3x - 7$\n$\\Rightarrow 2x = -4$\n$\\therefore x = -2$\nFrom option (d), $7x - 6 = 6x - 5$\n$\\Rightarrow x = 1$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6x - 3 = 3x - 5",
+        "3x = -2",
+        "x = -\\frac{2}{3}",
+        "x - 3 = x + 4",
+        "5x - 3 = 3x - 7",
+        "2x = -4",
+        "x = -2",
+        "7x - 6 = 6x - 5",
+        "x = 1"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Given, $\\frac{7x}{63} = \\frac{1}{9}$\n$\\Rightarrow x = \\frac{63}{7 \\times 9}$\n$\\Rightarrow x = 1$\n$\\therefore$ Hence, option (a) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{7x}{63} = \\frac{1}{9}",
+        "x = \\frac{63}{7 \\times 9}",
+        "x = 1"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "We know, the first 4 odd numbers are 1, 3, 5, 7\n$\\therefore$ Smallest number is 1.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Let the one number be $x$ and number be $3x$.\nAccording to the given condition,\n$x + 3x = 20 \\Rightarrow x = 5$\n$\\therefore$ Other number is $(3x) = 3 \\times 5 = 15$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x + 3x = 20 \\Rightarrow x = 5",
+        "(3x) = 3 \\times 5 = 15"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question,\n$\\frac{2}{7} = \\frac{18}{x}$\n$\\Rightarrow 2x = 18 \\times 7$\n$\\therefore x = 63$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{2}{7} = \\frac{18}{x}",
+        "2x = 18 \\times 7",
+        "x = 63"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "As per the question, $\\frac{3}{4} = \\frac{x}{24}$\n$\\Rightarrow x = \\frac{3}{4} \\times 24 = 18$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{4} = \\frac{x}{24}",
+        "x = \\frac{3}{4} \\times 24 = 18"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "$17\\frac{2}{3} = 17 + (a + a)$\n$\\Rightarrow \\frac{53}{3} = 17 + 2a \\Rightarrow 2a = \\frac{53}{3} - 17$\n$\\Rightarrow 2a = \\frac{53 - 51}{3} \\Rightarrow 2a = \\frac{2}{3}$\n$\\Rightarrow a = \\frac{1}{3}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "17\\frac{2}{3} = 17 + (a + a)",
+        "\\frac{53}{3} = 17 + 2a \\Rightarrow 2a = \\frac{53}{3} - 17",
+        "2a = \\frac{53 - 51}{3} \\Rightarrow 2a = \\frac{2}{3}",
+        "a = \\frac{1}{3}"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Given,\n$3(3x - 6) + 4(4x + 3) = 45x - 166$\n$\\Rightarrow 9x - 18 + 16x + 12 = 45x - 166$\n$\\Rightarrow 25x - 6 = 45x - 166$\n$\\Rightarrow 45x - 25x = 166 - 6$\n$\\Rightarrow 20x = 160$\n$\\therefore x = \\frac{160}{20} = 8$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3(3x - 6) + 4(4x + 3) = 45x - 166",
+        "9x - 18 + 16x + 12 = 45x - 166",
+        "25x - 6 = 45x - 166",
+        "45x - 25x = 166 - 6",
+        "20x = 160",
+        "x = \\frac{160}{20} = 8"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "As, $x - 15 = -10$\n$\\Rightarrow x = 15 - 10 = 5$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x - 15 = -10",
+        "x = 15 - 10 = 5"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Let the number be $x$.\nThen, $\\frac{4x}{5} - \\frac{2x}{3} = 8$\n$\\Rightarrow \\left(\\frac{12x - 10x}{15}\\right) = 8$\n$\\Rightarrow \\frac{2x}{15} = 8$\n$\\therefore x = \\frac{8 \\times 15}{2} = 60$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{4x}{5} - \\frac{2x}{3} = 8",
+        "\\left(\\frac{12x - 10x}{15}\\right) = 8",
+        "\\frac{2x}{15} = 8",
+        "x = \\frac{8 \\times 15}{2} = 60"
+      ]
+    }
+  ]
+}

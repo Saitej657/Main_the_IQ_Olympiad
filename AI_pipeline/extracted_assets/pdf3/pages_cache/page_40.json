@@ -1,0 +1,445 @@
+{
+  "page_number": 40,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_40.png",
+  "page_type": "solutions",
+  "raw_text": "Logical Venn Diagrams / 85\n\n4. (b) The venn diagram would be as follows\nGirls Athletes Students\n\n5. (a) The venn diagram would be as follows\nComputer Bicycles Forest\nAll are different things and none of them related to each other.\n\n6. (d) The venn diagram would be as follows\nMobile phones Laptops\nElectronic devices\n\n7. (b) The venn diagram would be as follows\nBranches Root\nTree\nBranches and root both are different, but both are the parts of a tree.\n\n8. (c) Lion and fox both are carnivorous, but both are different.\nLion Fox Carnivorous\n\n9. (d) As some politicians may be poets and vice-versa. Some politicians may be women and vice-versa. No poet can be women as a women poet is called poetess.\nPoets Politicians Women\n\n10. (d) Cement is different from bricks, but both are building materials.\nBuilding material\nCement Bricks\n\n11. (a) Zebra is a grass eating animal, but lion is carnivorous.\nGrass eating animal\nZebra\nLions\n\n12. (d) All fathers must be males. Some males may be advocates and vice-versa. Some fathers may be advocates and vice-versa.\nMales\nFathers Advocates\n\n13. (b) To depict the required part, the figure should show the region common to all the three diagrams, i.e., E shows literate males, who are doctors.\n\n14. (c) To depict the required part, the figure should show the region common to only rectangle i.e. C. C shows males, who are neither doctor nor literate.\n\n15. (b) Total number of girls having MBA degree = 29 + 18 = 47.\n\n16. (b) According to the given diagram,\nNumber of rural people either farmer or rich, but not both = 14 + 22 = 36.\n\n17. (d) The venn diagram would be as follows\nTeachers Pilots\nHuman beings\nTeachers and pilots are entirely different, but both are human beings.\n\n18. (c) The venn diagram would be as follows\nOranges\nFruits\nSweets\nOrange is a fruit, but sweet is different from fruits and orange.\n\n19. (a) Best representation of given classes by venn diagram,\nComputer hardware\nMonitor Operating system\nKeyboard\n\n20. (b) Best representation of gives classes by venn-diagram,\nSister Mother\nBrother\n\nSol. (Q. Nos. 21-24) According to the question,\n1\n3 7\n5 4\n6\n2\nMarried Population\nNurses in Hospitals\nTrained Nurses\n\n21. (c) Since number '5' is common in rectangle, circle and triangle, therefore hospital management should choose number '5'.\n\n22. (d) Trained unmarried nurses in the hospital is represented by number '4'.\n\n23. (a) Number '7' represents married nurses in the hospital.\n\n24. (c) Number '7' represents married, but untrained nurses in the hospitals.",
+  "math_latex": [
+    "29 + 18 = 47",
+    "14 + 22 = 36"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p40_d1",
+      "bounding_box_norm": [
+        105,
+        120,
+        205,
+        275
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram consisting of three mutually intersecting circles labeled 'Girls', 'Athletes', and 'Students'."
+    },
+    {
+      "diagram_id": "p40_d2",
+      "bounding_box_norm": [
+        245,
+        80,
+        270,
+        310
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram of three completely separate, disjoint circles labeled 'Computer', 'Bicycles', and 'Forest'."
+    },
+    {
+      "diagram_id": "p40_d3",
+      "bounding_box_norm": [
+        340,
+        85,
+        420,
+        290
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram with one large circle labeled 'Electronic devices' containing two smaller non-overlapping circles labeled 'Mobile phones' and 'Laptops'."
+    },
+    {
+      "diagram_id": "p40_d4",
+      "bounding_box_norm": [
+        455,
+        120,
+        560,
+        260
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram with one large circle labeled 'Tree' containing two disjoint smaller circles labeled 'Branches' and 'Root'."
+    },
+    {
+      "diagram_id": "p40_d5",
+      "bounding_box_norm": [
+        635,
+        85,
+        715,
+        305
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing a outer circle labeled 'Carnivorous' containing two disjoint inner circles labeled 'Lion' and 'Fox'."
+    },
+    {
+      "diagram_id": "p40_d6",
+      "bounding_box_norm": [
+        800,
+        70,
+        830,
+        315
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram with three circles: 'Poets', 'Politicians', and 'Women'. 'Politicians' overlaps with both 'Poets' and 'Women', but 'Poets' and 'Women' do not overlap."
+    },
+    {
+      "diagram_id": "p40_d7",
+      "bounding_box_norm": [
+        100,
+        445,
+        195,
+        575
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing an outer circle labeled 'Building material' containing two inner disjoint circles labeled 'Cement' and 'Bricks'."
+    },
+    {
+      "diagram_id": "p40_d8",
+      "bounding_box_norm": [
+        230,
+        415,
+        310,
+        600
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing a circle labeled 'Grass eating animal' enclosing 'Zebra', and a separate disjoint circle labeled 'Lions'."
+    },
+    {
+      "diagram_id": "p40_d9",
+      "bounding_box_norm": [
+        370,
+        435,
+        455,
+        600
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing a circle 'Males' enclosing 'Fathers'. A third circle 'Advocates' intersects both 'Males' and 'Fathers'."
+    },
+    {
+      "diagram_id": "p40_d10",
+      "bounding_box_norm": [
+        735,
+        455,
+        795,
+        590
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing a outer box labeled 'Human beings' enclosing two separate boxes labeled 'Teachers' and 'Pilots'."
+    },
+    {
+      "diagram_id": "p40_d11",
+      "bounding_box_norm": [
+        100,
+        745,
+        160,
+        935
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram with a box labeled 'Fruits' enclosing 'Oranges', and a completely separate box labeled 'Sweets'."
+    },
+    {
+      "diagram_id": "p40_d12",
+      "bounding_box_norm": [
+        235,
+        710,
+        325,
+        955
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "Diagram indicating 'Computer hardware' connected to 'Monitor', 'Keyboard', and two intersecting circles representing hardware devices, while 'Operating system' is separate."
+    },
+    {
+      "diagram_id": "p40_d13",
+      "bounding_box_norm": [
+        370,
+        770,
+        475,
+        885
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram in a box with two intersecting circles 'Sister' and 'Mother', and a disjoint circle 'Brother'."
+    },
+    {
+      "diagram_id": "p40_d14",
+      "bounding_box_norm": [
+        525,
+        680,
+        620,
+        945
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram composed of a Triangle ('Married Population'), a Rectangle ('Nurses in Hospitals'), and a Circle ('Trained Nurses') with numbers in different regions: 1, 2, 3, 4, 5, 6, 7."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "The venn diagram would be as follows",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Girls, Athletes, and Students can overlap with each other, represented by three intersecting circles.",
+      "associated_diagram_ids": [
+        "p40_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "The venn diagram would be as follows",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "All are different things and none of them related to each other.",
+      "associated_diagram_ids": [
+        "p40_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "The venn diagram would be as follows",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Mobile phones and laptops are separate items, but both fall under Electronic devices.",
+      "associated_diagram_ids": [
+        "p40_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "The venn diagram would be as follows",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Branches and root both are different, but both are the parts of a tree.",
+      "associated_diagram_ids": [
+        "p40_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "Lion and fox both are carnivorous, but both are different.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Lion and Fox are separate groups, both contained within Carnivorous.",
+      "associated_diagram_ids": [
+        "p40_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "As some politicians may be poets and vice-versa. Some politicians may be women and vice-versa. No poet can be women as a women poet is called poetess.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Politicians overlaps with Poets and Women, but Poets and Women do not overlap.",
+      "associated_diagram_ids": [
+        "p40_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "Cement is different from bricks, but both are building materials.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Cement and Bricks are disjoint sets inside Building material.",
+      "associated_diagram_ids": [
+        "p40_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "Zebra is a grass eating animal, but lion is carnivorous.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Zebra is inside Grass eating animal, while Lions is a separate circle.",
+      "associated_diagram_ids": [
+        "p40_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "All fathers must be males. Some males may be advocates and vice-versa. Some fathers may be advocates and vice-versa.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Fathers are entirely within Males. Advocates overlaps with both Fathers and Males.",
+      "associated_diagram_ids": [
+        "p40_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "To depict the required part, the figure should show the region common to all the three diagrams, i.e., E shows literate males, who are doctors.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Region E is common to all three diagrams.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "To depict the required part, the figure should show the region common to only rectangle i.e. C. C shows males, who are neither doctor nor literate.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Region C is exclusively in the rectangle.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "Total number of girls having MBA degree = 29 + 18 = 47.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Summing the corresponding regions: 29 + 18 = 47.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "29 + 18 = 47"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "According to the given diagram, Number of rural people either farmer or rich, but not both = 14 + 22 = 36.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Calculation: 14 + 22 = 36.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "14 + 22 = 36"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "The venn diagram would be as follows",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Teachers and pilots are entirely different, but both are human beings.",
+      "associated_diagram_ids": [
+        "p40_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "The venn diagram would be as follows",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Orange is a fruit, but sweet is different from fruits and orange.",
+      "associated_diagram_ids": [
+        "p40_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "Best representation of given classes by venn diagram,",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Computer hardware includes Monitor and Keyboard, while Operating system is distinct.",
+      "associated_diagram_ids": [
+        "p40_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "Best representation of gives classes by venn-diagram,",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Sister and Mother overlap, while Brother is disjoint.",
+      "associated_diagram_ids": [
+        "p40_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "Since number '5' is common in rectangle, circle and triangle, therefore hospital management should choose number '5'.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Number '5' is situated at the intersection of rectangle, circle, and triangle.",
+      "associated_diagram_ids": [
+        "p40_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "Trained unmarried nurses in the hospital is represented by number '4'.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Number '4' lies inside Rectangle and Circle, but outside Triangle.",
+      "associated_diagram_ids": [
+        "p40_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "Number '7' represents married nurses in the hospital.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Number '7' is inside Triangle and Rectangle.",
+      "associated_diagram_ids": [
+        "p40_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": null,
+      "question_text": "Number '7' represents married, but untrained nurses in the hospitals.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Number '7' lies inside Triangle and Rectangle, but outside Circle.",
+      "associated_diagram_ids": [
+        "p40_d14"
+      ],
+      "math_latex": []
+    }
+  ]
+}

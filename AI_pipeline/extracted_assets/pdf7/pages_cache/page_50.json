@@ -1,0 +1,83 @@
+{
+  "page_number": 50,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_50.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 07 Simplification of Numerical Expressions\n\nJNV Syllabus | Simplification | Approximation\n\nSimplification\nWhen addition, subtraction, multiplication and division come together in an expression, we simplify it.\nIn order to simplify an arithmetic expression we must follow the rule of VBODMAS.\n\nVBODMAS Rule\nThe operations have to be carried out in the order in which they appear in the word 'VBODMAS', where\nOrder of solving\nV -> Vinculum Bar (-)\nB -> Bracket [], {}, ()\nO -> Of (x)\nD -> Division (÷)\nM -> Multiplication (x)\nA -> Addition (+)\nS -> Subtraction (-)\n\nIn brackets\n- -> Bar bracket\n() -> Circular bracket\n{} -> Curly bracket\n[] -> Square bracket\n\n'Of' means multiplication but is operated even before division.\nIf there is no sign between a number and bracket, it indicates multiplication. e.g., 5(4 + 2) = 5 x 6 = 30\n\nEx. 1 Simplify 4/9 x 18/5 ÷ 24/5.\n(a) 1/4 (b) 2/3 (c) 1/3 (d) 7/6\nSol. (c) 4/9 x 18/5 ÷ 24/5 = 4/9 x 18/5 x 5/24 = 1/3 [using BODMAS]\n\nEx. 2 Simplify [2/5 + 1/7] ÷ [1/5 - 1/8] - 5/21\n(a) 8 (b) 7 (c) 9 (d) 10\nSol. (b) [2/5 + 1/7] ÷ [1/5 - 1/8] - 5/21\n= [ (14 + 5)/35 ] ÷ [ (8 - 5)/40 ] - 5/21 = 19/35 ÷ 3/40 - 5/21\n= 19/35 x 40/3 - 5/21 = 152/21 - 5/21 = 147/21 = 7 [using BODMAS]\n\nEx. 3 Simplify ( (5 + 5 x 5) / (5 x 5 + 5) ) x ( (1/5 ÷ 1/5 of 1/5) / (1/5 of 1/5 ÷ 1/5) )\n(a) 25 (b) 26 (c) 22 (d) 28\nSol. (a) ( (5 + 5 x 5) / (5 x 5 + 5) ) x ( (1/5 ÷ 1/5 of 1/5) / (1/5 of 1/5 ÷ 1/5) )\n= ( (5 + 25) / (25 + 5) ) x ( (1/5 ÷ (1/5 x 1/5)) / ((1/5 x 1/5) ÷ 1/5) ) [using BODMAS]\n= (30/30) x ( (1/5 ÷ 1/25) / (1/25 ÷ 1/5) ) = 1 x ( (1/5 x 25/1) / (1/25 x 5/1) ) = 1 x ( 5 / (1/5) ) = 5 x 5/1 = 25",
+  "math_latex": [
+    "5(4 + 2) = 5 \\times 6 = 30",
+    "\\frac{4}{9} \\times \\frac{18}{5} \\div \\frac{24}{5}",
+    "\\frac{1}{4}",
+    "\\frac{2}{3}",
+    "\\frac{1}{3}",
+    "\\frac{7}{6}",
+    "\\frac{4}{9} \\times \\frac{18}{5} \\div \\frac{24}{5} = \\frac{4}{9} \\times \\frac{18}{5} \\times \\frac{5}{24} = \\frac{1}{3}",
+    "\\left[\\frac{2}{5} + \\frac{1}{7}\\right] \\div \\left[\\frac{1}{5} - \\frac{1}{8}\\right] - \\frac{5}{21}",
+    "\\left[\\frac{14 + 5}{35}\\right] \\div \\left[\\frac{8 - 5}{40}\\right] - \\frac{5}{21} = \\frac{19}{35} \\div \\frac{3}{40} - \\frac{5}{21} = \\frac{19}{35} \\times \\frac{40}{3} - \\frac{5}{21} = \\frac{152}{21} - \\frac{5}{21} = \\frac{147}{21} = 7",
+    "\\left(\\frac{5 + 5 \\times 5}{5 \\times 5 + 5}\\right) \\times \\frac{\\frac{1}{5} \\div \\frac{1}{5} \\text{ of } \\frac{1}{5}}{\\frac{1}{5} \\text{ of } \\frac{1}{5} \\div \\frac{1}{5}}",
+    "\\left(\\frac{5 + 25}{25 + 5}\\right) \\times \\frac{\\frac{1}{5} \\div \\left(\\frac{1}{5} \\times \\frac{1}{5}\\right)}{\\left(\\frac{1}{5} \\times \\frac{1}{5}\\right) \\div \\frac{1}{5}}",
+    "\\left(\\frac{30}{30}\\right) \\times \\frac{\\frac{1}{5} \\div \\frac{1}{25}}{\\frac{1}{25} \\div \\frac{1}{5}} = 1 \\times \\frac{\\frac{1}{5} \\times \\frac{25}{1}}{\\frac{1}{25} \\times \\frac{5}{1}} = 1 \\times \\frac{5}{\\frac{1}{5}} = 5 \\times \\frac{5}{1} = 25"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $\\frac{4}{9} \\times \\frac{18}{5} \\div \\frac{24}{5}$.",
+      "options": {
+        "a": "$\\frac{1}{4}$",
+        "b": "$\\frac{2}{3}$",
+        "c": "$\\frac{1}{3}$",
+        "d": "$\\frac{7}{6}$"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Sol. (c) $\\frac{4}{9} \\times \\frac{18}{5} \\div \\frac{24}{5} = \\frac{4}{9} \\times \\frac{18}{5} \\times \\frac{5}{24} = \\frac{1}{3}$ [using BODMAS]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{4}{9} \\times \\frac{18}{5} \\div \\frac{24}{5}",
+        "\\frac{1}{4}",
+        "\\frac{2}{3}",
+        "\\frac{1}{3}",
+        "\\frac{7}{6}",
+        "\\frac{4}{9} \\times \\frac{18}{5} \\div \\frac{24}{5} = \\frac{4}{9} \\times \\frac{18}{5} \\times \\frac{5}{24} = \\frac{1}{3}"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $\\left[\\frac{2}{5} + \\frac{1}{7}\\right] \\div \\left[\\frac{1}{5} - \\frac{1}{8}\\right] - \\frac{5}{21}$",
+      "options": {
+        "a": "8",
+        "b": "7",
+        "c": "9",
+        "d": "10"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) $\\left[\\frac{2}{5} + \\frac{1}{7}\\right] \\div \\left[\\frac{1}{5} - \\frac{1}{8}\\right] - \\frac{5}{21} = \\left[\\frac{14 + 5}{35}\\right] \\div \\left[\\frac{8 - 5}{40}\\right] - \\frac{5}{21} = \\frac{19}{35} \\div \\frac{3}{40} - \\frac{5}{21} = \\frac{19}{35} \\times \\frac{40}{3} - \\frac{5}{21} = \\frac{152}{21} - \\frac{5}{21} = \\frac{147}{21} = 7$ [using BODMAS]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\left[\\frac{2}{5} + \\frac{1}{7}\\right] \\div \\left[\\frac{1}{5} - \\frac{1}{8}\\right] - \\frac{5}{21}",
+        "\\left[\\frac{14 + 5}{35}\\right] \\div \\left[\\frac{8 - 5}{40}\\right] - \\frac{5}{21} = \\frac{19}{35} \\div \\frac{3}{40} - \\frac{5}{21} = \\frac{19}{35} \\times \\frac{40}{3} - \\frac{5}{21} = \\frac{152}{21} - \\frac{5}{21} = \\frac{147}{21} = 7"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $\\left(\\frac{5 + 5 \\times 5}{5 \\times 5 + 5}\\right) \\times \\frac{\\frac{1}{5} \\div \\frac{1}{5} \\text{ of } \\frac{1}{5}}{\\frac{1}{5} \\text{ of } \\frac{1}{5} \\div \\frac{1}{5}}$",
+      "options": {
+        "a": "25",
+        "b": "26",
+        "c": "22",
+        "d": "28"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (a) $\\left(\\frac{5 + 5 \\times 5}{5 \\times 5 + 5}\\right) \\times \\frac{\\frac{1}{5} \\div \\frac{1}{5} \\text{ of } \\frac{1}{5}}{\\frac{1}{5} \\text{ of } \\frac{1}{5} \\div \\frac{1}{5}} = \\left(\\frac{5 + 25}{25 + 5}\\right) \\times \\frac{\\frac{1}{5} \\div \\left(\\frac{1}{5} \\times \\frac{1}{5}\\right)}{\\left(\\frac{1}{5} \\times \\frac{1}{5}\\right) \\div \\frac{1}{5}} = \\left(\\frac{30}{30}\\right) \\times \\frac{\\frac{1}{5} \\div \\frac{1}{25}}{\\frac{1}{25} \\div \\frac{1}{5}} = 1 \\times \\frac{\\frac{1}{5} \\times \\frac{25}{1}}{\\frac{1}{25} \\times \\frac{5}{1}} = 1 \\times \\frac{5}{\\frac{1}{5}} = 5 \\times \\frac{5}{1} = 25$ [using BODMAS]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\left(\\frac{5 + 5 \\times 5}{5 \\times 5 + 5}\\right) \\times \\frac{\\frac{1}{5} \\div \\frac{1}{5} \\text{ of } \\frac{1}{5}}{\\frac{1}{5} \\text{ of } \\frac{1}{5} \\div \\frac{1}{5}}",
+        "\\left(\\frac{5 + 25}{25 + 5}\\right) \\times \\frac{\\frac{1}{5} \\div \\left(\\frac{1}{5} \\times \\frac{1}{5}\\right)}{\\left(\\frac{1}{5} \\times \\frac{1}{5}\\right) \\div \\frac{1}{5}}",
+        "\\left(\\frac{30}{30}\\right) \\times \\frac{\\frac{1}{5} \\div \\frac{1}{25}}{\\frac{1}{25} \\div \\frac{1}{5}} = 1 \\times \\frac{\\frac{1}{5} \\times \\frac{25}{1}}{\\frac{1}{25} \\times \\frac{5}{1}} = 1 \\times \\frac{5}{\\frac{1}{5}} = 5 \\times \\frac{5}{1} = 25"
+      ]
+    }
+  ]
+}

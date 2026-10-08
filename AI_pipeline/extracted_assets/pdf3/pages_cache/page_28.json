@@ -1,0 +1,296 @@
+{
+  "page_number": 28,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_28.png",
+  "page_type": "mixed",
+  "raw_text": "Clock and Calendar / 73\n\nRMS PYQs\n\n22. If day after tomorrow is Tuesday, then what day of the week will it be on 2 days after the day after tomorrow?\n(a) Monday (b) Wednesday\n(c) Saturday (d) Thursday\n\n23. If Tuesday falls 3 days after today, then what day of the week was it on 4 days before yesterday?\n(a) Monday (b) Tuesday\n(c) Wednesday (d) Sunday\n\n24. Satish read a book on Sunday. Sudha read that book one day prior to Anil but 4 days after Satish. On which day did Anil read the book?\n(a) Friday (b) Thursday\n(c) Tuesday (d) Saturday\n\n25. Rajat correctly remembers that his mother's birthday is not after 18th of June. His sister correctly remembers that their mother's birthday is before 20th June but after 17th June. On which day in April was definitely their mother's birthday?\n(a) 17th (b) 19th\n(c) 18th (d) 17th or 18th\n\n26. A day after tomorrow is Sunday. Then, what is the day before yesterday? RMS 2024\n(a) Wednesday (b) Thursday (c) Tuesday (d) Friday\n\n27. Anil reached at a place on Friday. He came to know that he had reached there 3 days earlier. If he reached on Sunday, then now he could be late or earlier. RMS 2023\n(a) before 1 day (b) after 1 day\n(c) after 2 days (d) before 2 days\n\n28. Rahul put his time piece on the table in such a way that at 6 pm the hour hand points to North, then in which direction will the minute hand point at 9 : 15 pm? RMS 2023\n(a) East (b) South (c) North (d) West\n\n29. A clock shows time 7 : 30 hr. If the minute needle shows the West, then what will be direction of the hour needle? RMS 2023\n(a) North (b) N-E (c) N-W (d) S/W\n\n30. How many leap years do 300 yr have? RMS 2021\n(a) 75 yr (b) 74 yr (c) 72 yr (d) 73 yr\n\nRight Answers\n1 (d) 2 (a) 3 (c) 4 (a) 5 (c) 6 (d) 7 (d) 8 (c) 9 (a) 10 (a)\n11 (c) 12 (c) 13 (b) 14 (a) 15 (c) 16 (b) 17 (d) 18 (a) 19 (a) 20 (a)\n21 (a) 22 (d) 23 (a) 24 (a) 25 (c) 26 (a) 27 (a) 28 (d) 29 (c) 30 (c)\n\nHints & Solutions\n\n1. (d) The hands of the clock point in opposite directions (in the same straight line) 11 times in every 12 h. However, in between 5 - 7, they point opposite to each other only once at 6 O' clock.\nHence, there are 22 instances, where they point opposite to each other.\n\n2. (a) ∵ Angle traced by hour hand in 1 min = (1/2)°\n∴ Angle traced by hour hand in 15 min = 15 × (1/2)° = 7.5°\n\n3. (c) As, we know that, hands of a clock coincide once in every hour but between 11 O'clock and 1 O'clock, they coincide only once. Therefore, the hands of a clock coincide 11 times in every 12 h.\nHence, they will coincide (11 × 2) = 22 times in 24 h.\n\n4. (a) According to the question, we have\nTherefore, the direction of minute needle at 2:45 is given below.\nHence, the minute needle points towards 'North' direction.\n\n5. (c) Manoj reached the bus stop at 8 : 40 am. He left his home at 8 : 40 - 10 min = 8 : 30 am. He left 15 min earlier than usual, so his actual time of leaving home is 8 : 30 am + 15 min = 8 : 45 am",
+  "math_latex": [
+    "1\\text{ min} = \\left(\\frac{1}{2}\\right)^\\circ",
+    "15 \\times \\frac{1}{2}^\\circ = 7.5^\\circ",
+    "(11 \\times 2) = 22",
+    "8:40 - 10\\text{ min} = 8:30\\text{ am}",
+    "8:30\\text{ am} + 15\\text{ min} = 8:45\\text{ am}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "rows": [
+        [
+          "(d)",
+          "(a)",
+          "(c)",
+          "(a)",
+          "(c)",
+          "(d)",
+          "(d)",
+          "(c)",
+          "(a)",
+          "(a)"
+        ],
+        [
+          "(c)",
+          "(c)",
+          "(b)",
+          "(a)",
+          "(c)",
+          "(b)",
+          "(d)",
+          "(a)",
+          "(a)",
+          "(a)"
+        ],
+        [
+          "(a)",
+          "(d)",
+          "(a)",
+          "(a)",
+          "(c)",
+          "(a)",
+          "(a)",
+          "(d)",
+          "(c)",
+          "(c)"
+        ]
+      ],
+      "markdown": "| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|\n| (d) | (a) | (c) | (a) | (c) | (d) | (d) | (c) | (a) | (a) |\n| (c) | (c) | (b) | (a) | (c) | (b) | (d) | (a) | (a) | (a) |\n| (a) | (d) | (a) | (a) | (c) | (a) | (a) | (d) | (c) | (c) |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p28_d1",
+      "bounding_box_norm": [
+        764,
+        472,
+        864,
+        617
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Clock face diagram showing cardinal direction mapping: 12 is E, 6 is W, 9 is N, 3 is S. Hour hand points at 2, minute hand points at 7."
+    },
+    {
+      "diagram_id": "p28_d2",
+      "bounding_box_norm": [
+        642,
+        771,
+        741,
+        939
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Clock face diagram showing cardinal direction mapping at 2:45: 12 is E, 6 is W, 9 is N, 3 is S. Minute hand points to 9 (North)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "22",
+      "section_or_subject": "General Intelligence",
+      "question_text": "If day after tomorrow is Tuesday, then what day of the week will it be on 2 days after the day after tomorrow?",
+      "options": {
+        "a": "Monday",
+        "b": "Wednesday",
+        "c": "Saturday",
+        "d": "Thursday"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "General Intelligence",
+      "question_text": "If Tuesday falls 3 days after today, then what day of the week was it on 4 days before yesterday?",
+      "options": {
+        "a": "Monday",
+        "b": "Tuesday",
+        "c": "Wednesday",
+        "d": "Sunday"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Satish read a book on Sunday. Sudha read that book one day prior to Anil but 4 days after Satish. On which day did Anil read the book?",
+      "options": {
+        "a": "Friday",
+        "b": "Thursday",
+        "c": "Tuesday",
+        "d": "Saturday"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Rajat correctly remembers that his mother's birthday is not after 18th of June. His sister correctly remembers that their mother's birthday is before 20th June but after 17th June. On which day in April was definitely their mother's birthday?",
+      "options": {
+        "a": "17th",
+        "b": "19th",
+        "c": "18th",
+        "d": "17th or 18th"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "General Intelligence",
+      "question_text": "A day after tomorrow is Sunday. Then, what is the day before yesterday?",
+      "options": {
+        "a": "Wednesday",
+        "b": "Thursday",
+        "c": "Tuesday",
+        "d": "Friday"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Anil reached at a place on Friday. He came to know that he had reached there 3 days earlier. If he reached on Sunday, then now he could be late or earlier.",
+      "options": {
+        "a": "before 1 day",
+        "b": "after 1 day",
+        "c": "after 2 days",
+        "d": "before 2 days"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Rahul put his time piece on the table in such a way that at 6 pm the hour hand points to North, then in which direction will the minute hand point at 9 : 15 pm?",
+      "options": {
+        "a": "East",
+        "b": "South",
+        "c": "North",
+        "d": "West"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "General Intelligence",
+      "question_text": "A clock shows time 7 : 30 hr. If the minute needle shows the West, then what will be direction of the hour needle?",
+      "options": {
+        "a": "North",
+        "b": "N-E",
+        "c": "N-W",
+        "d": "S/W"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "General Intelligence",
+      "question_text": "How many leap years do 300 yr have?",
+      "options": {
+        "a": "75 yr",
+        "b": "74 yr",
+        "c": "72 yr",
+        "d": "73 yr"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "The hands of the clock point in opposite directions (in the same straight line) 11 times in every 12 h. However, in between 5 - 7, they point opposite to each other only once at 6 O' clock.\nHence, there are 22 instances, where they point opposite to each other.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "∵ Angle traced by hour hand in 1 min = (1/2)°\n∴ Angle traced by hour hand in 15 min = 15 × (1/2)° = 7.5°",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ min} = \\left(\\frac{1}{2}\\right)^\\circ",
+        "15 \\times \\frac{1}{2}^\\circ = 7.5^\\circ"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "As, we know that, hands of a clock coincide once in every hour but between 11 O'clock and 1 O'clock, they coincide only once. Therefore, the hands of a clock coincide 11 times in every 12 h.\nHence, they will coincide (11 × 2) = 22 times in 24 h.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(11 \\times 2) = 22"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question, we have\nTherefore, the direction of minute needle at 2:45 is given below.\nHence, the minute needle points towards 'North' direction.",
+      "associated_diagram_ids": [
+        "p28_d1",
+        "p28_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Manoj reached the bus stop at 8 : 40 am. He left his home at 8 : 40 - 10 min = 8 : 30 am. He left 15 min earlier than usual, so his actual time of leaving home is 8 : 30 am + 15 min = 8 : 45 am",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8:40 - 10\\text{ min} = 8:30\\text{ am}",
+        "8:30\\text{ am} + 15\\text{ min} = 8:45\\text{ am}"
+      ]
+    }
+  ]
+}

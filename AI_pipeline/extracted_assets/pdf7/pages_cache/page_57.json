@@ -1,0 +1,285 @@
+{
+  "page_number": 57,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_57.png",
+  "page_type": "solutions",
+  "raw_text": "Simplification of Numerical Expressions\n67\n\n17. (b) 2(12 - 3) + 4(10 - 7) = 2 × 9 + 4 × 3\n= 18 + 12 = 30\n\n18. (d) 1111 + 111 + 11 + 11 = ? ⇒ ? = 1244\n\n19. (a) 9732 - 6212 - 3121 = ?\n⇒ 9732 - 9333 = ?\n⇒ ? = 399\n\n20. (b) 8324 + 6321 - 9732 = ?\n⇒ 14645 - 9732 = ?\n∴ ? = 4913\n\n21. (b) 7 + 2 ÷ 2 + 4 × 1 + 2 - 7\n= 7 + 2 × 1/2 + 4 + 2 - 7\n= 7 + 1 + 4 + 2 - 7\n= 14 - 7 = 7\n\n22. (a) 15 - 2 + 4 ÷ 1/2 × 8 = ?\n⇒ ? = 15 - 2 + 4 × 2 × 8\n⇒ ? = 15 - 2 + 64\n⇒ ? = 77\n\n23. (d) 7/40 ÷ 9/4 × 24/7\n= 7/40 × 4/9 × 24/7\n= 24 / (10 × 9) = 4/15\n\n24. (a) 171 ÷ 19 + 8 × 4 = 171 × 1/19 + 32 = 9 + 32 = 41\n\n25. (b) 8 ÷ 3 + 4 ÷ 2 + 5 - 6 = 8/3 + 2 + 5 - 6\n= 8/3 + 7 - 6 = 8/3 + 1\n= (8 + 3)/3 = 11/3 = 3 2/3\n\n26. (c) 6/5 × 3/2 ÷ 4/8 - 2/3 + 1/5 = ?\n⇒ ? = 6/5 × 3/2 × 8/4 - 2/3 + 1/5\n⇒ ? = 18/5 - 2/3 + 1/5\n⇒ ? = (54 - 10 + 3)/15\n⇒ ? = (57 - 10)/15\n⇒ ? = 47/15\n⇒ ? = 3 2/15\n\n27. (c) 3/8 × 4/2 × 5/3 ÷ 15/9 = ?\n⇒ 3/8 × 4/2 × 5/3 × 9/15 = ?\n⇒ ? = 3/8 × 2/1 × 5/3 × 9/15 = 3/4\n\n28. (a) ? / (25 × 12) = 52.45\n⇒ ? = 52.45 × 25 × 12\n⇒ ? = 15735\n\n29. (c) [{(6 ÷ 2) × 3} × 2] = [{3 × 3} × 2] = [9 × 2] = 18\n\n30. (b) ? = 8 2/3 × 7 3/4 ÷ 4 2/5 = 26/3 × 31/4 ÷ 22/5\n= 26/3 × 31/4 × 5/22\n= 2015/132 = 15 35/132\n\n31. (d) 21 × 7 + 25 ÷ 5 - 24 × 1/8 = 147 + 25 × 1/5 - 3\n= 147 + 5 - 3 = 149\n\n32. (d) ? = ((3 + 3 + 3 + 3) ÷ 3) / ((5 + 5 + 5 + 5) ÷ 5)\n⇒ ? = (12 ÷ 3) / (20 ÷ 5) = 4/4 = 1\n\n33. (c) 35 - [23 - {19 - (15 - ?)}] = 12 × 2 + 1/2\n⇒ 35 - [23 - {19 - 15 + ?}] = 12 × 2 × 2\n⇒ 35 - [23 - 4 - ?] = 48\n⇒ 35 - 19 + ? = 48\n⇒ ? = 48 - 16\n⇒ ? = 32\n\n34. (d) 12 × 7 + 25 ÷ 5 - 24 × 1/3\n= 84 + 25 × 1/5 - 8\n= 84 + 5 - 8 = 81\n\n35. (c) 7/36 ÷ 5/12 × 25/14 = 7/36 × 12/5 × 25/14 = 5/6\n\n36. (d) 162 ÷ 18 + 9 × 6 = 162 × 1/18 + 54\n= 9 + 54 = 63\n\n37. (a) 4 1/6 ÷ 2 1/8 of 1/6 - 4 1/6 of 2/17\n= 25/6 ÷ (17/8 × 1/6) - (25/6 × 2/17)",
+  "math_latex": [
+    "2(12 - 3) + 4(10 - 7) = 2 \\times 9 + 4 \\times 3 = 18 + 12 = 30",
+    "1111 + 111 + 11 + 11 = ? \\Rightarrow ? = 1244",
+    "9732 - 6212 - 3121 = ? \\Rightarrow 9732 - 9333 = ? \\Rightarrow ? = 399",
+    "8324 + 6321 - 9732 = ? \\Rightarrow 14645 - 9732 = ? \\therefore ? = 4913",
+    "7 + 2 \\div 2 + 4 \\times 1 + 2 - 7 = 7 + 2 \\times \\frac{1}{2} + 4 + 2 - 7 = 7 + 1 + 4 + 2 - 7 = 14 - 7 = 7",
+    "15 - 2 + 4 \\div \\frac{1}{2} \\times 8 = ? \\Rightarrow ? = 15 - 2 + 4 \\times 2 \\times 8 \\Rightarrow ? = 15 - 2 + 64 \\Rightarrow ? = 77",
+    "\\frac{7}{40} \\div \\frac{9}{4} \\times \\frac{24}{7} = \\frac{7}{40} \\times \\frac{4}{9} \\times \\frac{24}{7} = \\frac{24}{10 \\times 9} = \\frac{4}{15}",
+    "171 \\div 19 + 8 \\times 4 = 171 \\times \\frac{1}{19} + 32 = 9 + 32 = 41",
+    "8 \\div 3 + 4 \\div 2 + 5 - 6 = \\frac{8}{3} + 2 + 5 - 6 = \\frac{8}{3} + 7 - 6 = \\frac{8}{3} + 1 = \\frac{8 + 3}{3} = \\frac{11}{3} = 3\\frac{2}{3}",
+    "\\frac{6}{5} \\times \\frac{3}{2} \\div \\frac{4}{8} - \\frac{2}{3} + \\frac{1}{5} = ? \\Rightarrow ? = \\frac{6}{5} \\times \\frac{3}{2} \\times \\frac{8}{4} - \\frac{2}{3} + \\frac{1}{5} \\Rightarrow ? = \\frac{18}{5} - \\frac{2}{3} + \\frac{1}{5} \\Rightarrow ? = \\frac{54 - 10 + 3}{15} \\Rightarrow ? = \\frac{57 - 10}{15} \\Rightarrow ? = \\frac{47}{15} \\Rightarrow ? = 3\\frac{2}{15}",
+    "\\frac{3}{8} \\times \\frac{4}{2} \\times \\frac{5}{3} \\div \\frac{15}{9} = ? \\Rightarrow \\frac{3}{8} \\times \\frac{4}{2} \\times \\frac{5}{3} \\times \\frac{9}{15} = ? \\Rightarrow ? = \\frac{3}{8} \\times \\frac{2}{1} \\times \\frac{5}{3} \\times \\frac{9}{15} = \\frac{3}{4}",
+    "\\frac{?}{25 \\times 12} = 52.45 \\Rightarrow ? = 52.45 \\times 25 \\times 12 \\Rightarrow ? = 15735",
+    "[\\{(6 \\div 2) \\times 3\\} \\times 2] = [\\{3 \\times 3\\} \\times 2] = [9 \\times 2] = 18",
+    "? = 8\\frac{2}{3} \\times 7\\frac{3}{4} \\div 4\\frac{2}{5} = \\frac{26}{3} \\times \\frac{31}{4} \\div \\frac{22}{5} = \\frac{26}{3} \\times \\frac{31}{4} \\times \\frac{5}{22} = \\frac{2015}{132} = 15\\frac{35}{132}",
+    "21 \\times 7 + 25 \\div 5 - 24 \\times \\frac{1}{8} = 147 + 25 \\times \\frac{1}{5} - 3 = 147 + 5 - 3 = 149",
+    "? = \\frac{(3 + 3 + 3 + 3) \\div 3}{(5 + 5 + 5 + 5) \\div 5} \\Rightarrow ? = \\frac{12 \\div 3}{20 \\div 5} = \\frac{4}{4} = 1",
+    "35 - [23 - \\{19 - (15 - ?)\\}] = 12 \\times 2 + \\frac{1}{2} \\Rightarrow 35 - [23 - \\{19 - 15 + ?\\}] = 12 \\times 2 \\times 2 \\Rightarrow 35 - [23 - 4 - ?] = 48 \\Rightarrow 35 - 19 + ? = 48 \\Rightarrow ? = 48 - 16 \\Rightarrow ? = 32",
+    "12 \\times 7 + 25 \\div 5 - 24 \\times \\frac{1}{3} = 84 + 25 \\times \\frac{1}{5} - 8 = 84 + 5 - 8 = 81",
+    "\\frac{7}{36} \\div \\frac{5}{12} \\times \\frac{25}{14} = \\frac{7}{36} \\times \\frac{12}{5} \\times \\frac{25}{14} = \\frac{5}{6}",
+    "162 \\div 18 + 9 \\times 6 = 162 \\times \\frac{1}{18} + 54 = 9 + 54 = 63",
+    "4\\frac{1}{6} \\div 2\\frac{1}{8} \\text{ of } \\frac{1}{6} - 4\\frac{1}{6} \\text{ of } \\frac{2}{17} = \\frac{25}{6} \\div \\left(\\frac{17}{8} \\times \\frac{1}{6}\\right) - \\left(\\frac{25}{6} \\times \\frac{2}{17}\\right)"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "2(12 - 3) + 4(10 - 7) = ?",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) 2(12 - 3) + 4(10 - 7) = 2 × 9 + 4 × 3 = 18 + 12 = 30",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2(12 - 3) + 4(10 - 7) = 2 \\times 9 + 4 \\times 3 = 18 + 12 = 30"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "1111 + 111 + 11 + 11 = ?",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) 1111 + 111 + 11 + 11 = ? ⇒ ? = 1244",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1111 + 111 + 11 + 11 = ? \\Rightarrow ? = 1244"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "9732 - 6212 - 3121 = ?",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) 9732 - 6212 - 3121 = ?\n⇒ 9732 - 9333 = ?\n⇒ ? = 399",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9732 - 6212 - 3121 = ? \\Rightarrow 9732 - 9333 = ? \\Rightarrow ? = 399"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "8324 + 6321 - 9732 = ?",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) 8324 + 6321 - 9732 = ?\n⇒ 14645 - 9732 = ?\n∴ ? = 4913",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8324 + 6321 - 9732 = ? \\Rightarrow 14645 - 9732 = ? \\therefore ? = 4913"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "7 + 2 ÷ 2 + 4 × 1 + 2 - 7 = ?",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) 7 + 2 ÷ 2 + 4 × 1 + 2 - 7\n= 7 + 2 × 1/2 + 4 + 2 - 7\n= 7 + 1 + 4 + 2 - 7\n= 14 - 7 = 7",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 + 2 \\div 2 + 4 \\times 1 + 2 - 7 = 7 + 2 \\times \\frac{1}{2} + 4 + 2 - 7 = 7 + 1 + 4 + 2 - 7 = 14 - 7 = 7"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "15 - 2 + 4 ÷ 1/2 × 8 = ?",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) 15 - 2 + 4 ÷ 1/2 × 8 = ?\n⇒ ? = 15 - 2 + 4 × 2 × 8\n⇒ ? = 15 - 2 + 64\n⇒ ? = 77",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 - 2 + 4 \\div \\frac{1}{2} \\times 8 = ? \\Rightarrow ? = 15 - 2 + 4 \\times 2 \\times 8 \\Rightarrow ? = 15 - 2 + 64 \\Rightarrow ? = 77"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "7/40 ÷ 9/4 × 24/7 = ?",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) 7/40 ÷ 9/4 × 24/7\n= 7/40 × 4/9 × 24/7\n= 24 / (10 × 9) = 4/15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{7}{40} \\div \\frac{9}{4} \\times \\frac{24}{7} = \\frac{7}{40} \\times \\frac{4}{9} \\times \\frac{24}{7} = \\frac{24}{10 \\times 9} = \\frac{4}{15}"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "171 ÷ 19 + 8 × 4 = ?",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) 171 ÷ 19 + 8 × 4 = 171 × 1/19 + 32 = 9 + 32 = 41",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "171 \\div 19 + 8 \\times 4 = 171 \\times \\frac{1}{19} + 32 = 9 + 32 = 41"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "8 ÷ 3 + 4 ÷ 2 + 5 - 6 = ?",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) 8 ÷ 3 + 4 ÷ 2 + 5 - 6 = 8/3 + 2 + 5 - 6\n= 8/3 + 7 - 6 = 8/3 + 1\n= (8 + 3)/3 = 11/3 = 3 2/3",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 \\div 3 + 4 \\div 2 + 5 - 6 = \\frac{8}{3} + 2 + 5 - 6 = \\frac{8}{3} + 7 - 6 = \\frac{8}{3} + 1 = \\frac{8 + 3}{3} = \\frac{11}{3} = 3\\frac{2}{3}"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "6/5 × 3/2 ÷ 4/8 - 2/3 + 1/5 = ?",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) 6/5 × 3/2 ÷ 4/8 - 2/3 + 1/5 = ?\n⇒ ? = 6/5 × 3/2 × 8/4 - 2/3 + 1/5\n⇒ ? = 18/5 - 2/3 + 1/5\n⇒ ? = (54 - 10 + 3)/15\n⇒ ? = (57 - 10)/15\n⇒ ? = 47/15\n⇒ ? = 3 2/15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{6}{5} \\times \\frac{3}{2} \\div \\frac{4}{8} - \\frac{2}{3} + \\frac{1}{5} = ? \\Rightarrow ? = \\frac{6}{5} \\times \\frac{3}{2} \\times \\frac{8}{4} - \\frac{2}{3} + \\frac{1}{5} \\Rightarrow ? = \\frac{18}{5} - \\frac{2}{3} + \\frac{1}{5} \\Rightarrow ? = \\frac{54 - 10 + 3}{15} \\Rightarrow ? = \\frac{57 - 10}{15} \\Rightarrow ? = \\frac{47}{15} \\Rightarrow ? = 3\\frac{2}{15}"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "3/8 × 4/2 × 5/3 ÷ 15/9 = ?",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) 3/8 × 4/2 × 5/3 ÷ 15/9 = ?\n⇒ 3/8 × 4/2 × 5/3 × 9/15 = ?\n⇒ ? = 3/8 × 2/1 × 5/3 × 9/15 = 3/4",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{8} \\times \\frac{4}{2} \\times \\frac{5}{3} \\div \\frac{15}{9} = ? \\Rightarrow \\frac{3}{8} \\times \\frac{4}{2} \\times \\frac{5}{3} \\times \\frac{9}{15} = ? \\Rightarrow ? = \\frac{3}{8} \\times \\frac{2}{1} \\times \\frac{5}{3} \\times \\frac{9}{15} = \\frac{3}{4}"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "? / (25 × 12) = 52.45",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) ? / (25 × 12) = 52.45\n⇒ ? = 52.45 × 25 × 12\n⇒ ? = 15735",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{?}{25 \\times 12} = 52.45 \\Rightarrow ? = 52.45 \\times 25 \\times 12 \\Rightarrow ? = 15735"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "[{(6 ÷ 2) × 3} × 2] = ?",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) [{(6 ÷ 2) × 3} × 2] = [{3 × 3} × 2] = [9 × 2] = 18",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "[\\{(6 \\div 2) \\times 3\\} \\times 2] = [\\{3 \\times 3\\} \\times 2] = [9 \\times 2] = 18"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "? = 8 2/3 × 7 3/4 ÷ 4 2/5",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) ? = 8 2/3 × 7 3/4 ÷ 4 2/5 = 26/3 × 31/4 ÷ 22/5\n= 26/3 × 31/4 × 5/22\n= 2015/132 = 15 35/132",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? = 8\\frac{2}{3} \\times 7\\frac{3}{4} \\div 4\\frac{2}{5} = \\frac{26}{3} \\times \\frac{31}{4} \\div \\frac{22}{5} = \\frac{26}{3} \\times \\frac{31}{4} \\times \\frac{5}{22} = \\frac{2015}{132} = 15\\frac{35}{132}"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "21 × 7 + 25 ÷ 5 - 24 × 1/8 = ?",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) 21 × 7 + 25 ÷ 5 - 24 × 1/8 = 147 + 25 × 1/5 - 3\n= 147 + 5 - 3 = 149",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "21 \\times 7 + 25 \\div 5 - 24 \\times \\frac{1}{8} = 147 + 25 \\times \\frac{1}{5} - 3 = 147 + 5 - 3 = 149"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "? = ((3 + 3 + 3 + 3) ÷ 3) / ((5 + 5 + 5 + 5) ÷ 5)",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) ? = ((3 + 3 + 3 + 3) ÷ 3) / ((5 + 5 + 5 + 5) ÷ 5)\n⇒ ? = (12 ÷ 3) / (20 ÷ 5) = 4/4 = 1",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? = \\frac{(3 + 3 + 3 + 3) \\div 3}{(5 + 5 + 5 + 5) \\div 5} \\Rightarrow ? = \\frac{12 \\div 3}{20 \\div 5} = \\frac{4}{4} = 1"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "35 - [23 - {19 - (15 - ?)}] = 12 × 2 + 1/2",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) 35 - [23 - {19 - (15 - ?)}] = 12 × 2 + 1/2\n⇒ 35 - [23 - {19 - 15 + ?}] = 12 × 2 × 2\n⇒ 35 - [23 - 4 - ?] = 48\n⇒ 35 - 19 + ? = 48\n⇒ ? = 48 - 16\n⇒ ? = 32",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "35 - [23 - \\{19 - (15 - ?)\\}] = 12 \\times 2 + \\frac{1}{2} \\Rightarrow 35 - [23 - \\{19 - 15 + ?\\}] = 12 \\times 2 \\times 2 \\Rightarrow 35 - [23 - 4 - ?] = 48 \\Rightarrow 35 - 19 + ? = 48 \\Rightarrow ? = 48 - 16 \\Rightarrow ? = 32"
+      ]
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "12 × 7 + 25 ÷ 5 - 24 × 1/3 = ?",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) 12 × 7 + 25 ÷ 5 - 24 × 1/3\n= 84 + 25 × 1/5 - 8\n= 84 + 5 - 8 = 81",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 \\times 7 + 25 \\div 5 - 24 \\times \\frac{1}{3} = 84 + 25 \\times \\frac{1}{5} - 8 = 84 + 5 - 8 = 81"
+      ]
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mathematics",
+      "question_text": "7/36 ÷ 5/12 × 25/14 = ?",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) 7/36 ÷ 5/12 × 25/14 = 7/36 × 12/5 × 25/14 = 5/6",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{7}{36} \\div \\frac{5}{12} \\times \\frac{25}{14} = \\frac{7}{36} \\times \\frac{12}{5} \\times \\frac{25}{14} = \\frac{5}{6}"
+      ]
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Mathematics",
+      "question_text": "162 ÷ 18 + 9 × 6 = ?",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) 162 ÷ 18 + 9 × 6 = 162 × 1/18 + 54\n= 9 + 54 = 63",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "162 \\div 18 + 9 \\times 6 = 162 \\times \\frac{1}{18} + 54 = 9 + 54 = 63"
+      ]
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Mathematics",
+      "question_text": "4 1/6 ÷ 2 1/8 of 1/6 - 4 1/6 of 2/17 = ?",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) 4 1/6 ÷ 2 1/8 of 1/6 - 4 1/6 of 2/17\n= 25/6 ÷ (17/8 × 1/6) - (25/6 × 2/17)",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4\\frac{1}{6} \\div 2\\frac{1}{8} \\text{ of } \\frac{1}{6} - 4\\frac{1}{6} \\text{ of } \\frac{2}{17} = \\frac{25}{6} \\div \\left(\\frac{17}{8} \\times \\frac{1}{6}\\right) - \\left(\\frac{25}{6} \\times \\frac{2}{17}\\right)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Core
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# API
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+
+# Vector store / embeddings stack used by generation (optional at serve-time for read-only exams)
+qdrant-client>=1.7.0
+
+# MongoDB — generated papers & questions
+pymongo>=4.6.0

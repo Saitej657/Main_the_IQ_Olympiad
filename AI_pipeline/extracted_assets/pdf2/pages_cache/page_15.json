@@ -1,0 +1,362 @@
+{
+  "page_number": 15,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_15.png",
+  "page_type": "mixed",
+  "raw_text": "Ratio and Proportion (Unitary Method) / 45\n\nSol. (c) ∵ Number of chairs can be bought with ₹ 1530 = 15 chairs\n∴ Number of chairs can be bought with ₹ 1 = 15 / 1530\n∴ Number of chairs can be bought with ₹ 4590 = (15 / 1530) × 4590 = 45 chairs\n\nCheck Points\n1. Aman and Rohan share ₹ 9000 in the ratio 4 : 2. How much will each get?\nAman = .......... Rohan = ..........\n2. 15000 is divided among three friends in the ratio 5 : 3 : 2. Find each person's share.\nA = ...... B = ...... C = ......\n3. A mixture is prepared from water and milk in the ratio 7 : 5.\n(a) How much milk is needed to mix with 21 L of water?\n(b) How much water is needed to mix with 25 L of milk?\n(c) How much water is there in 72 L of the mixture?\n4. Fill in the blanks\n(a) 14 : 5 :: ...... : 20\n(b) ...... : 4 :: 72 : 24\n(c) 1/4 : 4/5 :: ...... : 3/2\n(d) 0.4 : 3.6 :: 0.8 : ......\n5. 3/4 of the salary per month is ₹ 600. What is the salary per month?\n6. 5 buses carry 325 passengers. How many passengers can be carried by 8 such buses?\n\nAnswers\n1. Aman = ₹ 6000, Rohan = ₹ 3000\n2. A = ₹ 7500 B = ₹ 4500 C = ₹ 3000\n3. (a) 15 L (b) 35 L (c) 42 L\n4. (a) 56 (b) 12 (c) 15/32 (d) 7.2\n5. ₹ 800\n6. 520 passengers\n\nExam Style MCQs\n\n1. If a : b = 2 : 3 and b : c = 4 : 5, the ratio a : b : c is equal to\n(a) 4 : 6 : 5\n(b) 12 : 8 : 15\n(c) 8 : 12 : 15\n(d) 2 : 3 : 4\n\n2. A : B = 5 : 7 and B : C = 6 : 11. So, find A : B : C.\n(a) 42 : 30 : 77\n(b) 30 : 42 : 77\n(c) 26 : 40 : 25\n(d) 30 : 44 : 77\n\n3. If 0.75 : x :: 5 : 8, then find x.\n(a) 1.5\n(b) 1.2\n(c) 12\n(d) 2.1\n\n4. 7 : x :: 17.5 : 22.5. Find the value of x.\n(a) 7\n(b) 8\n(c) 9\n(d) 10\n\n5. If 25 : x :: x : 225, then find x.\n(a) 65\n(b) 25\n(c) 75\n(d) 85\n\n6. If 2/3 of A is 4/5 of B, then A : B is\n(a) 5 : 6\n(b) 6 : 5\n(c) 10 : 9\n(d) 9 : 10\n\n7. The ratio between two numbers is 5 : 2. If the antecedent is 65, the consequent is\n(a) 39\n(b) 26\n(c) 52\n(d) 35\n\n8. What is ratio in between 7 months and 7 yr?\n(a) 12 : 1\n(b) 1 : 12\n(c) 4 : 3\n(d) 5 : 6\n\n9. 0.3 of a number equals 0.018 of another number. Then, the ratio of two number is\n(a) 7 : 25\n(b) 3 : 50\n(c) 6 : 5\n(d) 3/5 : 1/2\n\n10. Divide ₹ 108 among A, B and C in ratio 3 : 4 : 5.\n(a) ₹ 25, ₹ 45, ₹ 29\n(b) ₹ 27, ₹ 36, ₹ 45\n(c) ₹ 36, ₹ 45, ₹ 25\n(d) ₹ 28, ₹ 38, ₹ 40\n\n11. Marks obtained by Ramesh and Mahesh in Maths are 65 and 75 respectively, then find ratio of their marks.\n(a) 15:13\n(b) 12:14\n(c) 15:12\n(d) 13:15\n\n12. Two numbers are in the ratio 1 : 3. If their sum is 240, then their difference is\n(a) 120\n(b) 108\n(c) 100\n(d) 96\n\n13. The ratio of two numbers is 3 : 8 and their difference is 115. What is the largest number?\n(a) 188\n(b) 186\n(c) 184\n(d) 200\n\n14. Two numbers are in the ratio 4 : 3. If the consequent is 17, the antecedent is\n(a) 22\n(b) 22 1/3\n(c) 22 2/3\n(d) 22 4/3",
+  "math_latex": [
+    "\\text{₹} 1530 = 15 \\text{ chairs}",
+    "\\text{₹} 1 = \\frac{15}{1530}",
+    "\\text{₹} 4590 = \\frac{15}{1530} \\times 4590 = 45 \\text{ chairs}",
+    "4 : 2",
+    "5 : 3 : 2",
+    "7 : 5",
+    "14 : 5 :: \\text{......} : 20",
+    "\\text{......} : 4 :: 72 : 24",
+    "1/4 : 4/5 :: \\text{......} : 3/2",
+    "0.4 : 3.6 :: 0.8 : \\text{......}",
+    "\\frac{3}{4}",
+    "a : b = 2 : 3",
+    "b : c = 4 : 5",
+    "a : b : c",
+    "A : B = 5 : 7",
+    "B : C = 6 : 11",
+    "A : B : C",
+    "0.75 : x :: 5 : 8",
+    "7 : x :: 17.5 : 22.5",
+    "25 : x :: x : 225",
+    "2/3",
+    "4/5",
+    "A : B",
+    "5 : 2",
+    "3 : 4 : 5",
+    "1 : 3",
+    "3 : 8",
+    "4 : 3",
+    "22\\frac{1}{3}",
+    "22\\frac{2}{3}",
+    "22\\frac{4}{3}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "Aman and Rohan share ₹ 9000 in the ratio 4 : 2. How much will each get?\nAman = .......... Rohan = ..........",
+      "options": {},
+      "correct_answer": "Aman = ₹ 6000, Rohan = ₹ 3000",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 : 2"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "15000 is divided among three friends in the ratio 5 : 3 : 2. Find each person's share.\nA = ...... B = ...... C = ......",
+      "options": {},
+      "correct_answer": "A = ₹ 7500, B = ₹ 4500, C = ₹ 3000",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 : 3 : 2"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Check Points",
+      "question_text": "A mixture is prepared from water and milk in the ratio 7 : 5.\n(a) How much milk is needed to mix with 21 L of water?\n(b) How much water is needed to mix with 25 L of milk?\n(c) How much water is there in 72 L of the mixture?",
+      "options": {},
+      "correct_answer": "(a) 15 L (b) 35 L (c) 42 L",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 : 5"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Check Points",
+      "question_text": "Fill in the blanks\n(a) 14 : 5 :: ...... : 20\n(b) ...... : 4 :: 72 : 24\n(c) 1/4 : 4/5 :: ...... : 3/2\n(d) 0.4 : 3.6 :: 0.8 : ......",
+      "options": {},
+      "correct_answer": "(a) 56 (b) 12 (c) 15/32 (d) 7.2",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "14 : 5 :: \\text{......} : 20",
+        "\\text{......} : 4 :: 72 : 24",
+        "1/4 : 4/5 :: \\text{......} : 3/2",
+        "0.4 : 3.6 :: 0.8 : \\text{......}"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Check Points",
+      "question_text": "\\frac{3}{4} of the salary per month is ₹ 600. What is the salary per month?",
+      "options": {},
+      "correct_answer": "₹ 800",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{4}"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Check Points",
+      "question_text": "5 buses carry 325 passengers. How many passengers can be carried by 8 such buses?",
+      "options": {},
+      "correct_answer": "520 passengers",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "If a : b = 2 : 3 and b : c = 4 : 5, the ratio a : b : c is equal to",
+      "options": {
+        "a": "4 : 6 : 5",
+        "b": "12 : 8 : 15",
+        "c": "8 : 12 : 15",
+        "d": "2 : 3 : 4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a : b = 2 : 3",
+        "b : c = 4 : 5",
+        "a : b : c"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "A : B = 5 : 7 and B : C = 6 : 11. So, find A : B : C.",
+      "options": {
+        "a": "42 : 30 : 77",
+        "b": "30 : 42 : 77",
+        "c": "26 : 40 : 25",
+        "d": "30 : 44 : 77"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "A : B = 5 : 7",
+        "B : C = 6 : 11",
+        "A : B : C"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "If 0.75 : x :: 5 : 8, then find x.",
+      "options": {
+        "a": "1.5",
+        "b": "1.2",
+        "c": "12",
+        "d": "2.1"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0.75 : x :: 5 : 8",
+        "x"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "7 : x :: 17.5 : 22.5. Find the value of x.",
+      "options": {
+        "a": "7",
+        "b": "8",
+        "c": "9",
+        "d": "10"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 : x :: 17.5 : 22.5",
+        "x"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "If 25 : x :: x : 225, then find x.",
+      "options": {
+        "a": "65",
+        "b": "25",
+        "c": "75",
+        "d": "85"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "25 : x :: x : 225",
+        "x"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "If 2/3 of A is 4/5 of B, then A : B is",
+      "options": {
+        "a": "5 : 6",
+        "b": "6 : 5",
+        "c": "10 : 9",
+        "d": "9 : 10"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2/3",
+        "4/5",
+        "A : B"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "The ratio between two numbers is 5 : 2. If the antecedent is 65, the consequent is",
+      "options": {
+        "a": "39",
+        "b": "26",
+        "c": "52",
+        "d": "35"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 : 2"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "What is ratio in between 7 months and 7 yr?",
+      "options": {
+        "a": "12 : 1",
+        "b": "1 : 12",
+        "c": "4 : 3",
+        "d": "5 : 6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "0.3 of a number equals 0.018 of another number. Then, the ratio of two number is",
+      "options": {
+        "a": "7 : 25",
+        "b": "3 : 50",
+        "c": "6 : 5",
+        "d": "\\frac{3}{5} : \\frac{1}{2}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{5} : \\frac{1}{2}"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Divide ₹ 108 among A, B and C in ratio 3 : 4 : 5.",
+      "options": {
+        "a": "₹ 25, ₹ 45, ₹ 29",
+        "b": "₹ 27, ₹ 36, ₹ 45",
+        "c": "₹ 36, ₹ 45, ₹ 25",
+        "d": "₹ 28, ₹ 38, ₹ 40"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 4 : 5"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Marks obtained by Ramesh and Mahesh in Maths are 65 and 75 respectively, then find ratio of their marks.",
+      "options": {
+        "a": "15:13",
+        "b": "12:14",
+        "c": "15:12",
+        "d": "13:15"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Two numbers are in the ratio 1 : 3. If their sum is 240, then their difference is",
+      "options": {
+        "a": "120",
+        "b": "108",
+        "c": "100",
+        "d": "96"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 : 3"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "The ratio of two numbers is 3 : 8 and their difference is 115. What is the largest number?",
+      "options": {
+        "a": "188",
+        "b": "186",
+        "c": "184",
+        "d": "200"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 8"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Two numbers are in the ratio 4 : 3. If the consequent is 17, the antecedent is",
+      "options": {
+        "a": "22",
+        "b": "22\\frac{1}{3}",
+        "c": "22\\frac{2}{3}",
+        "d": "22\\frac{4}{3}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 : 3",
+        "22\\frac{1}{3}",
+        "22\\frac{2}{3}",
+        "22\\frac{4}{3}"
+      ]
+    }
+  ]
+}

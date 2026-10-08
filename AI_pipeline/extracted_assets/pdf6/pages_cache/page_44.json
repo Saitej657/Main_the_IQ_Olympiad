@@ -1,0 +1,320 @@
+{
+  "page_number": 44,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_44.png",
+  "page_type": "questions",
+  "raw_text": "70 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nQuestion Figures Answer Figures\n6.\n(a) (b) (c) (d)\n\n7.\n(a) (b) (c) (d)\n\n8.\n(a) (b) (c) (d)\n\nPart - 3\nDirections (Q. Nos. 9-12) One part of a geometrical figure (Triangle, Square and Circle) is given as question figure and the other one is among the four answer figures (a), (b), (c) and (d). Find out the figure that completes the geometrical figure.\n\n9. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n11. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n10. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n12. Question Figure\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p44_d6_q",
+      "bounding_box_norm": [
+        103,
+        91,
+        161,
+        336
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "grid",
+      "visual_description": "Series of four problem boxes. Box 1 has 1 cross (X). Box 2 has 2 overlapping crosses. Box 3 has 3 overlapping crosses. Box 4 is empty with a question mark."
+    },
+    {
+      "diagram_id": "p44_d6_a",
+      "bounding_box_norm": [
+        103,
+        529,
+        162,
+        858
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "grid",
+      "visual_description": "Four answer choices labeled (a), (b), (c), (d) containing variations of multiple overlapping diagonal lines forming grid/cross patterns."
+    },
+    {
+      "diagram_id": "p44_d7_q",
+      "bounding_box_norm": [
+        183,
+        90,
+        241,
+        336
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "grid",
+      "visual_description": "Series of four problem boxes showing a line segment rotating with a dot attached to its end. Box 1: L-shape. Box 2: upside-down U-shape. Box 3: inverted L-shape. Box 4: empty."
+    },
+    {
+      "diagram_id": "p44_d7_a",
+      "bounding_box_norm": [
+        183,
+        528,
+        241,
+        857
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "grid",
+      "visual_description": "Four answer choices labeled (a), (b), (c), (d) showing variations of U and inverted U-shapes with dots."
+    },
+    {
+      "diagram_id": "p44_d8_q",
+      "bounding_box_norm": [
+        260,
+        90,
+        318,
+        335
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "grid",
+      "visual_description": "Series of four problem boxes. Box 1: two curved lines. Box 2: two angular lines (diamond shape). Box 3: two curved lines. Box 4: empty."
+    },
+    {
+      "diagram_id": "p44_d8_a",
+      "bounding_box_norm": [
+        260,
+        529,
+        318,
+        858
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "grid",
+      "visual_description": "Four answer choices labeled (a), (b), (c), (d): circle, diamond, inner angles, and circle."
+    },
+    {
+      "diagram_id": "p44_d9_q",
+      "bounding_box_norm": [
+        418,
+        90,
+        471,
+        172
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing an incomplete geometrical figure shaped like a V-notch wedge."
+    },
+    {
+      "diagram_id": "p44_d9_a",
+      "bounding_box_norm": [
+        496,
+        88,
+        547,
+        393
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Four answer figures labeled (a), (b), (c), (d) showing various shapes that could complete the geometrical figure."
+    },
+    {
+      "diagram_id": "p44_d10_q",
+      "bounding_box_norm": [
+        591,
+        89,
+        649,
+        169
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing a square with a W-shaped piece missing from the top."
+    },
+    {
+      "diagram_id": "p44_d10_a",
+      "bounding_box_norm": [
+        672,
+        89,
+        712,
+        383
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Four answer figures labeled (a), (b), (c), (d) consisting of various W-shaped figures."
+    },
+    {
+      "diagram_id": "p44_d11_q",
+      "bounding_box_norm": [
+        418,
+        555,
+        488,
+        650
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing a circle missing a portion on the right side."
+    },
+    {
+      "diagram_id": "p44_d11_a",
+      "bounding_box_norm": [
+        509,
+        553,
+        560,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Four answer figures labeled (a), (b), (c), (d) representing various circular segments that fit into the missing piece."
+    },
+    {
+      "diagram_id": "p44_d12_q",
+      "bounding_box_norm": [
+        606,
+        554,
+        656,
+        638
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing an incomplete square missing its bottom-right corner segment."
+    },
+    {
+      "diagram_id": "p44_d12_a",
+      "bounding_box_norm": [
+        684,
+        554,
+        730,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Four answer figures labeled (a), (b), (c), (d) representing geometric shapes designed to complete the square."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "6",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which continues the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d6_q",
+        "p44_d6_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which continues the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d7_q",
+        "p44_d7_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the figure from the Answer Figures which continues the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d8_q",
+        "p44_d8_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Directions (Q. Nos. 9-12) One part of a geometrical figure (Triangle, Square and Circle) is given as question figure and the other one is among the four answer figures (a), (b), (c) and (d). Find out the figure that completes the geometrical figure.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d9_q",
+        "p44_d9_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Find out the figure from the Answer Figures that completes the geometrical figure in the Question Figure.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d10_q",
+        "p44_d10_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Find out the figure from the Answer Figures that completes the geometrical figure in the Question Figure.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d11_q",
+        "p44_d11_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Find out the figure from the Answer Figures that completes the geometrical figure in the Question Figure.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p44_d12_q",
+        "p44_d12_a"
+      ],
+      "math_latex": []
+    }
+  ]
+}

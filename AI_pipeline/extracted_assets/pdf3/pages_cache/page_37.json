@@ -1,0 +1,213 @@
+{
+  "page_number": 37,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_37.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 82\n\nAnalysis of Venn Diagram\nIn this type, a venn diagram with different geometric figures representing various classes is given. Students must analyse the diagram and answer the questions based on the relationship shown.\n\nDirections (Ex. Nos. 3 and 4) Study the following diagram to answer these questions.\n\nTriangle - Circle - Rectangle\nNumbers: 9, 5, 2, 1, 8\n\nEx. 3 Find out the number, that lies inside all the figure.\n(a) 2\n(b) 5\n(c) 9\n(d) 8\nSol. (a) Such number should belong to all three figures, i.e., circle, rectangle and triangle. There is only one number, i.e., 2 which belongs to all three figures.\n\nEx. 4 What are the numbers that lie inside any two figures?\n(a) 2, 1\n(b) 5, 1\n(c) 5, 9\n(d) 9, 1\nSol. (b) Such numbers are 5 and 1 because 5 lies inside the triangle and circle and 1 lies inside the circle and rectangle.\n\nCheck Points\nChoose the correct Venn diagram to represent the given classes.\n1. Dogs, Pets, Cats\n(a)\n2. Only computer\n(b)\n3. Professors, Authors, Infants\n(c) Post-graduate, Graduate, Officers\n4. Graduate + Post graduates + Officers\n(d)\n5. Metal, Gold, Silver\n(e) Maths, Biology, Computers\n\nAnswers\n1. (d) 2. (e) [D Part] 3. (a) 4. (c) [C Part] 5. (b)\n\nExam Style MCQs\nDirections (Q. Nos. 1-12) In the following questions, select the venn-diagram that best illustrates the relationship between the following classes.\n\n1. Vehicle, Car, Motorbike\n(a) (b) (c) (d)\n\n2. Galaxy, Earth, Moon\n(a) (b) (c) (d)\n\n3. India, Delhi, Assam, Guwahati\n(a) (b) (c) (d)\n\n4. Girls, Athletes, Students.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p37_d1",
+      "bounding_box_norm": [
+        205,
+        204,
+        280,
+        417
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 3",
+      "diagram_type": "geometry",
+      "visual_description": "Venn diagram consisting of a triangle, a circle, and a rectangle. The triangle contains 9 in its unique region, 5 in the intersection with circle, and 2 in the intersection of all three figures. The circle contains 1 in the intersection with rectangle, 5 with triangle, and 2 with all three. The rectangle contains 8 in its unique region."
+    },
+    {
+      "diagram_id": "p37_d2",
+      "bounding_box_norm": [
+        136,
+        804,
+        428,
+        970
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Five Venn diagram configurations labeled (a) to (e):\n(a) Two overlapping circles and one separate circle.\n(b) One large circle containing two separate smaller circles inside.\n(c) Three intersecting circles labeled A, B, C, D with text Post-graduate, Graduate, Officers.\n(d) Three overlapping circles in a sequence.\n(e) Three intersecting circles labeled A, B, C, D with text Maths, Biology, Computers."
+    },
+    {
+      "diagram_id": "p37_d3",
+      "bounding_box_norm": [
+        580,
+        95,
+        792,
+        878
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Multiple choice Venn diagram options for questions 1 to 4 showing different combinations of intersecting, concentric, and separate circles."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Analysis of Venn Diagram",
+      "question_text": "Find out the number, that lies inside all the figure.",
+      "options": {
+        "a": "2",
+        "b": "5",
+        "c": "9",
+        "d": "8"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Such number should belong to all three figures, i.e., circle, rectangle and triangle. There is only one number, i.e., 2 which belongs to all three figures.",
+      "associated_diagram_ids": [
+        "p37_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Analysis of Venn Diagram",
+      "question_text": "What are the numbers that lie inside any two figures?",
+      "options": {
+        "a": "2, 1",
+        "b": "5, 1",
+        "c": "5, 9",
+        "d": "9, 1"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Such numbers are 5 and 1 because 5 lies inside the triangle and circle and 1 lies inside the circle and rectangle.",
+      "associated_diagram_ids": [
+        "p37_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "Dogs, Pets, Cats",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "Only computer",
+      "options": null,
+      "correct_answer": "e [D Part]",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Check Points",
+      "question_text": "Professors, Authors, Infants",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Check Points",
+      "question_text": "Graduate + Post graduates + Officers",
+      "options": null,
+      "correct_answer": "c [C Part]",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Check Points",
+      "question_text": "Metal, Gold, Silver",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Vehicle, Car, Motorbike",
+      "options": {
+        "a": "Three stacked overlapping circles",
+        "b": "Two overlapping circles and one separate circle",
+        "c": "One large circle containing two separate circles",
+        "d": "Three horizontally overlapping circles"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Galaxy, Earth, Moon",
+      "options": {
+        "a": "Three horizontally overlapping circles",
+        "b": "One large circle containing one circle and one separate circle outside",
+        "c": "Three stacked overlapping circles",
+        "d": "One large circle containing two separate circles"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "India, Delhi, Assam, Guwahati",
+      "options": {
+        "a": "One large circle containing two separate smaller circles, each containing a tiny circle inside",
+        "b": "Two concentric circles and one separate circle",
+        "c": "Two separate pairs of concentric circles",
+        "d": "Three concentric circles"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Girls, Athletes, Students.",
+      "options": {
+        "a": "Two overlapping circles inside a frame or two overlapping circles",
+        "b": "Three mutually intersecting circles",
+        "c": "Two separate circles",
+        "d": "Three horizontally overlapping circles"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p37_d3"
+      ],
+      "math_latex": []
+    }
+  ]
+}

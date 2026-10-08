@@ -1,0 +1,362 @@
+{
+  "page_number": 39,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_39.png",
+  "page_type": "solutions",
+  "raw_text": "Embedded Figure 65\n\n39. (a) The given question figure is hidden /embedded in answer figure (a).\n40. (c) The given question figure is hidden/embedded in answer figure (c).\n41. (c) The given question figure is hidden/embedded in answer figure (c).\n42. (c) The question figure is embedded in answer figure (c).\n43. (b) The question figure is embedded in answer figure (b).\n44. (a) The question figure is embedded in answer figure (a).\n45. (c) The question figure is embedded in answer figure (c).\n46. (a) The question figure is embedded in answer figure (a).\n47. (a) The question figure is embedded in answer figure (a).\n48. (c) The question figure is embedded in answer figure (c).\n49. (a) The question figure is embedded in answer figure (a).\n50. (d) The question figure is embedded in answer figure (d).\n51. (c) The question figure is embedded in answer figure (c).\n52. (a) The question figure is embedded in answer figure (a).",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p39_d39",
+      "bounding_box_norm": [
+        110,
+        244,
+        161,
+        321
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "illustration",
+      "visual_description": "A line diagram consisting of a rectangle with a top central square and circle below, forming a T-like shape on a horizontal base."
+    },
+    {
+      "diagram_id": "p39_d40",
+      "bounding_box_norm": [
+        202,
+        243,
+        253,
+        323
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing an inverted triangle with vertical inner line segments."
+    },
+    {
+      "diagram_id": "p39_d41",
+      "bounding_box_norm": [
+        293,
+        244,
+        345,
+        323
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "41",
+      "diagram_type": "illustration",
+      "visual_description": "A square figure with vertical lines and a zig-zag horizontal pattern near the bottom."
+    },
+    {
+      "diagram_id": "p39_d42",
+      "bounding_box_norm": [
+        385,
+        244,
+        437,
+        324
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "42",
+      "diagram_type": "illustration",
+      "visual_description": "A square figure containing an N-like diagonal structure with a central vertical line dashed at the bottom."
+    },
+    {
+      "diagram_id": "p39_d43",
+      "bounding_box_norm": [
+        477,
+        245,
+        528,
+        324
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "43",
+      "diagram_type": "illustration",
+      "visual_description": "A square figure containing an hourglass/curved inward figure."
+    },
+    {
+      "diagram_id": "p39_d44",
+      "bounding_box_norm": [
+        568,
+        246,
+        620,
+        325
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "44",
+      "diagram_type": "illustration",
+      "visual_description": "A square with internal grid lines and diagonal intersecting lines."
+    },
+    {
+      "diagram_id": "p39_d45",
+      "bounding_box_norm": [
+        667,
+        247,
+        718,
+        325
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "45",
+      "diagram_type": "illustration",
+      "visual_description": "A square with two crossing diagonal lines forming an X."
+    },
+    {
+      "diagram_id": "p39_d46",
+      "bounding_box_norm": [
+        108,
+        719,
+        158,
+        783
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "46",
+      "diagram_type": "illustration",
+      "visual_description": "A square divided by horizontal, vertical, and diagonal lines into geometric sub-regions."
+    },
+    {
+      "diagram_id": "p39_d47",
+      "bounding_box_norm": [
+        199,
+        714,
+        250,
+        789
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "47",
+      "diagram_type": "illustration",
+      "visual_description": "A square divided into a 3x3 grid with inner diagonal criss-cross lines."
+    },
+    {
+      "diagram_id": "p39_d48",
+      "bounding_box_norm": [
+        290,
+        714,
+        343,
+        790
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "48",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing an inscribed diamond with bisecting vertical and diagonal lines."
+    },
+    {
+      "diagram_id": "p39_d49",
+      "bounding_box_norm": [
+        383,
+        713,
+        436,
+        790
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "49",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing a 4x4 grid."
+    },
+    {
+      "diagram_id": "p39_d50",
+      "bounding_box_norm": [
+        476,
+        715,
+        527,
+        790
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "50",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing a grid and additional intersecting internal line segments."
+    },
+    {
+      "diagram_id": "p39_d51",
+      "bounding_box_norm": [
+        567,
+        713,
+        619,
+        791
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "51",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing a triangle with a vertical median."
+    },
+    {
+      "diagram_id": "p39_d52",
+      "bounding_box_norm": [
+        665,
+        712,
+        716,
+        795
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "52",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing multiple intersecting diagonal and vertical lines."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "39",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The given question figure is hidden /embedded in answer figure (a).",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d39"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The given question figure is hidden/embedded in answer figure (c).",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d40"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The given question figure is hidden/embedded in answer figure (c).",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d41"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (c).",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d42"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d43"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (a).",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d44"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (c).",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d45"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (a).",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d46"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (a).",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d47"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (c).",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d48"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (a).",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d49"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (d).",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d50"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (c).",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d51"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": "Embedded Figure",
+      "question_text": "The question figure is embedded in answer figure (a).",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p39_d52"
+      ],
+      "math_latex": []
+    }
+  ]
+}

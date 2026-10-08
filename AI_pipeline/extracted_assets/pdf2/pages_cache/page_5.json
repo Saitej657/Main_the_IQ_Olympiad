@@ -1,0 +1,555 @@
+{
+  "page_number": 5,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_5.png",
+  "page_type": "questions",
+  "raw_text": "Exam Style MCQs\n\n1. The value of (15)^2 + (8)^2 + 2 is\n(a) 289 (b) 291 (c) 293 (d) 295\n\n2. What is the square of 0.5?\n(a) 2.5 (b) 0.025 (c) 25 (d) 0.25\n\n3. If √529 = x, then find the value of x.\n(a) 23 (b) 25 (c) 27 (d) 13\n\n4. Find the square root of 7921.\n(a) 79 (b) 69 (c) 89 (d) 98\n\n5. What is the square root of 1521?\n(a) 31 (b) 41 (c) 39 (d) 49\n\n6. Simplify the expression √(324/81)\n(a) 3 (b) 9 (c) 18 (d) 2\n\n7. Square root of 11 9/81\n(a) 3 2/3 (b) 10/3 (c) 8 1/3 (d) 3 1/4\n\n8. Find the square root of 0.4/0.9\n(a) 4/9 (b) 3/2 (c) 2/3 (d) 1 1/3\n\n9. The value of (301)^2 - (300)^2 is\n(a) 1 (b) 601 (c) 106 (d) 100\n\n10. The value of √(16/36) + 1/4 is\n(a) 2/5 (b) 1 1/3 (c) 5/3 (d) 5/6\n\n11. If 52/x = √(169/289), then the value of x is\n(a) 52 (b) 58 (c) 62 (d) 68\n\n12. Simplify the expression √(16 97/144) × √36.\n(a) 16 (b) 47/2 (c) 24.5 (d) 25.5\n\n13. If √900 + √0.09 - √0.000009 = x, then find the value of x.\n(a) 30.297 (b) 3.03 (c) 30.003 (d) 30.300\n\n14. Simplify √(625/144) + 11/12\n(a) 2 (b) 6 (c) 3 (d) 9\n\n15. What is the value of √(0.289 / 0.00121) ?\n(a) 160/11 (b) 150/11 (c) 175/11 (d) 170/11\n\n16. Find the value of √(12^2 + 14^2) / √10000\n(a) 17/5 (b) 5/17 (c) 5/3 (d) 17/3\n\n17. Simplify (√225 / 16) × (√256 / 15) × (324 / 18)\n(a) 15 (b) 16 (c) 18 (d) 12\n\n18. √(0.49/0.25) + √(0.81/0.36) is equal to\n(a) 7 9/10 (b) 9/10 (c) 2 9/10 (d) 9 9/10\n\n19. What must be added to make 2203 a perfect square?\n(a) 1 (b) 3 (c) 6 (d) 8\n\n20. Which smallest number must be subtracted from 13218, so that the resultant is perfect square?\n(a) 111 (b) 222 (c) 333 (d) 444\n\n21. By which smallest number 294 should be multiplied, so that resultant number is a perfect square?\n(a) 2 (b) 3 (c) 6 (d) 24\n\n22. What is the least number of 4 digits, which is a perfect square?\n(a) 1089 (b) 1024 (c) 1000 (d) 9999\n\n23. The value of √(1 9/16) is\n(a) 1 3/4 (b) 1 1/4 (c) 1.125 (d) None of these\n\nRight Answers\n1 (b) 2 (d) 3 (a) 4 (c) 5 (c) 6 (d) 7 (b) 8 (c) 9 (b) 10 (d)\n11 (d) 12 (c) 13 (a) 14 (c) 15 (d) 16 (a) 17 (c) 18 (c) 19 (c) 20 (b)\n21 (c) 22 (b) 23 (b)",
+  "math_latex": [
+    "(15)^2 + (8)^2 + 2",
+    "0.5",
+    "\\sqrt{529} = x",
+    "7921",
+    "1521",
+    "\\sqrt{\\frac{324}{81}}",
+    "11\\frac{9}{81}",
+    "3\\frac{2}{3}",
+    "\\frac{10}{3}",
+    "8\\frac{1}{3}",
+    "3\\frac{1}{4}",
+    "\\frac{0.4}{0.9}",
+    "\\frac{4}{9}",
+    "\\frac{3}{2}",
+    "\\frac{2}{3}",
+    "1\\frac{1}{3}",
+    "(301)^2 - (300)^2",
+    "\\sqrt{\\frac{16}{36}} + \\frac{1}{4}",
+    "\\frac{2}{5}",
+    "1\\frac{1}{3}",
+    "\\frac{5}{3}",
+    "\\frac{5}{6}",
+    "\\frac{52}{x} = \\sqrt{\\frac{169}{289}}",
+    "\\sqrt{16\\frac{97}{144}} \\times \\sqrt{36}",
+    "\\frac{47}{2}",
+    "\\sqrt{900} + \\sqrt{0.09} - \\sqrt{0.000009} = x",
+    "\\sqrt{\\frac{625}{144}} + \\frac{11}{12}",
+    "\\sqrt{\\frac{0.289}{0.00121}}",
+    "\\frac{160}{11}",
+    "\\frac{150}{11}",
+    "\\frac{175}{11}",
+    "\\frac{170}{11}",
+    "\\frac{\\sqrt{12^2 + 14^2}}{\\sqrt{10000}}",
+    "\\frac{17}{5}",
+    "\\frac{5}{17}",
+    "\\frac{5}{3}",
+    "\\frac{17}{3}",
+    "\\frac{\\sqrt{225}}{16} \\times \\frac{\\sqrt{256}}{15} \\times \\frac{324}{18}",
+    "\\sqrt{\\frac{0.49}{0.25}} + \\sqrt{\\frac{0.81}{0.36}}",
+    "7\\frac{9}{10}",
+    "\\frac{9}{10}",
+    "2\\frac{9}{10}",
+    "9\\frac{9}{10}",
+    "2203",
+    "13218",
+    "294",
+    "\\sqrt{1\\frac{9}{16}}",
+    "1\\frac{3}{4}",
+    "1\\frac{1}{4}"
+  ],
+  "tables": [
+    {
+      "table_id": "right_answers_table",
+      "headers": [
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "1",
+          "(b)",
+          "2",
+          "(d)",
+          "3",
+          "(a)",
+          "4",
+          "(c)",
+          "5",
+          "(c)"
+        ],
+        [
+          "6",
+          "(d)",
+          "7",
+          "(b)",
+          "8",
+          "(c)",
+          "9",
+          "(b)",
+          "10",
+          "(d)"
+        ],
+        [
+          "11",
+          "(d)",
+          "12",
+          "(c)",
+          "13",
+          "(a)",
+          "14",
+          "(c)",
+          "15",
+          "(d)"
+        ],
+        [
+          "16",
+          "(a)",
+          "17",
+          "(c)",
+          "18",
+          "(c)",
+          "19",
+          "(c)",
+          "20",
+          "(b)"
+        ],
+        [
+          "21",
+          "(c)",
+          "22",
+          "(b)",
+          "23",
+          "(b)",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Question | Answer | Question | Answer | Question | Answer | Question | Answer | Question | Answer |\n|---|---|---|---|---|---|---|---|---|---|\n| 1 | (b) | 2 | (d) | 3 | (a) | 4 | (c) | 5 | (c) |\n| 6 | (d) | 7 | (b) | 8 | (c) | 9 | (b) | 10 | (d) |\n| 11 | (d) | 12 | (c) | 13 | (a) | 14 | (c) | 15 | (d) |\n| 16 | (a) | 17 | (c) | 18 | (c) | 19 | (c) | 20 | (b) |\n| 21 | (c) | 22 | (b) | 23 | (b) | | | | |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of $(15)^2 + (8)^2 + 2$ is",
+      "options": {
+        "a": "289",
+        "b": "291",
+        "c": "293",
+        "d": "295"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(15)^2 + (8)^2 + 2"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the square of 0.5?",
+      "options": {
+        "a": "2.5",
+        "b": "0.025",
+        "c": "25",
+        "d": "0.25"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0.5"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $\\sqrt{529} = x$, then find the value of x.",
+      "options": {
+        "a": "23",
+        "b": "25",
+        "c": "27",
+        "d": "13"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{529} = x"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the square root of 7921.",
+      "options": {
+        "a": "79",
+        "b": "69",
+        "c": "89",
+        "d": "98"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7921"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the square root of 1521?",
+      "options": {
+        "a": "31",
+        "b": "41",
+        "c": "39",
+        "d": "49"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1521"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression $\\sqrt{\\frac{324}{81}}$",
+      "options": {
+        "a": "3",
+        "b": "9",
+        "c": "18",
+        "d": "2"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{324}{81}}"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Square root of $11\\frac{9}{81}$",
+      "options": {
+        "a": "$3\\frac{2}{3}$",
+        "b": "$\\frac{10}{3}$",
+        "c": "$8\\frac{1}{3}$",
+        "d": "$3\\frac{1}{4}$"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "11\\frac{9}{81}",
+        "3\\frac{2}{3}",
+        "\\frac{10}{3}",
+        "8\\frac{1}{3}",
+        "3\\frac{1}{4}"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the square root of $\\frac{0.4}{0.9}$",
+      "options": {
+        "a": "$\\frac{4}{9}$",
+        "b": "$\\frac{3}{2}$",
+        "c": "$\\frac{2}{3}$",
+        "d": "$1\\frac{1}{3}$"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{0.4}{0.9}",
+        "\\frac{4}{9}",
+        "\\frac{3}{2}",
+        "\\frac{2}{3}",
+        "1\\frac{1}{3}"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of $(301)^2 - (300)^2$ is",
+      "options": {
+        "a": "1",
+        "b": "601",
+        "c": "106",
+        "d": "100"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(301)^2 - (300)^2"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of $\\sqrt{\\frac{16}{36}} + \\frac{1}{4}$ is",
+      "options": {
+        "a": "$\\frac{2}{5}$",
+        "b": "$1\\frac{1}{3}$",
+        "c": "$\\frac{5}{3}$",
+        "d": "$\\frac{5}{6}$"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{16}{36}} + \\frac{1}{4}",
+        "\\frac{2}{5}",
+        "1\\frac{1}{3}",
+        "\\frac{5}{3}",
+        "\\frac{5}{6}"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $\\frac{52}{x} = \\sqrt{\\frac{169}{289}}$, then the value of x is",
+      "options": {
+        "a": "52",
+        "b": "58",
+        "c": "62",
+        "d": "68"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{52}{x} = \\sqrt{\\frac{169}{289}}"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression $\\sqrt{16\\frac{97}{144}} \\times \\sqrt{36}$.",
+      "options": {
+        "a": "16",
+        "b": "$\\frac{47}{2}$",
+        "c": "24.5",
+        "d": "25.5"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{16\\frac{97}{144}} \\times \\sqrt{36}",
+        "\\frac{47}{2}"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $\\sqrt{900} + \\sqrt{0.09} - \\sqrt{0.000009} = x$, then find the value of x.",
+      "options": {
+        "a": "30.297",
+        "b": "3.03",
+        "c": "30.003",
+        "d": "30.300"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{900} + \\sqrt{0.09} - \\sqrt{0.000009} = x"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $\\sqrt{\\frac{625}{144}} + \\frac{11}{12}$",
+      "options": {
+        "a": "2",
+        "b": "6",
+        "c": "3",
+        "d": "9"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{625}{144}} + \\frac{11}{12}"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the value of $\\sqrt{\\frac{0.289}{0.00121}}$ ?",
+      "options": {
+        "a": "$\\frac{160}{11}$",
+        "b": "$\\frac{150}{11}$",
+        "c": "$\\frac{175}{11}$",
+        "d": "$\\frac{170}{11}$"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{0.289}{0.00121}}",
+        "\\frac{160}{11}",
+        "\\frac{150}{11}",
+        "\\frac{175}{11}",
+        "\\frac{170}{11}"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of $\\frac{\\sqrt{12^2 + 14^2}}{\\sqrt{10000}}$",
+      "options": {
+        "a": "$\\frac{17}{5}$",
+        "b": "$\\frac{5}{17}$",
+        "c": "$\\frac{5}{3}$",
+        "d": "$\\frac{17}{3}$"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{\\sqrt{12^2 + 14^2}}{\\sqrt{10000}}",
+        "\\frac{17}{5}",
+        "\\frac{5}{17}",
+        "\\frac{5}{3}",
+        "\\frac{17}{3}"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $\\frac{\\sqrt{225}}{16} \\times \\frac{\\sqrt{256}}{15} \\times \\frac{324}{18}$",
+      "options": {
+        "a": "15",
+        "b": "16",
+        "c": "18",
+        "d": "12"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{\\sqrt{225}}{16} \\times \\frac{\\sqrt{256}}{15} \\times \\frac{324}{18}"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "$\\sqrt{\\frac{0.49}{0.25}} + \\sqrt{\\frac{0.81}{0.36}}$ is equal to",
+      "options": {
+        "a": "$7\\frac{9}{10}$",
+        "b": "$\\frac{9}{10}$",
+        "c": "$2\\frac{9}{10}$",
+        "d": "$9\\frac{9}{10}$"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{\\frac{0.49}{0.25}} + \\sqrt{\\frac{0.81}{0.36}}",
+        "7\\frac{9}{10}",
+        "\\frac{9}{10}",
+        "2\\frac{9}{10}",
+        "9\\frac{9}{10}"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "What must be added to make 2203 a perfect square?",
+      "options": {
+        "a": "1",
+        "b": "3",
+        "c": "6",
+        "d": "8"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2203"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which smallest number must be subtracted from 13218, so that the resultant is perfect square?",
+      "options": {
+        "a": "111",
+        "b": "222",
+        "c": "333",
+        "d": "444"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "13218"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "By which smallest number 294 should be multiplied, so that resultant number is a perfect square?",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "6",
+        "d": "24"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "294"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the least number of 4 digits, which is a perfect square?",
+      "options": {
+        "a": "1089",
+        "b": "1024",
+        "c": "1000",
+        "d": "9999"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of $\\sqrt{1\\frac{9}{16}}$ is",
+      "options": {
+        "a": "$1\\frac{3}{4}$",
+        "b": "$1\\frac{1}{4}$",
+        "c": "1.125",
+        "d": "None of these"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{1\\frac{9}{16}}",
+        "1\\frac{3}{4}",
+        "1\\frac{1}{4}"
+      ]
+    }
+  ]
+}

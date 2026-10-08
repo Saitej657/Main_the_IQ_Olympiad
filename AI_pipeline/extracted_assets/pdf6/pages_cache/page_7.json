@@ -1,0 +1,400 @@
+{
+  "page_number": 7,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_7.png",
+  "page_type": "solutions",
+  "raw_text": "Figure Series Completion 33\n\n6. (d) The pattern of the given series is as follows\nSo, the figure given in answer figure (d) will come at the place of question mark.\n\n7. (b) In the series, one line is decreased in each step.\nSo, the next one is as option (b).\n\n8. (c) In the given figure series, figure rotates 90° in anti-clockwise direction and the small line is decreased by one in each step. Thus, answer figure (c) will complete the given series.\n\n9. (a) Whole figure rotates 90° in clockwise direction.\n\n10. (b) In each step arrow is added of opposite direction of previous arrow and middle line is increasing by one.\n\n11. (b) In each step, number of triangles is increased by one.\n\n12. (b) Whole figure rotates 90° in clockwise direction.\n\n13. (c) In the given figure series, figure rotates 90° in anti-clockwise direction in each step. So, option figure (c) will replace the question mark.\n\n14. (b) In the given figure series, number of triangle increased by one in each step. So, option figure (b), will replace the question mark.\n\n15. (a) In the given figure series, number of semi-circle increased by one in each step. So, option figure (a), will replace the question mark.\n\n16. (c) In the given figure series, the figure rotates 90° in clockwise direction and a triangle (Δ) is added at left side of the given figure. So, option figure (c) will replace the question mark.\n\n17. (c) In the given figure series, in each step, one small dark circle and one large circle are increasing by 1 alternatively.\n\n18. (d) In the given series, one arrow (opposite direction to previous one) is added in each step.\n\n19. (b) In the given figure series, design (↱•) is adding in each step.\n\n20. (d) In the given figure series, one square converts into small circle in each step.\n\n21. (b) In each step, figure rotates 45° in clockwise direction.\n\n22. (b) As, first figure to second figure design comes in blank part of figure. Similarly, third figure to fourth figure design comes in blank part of the figure.\n\n23. (a) In the given series, the number of squares increased by 3, 2, 1 respectively, in each step.\n\n24. (b) In each successive figure, all circles are moving one step anti-clockwise and one white circle and shaded circle added, alternatively.\n\n25. (b) In each step, elements (↑) and (•) appears alternatively and rotates 180°. Hence, answer figure (b) will complete the given series.\n\n26. (b) From question figure first to second, second to third and third to fourth figure, first figure becomes last figure and the remaining figures moves upside. Hence, answer figure (b) will complete the given series.\n\n27. (c) In each step, the given figure is rotating 90° in anti-clockwise direction. Hence, answer figure (c) will complete the given series.\n\n28. (b) Figure (◫) is rotating 90° in anti-clockwise direction and figure (C) is increasing consecutively. Hence, answer figure (b) will complete the given series.\n\n29. (b) In each step, the given figure is rotating 90° in anti-clockwise direction. Hence, answer figure (b) will complete the given series.\n\n30. (b) In each step all the four designs are moving from one corner to the other in clockwise direction and then rotating 90° in clockwise direction. Hence, answer figure (b) will complete the given series.\n\n31. (c) A sign of multiplication (×) and a sign of circle (O) is increasing alternatively in the bottom. Hence, answer figure (c) will complete the given series.\n\n32. (c) In each step, the main figure is inverted and also a sign of cross (×) is increasing within the main figure. Hence, answer figure (c) will complete the given series.\n\n33. (b) In each step, the figure is rotating 90° in clockwise direction.\n\n34. (a) One half-leaf is added in each step in clockwise direction. Hence, answer figure (a) will complete the given series.\n\n35. (c) The symbols are moving from one side of triangle to other in clockwise direction in each step and the line inside the triangle is same in each alternative figure. Hence, answer figure (c) will complete the given series.\n\n36. (d) The symbols are changing their position from one corner to other in anti-clockwise direction in each step. Hence, answer figure (d) will complete the given series.\n\n37. (b) Symbol (V) is increased by one in each step.\n\n38. (b) The symbols are changing their positions diagonally in each step.",
+  "math_latex": [
+    "90^\\circ",
+    "45^\\circ",
+    "180^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p7_d1",
+      "bounding_box_norm": [
+        93,
+        185,
+        149,
+        369
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "A figure series progression diagram displaying abstract symbols (square, circle, arrow, asterisk, cross) transforming across steps."
+    },
+    {
+      "diagram_id": "p7_d2",
+      "bounding_box_norm": [
+        340,
+        225,
+        405,
+        313
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "A line segment with a circle at the left end, a small tick mark in the middle, and an arrow pointing right at the right end."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "The pattern of the given series is as follows: So, the figure given in answer figure (d) will come at the place of question mark.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The pattern of the given series shows transformation across steps leading to figure (d).",
+      "associated_diagram_ids": [
+        "p7_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "In the series, one line is decreased in each step. So, the next one is as option (b).",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "In the series, one line is decreased in each step. So, the next one is as option (b).",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "In the given figure series, figure rotates 90° in anti-clockwise direction and the small line is decreased by one in each step. Thus, answer figure (c) will complete the given series.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Figure rotates 90° in anti-clockwise direction and the small line is decreased by one in each step.",
+      "associated_diagram_ids": [
+        "p7_d2"
+      ],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "Whole figure rotates 90° in clockwise direction.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Whole figure rotates 90° in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "In each step arrow is added of opposite direction of previous arrow and middle line is increasing by one.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "In each step arrow is added of opposite direction of previous arrow and middle line is increasing by one.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "In each step, number of triangles is increased by one.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "In each step, number of triangles is increased by one.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "Whole figure rotates 90° in clockwise direction.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Whole figure rotates 90° in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "In the given figure series, figure rotates 90° in anti-clockwise direction in each step. So, option figure (c) will replace the question mark.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "In the given figure series, figure rotates 90° in anti-clockwise direction in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "In the given figure series, number of triangle increased by one in each step. So, option figure (b), will replace the question mark.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "In the given figure series, number of triangle increased by one in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "In the given figure series, number of semi-circle increased by one in each step. So, option figure (a), will replace the question mark.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "In the given figure series, number of semi-circle increased by one in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "In the given figure series, the figure rotates 90° in clockwise direction and a triangle (Δ) is added at left side of the given figure. So, option figure (c) will replace the question mark.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The figure rotates 90° in clockwise direction and a triangle (Δ) is added at left side of the given figure.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "In the given figure series, in each step, one small dark circle and one large circle are increasing by 1 alternatively.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "In each step, one small dark circle and one large circle are increasing by 1 alternatively.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "In the given series, one arrow (opposite direction to previous one) is added in each step.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "One arrow (opposite direction to previous one) is added in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "In the given figure series, design (↱•) is adding in each step.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Design (↱•) is adding in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "In the given figure series, one square converts into small circle in each step.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "One square converts into small circle in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "In each step, figure rotates 45° in clockwise direction.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "In each step, figure rotates 45° in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45^\\circ"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "As, first figure to second figure design comes in blank part of figure. Similarly, third figure to fourth figure design comes in blank part of the figure.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "First figure to second figure design comes in blank part of figure. Similarly, third figure to fourth figure design comes in blank part of the figure.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "In the given series, the number of squares increased by 3, 2, 1 respectively, in each step.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "The number of squares increased by 3, 2, 1 respectively, in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": null,
+      "question_text": "In each successive figure, all circles are moving one step anti-clockwise and one white circle and shaded circle added, alternatively.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "All circles are moving one step anti-clockwise and one white circle and shaded circle added, alternatively.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": null,
+      "question_text": "In each step, elements (↑) and (•) appears alternatively and rotates 180°. Hence, answer figure (b) will complete the given series.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Elements (↑) and (•) appears alternatively and rotates 180°.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "180^\\circ"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": null,
+      "question_text": "From question figure first to second, second to third and third to fourth figure, first figure becomes last figure and the remaining figures moves upside. Hence, answer figure (b) will complete the given series.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "First figure becomes last figure and the remaining figures move upside.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": null,
+      "question_text": "In each step, the given figure is rotating 90° in anti-clockwise direction. Hence, answer figure (c) will complete the given series.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The given figure is rotating 90° in anti-clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": null,
+      "question_text": "Figure (◫) is rotating 90° in anti-clockwise direction and figure (C) is increasing consecutively. Hence, answer figure (b) will complete the given series.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Figure (◫) is rotating 90° in anti-clockwise direction and figure (C) is increasing consecutively.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": null,
+      "question_text": "In each step, the given figure is rotating 90° in anti-clockwise direction. Hence, answer figure (b) will complete the given series.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The given figure is rotating 90° in anti-clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": null,
+      "question_text": "In each step all the four designs are moving from one corner to the other in clockwise direction and then rotating 90° in clockwise direction. Hence, answer figure (b) will complete the given series.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "All the four designs are moving from one corner to the other in clockwise direction and then rotating 90° in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": null,
+      "question_text": "A sign of multiplication (×) and a sign of circle (O) is increasing alternatively in the bottom. Hence, answer figure (c) will complete the given series.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "A sign of multiplication (×) and a sign of circle (O) is increasing alternatively in the bottom.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": null,
+      "question_text": "In each step, the main figure is inverted and also a sign of cross (×) is increasing within the main figure. Hence, answer figure (c) will complete the given series.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The main figure is inverted and also a sign of cross (×) is increasing within the main figure.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": null,
+      "question_text": "In each step, the figure is rotating 90° in clockwise direction.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "In each step, the figure is rotating 90° in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": null,
+      "question_text": "One half-leaf is added in each step in clockwise direction. Hence, answer figure (a) will complete the given series.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "One half-leaf is added in each step in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": null,
+      "question_text": "The symbols are moving from one side of triangle to other in clockwise direction in each step and the line inside the triangle is same in each alternative figure. Hence, answer figure (c) will complete the series.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The symbols are moving from one side of triangle to other in clockwise direction in each step and the line inside the triangle is same in each alternative figure.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": null,
+      "question_text": "The symbols are changing their position from one corner to other in anti-clockwise direction in each step. Hence, answer figure (d) will complete the given series.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The symbols are changing their position from one corner to other in anti-clockwise direction in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": null,
+      "question_text": "Symbol (V) is increased by one in each step.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Symbol (V) is increased by one in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": null,
+      "question_text": "The symbols are changing their positions diagonally in each step.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The symbols are changing their positions diagonally in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

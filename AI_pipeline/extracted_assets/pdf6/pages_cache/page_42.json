@@ -1,0 +1,296 @@
+{
+  "page_number": 42,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_42.png",
+  "page_type": "questions",
+  "raw_text": "68 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nPart - 4\nDirections (Q. Nos. 13-16) There is a question figure and four answer figures marked (a), (b), (c) and (d) are given. Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.\n\n13. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n14. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n15. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n16. Question Figure\nPHER\nAnswer Figures\n(a) REHP (b) ЯƎHꟼ (c) PEHR (d) RHEP\n\nPart - 5\nDirections (Q. Nos. 17-20) A question figure is given and four answer figures marked (a), (b), (c) and (d) are also given. Select the answer figure in which the question figure is hidden/embedded.\n\n17. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n18. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n19. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n20. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\nCorrect Options\n1 (d) 2 (c) 3 (a) 4 (d) 5 (a) 6 (b) 7 (a) 8 (d) 9 (b) 10 (a)\n11 (a) 12 (d) 13 (d) 14 (d) 15 (d) 16 (b) 17 (c) 18 (a) 19 (a) 20 (c)",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Col 1",
+        "Col 2",
+        "Col 3",
+        "Col 4",
+        "Col 5",
+        "Col 6",
+        "Col 7",
+        "Col 8",
+        "Col 9",
+        "Col 10"
+      ],
+      "rows": [
+        [
+          "1 (d)",
+          "2 (c)",
+          "3 (a)",
+          "4 (d)",
+          "5 (a)",
+          "6 (b)",
+          "7 (a)",
+          "8 (d)",
+          "9 (b)",
+          "10 (a)"
+        ],
+        [
+          "11 (a)",
+          "12 (d)",
+          "13 (d)",
+          "14 (d)",
+          "15 (d)",
+          "16 (b)",
+          "17 (c)",
+          "18 (a)",
+          "19 (a)",
+          "20 (c)"
+        ]
+      ],
+      "markdown": "| Col 1 | Col 2 | Col 3 | Col 4 | Col 5 | Col 6 | Col 7 | Col 8 | Col 9 | Col 10 |\n|---|---|---|---|---|---|---|---|---|---|\n| 1 (d) | 2 (c) | 3 (a) | 4 (d) | 5 (a) | 6 (b) | 7 (a) | 8 (d) | 9 (b) | 10 (a) |\n| 11 (a) | 12 (d) | 13 (d) | 14 (d) | 15 (d) | 16 (b) | 17 (c) | 18 (a) | 19 (a) | 20 (c) |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p42_d13",
+      "bounding_box_norm": [
+        145,
+        88,
+        290,
+        388
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Question 13 figure: A cart/sled line drawing facing left with mirror XY on the right vertical boundary. Answer options (a), (b), (c), (d) show horizontal and vertical reflections/orientations of the sled figure."
+    },
+    {
+      "diagram_id": "p42_d14",
+      "bounding_box_norm": [
+        300,
+        88,
+        455,
+        388
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "geometry",
+      "visual_description": "Question 14 figure: A regular hexagon containing internal diagonal lines with mirror line XY on the right side. Answer options (a), (b), (c), (d) show different mirrored and rotated internal line configurations."
+    },
+    {
+      "diagram_id": "p42_d15",
+      "bounding_box_norm": [
+        145,
+        552,
+        290,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Question 15 figure: A flower on a curved stem with a leaf on the left, with vertical mirror line XY on the right side. Answer options (a), (b), (c), (d) show variations of the flower reflected horizontally or inverted."
+    },
+    {
+      "diagram_id": "p42_d16",
+      "bounding_box_norm": [
+        301,
+        552,
+        455,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Question 16 figure: Text 'PHER' with a mirror line XY along the right side. Answer options show: (a) REHP, (b) laterally inverted letters (ЯƎHꟼ), (c) PEHR, (d) RHEP."
+    },
+    {
+      "diagram_id": "p42_d17",
+      "bounding_box_norm": [
+        535,
+        85,
+        625,
+        498
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "geometry",
+      "visual_description": "Question 17 figure: An hourglass shape consisting of top and bottom horizontal parallel bars connected by diagonal crossing lines. Answer options (a)-(d) show complex geometric line grids containing embedded sub-shapes."
+    },
+    {
+      "diagram_id": "p42_d18",
+      "bounding_box_norm": [
+        628,
+        85,
+        718,
+        498
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "geometry",
+      "visual_description": "Question 18 figure: A parallelogram-like quadrilateral shape. Answer options (a)-(d) show larger geometric shapes with internal lines where the question figure may be embedded."
+    },
+    {
+      "diagram_id": "p42_d19",
+      "bounding_box_norm": [
+        535,
+        520,
+        625,
+        960
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "geometry",
+      "visual_description": "Question 19 figure: A pentagonal block shape formed by a rectangle with a slanted cutout at the top-right corner. Answer options (a)-(d) depict grids and polygon networks containing hidden figures."
+    },
+    {
+      "diagram_id": "p42_d20",
+      "bounding_box_norm": [
+        628,
+        520,
+        718,
+        960
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "geometry",
+      "visual_description": "Question 20 figure: A square with both main diagonals drawn, forming four internal triangles. Answer options (a)-(d) show square/rectangular figures divided by intersecting lines."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "13",
+      "section_or_subject": "Part - 4",
+      "question_text": "Directions (Q. Nos. 13-16) There is a question figure and four answer figures marked (a), (b), (c) and (d) are given. Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.\n\n13. Question Figure",
+      "options": {
+        "(a)": "Answer Figure (a)",
+        "(b)": "Answer Figure (b)",
+        "(c)": "Answer Figure (c)",
+        "(d)": "Answer Figure (d)"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Part - 4",
+      "question_text": "14. Question Figure",
+      "options": {
+        "(a)": "Answer Figure (a)",
+        "(b)": "Answer Figure (b)",
+        "(c)": "Answer Figure (c)",
+        "(d)": "Answer Figure (d)"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Part - 4",
+      "question_text": "15. Question Figure",
+      "options": {
+        "(a)": "Answer Figure (a)",
+        "(b)": "Answer Figure (b)",
+        "(c)": "Answer Figure (c)",
+        "(d)": "Answer Figure (d)"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Part - 4",
+      "question_text": "16. Question Figure",
+      "options": {
+        "(a)": "REHP",
+        "(b)": "ЯƎHꟼ",
+        "(c)": "PEHR",
+        "(d)": "RHEP"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Part - 5",
+      "question_text": "Directions (Q. Nos. 17-20) A question figure is given and four answer figures marked (a), (b), (c) and (d) are also given. Select the answer figure in which the question figure is hidden/embedded.\n\n17. Question Figure",
+      "options": {
+        "(a)": "Answer Figure (a)",
+        "(b)": "Answer Figure (b)",
+        "(c)": "Answer Figure (c)",
+        "(d)": "Answer Figure (d)"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Part - 5",
+      "question_text": "18. Question Figure",
+      "options": {
+        "(a)": "Answer Figure (a)",
+        "(b)": "Answer Figure (b)",
+        "(c)": "Answer Figure (c)",
+        "(d)": "Answer Figure (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Part - 5",
+      "question_text": "19. Question Figure",
+      "options": {
+        "(a)": "Answer Figure (a)",
+        "(b)": "Answer Figure (b)",
+        "(c)": "Answer Figure (c)",
+        "(d)": "Answer Figure (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Part - 5",
+      "question_text": "20. Question Figure",
+      "options": {
+        "(a)": "Answer Figure (a)",
+        "(b)": "Answer Figure (b)",
+        "(c)": "Answer Figure (c)",
+        "(d)": "Answer Figure (d)"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d20"
+      ],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "page_number": 12,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_12.png",
+  "page_type": "solutions",
+  "raw_text": "82 | Navodaya Vidyalaya (Class 6) Entrance Exam\n\n∴ Total age of 4 sisters and mother\n= (5 × 13) = 65 yr\nThus, mother's age = (65 - 28) = 37 yr\n\n37. (a) Average age of 6 students = 11 yr\n∴ Total age of 6 students = (6 × 11) = 66 yr\n∴ Total age of 6 students and 2 new students\n= (66 + 14 + 16) = 96 yr\n∴ Average age of 8 students = 96 / 8 = 12 yr\n\n38. (a) Average age of 5 boys = 16 yr\nTotal age of 5 boys = 16 × 5 = 80 yr\n∴ Average age of 4 boys = 16 yr 3 months\n= 16 yr + 3/12 yr = 16 yr + 1/4 yr\nTotal age of 4 boys = 4 × (16 + 1/4) yr\n= 64 + 1 = 65 yr\n∴ Age of fifth boy = (80 - 65) yr = 15 yr\n\nJNV PYQs Section\n\n1. (d) Total runs of 24 innings = 24 × 28 = 672\n[∴ Average = Sum of terms / Number of terms]\nLet the runs scored in 25th inning = x\nAccording to the question,\n(672 + x) / 25 = 29\n⇒ 672 + x = 725\n⇒ x = 725 - 672\n∴ x = 53\n\n2. (a) Sum of 20 observation = 20 × 65 = 1300\nAfter subtract 96 and add 69, we get\nsum of correct 20 observation\n= 1300 - 96 + 69 = 1273\nHence, correct average of 20 observation\n= 1273 / 20 = 63.65\n\n3. (d) Average = (567 + 434 + 323 + 290 + 401) / 5\n= 2015 / 5 = 403\n\n4. (b) Now, total values = 20 × 18 = 360\nNew total = 360 - 3 × 20\n= 360 - 60 = 300\n∴ New average = 300 / 20 = 15\n\nAlternate Method\nIf each observation is decreased by a, then new average is also decreased by a.\n∴ New average = 18 - 3 = 15\n\n5. (d) ∵ Average of 4 numbers = 7\n∴ Sum of 4 numbers = 4 × 7 = 28\nSum of first 3 numbers = 20\nHence, fourth number = 28 - 20 = 8\n\n6. (a) Required average = (6 + 0 + 12 + 14 + 13) / 5\n= 45 / 5 = 9\n\n7. (b) Average height of the students\n= (30 + 40 + 50 + 60 + 70) / 5 = 250 / 5 = 50\n\n8. (c) Total score in first 2 matches = 2 × 27 = 54\nTotal score in other 3 matches = 3 × 32 = 96\n∴ Average of 5 matches = (54 + 96) / 5\n= 150 / 5 = 30\n\n9. (c) Total ages of 3 children = 9 + 12 + 10 = 31 yr\nTotal age of 4 children = 11 × 4 = 44 yr\n∴ Age of fourth child = 44 - 31 = 13 yr\n\n10. (c) ∵ First five even numbers = 2, 4, 6, 8, 10\nTheir average = (2 + 4 + 6 + 8 + 10) / 5\n= 30 / 5 = 6\n\nAlternate Method\nAverage of first n even numbers = n + 1\n= 5 + 1 = 6 (∵ n = 5)\n\n11. (b) Average = (3 + 5 + 7 + 8 + 9) / 5\n= 32 / 5 = 6.4\n\n12. (a) Average of 3 numbers = 10\n∴ Sum of 3 numbers = 10 × 3 = 30\n∴ Average of first 2 numbers = 9\n∴ Sum of first 2 numbers = 9 × 2 = 18\n∴ Third number = 30 - 18 = 12",
+  "math_latex": [
+    "(5 \\times 13) = 65",
+    "(65 - 28) = 37",
+    "6 \\times 11 = 66",
+    "66 + 14 + 16 = 96",
+    "\\frac{96}{8} = 12",
+    "16 \\times 5 = 80",
+    "16\\text{ yr} + \\frac{3}{12}\\text{ yr} = 16\\text{ yr} + \\frac{1}{4}\\text{ yr}",
+    "4 \\times \\left(16 + \\frac{1}{4}\\right) = 64 + 1 = 65",
+    "80 - 65 = 15",
+    "24 \\times 28 = 672",
+    "\\text{Average} = \\frac{\\text{Sum of terms}}{\\text{Number of terms}}",
+    "\\frac{672 + x}{25} = 29",
+    "672 + x = 725",
+    "x = 725 - 672",
+    "x = 53",
+    "20 \\times 65 = 1300",
+    "1300 - 96 + 69 = 1273",
+    "\\frac{1273}{20} = 63.65",
+    "\\frac{567 + 434 + 323 + 290 + 401}{5} = \\frac{2015}{5} = 403",
+    "20 \\times 18 = 360",
+    "360 - 3 \\times 20 = 360 - 60 = 300",
+    "\\frac{300}{20} = 15",
+    "18 - 3 = 15",
+    "4 \\times 7 = 28",
+    "28 - 20 = 8",
+    "\\frac{6 + 0 + 12 + 14 + 13}{5} = \\frac{45}{5} = 9",
+    "\\frac{30 + 40 + 50 + 60 + 70}{5} = \\frac{250}{5} = 50",
+    "2 \\times 27 = 54",
+    "3 \\times 32 = 96",
+    "\\frac{54 + 96}{5} = \\frac{150}{5} = 30",
+    "9 + 12 + 10 = 31",
+    "11 \\times 4 = 44",
+    "44 - 31 = 13",
+    "\\frac{2 + 4 + 6 + 8 + 10}{5} = \\frac{30}{5} = 6",
+    "n + 1 = 5 + 1 = 6",
+    "\\frac{3 + 5 + 7 + 8 + 9}{5} = \\frac{32}{5} = 6.4",
+    "10 \\times 3 = 30",
+    "9 \\times 2 = 18",
+    "30 - 18 = 12"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "37",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Average age of 6 students = 11 yr\n∴ Total age of 6 students = (6 × 11) = 66 yr\n∴ Total age of 6 students and 2 new students = (66 + 14 + 16) = 96 yr\n∴ Average age of 8 students = 96 / 8 = 12 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 \\times 11 = 66",
+        "66 + 14 + 16 = 96",
+        "\\frac{96}{8} = 12"
+      ]
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Average age of 5 boys = 16 yr\nTotal age of 5 boys = 16 × 5 = 80 yr\n∴ Average age of 4 boys = 16 yr 3 months = 16 yr + 3/12 yr = 16 yr + 1/4 yr\nTotal age of 4 boys = 4 × (16 + 1/4) yr = 64 + 1 = 65 yr\n∴ Age of fifth boy = (80 - 65) yr = 15 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "16 \\times 5 = 80",
+        "16 + \\frac{3}{12} = 16 + \\frac{1}{4}",
+        "4 \\times \\left(16 + \\frac{1}{4}\\right) = 64 + 1 = 65",
+        "80 - 65 = 15"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Total runs of 24 innings = 24 × 28 = 672\n[∴ Average = Sum of terms / Number of terms]\nLet the runs scored in 25th inning = x\nAccording to the question,\n(672 + x) / 25 = 29\n⇒ 672 + x = 725\n⇒ x = 725 - 672\n∴ x = 53",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24 \\times 28 = 672",
+        "\\text{Average} = \\frac{\\text{Sum of terms}}{\\text{Number of terms}}",
+        "\\frac{672 + x}{25} = 29",
+        "672 + x = 725",
+        "x = 725 - 672",
+        "x = 53"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Sum of 20 observation = 20 × 65 = 1300\nAfter subtract 96 and add 69, we get sum of correct 20 observation = 1300 - 96 + 69 = 1273\nHence, correct average of 20 observation = 1273 / 20 = 63.65",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20 \\times 65 = 1300",
+        "1300 - 96 + 69 = 1273",
+        "\\frac{1273}{20} = 63.65"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Average = (567 + 434 + 323 + 290 + 401) / 5 = 2015 / 5 = 403",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{567 + 434 + 323 + 290 + 401}{5} = \\frac{2015}{5} = 403"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Now, total values = 20 × 18 = 360\nNew total = 360 - 3 × 20 = 360 - 60 = 300\n∴ New average = 300 / 20 = 15\n\nAlternate Method:\nIf each observation is decreased by a, then new average is also decreased by a.\n∴ New average = 18 - 3 = 15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20 \\times 18 = 360",
+        "360 - 3 \\times 20 = 300",
+        "\\frac{300}{20} = 15",
+        "18 - 3 = 15"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "∵ Average of 4 numbers = 7\n∴ Sum of 4 numbers = 4 × 7 = 28\nSum of first 3 numbers = 20\nHence, fourth number = 28 - 20 = 8",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 \\times 7 = 28",
+        "28 - 20 = 8"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Required average = (6 + 0 + 12 + 14 + 13) / 5 = 45 / 5 = 9",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{6 + 0 + 12 + 14 + 13}{5} = \\frac{45}{5} = 9"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Average height of the students = (30 + 40 + 50 + 60 + 70) / 5 = 250 / 5 = 50",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{30 + 40 + 50 + 60 + 70}{5} = \\frac{250}{5} = 50"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Total score in first 2 matches = 2 × 27 = 54\nTotal score in other 3 matches = 3 × 32 = 96\n∴ Average of 5 matches = (54 + 96) / 5 = 150 / 5 = 30",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 27 = 54",
+        "3 \\times 32 = 96",
+        "\\frac{54 + 96}{5} = \\frac{150}{5} = 30"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "Total ages of 3 children = 9 + 12 + 10 = 31 yr\nTotal age of 4 children = 11 × 4 = 44 yr\n∴ Age of fourth child = 44 - 31 = 13 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9 + 12 + 10 = 31",
+        "11 \\times 4 = 44",
+        "44 - 31 = 13"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "∵ First five even numbers = 2, 4, 6, 8, 10\nTheir average = (2 + 4 + 6 + 8 + 10) / 5 = 30 / 5 = 6\n\nAlternate Method:\nAverage of first n even numbers = n + 1 = 5 + 1 = 6 (∵ n = 5)",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{2 + 4 + 6 + 8 + 10}{5} = \\frac{30}{5} = 6",
+        "n + 1 = 5 + 1 = 6"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Average = (3 + 5 + 7 + 8 + 9) / 5 = 32 / 5 = 6.4",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3 + 5 + 7 + 8 + 9}{5} = \\frac{32}{5} = 6.4"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Average of 3 numbers = 10\n∴ Sum of 3 numbers = 10 × 3 = 30\n∴ Average of first 2 numbers = 9\n∴ Sum of first 2 numbers = 9 × 2 = 18\n∴ Third number = 30 - 18 = 12",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10 \\times 3 = 30",
+        "9 \\times 2 = 18",
+        "30 - 18 = 12"
+      ]
+    }
+  ]
+}

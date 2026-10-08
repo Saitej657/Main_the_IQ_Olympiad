@@ -1,0 +1,340 @@
+{
+  "page_number": 29,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_29.png",
+  "page_type": "solutions",
+  "raw_text": "Simple Interest / 59\n\n8. (c) P = ₹ 600, SI = ₹ 150 and T = 5 yr\nR = (100 × SI) / (P × T) = (100 × 150) / (600 × 5) = 5%\n\n9. (d) P = ₹ 1, Amount = ₹ 9, T = 60 yr\nSI = Amount - Principal\nSI = (9 - 1) = ₹ 8\n∴ SI = (P × R × T) / 100\n⇒ R = (SI × 100) / (P × T)\n⇒ R = (8 × 100) / (1 × 60) = 80 / 6 or 40 / 3\n⇒ R = 13 1/3 %\n\n10. (a) SI = ₹ (1080 - 900) = ₹ 180,\nT = 3 yr, P = ₹ 900\n∴ SI = (P × R × T) / 100 ⇒ 180 = (900 × R × 3) / 100\n⇒ 180 = 27 × R\n⇒ R = 180 / 27 = 20 / 3\n∴ R = 6 2/3 %\n\n11. (c) P = ₹ 650,\nSI = ₹ (812.50 - 650) = ₹ 162.5\n∴ Time = (SI × 100) / (P × R)\n= (162.5 × 100) / (650 × 6 1/4)\n= (162.5 × 100 × 4) / (650 × 25) = 4 yr\n\n12. (b) P = ₹ 500, T = 18 months = 18 / 12 yr, R = 14%\nSI = (P × R × T) / 100\n= (500 × 14 × 18) / (100 × 12) = ₹ 105\n\n13. (c) Principal (P) = ₹ 3200\nSimple Interest (SI) = ₹ 504\nTime (T) = 2 yr 3 months = 2 3/12 = 9/4 yr\nLet the rate of interest be R% per annum\nNow, SI = (P × R × T) / 100\n⇒ 504 = (3200 × R × 9) / (100 × 4)\n∴ R = 7%\n\n14. (a) Let principal = ₹ P, then amount = ₹ 3P\n∴ SI = Amount - Principal = ₹ (3P - P) = ₹ 2P\nR = 13 1/3 % = 40/3 %,\nTime = ?\n∴ Time = (SI × 100) / (P × R) = (2P × 100) / (P × 40/3) = 15 yr\n\n15. (c) Let the principal be ₹ P, then amount = ₹ 5/4 P\n∴ SI = Amount - Principal = ₹ (5/4 P - P) = ₹ P/4\nT = 5 yr\n∴ Rate = (SI × 100) / (P × T) = ((P/4) × 100) / (P × 5) = 5%\n\n16. (d) Let the principal = ₹ x\nThen, amount = ₹ 2x\n∴ SI = (P × R × T) / 100\n⇒ 2x - x = (x × R × 16) / 100\n∴ R = 100 / 16 = 25/4 %\n\n17. (b) Let the sum be ₹ P.\nWe know that, SI = (P × r × t) / 100\nNow, according to the question,\n(P × 10 × 18) / 100 - (P × 10 × 14) / 100 = 30\n⇒ 18P - 14P = 300\n⇒ 4P = 300\n⇒ P = 300 / 4 = ₹ 75\n\n18. (a) Let the principal be ₹ P and rate of interest be r% per annum.\nSimple Interest (SI) = ₹ 1/4 × P\nTime (T) = 5 yr\nSI = (P × r × t) / 100\nr = (SI × 100) / (P × T) = ((P/4) × 100) / (P × 5) = 100 / 20 = 5% per annum.\n\n19. (b) Principal = ₹ 3600\nRate = 18% per annum\nTime = 3 yr 3 months = 3.25 yr\nSimple interest = (P × R × T) / 100 = (3600 × 18 × 3.25) / 100 = ₹ 2106\n\n20. (a) By formula, SI = PRT / 100\nLet after T yr produced interest are same\n⇒ (8000 × 3 × T) / 100 = (6000 × 4 × 5) / 100\n⇒ 8 × 3 × T = 6 × 4 × 5\n⇒ T = (6 × 4 × 5) / (8 × 3) = 5 yr\n\n21. (b) Let principle = P\nAfter 2.5 yr,\nAmount (A) = 8P / 7\n∴ SI = A - P = 8P/7 - P = (8P - 7P) / 7 = P / 7\n∴ SI = PRT / 100\n⇒ P / 7 = (P × R × 2.5) / 100\n⇒ R = (P × 100) / (7 × P × 2.5) = (100 × 10) / (7 × 25) = 40 / 7 % = 5 5/7 %\n\n22. (d) Given, P = ₹ 1050, T = 2 yr, R = 12%\n∴ SI = (P × R × T) / 100 = (1050 × 12 × 2) / 100 = 25200 / 100 = ₹ 252\n\n23. (c) P = ₹ 500, T = 10 yr, SI = ₹ 500\n∴ SI = (P × R × T) / 100\n⇒ 500 = (500 × R × 10) / 100\n⇒ R = (500 × 100) / (500 × 10) = 10%",
+  "math_latex": [
+    "P = \\text{₹ } 600",
+    "SI = \\text{₹ } 150",
+    "T = 5\\text{ yr}",
+    "R = \\frac{100 \\times SI}{P \\times T} = \\frac{100 \\times 150}{600 \\times 5} = 5\\%",
+    "P = \\text{₹ } 1",
+    "\\text{Amount} = \\text{₹ } 9",
+    "T = 60\\text{ yr}",
+    "SI = \\text{Amount} - \\text{Principal}",
+    "SI = (9 - 1) = \\text{₹ } 8",
+    "SI = \\frac{P \\times R \\times T}{100}",
+    "R = \\frac{SI \\times 100}{P \\times T}",
+    "R = \\frac{8 \\times 100}{1 \\times 60} = \\frac{80}{6} \\text{ or } \\frac{40}{3}",
+    "R = 13\\frac{1}{3}\\%",
+    "SI = \\text{₹ } (1080 - 900) = \\text{₹ } 180",
+    "T = 3\\text{ yr}",
+    "P = \\text{₹ } 900",
+    "180 = \\frac{900 \\times R \\times 3}{100}",
+    "180 = 27 \\times R",
+    "R = \\frac{180}{27} = \\frac{20}{3}",
+    "R = 6\\frac{2}{3}\\%",
+    "P = \\text{₹ } 650",
+    "SI = \\text{₹ } (812.50 - 650) = \\text{₹ } 162.5",
+    "\\text{Time} = \\frac{SI \\times 100}{P \\times R} = \\frac{162.5 \\times 100}{650 \\times 6\\frac{1}{4}} = \\frac{162.5 \\times 100 \\times 4}{650 \\times 25} = 4\\text{ yr}",
+    "P = \\text{₹ } 500",
+    "T = 18\\text{ months} = \\frac{18}{12}\\text{ yr}",
+    "R = 14\\%",
+    "SI = \\frac{P \\times R \\times T}{100} = \\frac{500 \\times 14 \\times 18}{100 \\times 12} = \\text{₹ } 105",
+    "P = \\text{₹ } 3200",
+    "SI = \\text{₹ } 504",
+    "T = 2\\text{ yr } 3\\text{ months} = 2\\frac{3}{12} = \\frac{9}{4}\\text{ yr}",
+    "504 = \\frac{3200 \\times R \\times 9}{100 \\times 4}",
+    "R = 7\\%",
+    "P",
+    "3P",
+    "SI = 3P - P = 2P",
+    "R = 13\\frac{1}{3}\\% = \\frac{40}{3}\\%",
+    "\\text{Time} = \\frac{SI \\times 100}{P \\times R} = \\frac{2P \\times 100}{P \\times \\frac{40}{3}} = 15\\text{ yr}",
+    "\\frac{5}{4}P",
+    "SI = \\frac{5}{4}P - P = \\frac{P}{4}",
+    "T = 5\\text{ yr}",
+    "\\text{Rate} = \\frac{SI \\times 100}{P \\times T} = \\frac{\\frac{P}{4} \\times 100}{P \\times 5} = 5\\%",
+    "x",
+    "2x",
+    "2x - x = \\frac{x \\times R \\times 16}{100}",
+    "R = \\frac{100}{16} = \\frac{25}{4}\\%",
+    "SI = \\frac{P \\times r \\times t}{100}",
+    "\\frac{P \\times 10 \\times 18}{100} - \\frac{P \\times 10 \\times 14}{100} = 30",
+    "18P - 14P = 300",
+    "4P = 300",
+    "P = \\frac{300}{4} = \\text{₹ } 75",
+    "SI = \\text{₹ } \\frac{1}{4} \\times P",
+    "T = 5\\text{ yr}",
+    "r = \\frac{SI \\times 100}{P \\times T} = \\frac{\\frac{P}{4} \\times 100}{P \\times 5} = \\frac{100}{20} = 5\\% \\text{ per annum}",
+    "P = \\text{₹ } 3600",
+    "R = 18\\%",
+    "T = 3\\text{ yr } 3\\text{ months} = 3.25\\text{ yr}",
+    "SI = \\frac{P \\times R \\times T}{100} = \\frac{3600 \\times 18 \\times 3.25}{100} = \\text{₹ } 2106",
+    "SI = \\frac{PRT}{100}",
+    "\\frac{8000 \\times 3 \\times T}{100} = \\frac{6000 \\times 4 \\times 5}{100}",
+    "8 \\times 3 \\times T = 6 \\times 4 \\times 5",
+    "T = \\frac{6 \\times 4 \\times 5}{8 \\times 3} = 5\\text{ yr}",
+    "A = \\frac{8P}{7}",
+    "SI = A - P = \\frac{8P}{7} - P = \\frac{8P - 7P}{7} = \\frac{P}{7}",
+    "\\frac{P}{7} = \\frac{P \\times R \\times 2.5}{100}",
+    "R = \\frac{P \\times 100}{7 \\times P \\times 2.5} = \\frac{100 \\times 10}{7 \\times 25} = \\frac{40}{7}\\% = 5\\frac{5}{7}\\%",
+    "P = \\text{₹ } 1050",
+    "T = 2\\text{ yr}",
+    "R = 12\\%",
+    "SI = \\frac{P \\times R \\times T}{100} = \\frac{1050 \\times 12 \\times 2}{100} = \\frac{25200}{100} = \\text{₹ } 252",
+    "P = \\text{₹ } 500",
+    "T = 10\\text{ yr}",
+    "SI = \\text{₹ } 500",
+    "500 = \\frac{500 \\times R \\times 10}{100}",
+    "R = \\frac{500 \\times 100}{500 \\times 10} = 10\\%"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "$P = \\text{₹ } 600, SI = \\text{₹ } 150 \\text{ and } T = 5\\text{ yr}$\n$R = \\frac{100 \\times SI}{P \\times T} = \\frac{100 \\times 150}{600 \\times 5} = 5\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 600",
+        "SI = \\text{₹ } 150",
+        "T = 5\\text{ yr}",
+        "R = \\frac{100 \\times SI}{P \\times T} = \\frac{100 \\times 150}{600 \\times 5} = 5\\%"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "$P = \\text{₹ } 1, \\text{Amount} = \\text{₹ } 9, T = 60\\text{ yr}$\n$SI = \\text{Amount} - \\text{Principal}$\n$SI = (9 - 1) = \\text{₹ } 8$\n$\\therefore SI = \\frac{P \\times R \\times T}{100}$\n$\\Rightarrow R = \\frac{SI \\times 100}{P \\times T}$\n$\\Rightarrow R = \\frac{8 \\times 100}{1 \\times 60} = \\frac{80}{6} \\text{ or } \\frac{40}{3}$\n$\\Rightarrow R = 13\\frac{1}{3}\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 1",
+        "\\text{Amount} = \\text{₹ } 9",
+        "T = 60\\text{ yr}",
+        "SI = (9-1) = \\text{₹ } 8",
+        "SI = \\frac{P \\times R \\times T}{100}",
+        "R = \\frac{SI \\times 100}{P \\times T}",
+        "R = \\frac{8 \\times 100}{1 \\times 60} = \\frac{80}{6} \\text{ or } \\frac{40}{3}",
+        "R = 13\\frac{1}{3}\\%"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "$SI = \\text{₹ } (1080 - 900) = \\text{₹ } 180, T = 3\\text{ yr}, P = \\text{₹ } 900$\n$\\therefore SI = \\frac{P \\times R \\times T}{100} \\Rightarrow 180 = \\frac{900 \\times R \\times 3}{100}$\n$\\Rightarrow 180 = 27 \\times R$\n$\\Rightarrow R = \\frac{180}{27} = \\frac{20}{3}$\n$\\therefore R = 6\\frac{2}{3}\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "SI = \\text{₹ } (1080 - 900) = \\text{₹ } 180",
+        "T = 3\\text{ yr}",
+        "P = \\text{₹ } 900",
+        "180 = \\frac{900 \\times R \\times 3}{100}",
+        "180 = 27 \\times R",
+        "R = \\frac{180}{27} = \\frac{20}{3}",
+        "R = 6\\frac{2}{3}\\%"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "$P = \\text{₹ } 650, SI = \\text{₹ } (812.50 - 650) = \\text{₹ } 162.5$\n$\\therefore \\text{Time} = \\frac{SI \\times 100}{P \\times R} = \\frac{162.5 \\times 100}{650 \\times 6\\frac{1}{4}} = \\frac{162.5 \\times 100 \\times 4}{650 \\times 25} = 4\\text{ yr}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 650",
+        "SI = \\text{₹ } (812.50 - 650) = \\text{₹ } 162.5",
+        "\\text{Time} = \\frac{SI \\times 100}{P \\times R} = \\frac{162.5 \\times 100}{650 \\times 6\\frac{1}{4}} = \\frac{162.5 \\times 100 \\times 4}{650 \\times 25} = 4\\text{ yr}"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "$P = \\text{₹ } 500, T = 18\\text{ months} = \\frac{18}{12}\\text{ yr}, R = 14\\%$\n$SI = \\frac{P \\times R \\times T}{100} = \\frac{500 \\times 14 \\times 18}{100 \\times 12} = \\text{₹ } 105$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 500",
+        "T = 18\\text{ months} = \\frac{18}{12}\\text{ yr}",
+        "R = 14\\%",
+        "SI = \\frac{P \\times R \\times T}{100} = \\frac{500 \\times 14 \\times 18}{100 \\times 12} = \\text{₹ } 105"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Principal $(P) = \\text{₹ } 3200$\nSimple Interest $(SI) = \\text{₹ } 504$\nTime $(T) = 2\\text{ yr } 3\\text{ months} = 2\\frac{3}{12} = \\frac{9}{4}\\text{ yr}$\nLet the rate of interest be $R\\%$ per annum\nNow, $SI = \\frac{P \\times R \\times T}{100}$\n$\\Rightarrow 504 = \\frac{3200 \\times R \\times 9}{100 \\times 4}$\n$\\therefore R = 7\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 3200",
+        "SI = \\text{₹ } 504",
+        "T = 2\\text{ yr } 3\\text{ months} = 2\\frac{3}{12} = \\frac{9}{4}\\text{ yr}",
+        "504 = \\frac{3200 \\times R \\times 9}{100 \\times 4}",
+        "R = 7\\%"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Let principal $= \\text{₹ } P$, then amount $= \\text{₹ } 3P$\n$\\therefore SI = \\text{Amount} - \\text{Principal} = \\text{₹ } (3P - P) = \\text{₹ } 2P$\n$R = 13\\frac{1}{3}\\% = \\frac{40}{3}\\%$, Time $= ?$\n$\\therefore \\text{Time} = \\frac{SI \\times 100}{P \\times R} = \\frac{2P \\times 100}{P \\times \\frac{40}{3}} = 15\\text{ yr}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P",
+        "3P",
+        "SI = 3P - P = 2P",
+        "R = 13\\frac{1}{3}\\% = \\frac{40}{3}\\%",
+        "\\text{Time} = \\frac{SI \\times 100}{P \\times R} = \\frac{2P \\times 100}{P \\times \\frac{40}{3}} = 15\\text{ yr}"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Let the principal be $\\text{₹ } P$, then amount $= \\text{₹ } \\frac{5}{4}P$\n$\\therefore SI = \\text{Amount} - \\text{Principal} = \\text{₹ } (\\frac{5}{4}P - P) = \\text{₹ } \\frac{P}{4}$\n$T = 5\\text{ yr}$\n$\\therefore \\text{Rate} = \\frac{SI \\times 100}{P \\times T} = \\frac{\\frac{P}{4} \\times 100}{P \\times 5} = 5\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P",
+        "\\frac{5}{4}P",
+        "SI = \\frac{5}{4}P - P = \\frac{P}{4}",
+        "T = 5\\text{ yr}",
+        "\\text{Rate} = \\frac{SI \\times 100}{P \\times T} = \\frac{\\frac{P}{4} \\times 100}{P \\times 5} = 5\\%"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Let the principal $= \\text{₹ } x$\nThen, amount $= \\text{₹ } 2x$\n$\\therefore SI = \\frac{P \\times R \\times T}{100}$\n$\\Rightarrow 2x - x = \\frac{x \\times R \\times 16}{100}$\n$\\therefore R = \\frac{100}{16} = \\frac{25}{4}\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "2x",
+        "2x - x = \\frac{x \\times R \\times 16}{100}",
+        "R = \\frac{100}{16} = \\frac{25}{4}\\%"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Let the sum be $\\text{₹ } P$.\nWe know that, $SI = \\frac{P \\times r \\times t}{100}$\nNow, according to the question,\n$\\frac{P \\times 10 \\times 18}{100} - \\frac{P \\times 10 \\times 14}{100} = 30$\n$\\Rightarrow 18P - 14P = 300$\n$\\Rightarrow 4P = 300$\n$\\Rightarrow P = \\frac{300}{4} = \\text{₹ } 75$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P",
+        "SI = \\frac{P \\times r \\times t}{100}",
+        "\\frac{P \\times 10 \\times 18}{100} - \\frac{P \\times 10 \\times 14}{100} = 30",
+        "18P - 14P = 300",
+        "4P = 300",
+        "P = \\frac{300}{4} = \\text{₹ } 75"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Let the principal be $\\text{₹ } P$ and rate of interest be $r\\%$ per annum.\nSimple Interest $(SI) = \\text{₹ } \\frac{1}{4} \\times P$\nTime $(T) = 5\\text{ yr}$\n$SI = \\frac{P \\times r \\times t}{100}$\n$r = \\frac{SI \\times 100}{P \\times T} = \\frac{\\frac{P}{4} \\times 100}{P \\times 5} = \\frac{100}{20} = 5\\%$ per annum.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P",
+        "r\\%",
+        "SI = \\text{₹ } \\frac{1}{4} \\times P",
+        "T = 5\\text{ yr}",
+        "r = \\frac{SI \\times 100}{P \\times T} = \\frac{\\frac{P}{4} \\times 100}{P \\times 5} = \\frac{100}{20} = 5\\%"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Principal $= \\text{₹ } 3600$\nRate $= 18\\%$ per annum\nTime $= 3\\text{ yr } 3\\text{ months} = 3.25\\text{ yr}$\nSimple interest $= \\frac{P \\times R \\times T}{100} = \\frac{3600 \\times 18 \\times 3.25}{100} = \\text{₹ } 2106$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 3600",
+        "R = 18\\%",
+        "T = 3.25\\text{ yr}",
+        "SI = \\frac{P \\times R \\times T}{100} = \\frac{3600 \\times 18 \\times 3.25}{100} = \\text{₹ } 2106"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "By formula, $SI = \\frac{PRT}{100}$\nLet after $T\\text{ yr}$ produced interest are same\n$\\Rightarrow \\frac{8000 \\times 3 \\times T}{100} = \\frac{6000 \\times 4 \\times 5}{100}$\n$\\Rightarrow 8 \\times 3 \\times T = 6 \\times 4 \\times 5$\n$\\Rightarrow T = \\frac{6 \\times 4 \\times 5}{8 \\times 3} = 5\\text{ yr}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "SI = \\frac{PRT}{100}",
+        "\\frac{8000 \\times 3 \\times T}{100} = \\frac{6000 \\times 4 \\times 5}{100}",
+        "8 \\times 3 \\times T = 6 \\times 4 \\times 5",
+        "T = \\frac{6 \\times 4 \\times 5}{8 \\times 3} = 5\\text{ yr}"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Let principle $= P$\nAfter $2.5\\text{ yr}$,\nAmount $(A) = \\frac{8P}{7}$\n$\\therefore SI = A - P = \\frac{8P}{7} - P = \\frac{8P - 7P}{7} = \\frac{P}{7}$\n$\\therefore SI = \\frac{PRT}{100}$\n$\\Rightarrow \\frac{P}{7} = \\frac{P \\times R \\times 2.5}{100}$\n$\\Rightarrow R = \\frac{P \\times 100}{7 \\times P \\times 2.5} = \\frac{100 \\times 10}{7 \\times 25} = \\frac{40}{7}\\% = 5\\frac{5}{7}\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P",
+        "A = \\frac{8P}{7}",
+        "SI = \\frac{8P}{7} - P = \\frac{P}{7}",
+        "\\frac{P}{7} = \\frac{P \\times R \\times 2.5}{100}",
+        "R = \\frac{40}{7}\\% = 5\\frac{5}{7}\\%"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Given, $P = \\text{₹ } 1050, T = 2\\text{ yr}, R = 12\\%$\n$\\therefore SI = \\frac{P \\times R \\times T}{100} = \\frac{1050 \\times 12 \\times 2}{100} = \\frac{25200}{100} = \\text{₹ } 252$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 1050",
+        "T = 2\\text{ yr}",
+        "R = 12\\%",
+        "SI = \\frac{P \\times R \\times T}{100} = \\frac{1050 \\times 12 \\times 2}{100} = \\text{₹ } 252"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "$P = \\text{₹ } 500, T = 10\\text{ yr}, SI = \\text{₹ } 500$\n$\\therefore SI = \\frac{P \\times R \\times T}{100}$\n$\\Rightarrow 500 = \\frac{500 \\times R \\times 10}{100}$\n$\\Rightarrow R = \\frac{500 \\times 100}{500 \\times 10} = 10\\%$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 500",
+        "T = 10\\text{ yr}",
+        "SI = \\text{₹ } 500",
+        "500 = \\frac{500 \\times R \\times 10}{100}",
+        "R = 10\\%"
+      ]
+    }
+  ]
+}

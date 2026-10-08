@@ -1,0 +1,366 @@
+{
+  "page_number": 38,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_38.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 68\n\n20. If speed of a car is 60 km/h, then find the distance covered in 1 1/4 h is\nRMS 2021\n(a) 60 km\n(b) 65 km\n(c) 70 km\n(d) 75 km\n\n21. The speed of a car is 80 km/h. After 2 h it covered one fourth of the distance to be covered. What is the total distance to be covered?\nRMS 2020\n(a) 120 km\n(b) 80 km\n(c) 100 km\n(d) 640 km\n\n22. Find the time taken by car to cover a distance of 1200 km with a speed of 75 km/h.\nRMS 2019\n(a) 15 h\n(b) 16 h\n(c) 17 h\n(d) 18 h\n\n23. A speed of 33.333 m/s is the same as\nRMS 2018\n(a) 100 km/h\n(b) 80 km/h\n(c) 120 km/h\n(d) 75 km/h\n\n24. A train crosses 1 km long bridge in 2 min. If the length of the train is half of the bridge, then find the speed of the train.\nRMS 2018\n(a) 45 km/h\n(b) 12 km/h\n(c) 54 km/h\n(d) 36 km/h\n\nRight Answers\n1 (a) 2 (b) 3 (b) 4 (a) 5 (b) 6 (c) 7 (c) 8 (c) 9 (c) 10 (b)\n11 (c) 12 (a) 13 (c) 14 (c) 15 (d) 16 (b) 17 (c) 18 (a) 19 (b) 20 (d)\n21 (d) 22 (b) 23 (c) 24 (a)\n\nHints & Solutions\n\n1. (a) 90 km/h = 90 × 5/18 m/s = 25 m/s\n\n2. (b) 75 km/h = 75 × 5/18 m/s = 125/6 = 20.84 m/s\n\n3. (b) ∴ Speed = Distance / Time = 2.5 / (10 × 1/60) km/h [∵ 1 min = 1/60 h] = 15 km/h\n\n4. (a) Speed = 22.5 / 5 = 4.5 km/h\n∴ Required distance = Speed × Time = 4.5 × 4 = 18 km\n\n5. (b) Speed = 20 m/s = (20 × 18/5) km/h = 72 km/h\nTime = 3 h\n∴ Distance = Speed × Time = 72 × 3 = 216 km\n\n6. (c) Speed = 0.25 m/s = (0.25 × 18/5) km/h = 0.9 km/h\nand distance = 0.9 km\n∴ Time = Distance / Speed = 0.9 / 0.9 = 1 h\n\n7. (c) Speed = 5 m/s = (5 × 18/5) km/h = 18 km/h\n\n8. (c) Speed = 330 m/s = (330 × 18/5) km/h = (66 × 18) km/h = 1188 km/h\nSound will travel 1188 km in 1 h.\n\n9. (c) As we know that, Speed = Distance / Time\n∴ Distance = Speed × Time = 90 × 2 1/3 = 90 × 7/3 = 30 × 7 = 210 km\n\n10. (b) Average speed = (2 × 60 × 50) / (60 + 50)\n[∵ Average speed = (2 × A × B) / (A + B)]\n∵ A = 60 km/h, B = 50 km/h\n= 6000 / 110 = 54.54 km/h\n\n11. (c) Let the distance between A and B be D km.\nAverage speed = Total distance travelled / Total time taken = 2D / (D/12 + D/18)\n[∵ Total distance covered ⇒ D + D = 2D]\n[∵ Time = Distance / Speed]\n= 2D / ((3D + 2D) / 36) = 72D / 5D = 14 2/5 km/h\nAlternate Method\nHere, a = 12, b = 12\nAverage speed = 2ab / (a + b)",
+  "math_latex": [
+    "1\\frac{1}{4}\\text{ h}",
+    "60\\text{ km/h}",
+    "80\\text{ km/h}",
+    "2\\text{ h}",
+    "1200\\text{ km}",
+    "75\\text{ km/h}",
+    "33.333\\text{ m/s}",
+    "1\\text{ km}",
+    "2\\text{ min}",
+    "90\\text{ km/h} = 90 \\times \\frac{5}{18}\\text{ m/s} = 25\\text{ m/s}",
+    "75\\text{ km/h} = 75 \\times \\frac{5}{18}\\text{ m/s} = \\frac{125}{6} = 20.84\\text{ m/s}",
+    "\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}} = \\frac{2.5}{10 \\times \\frac{1}{60}}\\text{ km/h}",
+    "1\\text{ min} = \\frac{1}{60}\\text{ h}",
+    "\\text{Speed} = \\frac{22.5}{5} = 4.5\\text{ km/h}",
+    "\\text{Required distance} = \\text{Speed} \\times \\text{Time} = 4.5 \\times 4 = 18\\text{ km}",
+    "\\text{Speed} = 20\\text{ m/s} = \\left(20 \\times \\frac{18}{5}\\right)\\text{ km/h} = 72\\text{ km/h}",
+    "\\text{Distance} = \\text{Speed} \\times \\text{Time} = 72 \\times 3 = 216\\text{ km}",
+    "\\text{Speed} = 0.25\\text{ m/s} = \\left(0.25 \\times \\frac{18}{5}\\right)\\text{ km/h} = 0.9\\text{ km/h}",
+    "\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{0.9}{0.9} = 1\\text{ h}",
+    "\\text{Speed} = 5\\text{ m/s} = \\left(5 \\times \\frac{18}{5}\\right)\\text{ km/h} = 18\\text{ km/h}",
+    "\\text{Speed} = 330\\text{ m/s} = \\left(330 \\times \\frac{18}{5}\\right)\\text{ km/h} = (66 \\times 18)\\text{ km/h} = 1188\\text{ km/h}",
+    "\\text{Distance} = \\text{Speed} \\times \\text{Time} = 90 \\times 2\\frac{1}{3} = 90 \\times \\frac{7}{3} = 30 \\times 7 = 210\\text{ km}",
+    "\\text{Average speed} = \\frac{2 \\times 60 \\times 50}{60 + 50}",
+    "\\text{Average speed} = \\frac{2 \\times A \\times B}{A + B}",
+    "\\frac{6000}{110} = 54.54\\text{ km/h}",
+    "\\text{Average speed} = \\frac{\\text{Total distance travelled}}{\\text{Total time taken}} = \\frac{2D}{\\frac{D}{12} + \\frac{D}{18}}",
+    "\\frac{2D}{\\frac{3D + 2D}{36}} = \\frac{72D}{5D} = 14\\frac{2}{5}\\text{ km/h}",
+    "\\text{Average speed} = \\frac{2ab}{a+b}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1",
+          "(a)",
+          "2",
+          "(b)",
+          "3",
+          "(b)",
+          "4",
+          "(a)",
+          "5",
+          "(b)",
+          "6",
+          "(c)",
+          "7",
+          "(c)",
+          "8",
+          "(c)",
+          "9",
+          "(c)",
+          "10",
+          "(b)"
+        ],
+        [
+          "11",
+          "(c)",
+          "12",
+          "(a)",
+          "13",
+          "(c)",
+          "14",
+          "(c)",
+          "15",
+          "(d)",
+          "16",
+          "(b)",
+          "17",
+          "(c)",
+          "18",
+          "(a)",
+          "19",
+          "(b)",
+          "20",
+          "(d)"
+        ],
+        [
+          "21",
+          "(d)",
+          "22",
+          "(b)",
+          "23",
+          "(c)",
+          "24",
+          "(a)",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "markdown": "| Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | (a) | 2 | (b) | 3 | (b) | 4 | (a) | 5 | (b) | 6 | (c) | 7 | (c) | 8 | (c) | 9 | (c) | 10 | (b) |\n| 11 | (c) | 12 | (a) | 13 | (c) | 14 | (c) | 15 | (d) | 16 | (b) | 17 | (c) | 18 | (a) | 19 | (b) | 20 | (d) |\n| 21 | (d) | 22 | (b) | 23 | (c) | 24 | (a) | - | - | - | - | - | - | - | - | - | - | - | - |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "If speed of a car is $60\\text{ km/h}$, then find the distance covered in $1\\frac{1}{4}\\text{ h}$ is",
+      "options": {
+        "(a)": "60 km",
+        "(b)": "65 km",
+        "(c)": "70 km",
+        "(d)": "75 km"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "60\\text{ km/h}",
+        "1\\frac{1}{4}\\text{ h}"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "The speed of a car is $80\\text{ km/h}$. After $2\\text{ h}$ it covered one fourth of the distance to be covered. What is the total distance to be covered?",
+      "options": {
+        "(a)": "120 km",
+        "(b)": "80 km",
+        "(c)": "100 km",
+        "(d)": "640 km"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "80\\text{ km/h}",
+        "2\\text{ h}"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the time taken by car to cover a distance of $1200\\text{ km}$ with a speed of $75\\text{ km/h}$.",
+      "options": {
+        "(a)": "15 h",
+        "(b)": "16 h",
+        "(c)": "17 h",
+        "(d)": "18 h"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1200\\text{ km}",
+        "75\\text{ km/h}"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "A speed of $33.333\\text{ m/s}$ is the same as",
+      "options": {
+        "(a)": "100 km/h",
+        "(b)": "80 km/h",
+        "(c)": "120 km/h",
+        "(d)": "75 km/h"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "33.333\\text{ m/s}"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "A train crosses $1\\text{ km}$ long bridge in $2\\text{ min}$. If the length of the train is half of the bridge, then find the speed of the train.",
+      "options": {
+        "(a)": "45 km/h",
+        "(b)": "12 km/h",
+        "(c)": "54 km/h",
+        "(d)": "36 km/h"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ km}",
+        "2\\text{ min}"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) $90\\text{ km/h} = 90 \\times \\frac{5}{18}\\text{ m/s} = 25\\text{ m/s}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90\\text{ km/h} = 90 \\times \\frac{5}{18}\\text{ m/s} = 25\\text{ m/s}"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) $75\\text{ km/h} = 75 \\times \\frac{5}{18}\\text{ m/s} = \\frac{125}{6} = 20.84\\text{ m/s}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "75\\text{ km/h} = 75 \\times \\frac{5}{18}\\text{ m/s} = \\frac{125}{6} = 20.84\\text{ m/s}"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) $\\cdot\\cdot$ Speed = $\\frac{\\text{Distance}}{\\text{Time}} = \\frac{2.5}{10 \\times \\frac{1}{60}}\\text{ km/h} \\left[\\because 1\\text{ min} = \\frac{1}{60}\\text{ h}\\right] = 15\\text{ km/h}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}} = \\frac{2.5}{10 \\times \\frac{1}{60}}\\text{ km/h}",
+        "1\\text{ min} = \\frac{1}{60}\\text{ h}"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) $\\text{Speed} = \\frac{22.5}{5} = 4.5\\text{ km/h}$\n$\\therefore \\text{Required distance} = \\text{Speed} \\times \\text{Time} = 4.5 \\times 4 = 18\\text{ km}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = \\frac{22.5}{5} = 4.5\\text{ km/h}",
+        "\\text{Required distance} = \\text{Speed} \\times \\text{Time} = 4.5 \\times 4 = 18\\text{ km}"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) $\\text{Speed} = 20\\text{ m/s} = \\left(20 \\times \\frac{18}{5}\\right)\\text{ km/h} = 72\\text{ km/h}$\n$\\text{Time} = 3\\text{ h}$\n$\\therefore \\text{Distance} = \\text{Speed} \\times \\text{Time} = 72 \\times 3 = 216\\text{ km}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = 20\\text{ m/s} = \\left(20 \\times \\frac{18}{5}\\right)\\text{ km/h} = 72\\text{ km/h}",
+        "\\text{Distance} = \\text{Speed} \\times \\text{Time} = 72 \\times 3 = 216\\text{ km}"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) $\\text{Speed} = 0.25\\text{ m/s} = \\left(0.25 \\times \\frac{18}{5}\\right)\\text{ km/h} = 0.9\\text{ km/h}$\nand distance $= 0.9\\text{ km}$\n$\\therefore \\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{0.9}{0.9} = 1\\text{ h}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = 0.25\\text{ m/s} = \\left(0.25 \\times \\frac{18}{5}\\right)\\text{ km/h} = 0.9\\text{ km/h}",
+        "\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{0.9}{0.9} = 1\\text{ h}"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) $\\text{Speed} = 5\\text{ m/s} = \\left(5 \\times \\frac{18}{5}\\right)\\text{ km/h} = 18\\text{ km/h}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = 5\\text{ m/s} = \\left(5 \\times \\frac{18}{5}\\right)\\text{ km/h} = 18\\text{ km/h}"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) $\\text{Speed} = 330\\text{ m/s} = \\left(330 \\times \\frac{18}{5}\\right)\\text{ km/h} = (66 \\times 18)\\text{ km/h} = 1188\\text{ km/h}$\nSound will travel $1188\\text{ km}$ in $1\\text{ h}$.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = 330\\text{ m/s} = \\left(330 \\times \\frac{18}{5}\\right)\\text{ km/h} = (66 \\times 18)\\text{ km/h} = 1188\\text{ km/h}"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) As we know that, $\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}$\n$\\therefore \\text{Distance} = \\text{Speed} \\times \\text{Time} = 90 \\times 2\\frac{1}{3} = 90 \\times \\frac{7}{3} = 30 \\times 7 = 210\\text{ km}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}",
+        "\\text{Distance} = \\text{Speed} \\times \\text{Time} = 90 \\times 2\\frac{1}{3} = 90 \\times \\frac{7}{3} = 30 \\times 7 = 210\\text{ km}"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) $\\text{Average speed} = \\frac{2 \\times 60 \\times 50}{60 + 50}$\n$\\left[\\because \\text{Average speed} = \\frac{2 \\times A \\times B}{A + B}\\right]$\n$\\because A = 60\\text{ km/h}, B = 50\\text{ km/h}$\n$= \\frac{6000}{110} = 54.54\\text{ km/h}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Average speed} = \\frac{2 \\times 60 \\times 50}{60 + 50}",
+        "\\text{Average speed} = \\frac{2 \\times A \\times B}{A + B}",
+        "\\frac{6000}{110} = 54.54\\text{ km/h}"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) Let the distance between $A$ and $B$ be $D\\text{ km}$.\n$\\text{Average speed} = \\frac{\\text{Total distance travelled}}{\\text{Total time taken}} = \\frac{2D}{\\frac{D}{12} + \\frac{D}{18}}$\n$\\left[\\because \\text{Total distance covered} \\Rightarrow D + D = 2D\\right]$\n$\\left[\\because \\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}\\right]$\n$= \\frac{2D}{\\frac{3D + 2D}{36}} = \\frac{72D}{5D} = 14\\frac{2}{5}\\text{ km/h}$\nAlternate Method\nHere, $a = 12, b = 12$\n$\\text{Average speed} = \\frac{2ab}{a+b}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Average speed} = \\frac{\\text{Total distance travelled}}{\\text{Total time taken}} = \\frac{2D}{\\frac{D}{12} + \\frac{D}{18}}",
+        "\\frac{2D}{\\frac{3D + 2D}{36}} = \\frac{72D}{5D} = 14\\frac{2}{5}\\text{ km/h}",
+        "\\text{Average speed} = \\frac{2ab}{a+b}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "page_number": 20,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_20.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 01\nPattern Completion\n\nPattern completion is a process to find out the missing part of an incomplete figure. In this chapter, we deal with questions in which a part, generally 1/4th part of the figure is missing. Choose a figure from the given answer figures that fits at the place of the question mark (?) in order to complete the question figure.\n\nRemember This!\n• Generally, the missing part of the incomplete figure is the mirror image of its adjacent part.\n\nThe examples given below, which will give you a better idea about the types of questions asked.\n\nEx 1 Which of the answer figures given below will complete the pattern of the question figure?\nQues. Fig. Ans. Fig.\n? (a) (b) (c) (d)\nSol. (a) In the question figure, lower left figure is mirror image of the lower right figure. So, answer figure (a) is mirror image of the upper right part figure.\n\nEx 2 Which of the answer figures given below will complete the pattern of the question figure?\nQues. Fig. Ans. Fig.\n? (a) (b) (c) (d)\nSol. (c) In the question figure, upper right figure is opposite to lower left figure. So, answer figure (c) is opposite to upper left part figure.\n\nEx 3 Which of the answer figures given below will complete the pattern of the question figure?\nQues. Fig. Ans. Fig.\n? (a) (b) (c) (d)\nSol. (a) In the question figure, lower left figure is opposite to upper right figure. So, answer figure (a) is opposite to lower right part figure.\n\nEx 4 Which of the answer figures given below will complete the pattern of the question figure?\nQues. Fig. Ans. Fig.\n? (a) (b) (c) (d)\nSol. (b) In the question figure, upper left figure rotates 180° clockwise or anti-clockwise to obtain upper right figure. In the same way, lower left part figure rotates 180° clockwise or anti-clockwise to obtain lower right figure. So, answer figure (b) will come in place of the question mark.\n\nEx 5 Which of the answer figures given below will complete the pattern of the question figure?\nQues. Fig. Ans. Fig.\n? (a) (b) (c) (d)\nSol. (c) Answer figure (c) will complete the question figure.",
+  "math_latex": [
+    "1/4\\text{th}",
+    "180^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p20_d1",
+      "bounding_box_norm": [
+        561,
+        96,
+        622,
+        436
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex 1",
+      "diagram_type": "grid",
+      "visual_description": "Question Figure: A 2x2 grid where top-left has '?', top-right, bottom-left, and bottom-right have diagonal/X line patterns. Answer Figures: Four options (a), (b), (c), (d) containing different diagonal line configurations inside a square."
+    },
+    {
+      "diagram_id": "p20_d2",
+      "bounding_box_norm": [
+        727,
+        105,
+        788,
+        439
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex 2",
+      "diagram_type": "grid",
+      "visual_description": "Question Figure: A 2x2 grid containing small inner triangles pointing in various directions, with '?' at the bottom-left. Answer Figures: Four square options (a), (b), (c), (d) containing small arrows/triangles at different positions pointing in different directions."
+    },
+    {
+      "diagram_id": "p20_d3",
+      "bounding_box_norm": [
+        363,
+        574,
+        417,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex 3",
+      "diagram_type": "grid",
+      "visual_description": "Question Figure: A 2x2 grid with '?' at top-left, and crossed diagonal patterns in the other three quadrants. Answer Figures: Four square options (a), (b), (c), (d) with different diagonal and shaded pattern variants."
+    },
+    {
+      "diagram_id": "p20_d4",
+      "bounding_box_norm": [
+        528,
+        573,
+        583,
+        913
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex 4",
+      "diagram_type": "grid",
+      "visual_description": "Question Figure: A 2x2 grid with triangles in top-left and top-right pointing opposite ways, bottom-left with a diamond, and '?' in bottom-right. Answer Figures: Four square options (a), (b), (c), (d) each containing a diamond symbol."
+    },
+    {
+      "diagram_id": "p20_d5",
+      "bounding_box_norm": [
+        737,
+        570,
+        796,
+        911
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex 5",
+      "diagram_type": "grid",
+      "visual_description": "Question Figure: A 2x2 grid with '?' at top-left, and diagonal/grid patterns in other quadrants. Answer Figures: Four square options (a), (b), (c), (d) showing various grid or diagonal line configurations."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex 1",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Which of the answer figures given below will complete the pattern of the question figure?",
+      "options": {
+        "(a)": "Square with diagonal line and crossed shading",
+        "(b)": "Square with diagonal line from top-left to bottom-right",
+        "(c)": "Square with diagonal line from top-right to bottom-left",
+        "(d)": "Square with crossed diagonals and shading"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) In the question figure, lower left figure is mirror image of the lower right figure. So, answer figure (a) is mirror image of the upper right part figure.",
+      "associated_diagram_ids": [
+        "p20_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex 2",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Which of the answer figures given below will complete the pattern of the question figure?",
+      "options": {
+        "(a)": "Square with arrow pointing top-right",
+        "(b)": "Square with arrow pointing bottom-left",
+        "(c)": "Square with arrow pointing top-left",
+        "(d)": "Square with arrow pointing bottom-right"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) In the question figure, upper right figure is opposite to lower left figure. So, answer figure (c) is opposite to upper left part figure.",
+      "associated_diagram_ids": [
+        "p20_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex 3",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Which of the answer figures given below will complete the pattern of the question figure?",
+      "options": {
+        "(a)": "Square with crossed diagonals and shading in left/right triangles",
+        "(b)": "Square with crossed diagonals and shading in top/bottom triangles",
+        "(c)": "Square with single diagonal line",
+        "(d)": "Square with crossed diagonals and inner pattern"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) In the question figure, lower left figure is opposite to upper right figure. So, answer figure (a) is opposite to lower right part figure.",
+      "associated_diagram_ids": [
+        "p20_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex 4",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Which of the answer figures given below will complete the pattern of the question figure?",
+      "options": {
+        "(a)": "Square with diamond pointing left",
+        "(b)": "Square with diamond pointing right",
+        "(c)": "Square with diamond pointing down",
+        "(d)": "Square with diamond pointing up"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) In the question figure, upper left figure rotates 180° clockwise or anti-clockwise to obtain upper right figure. In the same way, lower left part figure rotates 180° clockwise or anti-clockwise to obtain lower right figure. So, answer figure (b) will come in place of the question mark.",
+      "associated_diagram_ids": [
+        "p20_d4"
+      ],
+      "math_latex": [
+        "180^\\circ"
+      ]
+    },
+    {
+      "item_number": "Ex 5",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Which of the answer figures given below will complete the pattern of the question figure?",
+      "options": {
+        "(a)": "Square with single diagonal line",
+        "(b)": "Square with shaded block",
+        "(c)": "Square with grid/cross pattern",
+        "(d)": "Square with diagonal line"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) Answer figure (c) will complete the question figure.",
+      "associated_diagram_ids": [
+        "p20_d5"
+      ],
+      "math_latex": []
+    }
+  ]
+}

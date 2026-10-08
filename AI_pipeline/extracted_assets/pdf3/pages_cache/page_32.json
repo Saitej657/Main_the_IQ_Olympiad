@@ -1,0 +1,236 @@
+{
+  "page_number": 32,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_32.png",
+  "page_type": "questions",
+  "raw_text": "Sitting Arrangement / 77\n\n9. A, B, C, D, E and F are sitting in a row. 'E' and 'F' are in the centre and E is to the left of F. 'A' and 'B' are at the ends and A is at extreme right end. 'C' is sitting on the left of 'A'. Then, who is sitting on the immediate right of 'B'?\n(a) A\n(b) D\n(c) E\n(d) F\n\n10. Six persons M, N, O, P, Q and R are sitting in two rows with three persons in each row. Both the rows are in front of each other. Q is not at the end of any row. P is second to the left of R. O is the neighbour of Q and diagonally opposite to P. N is the neighbour of R. Who is in front of N?\n(a) R\n(b) Q\n(c) P\n(d) M\n\n11. Six children B, D, C, M, J and K are split into two groups of three each and are made to stand in two rows in such a way that a child in one row is exactly facing a child in the other row. M is not at the ends of any row and is to the right of J, who is facing C. K is to the left of D, who is facing M. Which of the following groups of children is in the same row?\n(a) BDC\n(b) BMD\n(c) MJK\n(d) BMJ\n\nDirections (Q. Nos. 12-14) Read the following information carefully and answer the questions that follow.\nTen persons - D, E, F, G, H, I, J, K, L and M are sitting in two parallel rows. D, E, F, G and H are sitting in row-1 facing South direction and I, J, K, L and M are sitting in row acing North direction in such a way that each person sitting in row-1 faces the person sitting in row-2. D sits third to the right of H and facing towards M. K sits third from right end. L does not sit between M and K. F is facing towards L. E is not an immediate neighbour of H. J is not an immediate neighbour of M.\n\n12. Who among the following faces E?\n(a) M\n(b) I\n(c) J\n(d) L\n\n13. Who among the following sits second to the right of the one, who is facing the one, who is second to the right of K?\n(a) G\n(b) H\n(c) E\n(d) None of these\n\n14. If D interchanges his place with H, then who among the following is an immediate neighbour of H?\n(a) E\n(b) G\n(c) F\n(d) D\n\nDirections (Q. Nos. 15-17) Read the following information carefully and then answer the questions that follow.\nEight persons - P, M, R, T, Q, U, V and W are sitting in front of one another in two rows. Each row has 4 persons. P is between U and V and facing North. Q, who is to the immediate left of M is facing W. R is between T and M and W is to the immediate right of V.\n\n15. Who is sitting in front of R?\n(a) U\n(b) Q\n(c) V\n(d) P\n\n16. Who is to the immediate right of R?\n(a) M\n(b) U\n(c) T\n(d) Cannot be determined\n\n17. In which of the following pairs, persons are sitting in front of each other?\n(a) MV\n(b) RV\n(c) TV\n(d) UR\n\n18. Six persons are sitting around a circular table facing towards the centre. Ajay is facing Hemant who is sitting left of Arvind and immediate right of Sanjay. Suman is immediate right of Arvind. Manoj is facing Arvind. Who is sitting second to the right of Manoj?\n(a) Arvind\n(b) Ajay\n(c) Suman\n(d) Hemant\n\n19. Six persons are sitting in a circle facing the centre of the circle. Parikh is between Babita and Narendra. Asha is between Chitra and Pankaj. Chitra is to the immediate left of Babita. Who is to the immediate right of Babita?\n(a) Parikh\n(b) Pankaj\n(c) Narendra\n(d) Chitra\n\nDirections (Q. Nos. 20 and 21) Read the following information carefully and answer the questions that follow.\nEight friends A, B, C, D, E, F, G and H are sitting in a circle facing the centre. B is sitting between G and D. H is third to the left of B and second to the right of A. C is sitting between A and G and B and E are not sitting opposite to each other.\n\n20. Who is third to the left of D?\n(a) F\n(b) E\n(c) A\n(d) Cannot be determined\n\n21. Which of the following statements is not correct?\n(a) D and A are sitting opposite to each other\n(b) C is third to the right of D\n(c) E is sitting between F and D\n(d) A is sitting between C and F\n\nDirections (Q. Nos. 22-24) Read the following information carefully to answer the questions that follow.\nSix girls are sitting in a circle. Sonia is sitting opposite to Radhika. Poonam is sitting right of Radhika but left of Deepti. Monika is sitting left of Radhika. Kamini is sitting right of Sonia and left of Monika.\n\n22. Who will be opposite to Sonia?\n(a) Radhika\n(b) Monika\n(c) Kamini\n(d) Sonia\n\n23. Who will be sitting left of Deepti?\n(a) Sonia\n(b) Monika\n(c) Radhika\n(d) Poonam",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "A, B, C, D, E and F are sitting in a row. 'E' and 'F' are in the centre and E is to the left of F. 'A' and 'B' are at the ends and A is at extreme right end. 'C' is sitting on the left of 'A'. Then, who is sitting on the immediate right of 'B'?",
+      "options": {
+        "a": "A",
+        "b": "D",
+        "c": "E",
+        "d": "F"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "Six persons M, N, O, P, Q and R are sitting in two rows with three persons in each row. Both the rows are in front of each other. Q is not at the end of any row. P is second to the left of R. O is the neighbour of Q and diagonally opposite to P. N is the neighbour of R. Who is in front of N?",
+      "options": {
+        "a": "R",
+        "b": "Q",
+        "c": "P",
+        "d": "M"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "Six children B, D, C, M, J and K are split into two groups of three each and are made to stand in two rows in such a way that a child in one row is exactly facing a child in the other row. M is not at the ends of any row and is to the right of J, who is facing C. K is to the left of D, who is facing M. Which of the following groups of children is in the same row?",
+      "options": {
+        "a": "BDC",
+        "b": "BMD",
+        "c": "MJK",
+        "d": "BMJ"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 12-14) Read the following information carefully and answer the questions that follow.\nTen persons - D, E, F, G, H, I, J, K, L and M are sitting in two parallel rows. D, E, F, G and H are sitting in row-1 facing South direction and I, J, K, L and M are sitting in row acing North direction in such a way that each person sitting in row-1 faces the person sitting in row-2. D sits third to the right of H and facing towards M. K sits third from right end. L does not sit between M and K. F is facing towards L. E is not an immediate neighbour of H. J is not an immediate neighbour of M.\n\nWho among the following faces E?",
+      "options": {
+        "a": "M",
+        "b": "I",
+        "c": "J",
+        "d": "L"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "Who among the following sits second to the right of the one, who is facing the one, who is second to the right of K?",
+      "options": {
+        "a": "G",
+        "b": "H",
+        "c": "E",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "If D interchanges his place with H, then who among the following is an immediate neighbour of H?",
+      "options": {
+        "a": "E",
+        "b": "G",
+        "c": "F",
+        "d": "D"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 15-17) Read the following information carefully and then answer the questions that follow.\nEight persons - P, M, R, T, Q, U, V and W are sitting in front of one another in two rows. Each row has 4 persons. P is between U and V and facing North. Q, who is to the immediate left of M is facing W. R is between T and M and W is to the immediate right of V.\n\nWho is sitting in front of R?",
+      "options": {
+        "a": "U",
+        "b": "Q",
+        "c": "V",
+        "d": "P"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "Who is to the immediate right of R?",
+      "options": {
+        "a": "M",
+        "b": "U",
+        "c": "T",
+        "d": "Cannot be determined"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "In which of the following pairs, persons are sitting in front of each other?",
+      "options": {
+        "a": "MV",
+        "b": "RV",
+        "c": "TV",
+        "d": "UR"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "Six persons are sitting around a circular table facing towards the centre. Ajay is facing Hemant who is sitting left of Arvind and immediate right of Sanjay. Suman is immediate right of Arvind. Manoj is facing Arvind. Who is sitting second to the right of Manoj?",
+      "options": {
+        "a": "Arvind",
+        "b": "Ajay",
+        "c": "Suman",
+        "d": "Hemant"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "Six persons are sitting in a circle facing the centre of the circle. Parikh is between Babita and Narendra. Asha is between Chitra and Pankaj. Chitra is to the immediate left of Babita. Who is to the immediate right of Babita?",
+      "options": {
+        "a": "Parikh",
+        "b": "Pankaj",
+        "c": "Narendra",
+        "d": "Chitra"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 20 and 21) Read the following information carefully and answer the questions that follow.\nEight friends A, B, C, D, E, F, G and H are sitting in a circle facing the centre. B is sitting between G and D. H is third to the left of B and second to the right of A. C is sitting between A and G and B and E are not sitting opposite to each other.\n\nWho is third to the left of D?",
+      "options": {
+        "a": "F",
+        "b": "E",
+        "c": "A",
+        "d": "Cannot be determined"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "Which of the following statements is not correct?",
+      "options": {
+        "a": "D and A are sitting opposite to each other",
+        "b": "C is third to the right of D",
+        "c": "E is sitting between F and D",
+        "d": "A is sitting between C and F"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 22-24) Read the following information carefully to answer the questions that follow.\nSix girls are sitting in a circle. Sonia is sitting opposite to Radhika. Poonam is sitting right of Radhika but left of Deepti. Monika is sitting left of Radhika. Kamini is sitting right of Sonia and left of Monika.\n\nWho will be opposite to Sonia?",
+      "options": {
+        "a": "Radhika",
+        "b": "Monika",
+        "c": "Kamini",
+        "d": "Sonia"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "Who will be sitting left of Deepti?",
+      "options": {
+        "a": "Sonia",
+        "b": "Monika",
+        "c": "Radhika",
+        "d": "Poonam"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

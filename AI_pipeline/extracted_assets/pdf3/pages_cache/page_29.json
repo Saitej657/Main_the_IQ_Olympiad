@@ -1,0 +1,340 @@
+{
+  "page_number": 29,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_29.png",
+  "page_type": "solutions",
+  "raw_text": "Rashtriya Military School - Class 6 / 74\n\n6. (d) Aseem leaves his house at 20 min to 7, i.e. at 6: 40 am.\nHe reaches Kaushal's house at = 6 : 40 + 0 : 25 = 7 : 05 am\nThey finish their breakfast at = 7 : 05 + 0 : 15 = 7 : 20 am\nThen, both leave for office at 7 : 20 am.\n\n7. (d) 2 days before yesterday = Friday\n∴ Yesterday = Friday + 2 = Sunday\n∴ Today = Sunday + 1 = Monday\n∴ Day after tomorrow = Monday + 2 = Wednesday\n\n8. (c) Each day of the week is repeated after 7 days. Hence, it will be Wednesday after 84 days.\n\n9. (a) The century year divisible by 400 is a leap year. Thus, the year 2800 is a leap year.\n\n10. (a) ∵ Saturday is on January 1, 2000.\n∴ Day on January 1,2001 = Saturday + 2 = Monday [∵ 2000 is a leap year]\n\n11. (c) The last day of century cannot be either Tuesday, Thursday or Saturday.\n\n12. (c) A day before yesterday = Thursday\nYesterday = Thursday + 1 = Friday\nToday = Friday + 1 = Saturday\n∴ Sunday = Saturday + 1 = Tomorrow\n\n13. (b) Day 9 days ago = Thursday\n∴ Today = Thursday + 9 = Thursday + 7 + 2 = Thursday + 2 = Saturday\n∴ Required day = Saturday\n\n14. (a) Total number of days in a leap year from January 1 to March 1 = 30 + 29 + 1 = 60 days\nEach day of the week is repeated after 1 day.\nSo, it will be Friday after 56 days.\nHence, after 60 days, it will be Friday + 4 = Tuesday.\n\n15. (c) 18th February, 1997 is Tuesday.\nSo, 18th February, 1998 will be Wednesday.\nHence, 18th February, 1999 will be Thursday.\n\n16. (b) Each day of the week is repeated after 7 days. So, after 63 days, it will be Monday.\nTherefore, after 61 days, it will be Monday - 2 = Saturday.\n\n17. (d) Each day is repeated after 7 days. So, after 364 days, it will be Thursday.\nHence, after 363 days, it will be Wednesday.\n\n18. (a) Each day of the week is repeated after 7 days.\nHence, after 56 days, it would be Thursday again and after 3 days, it would be Sunday.\n\n19. (a) Day before yesterday = Thursday\n∴ Today = Thursday + 2 = Saturday\n∴ Monday = Saturday + 2 = Day after tomorrow\n\n20. (a) Three days after today = Tuesday\nToday = Tuesday - 3 = Saturday\nYesterday = Saturday - 1 = Friday\n∴ 4 days before yesterday = Friday - 4 = Monday\n\n21. (a) Friday will fall on 3,10, 17, 24, 31\nSo, it will be 5th Friday on 31st.\n\n22. (d) A day after tomorrow = Tuesday\n∴ Two days after the day after tomorrow = Tuesday + 2 = Thursday\n\n23. (a) Three days after today = Tuesday\nToday = Tuesday - 3 = Saturday\nYesterday = Saturday - 1 = Friday\n∴ 4 days before yesterday = Friday - 4 = Monday\n∴ Required day = Monday\n\n24. (a) Sudha reads the book 4 days after Sunday. It means Sudha read the book on Thursday. Hence, Anil will read the book on Friday.\n\n25. (c) According to\n| | Birthday |\n|---|---|\n| Rajat | on or Before 18th |\n| Sister | 18th, 19th |\nClearly, 18th June is the required day.\n\n26. (a) As, a day after tomorrow is Sunday.\nSo, Today = Sunday - 2 = Friday\n∴ Day after yesterday = Today - 2 = Friday - 2 = Wednesday\n\n27. (a) The correct day on which Anil has to reach the place = Friday + 3 = Monday. Therefore, if Anil reaches on Sunday, then he reaches there on the day which is (Monday - 1) or 1 day before the correct day.\n\n28. (d) According to the question, we have\nHence, the minute hand points at 'West' direction.\n\n29. (c) According to the question,\nHence, the hour hand is in 'North-West' direction.\n\n30. (c) Leap year comes after every 4 yr.\nHere, 300 ÷ 4 = 75yr\nBut, as 100, 200, 300 is not a leap year.\n∴ Number of required leap years = 75 - 3 = 72 yr",
+  "math_latex": [
+    "6 : 40 + 0 : 25 = 7 : 05",
+    "7 : 05 + 0 : 15 = 7 : 20",
+    "30 + 29 + 1 = 60",
+    "300 \\div 4 = 75",
+    "75 - 3 = 72"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Person",
+        "Birthday"
+      ],
+      "rows": [
+        [
+          "Rajat",
+          "on or Before 18th"
+        ],
+        [
+          "Sister",
+          "18th, 19th"
+        ]
+      ],
+      "markdown": "| Person | Birthday |\n|---|---|\n| Rajat | on or Before 18th |\n| Sister | 18th, 19th |",
+      "caption": null
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p29_d1",
+      "bounding_box_norm": [
+        238,
+        686,
+        381,
+        946
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "illustration",
+      "visual_description": "Clock diagram showing modified directions: South at top (12), North at bottom (6), East at left (9), West at right (3). Hands point to 11 (labeled Minute hand) and 4 (labeled Hour hand)."
+    },
+    {
+      "diagram_id": "p29_d2",
+      "bounding_box_norm": [
+        416,
+        691,
+        550,
+        936
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "illustration",
+      "visual_description": "Clock diagram showing directions: South at top (12), North at bottom (6), East at left (9), West at right (3). Minute hand points to 3 (West) and Hour hand points to 9 (East)."
+    },
+    {
+      "diagram_id": "p29_d3",
+      "bounding_box_norm": [
+        605,
+        699,
+        737,
+        966
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "illustration",
+      "visual_description": "Clock diagram showing directions: East at top (12), West at bottom (6), North at left (9), South at right (3). Hour hand points towards North-West (between 9 and 10), and Minute hand points between 4 and 5."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 6",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Aseem leaves his house at 20 min to 7, i.e. at 6: 40 am.\nHe reaches Kaushal's house at = 6 : 40 + 0 : 25 = 7 : 05 am\nThey finish their breakfast at = 7 : 05 + 0 : 15 = 7 : 20 am\nThen, both leave for office at 7 : 20 am.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 : 40 + 0 : 25 = 7 : 05",
+        "7 : 05 + 0 : 15 = 7 : 20"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 7",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "2 days before yesterday = Friday\n\\therefore Yesterday = Friday + 2 = Sunday\n\\therefore Today = Sunday + 1 = Monday\n\\therefore Day after tomorrow = Monday + 2 = Wednesday",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 8",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Each day of the week is repeated after 7 days. Hence, it will be Wednesday after 84 days.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 9",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "The century year divisible by 400 is a leap year. Thus, the year 2800 is a leap year.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 10",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "\\because Saturday is on January 1, 2000.\n\\therefore Day on January 1,2001 = Saturday + 2 = Monday [\\because 2000 \\text{ is a leap year}]",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 11",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The last day of century cannot be either Tuesday, Thursday or Saturday.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 12",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "A day before yesterday = Thursday\nYesterday = Thursday + 1 = Friday\nToday = Friday + 1 = Saturday\n\\therefore Sunday = Saturday + 1 = Tomorrow",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 13",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Day 9 days ago = Thursday\n\\therefore Today = Thursday + 9 = Thursday + 7 + 2 = Thursday + 2 = Saturday\n\\therefore Required day = Saturday",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 14",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Total number of days in a leap year from January 1 to March 1 = 30 + 29 + 1 = 60 days\nEach day of the week is repeated after 1 day.\nSo, it will be Friday after 56 days.\nHence, after 60 days, it will be Friday + 4 = Tuesday.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "30 + 29 + 1 = 60"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 15",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "18th February, 1997 is Tuesday.\nSo, 18th February, 1998 will be Wednesday.\nHence, 18th February, 1999 will be Thursday.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 16",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Each day of the week is repeated after 7 days. So, after 63 days, it will be Monday.\nTherefore, after 61 days, it will be Monday - 2 = Saturday.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 17",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Each day is repeated after 7 days. So, after 364 days, it will be Thursday.\nHence, after 363 days, it will be Wednesday.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 18",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Each day of the week is repeated after 7 days.\nHence, after 56 days, it would be Thursday again and after 3 days, it would be Sunday.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 19",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Day before yesterday = Thursday\n\\therefore Today = Thursday + 2 = Saturday\n\\therefore Monday = Saturday + 2 = Day after tomorrow",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 20",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Three days after today = Tuesday\nToday = Tuesday - 3 = Saturday\nYesterday = Saturday - 1 = Friday\n\\therefore 4 days before yesterday = Friday - 4 = Monday",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 21",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Friday will fall on 3, 10, 17, 24, 31\nSo, it will be 5th Friday on 31st.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 22",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "A day after tomorrow = Tuesday\n\\therefore Two days after the day after tomorrow = Tuesday + 2 = Thursday",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 23",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Three days after today = Tuesday\nToday = Tuesday - 3 = Saturday\nYesterday = Saturday - 1 = Friday\n\\therefore 4 days before yesterday = Friday - 4 = Monday\n\\therefore Required day = Monday",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 24",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Sudha reads the book 4 days after Sunday. It means Sudha read the book on Thursday. Hence, Anil will read the book on Friday.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 25",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to table:\n| Person | Birthday |\n|---|---|\n| Rajat | on or Before 18th |\n| Sister | 18th, 19th |\nClearly, 18th June is the required day.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 26",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "As, a day after tomorrow is Sunday.\nSo, Today = Sunday - 2 = Friday\n\\therefore Day after yesterday = Today - 2 = Friday - 2 = Wednesday",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 27",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "The correct day on which Anil has to reach the place = Friday + 3 = Monday. Therefore, if Anil reaches on Sunday, then he reaches there on the day which is (Monday - 1) or 1 day before the correct day.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 28",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question, we have\nTherefore, the direction of minute hand at 9 : 15 pm is given further.\nHence, the minute hand points at 'West' direction.",
+      "associated_diagram_ids": [
+        "p29_d1",
+        "p29_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 29",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\nHence, the hour hand is in 'North-West' direction.",
+      "associated_diagram_ids": [
+        "p29_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": null,
+      "question_text": "Solution for Question 30",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Leap year comes after every 4 yr.\nHere, 300 \\div 4 = 75 yr\nBut, as 100, 200, 300 is not a leap year.\n\\therefore Number of required leap years = 75 - 3 = 72 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "300 \\div 4 = 75",
+        "75 - 3 = 72"
+      ]
+    }
+  ]
+}

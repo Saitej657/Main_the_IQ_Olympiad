@@ -1,0 +1,312 @@
+{
+  "page_number": 41,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_41.png",
+  "page_type": "questions",
+  "raw_text": "24 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n16. ? (a) (b) (c) (d) JNV 2024 I\n17. ? (a) (b) (c) (d) JNV 2023\n18. ? (a) (b) (c) (d) JNV 2023\n19. ? (a) (b) (c) (d) JNV 2023\n20. ? (a) (b) (c) (d) JNV 2023\n21. ? (a) (b) (c) (d) JNV 2022\n22. ? (a) (b) (c) (d) JNV 2022\n23. ? (a) (b) (c) (d) JNV 2022\n24. ? (a) (b) (c) (d) JNV 2022\n25. ? (a) (b) (c) (d) JNV 2021",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p41_d16",
+      "bounding_box_norm": [
+        78,
+        97,
+        148,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "grid",
+      "visual_description": "Series pattern problem 16: Three problem figures showing a square with diagonal cross lines ('X') progressively adding double lines/nested V-shapes inside the sections, followed by a '?' in the fourth box. Four option figures (a, b, c, d) show different line configurations inside the square with 'X'."
+    },
+    {
+      "diagram_id": "p41_d17",
+      "bounding_box_norm": [
+        156,
+        97,
+        226,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "grid",
+      "visual_description": "Series pattern problem 17: Three problem figures showing circles connected along a diagonal line from top-left to bottom-right, increasing from 1 to 3 circles with dots inside. Option figures (a, b, c, d) present 3 or 4 connected circles with varying arrangements of dots."
+    },
+    {
+      "diagram_id": "p41_d18",
+      "bounding_box_norm": [
+        234,
+        97,
+        304,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "grid",
+      "visual_description": "Series pattern problem 18: Problem figures show horizontal arrows arranged stacked vertically: 1 arrow pointing left; 2 arrows (top left, bottom right); 3 arrows (top left, middle right, bottom left); fourth box with '?'. Options (a, b, c, d) show 4 stacked arrows pointing in different alternating directions."
+    },
+    {
+      "diagram_id": "p41_d19",
+      "bounding_box_norm": [
+        314,
+        97,
+        384,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "grid",
+      "visual_description": "Series pattern problem 19: Problem figures show right-angle corners with small circles attached along a diagonal line, increasing in number from 1 to 3. Options (a, b, c, d) show 4 corner elements with small circles aligned diagonally in various configurations."
+    },
+    {
+      "diagram_id": "p41_d20",
+      "bounding_box_norm": [
+        394,
+        97,
+        464,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "grid",
+      "visual_description": "Series pattern problem 20: Problem figures display concentric square shapes decreasing in number as dots increase (3 nested squares with 1 dot -> 2 nested squares with 2 dots -> 1 square with 3 dots -> '?'). Options (a, b, c, d) show squares containing dots arranged in different layouts."
+    },
+    {
+      "diagram_id": "p41_d21",
+      "bounding_box_norm": [
+        474,
+        97,
+        544,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "grid",
+      "visual_description": "Series pattern problem 21: Problem figures show an asterisk/star pattern of intersecting lines with small black dots at the endpoints, changing dynamically across steps. Options (a, b, c, d) show star patterns with different dot counts and positions."
+    },
+    {
+      "diagram_id": "p41_d22",
+      "bounding_box_norm": [
+        550,
+        97,
+        620,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "grid",
+      "visual_description": "Series pattern problem 22: Problem figures feature opposite-facing arcs/semicircles containing dots and cross-hatched patterns, expanding step by step. Options (a, b, c, d) show combinations of patterned semicircles."
+    },
+    {
+      "diagram_id": "p41_d23",
+      "bounding_box_norm": [
+        628,
+        97,
+        698,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "grid",
+      "visual_description": "Series pattern problem 23: Problem figures show an inverted brick pyramid structure: row 1 (4 bricks); row 1 & 2 (4, 3 bricks); row 1, 2 & 3 (4, 3, 2 bricks); box 4 '?'. Options (a, b, c, d) show full brick structures including row 4 (1 brick at bottom)."
+    },
+    {
+      "diagram_id": "p41_d24",
+      "bounding_box_norm": [
+        706,
+        97,
+        776,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "grid",
+      "visual_description": "Series pattern problem 24: Problem figures show a 2x2 grid of circles where vertically split circles with line fill rotate/appear at different positions. Options (a, b, c, d) display 2x2 grids of circles with various split-line circles."
+    },
+    {
+      "diagram_id": "p41_d25",
+      "bounding_box_norm": [
+        782,
+        97,
+        852,
+        855
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "grid",
+      "visual_description": "Series pattern problem 25: Problem figures show vertical lines with arrowheads/dots increasing sequentially from 1 line (arrow up) to 2 lines (up arrow, down line with dot) to 3 lines, then '?'. Options (a, b, c, d) show 4 vertical lines with alternating directions and endpoints."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "16",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer options (a, b, c, d) that completes the given pattern sequence.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p41_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer options (a, b, c, d) that completes the given pattern sequence.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p41_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer options (a, b, c, d) that completes the given pattern sequence.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p41_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer options (a, b, c, d) that completes the given pattern sequence.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p41_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer options (a, b, c, d) that completes the given pattern sequence.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p41_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer options (a, b, c, d) that completes the given pattern sequence.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p41_d21"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer options (a, b, c, d) that completes the given pattern sequence.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p41_d22"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer options (a, b, c, d) that completes the given pattern sequence.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p41_d23"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer options (a, b, c, d) that completes the given pattern sequence.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p41_d24"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the correct figure from the answer options (a, b, c, d) that completes the given pattern sequence.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p41_d25"
+      ],
+      "math_latex": []
+    }
+  ]
+}

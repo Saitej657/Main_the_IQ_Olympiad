@@ -1,0 +1,365 @@
+{
+  "page_number": 70,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_70.png",
+  "page_type": "solutions",
+  "raw_text": "12 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n38. (d) The 4-digits smallest number = 1000\n∴ Predecessor of 1000 = 1000 - 1 = 999\n\n39. (d) Largest 6-digits number = 999999\nSuccessor of 999999 = 999999 + 1 = 1000000\n\n40. (a) Predecessor of given number\n= 5385200 - 1 = 5385199\n\n41. (b) 92 = 90 + 2 = XC + II = XCII\n\n42. (b) CXCV = C + (XC) + V = 100 + 90 + 5 = 195\n\n43. (d) Here, n = 60/2 = 30\n∴ Required sum = n(n + 1) = 30(30 + 1) = 30 × 31 = 930\n\n44. (a) ∴ There are total 16 odd numbers between 1 and 32.\n∴ Required sum = (16)^2 = 256\n\n45. (d) 75 + 76 + ...... + 99\n= (1 + 2 + ...... + 99) - (1 + 2 + 3 + ...... + 74)\n= 99(99 + 1)/2 - 74 × (74 + 1)/2\n= 99 × 50 - 37 × 75 = 4950 - 2775 = 2175\n\n46. (a) All numbers have 4 digits, starting with 6. Compare from left ; 6721 > 6712 > 6217 > 6127.\n\n47. (a) Compare the numbers digit by digit:\n4536, 4356, 4653, 4365\nAll start with 4, so compare the hundreds digit :\n4536 → 5    4365 → 3\n4536 → 5    4653 → 6\nSmallest hundreds digit = 3\n(two numbers : 4356 and 4365)\nCompare tens digit of these two : 4356 vs 4365 → 5 < 6\n∴ 4356 < 4365\nNext, hundreds digit 5 → 4536\nThen hundreds digit 6 → 4653\n∴ Ascending order = 4356, 4365, 4536, 4653\n\n48. (b) Tens digit = 7 (5 or more) → round up → 4900\n\n49. (a) Number = 3,05,041\nBreak into periods (Indian system)\nLakh period : 3 → Three lakh\nThousand period : 05 → Five thousand\nHundreds/tens/units : 041 → Forty one\nCombine Three lakh five thousand forty one\n\nJNV PYQs Section\n\n1. (c) The greatest 5-digit number formed with 2, 1, 9, 0 and 4 = 94210\nThe smallest 5-digit number formed with 2, 1, 9, 0 and 4 = 10249\n∴ Required difference = 94210 - 10249 = 83961\n\n2. (a) '1' is the only number which is factor of every prime number.\n\n3. (c) The largest 4 digits number form by using 0, 2, 4 and 7 = 7420\nand smallest 4-digit number form by using 0, 2, 4 and 7 = 2047\n∴ Required difference = 7420 - 2047 = 5373\n\n4. (b) When we write all the numbers from 1 to 100. The number of times the digit 9 occurs is 20.\n[∵ Each digit comes 20 times in 1 to 100.]\n\n5. (c) Given, digits 9, 6 and 0.\nThe greatest 3-digit number = 960\nThe least 3-digit number = 609\n∴ Required product = 960 × 609 = 584640\n\n6. (c) 30009 = 30000 + 9 = 30 × 1000 + 9\n= 3 ten thousands and 9 ones.\n\n7. (a) Greatest 7-digit number = 9999999\nSmallest 8-digit number = 10000000\n∴ Required sum = 9999999 + 10000000 = 19999999\n\n8. (c) Smallest odd prime number = 3\nGreatest prime number of 2-digit = 97\nRequired sum = 3 + 97 = 100\n\n9. (c) Prime numbers between 80 and 90 = 83 and 89\n∴ Required product = 83 × 89 = 7387\n\n10. (d) Five thousand five hundred fifty five\n= 5 × 1000 + 5 × 100 + 55\n= 5000 + 500 + 55\n= 5555\n\n11. (d) Greatest 4-digit number using digits 9, 7, 0 and 4 = 9740\nSmallest 4-digit number using digits 9, 7, 0 and 4 = 4079\n∴ Required difference = 9740 - 4079 = 5661\n\n12. (b) Two digit natural numbers are 10, 11, 12, ... 99.\n∴ The number of two digit natural numbers\n= 99 - 9 = 90\n\n13. (d) The sum of first four prime numbers\n= 2 + 3 + 5 + 7 = 17\n\n14. (c) 6-digit smallest number = 100000\n4-digit greatest number = 9999\n∴ Required difference = 100000 - 9999 = 90001\n\n15. (c) Two lakh two thousand = 202000\n\n16. (d) The greatest 7-digit number = 9999999\nThe smallest 4-digit number = 1000\n∴ Required difference (difference of both these numbers) = 9999999 - 1000 = 9998999",
+  "math_latex": [
+    "1000 - 1 = 999",
+    "999999 + 1 = 1000000",
+    "5385200 - 1 = 5385199",
+    "92 = 90 + 2 = XC + II = XCII",
+    "CXCV = C + (XC) + V = 100 + 90 + 5 = 195",
+    "n = \\frac{60}{2} = 30",
+    "n(n + 1) = 30(30 + 1) = 30 \\times 31 = 930",
+    "(16)^2 = 256",
+    "\\frac{99(99 + 1)}{2} - \\frac{74 \\times (74 + 1)}{2}",
+    "99 \\times 50 - 37 \\times 75 = 4950 - 2775 = 2175",
+    "6721 > 6712 > 6217 > 6127",
+    "4356 < 4365",
+    "94210 - 10249 = 83961",
+    "7420 - 2047 = 5373",
+    "960 \\times 609 = 584640",
+    "30009 = 30000 + 9 = 30 \\times 1000 + 9",
+    "9999999 + 10000000 = 19999999",
+    "3 + 97 = 100",
+    "83 \\times 89 = 7387",
+    "5 \\times 1000 + 5 \\times 100 + 55 = 5000 + 500 + 55 = 5555",
+    "9740 - 4079 = 5661",
+    "99 - 9 = 90",
+    "2 + 3 + 5 + 7 = 17",
+    "100000 - 9999 = 90001",
+    "9999999 - 1000 = 9998999"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "38",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the predecessor of the smallest 4-digit number.",
+      "options": null,
+      "correct_answer": "D",
+      "solution_or_explanation": "The 4-digits smallest number = 1000\n∴ Predecessor of 1000 = 1000 - 1 = 999",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1000 - 1 = 999"
+      ]
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the successor of the largest 6-digit number.",
+      "options": null,
+      "correct_answer": "D",
+      "solution_or_explanation": "Largest 6-digits number = 999999\nSuccessor of 999999 = 999999 + 1 = 1000000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "999999 + 1 = 1000000"
+      ]
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Mathematics",
+      "question_text": "Predecessor of given number 5385200.",
+      "options": null,
+      "correct_answer": "A",
+      "solution_or_explanation": "Predecessor of given number = 5385200 - 1 = 5385199",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5385200 - 1 = 5385199"
+      ]
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Mathematics",
+      "question_text": "Convert 92 into Roman numerals.",
+      "options": null,
+      "correct_answer": "B",
+      "solution_or_explanation": "92 = 90 + 2 = XC + II = XCII",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "92 = 90 + 2 = \\text{XC} + \\text{II} = \\text{XCII}"
+      ]
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Mathematics",
+      "question_text": "Convert CXCV to Hindu-Arabic numeral.",
+      "options": null,
+      "correct_answer": "B",
+      "solution_or_explanation": "CXCV = C + (XC) + V = 100 + 90 + 5 = 195",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{CXCV} = \\text{C} + (\\text{XC}) + \\text{V} = 100 + 90 + 5 = 195"
+      ]
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the sum of even numbers up to 60.",
+      "options": null,
+      "correct_answer": "D",
+      "solution_or_explanation": "Here, n = 60/2 = 30\n∴ Required sum = n(n + 1) = 30(30 + 1) = 30 × 31 = 930",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "n = \\frac{60}{2} = 30",
+        "n(n + 1) = 30(30 + 1) = 30 \\times 31 = 930"
+      ]
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the sum of odd numbers between 1 and 32.",
+      "options": null,
+      "correct_answer": "A",
+      "solution_or_explanation": "There are total 16 odd numbers between 1 and 32.\n∴ Required sum = (16)^2 = 256",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(16)^2 = 256"
+      ]
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of 75 + 76 + ... + 99.",
+      "options": null,
+      "correct_answer": "D",
+      "solution_or_explanation": "75 + 76 + ...... + 99\n= (1 + 2 + ...... + 99) - (1 + 2 + 3 + ...... + 74)\n= \\frac{99(99 + 1)}{2} - \\frac{74 \\times (74 + 1)}{2}\n= 99 × 50 - 37 × 75 = 4950 - 2775 = 2175",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{99(99 + 1)}{2} - \\frac{74 \\times (74 + 1)}{2}",
+        "99 \\times 50 - 37 \\times 75 = 4950 - 2775 = 2175"
+      ]
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Mathematics",
+      "question_text": "Compare numbers 6721, 6712, 6217, 6127.",
+      "options": null,
+      "correct_answer": "A",
+      "solution_or_explanation": "All numbers have 4 digits, starting with 6. Compare from left ; 6721 > 6712 > 6217 > 6127.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6721 > 6712 > 6217 > 6127"
+      ]
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Mathematics",
+      "question_text": "Arrange the numbers in ascending order: 4536, 4356, 4653, 4365.",
+      "options": null,
+      "correct_answer": "A",
+      "solution_or_explanation": "Compare the numbers digit by digit:\n4536, 4356, 4653, 4365\nAll start with 4, so compare the hundreds digit :\n4536 → 5    4365 → 3\n4536 → 5    4653 → 6\nSmallest hundreds digit = 3\n(two numbers : 4356 and 4365)\nCompare tens digit of these two : 4356 vs 4365 → 5 < 6\n∴ 4356 < 4365\nNext, hundreds digit 5 → 4536\nThen hundreds digit 6 → 4653\n∴ Ascending order = 4356, 4365, 4536, 4653",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4356 < 4365"
+      ]
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Mathematics",
+      "question_text": "Round off the given number to the nearest hundred.",
+      "options": null,
+      "correct_answer": "B",
+      "solution_or_explanation": "Tens digit = 7 (5 or more) → round up → 4900",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write 3,05,041 in words in the Indian system.",
+      "options": null,
+      "correct_answer": "A",
+      "solution_or_explanation": "Number = 3,05,041\nBreak into periods (Indian system)\nLakh period : 3 → Three lakh\nThousand period : 05 → Five thousand\nHundreds/tens/units : 041 → Forty one\nCombine Three lakh five thousand forty one",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the difference between the greatest and smallest 5-digit numbers formed with 2, 1, 9, 0 and 4.",
+      "options": null,
+      "correct_answer": "C",
+      "solution_or_explanation": "The greatest 5-digit number formed with 2, 1, 9, 0 and 4 = 94210\nThe smallest 5-digit number formed with 2, 1, 9, 0 and 4 = 10249\n∴ Required difference = 94210 - 10249 = 83961",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "94210 - 10249 = 83961"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Which number is a factor of every prime number?",
+      "options": null,
+      "correct_answer": "A",
+      "solution_or_explanation": "'1' is the only number which is factor of every prime number.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the difference between the largest and smallest 4-digit numbers formed using 0, 2, 4 and 7.",
+      "options": null,
+      "correct_answer": "C",
+      "solution_or_explanation": "The largest 4 digits number form by using 0, 2, 4 and 7 = 7420\nand smallest 4-digit number form by using 0, 2, 4 and 7 = 2047\n∴ Required difference = 7420 - 2047 = 5373",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7420 - 2047 = 5373"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "When we write all the numbers from 1 to 100, how many times does the digit 9 occur?",
+      "options": null,
+      "correct_answer": "B",
+      "solution_or_explanation": "When we write all the numbers from 1 to 100. The number of times the digit 9 occurs is 20.\n[∵ Each digit comes 20 times in 1 to 100.]",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the product of the greatest and least 3-digit numbers formed using digits 9, 6 and 0.",
+      "options": null,
+      "correct_answer": "C",
+      "solution_or_explanation": "Given, digits 9, 6 and 0.\nThe greatest 3-digit number = 960\nThe least 3-digit number = 609\n∴ Required product = 960 × 609 = 584640",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "960 \\times 609 = 584640"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Express 30009 in place value form.",
+      "options": null,
+      "correct_answer": "C",
+      "solution_or_explanation": "30009 = 30000 + 9 = 30 × 1000 + 9\n= 3 ten thousands and 9 ones.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "30009 = 30000 + 9 = 30 \\times 1000 + 9"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the sum of the greatest 7-digit number and smallest 8-digit number.",
+      "options": null,
+      "correct_answer": "A",
+      "solution_or_explanation": "Greatest 7-digit number = 9999999\nSmallest 8-digit number = 10000000\n∴ Required sum = 9999999 + 10000000 = 19999999",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9999999 + 10000000 = 19999999"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the sum of the smallest odd prime number and the greatest 2-digit prime number.",
+      "options": null,
+      "correct_answer": "C",
+      "solution_or_explanation": "Smallest odd prime number = 3\nGreatest prime number of 2-digit = 97\nRequired sum = 3 + 97 = 100",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 + 97 = 100"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the product of prime numbers between 80 and 90.",
+      "options": null,
+      "correct_answer": "C",
+      "solution_or_explanation": "Prime numbers between 80 and 90 = 83 and 89\n∴ Required product = 83 × 89 = 7387",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "83 \\times 89 = 7387"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Five thousand five hundred fifty five is equal to:",
+      "options": null,
+      "correct_answer": "D",
+      "solution_or_explanation": "Five thousand five hundred fifty five\n= 5 × 1000 + 5 × 100 + 55\n= 5000 + 500 + 55\n= 5555",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\times 1000 + 5 \\times 100 + 55 = 5000 + 500 + 55 = 5555"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the difference between the greatest and smallest 4-digit numbers using digits 9, 7, 0 and 4.",
+      "options": null,
+      "correct_answer": "D",
+      "solution_or_explanation": "Greatest 4-digit number using digits 9, 7, 0 and 4 = 9740\nSmallest 4-digit number using digits 9, 7, 0 and 4 = 4079\n∴ Required difference = 9740 - 4079 = 5661",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9740 - 4079 = 5661"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "How many two digit natural numbers are there?",
+      "options": null,
+      "correct_answer": "B",
+      "solution_or_explanation": "Two digit natural numbers are 10, 11, 12, ... 99.\n∴ The number of two digit natural numbers\n= 99 - 9 = 90",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "99 - 9 = 90"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "The sum of first four prime numbers is:",
+      "options": null,
+      "correct_answer": "D",
+      "solution_or_explanation": "The sum of first four prime numbers\n= 2 + 3 + 5 + 7 = 17",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 + 3 + 5 + 7 = 17"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the difference between the smallest 6-digit number and greatest 4-digit number.",
+      "options": null,
+      "correct_answer": "C",
+      "solution_or_explanation": "6-digit smallest number = 100000\n4-digit greatest number = 9999\n∴ Required difference = 100000 - 9999 = 90001",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "100000 - 9999 = 90001"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Two lakh two thousand in numerals is:",
+      "options": null,
+      "correct_answer": "C",
+      "solution_or_explanation": "Two lakh two thousand = 202000",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the difference between the greatest 7-digit number and smallest 4-digit number.",
+      "options": null,
+      "correct_answer": "D",
+      "solution_or_explanation": "The greatest 7-digit number = 9999999\nThe smallest 4-digit number = 1000\n∴ Required difference (difference of both these numbers) = 9999999 - 1000 = 9998999",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9999999 - 1000 = 9998999"
+      ]
+    }
+  ]
+}

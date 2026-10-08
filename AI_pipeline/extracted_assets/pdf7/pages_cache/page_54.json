@@ -1,0 +1,475 @@
+{
+  "page_number": 54,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_54.png",
+  "page_type": "questions",
+  "raw_text": "Correct Options\n1. (b) 2. (a) 3. (a) 4. (b) 5. (a) 6. (c) 7. (a) 8. (b) 9. (c) 10. (a)\n11. (a) 12. (d) 13. (a) 14. (d) 15. (d) 16. (b) 17. (b) 18. (d) 19. (a) 20. (b)\n21. (b) 22. (a) 23. (d) 24. (a) 25. (b) 26. (c) 27. (c) 28. (a) 29. (c) 30. (b)\n31. (d) 32. (d) 33. (c) 34. (d) 35. (c) 36. (d) 37. (a) 38. (d) 39. (b) 40. (a)\n41. (b) 42. (c) 43. (a) 44. (d) 45. (a) 46. (c) 47. (b) 48. (a) 49. (b) 50. (a)\n51. (d) 52. (b) 53. (b) 54. (a) 55. (c) 56. (c) 57. (b) 58. (a) 59. (c) 60. (a)\n61. (d) 62. (a) 63. (d) 64. (a) 65. (b) 66. (b) 67. (d)\n\nJNV PYQs Section\n\n1. 1/7 [17 + 36 x 3 x 7 - 5 x 2] is equal to JNV 2025 II\n(a) 114\n(b) 113\n(c) 107\n(d) 109\n\n2. 8 - [18 - {16 - (5 - 4 - 1)}] is equal to JNV 2025 I\n(a) 2\n(b) 3\n(c) 4\n(d) 5\n\n3. 5/22 + 7/22 - 3/22 + 9/22 - 1/22, on simplification, gives JNV 2025 I\n(a) 15/22\n(b) 17/22\n(c) 19/22\n(d) 13/22\n\n4. Sumit weighs 107 kg and Sanjay weighs 82 kg. The difference of their weight, if the weight of each is rounded off to the nearest tens is JNV 2024 (II)\n(a) 30 kg\n(b) 100 kg\n(c) 40 kg\n(d) 20 kg\n\n5. On simplification of 10 x 10 + [400 + {100 - (50 - 3 x 10)}], we get JNV 2023\n(a) 265\n(b) 65\n(c) 310\n(d) 105\n\n6. The value of (20 ÷ 5) ÷ 2 + (16 ÷ 8) x 2 + (10 ÷ 5) x (3 + 2) is JNV 2022\n(a) 12\n(b) 15\n(c) 16\n(d) 18\n\n7. Simplification of 1/13 [7 + 2 x 5 x 11 + 2 x 13] equals JNV 2022\n(a) 13\n(b) 9\n(c) 11\n(d) 12\n\n8. The simplification of the following gives the result JNV 2022\n2 1/17 ÷ 7/10 x 1 1/33\n(a) 3 1/33\n(b) 2 1/33\n(c) 4 1/22\n(d) 1 100/17\n\n9. Simplify the following JNV 2021\n3 (13 + 6 x 7) ÷ (11 x 3) - (12 - 4 x 2)\n(a) 0\n(b) 1\n(c) 2\n(d) 9\n\n10. Find the approximate value of the following expression. JNV 2021\n349 x 51 + (632 ÷ 31)\n(a) 17522\n(b) 17520\n(c) 17821\n(d) 17521\n\n11. On simplification, the approximate value of JNV 2021\n3.003 x 15 + 0.0123 + 5.002575 is\n(a) 48\n(b) 49\n(c) 50\n(d) 51\n\n12. The value of x which makes the following statement true is (3 7/11 x 11/5) ÷ (3/7 x x) = 4/3 JNV 2020\n(a) 7/2\n(b) 14\n(c) 7\n(d) 28\n\n13. 3/8 ÷ (5/3 - 1/6) + 5/8 is equal to JNV 2020\n(a) 3/8\n(b) 2 5/8\n(c) 7/8\n(d) 1 1/8\n\n14. If 15 - 15 ÷ 15 x 6 = x, then the value of x is JNV 2020\n(a) 6\n(b) 0\n(c) 9\n(d) 84",
+  "math_latex": [
+    "\\frac{1}{7} [17 + 36 \\times 3 \\times 7 - 5 \\times 2]",
+    "8 - [18 - \\{16 - (5 - 4 - 1)\\}]",
+    "\\frac{5}{22} + \\frac{7}{22} - \\frac{3}{22} + \\frac{9}{22} - \\frac{1}{22}",
+    "\\frac{15}{22}",
+    "\\frac{17}{22}",
+    "\\frac{19}{22}",
+    "\\frac{13}{22}",
+    "10 \\times 10 + [400 + \\{100 - (50 - 3 \\times 10)\\}]",
+    "(20 \\div 5) \\div 2 + (16 \\div 8) \\times 2 + (10 \\div 5) \\times (3 + 2)",
+    "\\frac{1}{13} [7 + 2 \\times 5 \\times 11 + 2 \\times 13]",
+    "2 \\frac{1}{17} \\div \\frac{7}{10} \\times 1 \\frac{1}{33}",
+    "3 \\frac{1}{33}",
+    "2 \\frac{1}{33}",
+    "4 \\frac{1}{22}",
+    "1 \\frac{100}{17}",
+    "3 (13 + 6 \\times 7) \\div (11 \\times 3) - (12 - 4 \\times 2)",
+    "349 \\times 51 + (632 \\div 31)",
+    "3.003 \\times 15 + 0.0123 + 5.002575",
+    "\\left(3 \\frac{7}{11} \\times \\frac{11}{5}\\right) \\div \\left(\\frac{3}{7} \\times x\\right) = \\frac{4}{3}",
+    "\\frac{7}{2}",
+    "\\frac{3}{8} \\div \\left(\\frac{5}{3} - \\frac{1}{6}\\right) + \\frac{5}{8}",
+    "\\frac{3}{8}",
+    "2 \\frac{5}{8}",
+    "\\frac{7}{8}",
+    "1 \\frac{1}{8}",
+    "15 - 15 \\div 15 \\times 6 = x"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans",
+        "Q. No.",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1.",
+          "(b)",
+          "2.",
+          "(a)",
+          "3.",
+          "(a)",
+          "4.",
+          "(b)",
+          "5.",
+          "(a)"
+        ],
+        [
+          "6.",
+          "(c)",
+          "7.",
+          "(a)",
+          "8.",
+          "(b)",
+          "9.",
+          "(c)",
+          "10.",
+          "(a)"
+        ],
+        [
+          "11.",
+          "(a)",
+          "12.",
+          "(d)",
+          "13.",
+          "(a)",
+          "14.",
+          "(d)",
+          "15.",
+          "(d)"
+        ],
+        [
+          "16.",
+          "(b)",
+          "17.",
+          "(b)",
+          "18.",
+          "(d)",
+          "19.",
+          "(a)",
+          "20.",
+          "(b)"
+        ],
+        [
+          "21.",
+          "(b)",
+          "22.",
+          "(a)",
+          "23.",
+          "(d)",
+          "24.",
+          "(a)",
+          "25.",
+          "(b)"
+        ],
+        [
+          "26.",
+          "(c)",
+          "27.",
+          "(c)",
+          "28.",
+          "(a)",
+          "29.",
+          "(c)",
+          "30.",
+          "(b)"
+        ],
+        [
+          "31.",
+          "(d)",
+          "32.",
+          "(d)",
+          "33.",
+          "(c)",
+          "34.",
+          "(d)",
+          "35.",
+          "(c)"
+        ],
+        [
+          "36.",
+          "(d)",
+          "37.",
+          "(a)",
+          "38.",
+          "(d)",
+          "39.",
+          "(b)",
+          "40.",
+          "(a)"
+        ],
+        [
+          "41.",
+          "(b)",
+          "42.",
+          "(c)",
+          "43.",
+          "(a)",
+          "44.",
+          "(d)",
+          "45.",
+          "(a)"
+        ],
+        [
+          "46.",
+          "(c)",
+          "47.",
+          "(b)",
+          "48.",
+          "(a)",
+          "49.",
+          "(b)",
+          "50.",
+          "(a)"
+        ],
+        [
+          "51.",
+          "(d)",
+          "52.",
+          "(b)",
+          "53.",
+          "(b)",
+          "54.",
+          "(a)",
+          "55.",
+          "(c)"
+        ],
+        [
+          "56.",
+          "(c)",
+          "57.",
+          "(b)",
+          "58.",
+          "(a)",
+          "59.",
+          "(c)",
+          "60.",
+          "(a)"
+        ],
+        [
+          "61.",
+          "(d)",
+          "62.",
+          "(a)",
+          "63.",
+          "(d)",
+          "64.",
+          "(a)",
+          "65.",
+          "(b)"
+        ],
+        [
+          "66.",
+          "(b)",
+          "67.",
+          "(d)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans | Q. No. | Ans |\n|---|---|---|---|---|---|---|---|---|---|\n| 1. | (b) | 2. | (a) | 3. | (a) | 4. | (b) | 5. | (a) |\n| 6. | (c) | 7. | (a) | 8. | (b) | 9. | (c) | 10. | (a) |\n| 11. | (a) | 12. | (d) | 13. | (a) | 14. | (d) | 15. | (d) |\n| 16. | (b) | 17. | (b) | 18. | (d) | 19. | (a) | 20. | (b) |\n| 21. | (b) | 22. | (a) | 23. | (d) | 24. | (a) | 25. | (b) |\n| 26. | (c) | 27. | (c) | 28. | (a) | 29. | (c) | 30. | (b) |\n| 31. | (d) | 32. | (d) | 33. | (c) | 34. | (d) | 35. | (c) |\n| 36. | (d) | 37. | (a) | 38. | (d) | 39. | (b) | 40. | (a) |\n| 41. | (b) | 42. | (c) | 43. | (a) | 44. | (d) | 45. | (a) |\n| 46. | (c) | 47. | (b) | 48. | (a) | 49. | (b) | 50. | (a) |\n| 51. | (d) | 52. | (b) | 53. | (b) | 54. | (a) | 55. | (c) |\n| 56. | (c) | 57. | (b) | 58. | (a) | 59. | (c) | 60. | (a) |\n| 61. | (d) | 62. | (a) | 63. | (d) | 64. | (a) | 65. | (b) |\n| 66. | (b) | 67. | (d) | | | | | | |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "$\\frac{1}{7} [17 + 36 \\times 3 \\times 7 - 5 \\times 2]$ is equal to",
+      "options": {
+        "a": "114",
+        "b": "113",
+        "c": "107",
+        "d": "109"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{7} [17 + 36 \\times 3 \\times 7 - 5 \\times 2]"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "$8 - [18 - \\{16 - (5 - 4 - 1)\\}]$ is equal to",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "5"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 - [18 - \\{16 - (5 - 4 - 1)\\}]"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "$\\frac{5}{22} + \\frac{7}{22} - \\frac{3}{22} + \\frac{9}{22} - \\frac{1}{22}$, on simplification, gives",
+      "options": {
+        "a": "\\frac{15}{22}",
+        "b": "\\frac{17}{22}",
+        "c": "\\frac{19}{22}",
+        "d": "\\frac{13}{22}"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{5}{22} + \\frac{7}{22} - \\frac{3}{22} + \\frac{9}{22} - \\frac{1}{22}",
+        "\\frac{15}{22}",
+        "\\frac{17}{22}",
+        "\\frac{19}{22}",
+        "\\frac{13}{22}"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Sumit weighs 107 kg and Sanjay weighs 82 kg. The difference of their weight, if the weight of each is rounded off to the nearest tens is",
+      "options": {
+        "a": "30 kg",
+        "b": "100 kg",
+        "c": "40 kg",
+        "d": "20 kg"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "On simplification of $10 \\times 10 + [400 + \\{100 - (50 - 3 \\times 10)\\}]$, we get",
+      "options": {
+        "a": "265",
+        "b": "65",
+        "c": "310",
+        "d": "105"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10 \\times 10 + [400 + \\{100 - (50 - 3 \\times 10)\\}]"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of $(20 \\div 5) \\div 2 + (16 \\div 8) \\times 2 + (10 \\div 5) \\times (3 + 2)$ is",
+      "options": {
+        "a": "12",
+        "b": "15",
+        "c": "16",
+        "d": "18"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(20 \\div 5) \\div 2 + (16 \\div 8) \\times 2 + (10 \\div 5) \\times (3 + 2)"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplification of $\\frac{1}{13} [7 + 2 \\times 5 \\times 11 + 2 \\times 13]$ equals",
+      "options": {
+        "a": "13",
+        "b": "9",
+        "c": "11",
+        "d": "12"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{13} [7 + 2 \\times 5 \\times 11 + 2 \\times 13]"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "The simplification of the following gives the result\n$2 \\frac{1}{17} \\div \\frac{7}{10} \\times 1 \\frac{1}{33}$",
+      "options": {
+        "a": "3 \\frac{1}{33}",
+        "b": "2 \\frac{1}{33}",
+        "c": "4 \\frac{1}{22}",
+        "d": "1 \\frac{100}{17}"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\frac{1}{17} \\div \\frac{7}{10} \\times 1 \\frac{1}{33}",
+        "3 \\frac{1}{33}",
+        "2 \\frac{1}{33}",
+        "4 \\frac{1}{22}",
+        "1 \\frac{100}{17}"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the following\n$3 (13 + 6 \\times 7) \\div (11 \\times 3) - (12 - 4 \\times 2)$",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "2",
+        "d": "9"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 (13 + 6 \\times 7) \\div (11 \\times 3) - (12 - 4 \\times 2)"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the approximate value of the following expression.\n$349 \\times 51 + (632 \\div 31)$",
+      "options": {
+        "a": "17522",
+        "b": "17520",
+        "c": "17821",
+        "d": "17521"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "349 \\times 51 + (632 \\div 31)"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "On simplification, the approximate value of\n$3.003 \\times 15 + 0.0123 + 5.002575$ is",
+      "options": {
+        "a": "48",
+        "b": "49",
+        "c": "50",
+        "d": "51"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3.003 \\times 15 + 0.0123 + 5.002575"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of $x$ which makes the following statement true is $\\left(3 \\frac{7}{11} \\times \\frac{11}{5}\\right) \\div \\left(\\frac{3}{7} \\times x\\right) = \\frac{4}{3}$",
+      "options": {
+        "a": "\\frac{7}{2}",
+        "b": "14",
+        "c": "7",
+        "d": "28"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\left(3 \\frac{7}{11} \\times \\frac{11}{5}\\right) \\div \\left(\\frac{3}{7} \\times x\\right) = \\frac{4}{3}",
+        "\\frac{7}{2}"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "$\\frac{3}{8} \\div \\left(\\frac{5}{3} - \\frac{1}{6}\\right) + \\frac{5}{8}$ is equal to",
+      "options": {
+        "a": "\\frac{3}{8}",
+        "b": "2 \\frac{5}{8}",
+        "c": "\\frac{7}{8}",
+        "d": "1 \\frac{1}{8}"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{8} \\div \\left(\\frac{5}{3} - \\frac{1}{6}\\right) + \\frac{5}{8}",
+        "\\frac{3}{8}",
+        "2 \\frac{5}{8}",
+        "\\frac{7}{8}",
+        "1 \\frac{1}{8}"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $15 - 15 \\div 15 \\times 6 = x$, then the value of $x$ is",
+      "options": {
+        "a": "6",
+        "b": "0",
+        "c": "9",
+        "d": "84"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 - 15 \\div 15 \\times 6 = x"
+      ]
+    }
+  ]
+}

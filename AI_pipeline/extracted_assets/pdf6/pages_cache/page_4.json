@@ -1,0 +1,222 @@
+{
+  "page_number": 4,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_4.png",
+  "page_type": "questions",
+  "raw_text": "30 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n72. Question Figures Answer Figures\n(a) (b) (c) (d) JNV 2003\n\n73. \n(a) (b) (c) (d) JNV 2003\n\n74.\n(a) (b) (c) (d) JNV 2002\n\n75.\n(a) (b) (c) (d) JNV 2002\n\n76.\n(a) (b) (c) (d) JNV 2001\n\n77.\n(a) (b) (c) (d) JNV 2000\n\n78.\n(a) (b) (c) (d) JNV 2000",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p4_d72",
+      "bounding_box_norm": [
+        85,
+        125,
+        160,
+        860
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "72",
+      "diagram_type": "illustration",
+      "visual_description": "Series completion problem 72. Question Figures show a sequence of diamonds: 2 vertical diamonds, 3 vertical diamonds, 4 diamonds in two pairs. Answer Figures show: (a) 4 diamonds in a rhombus pattern, (b) 5 diamonds in a rhombus pattern, (c) 4 diamonds in a grid, (d) 6 diamonds stacked vertically."
+    },
+    {
+      "diagram_id": "p4_d73",
+      "bounding_box_norm": [
+        170,
+        125,
+        245,
+        860
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "73",
+      "diagram_type": "illustration",
+      "visual_description": "Series completion problem 73. Question Figures show geometric shapes with pins and 'x' marks rotating or altering. Answer Figures (a), (b), (c), (d) show different orientations of U-shapes and pins with 'x' marks."
+    },
+    {
+      "diagram_id": "p4_d74",
+      "bounding_box_norm": [
+        255,
+        125,
+        330,
+        860
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "74",
+      "diagram_type": "illustration",
+      "visual_description": "Series completion problem 74. Question Figures show a square divided into four triangles by diagonals, with two shaded triangles rotating position in each step. Answer Figures (a), (b), (c), (d) show various shaded triangle configurations."
+    },
+    {
+      "diagram_id": "p4_d75",
+      "bounding_box_norm": [
+        335,
+        125,
+        410,
+        860
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "75",
+      "diagram_type": "illustration",
+      "visual_description": "Series completion problem 75. Question Figures show continuous line paths rotating 90 degrees sequentially. Answer Figures (a), (b), (c), (d) show rotated line paths."
+    },
+    {
+      "diagram_id": "p4_d76",
+      "bounding_box_norm": [
+        415,
+        125,
+        490,
+        860
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "76",
+      "diagram_type": "illustration",
+      "visual_description": "Series completion problem 76. Question Figures show 2x2 corner symbols (triangle, square, circle, inverted triangle) with a central shaded square rotating/shifting positions. Answer Figures (a), (b), (c), (d) show various symbol arrangements."
+    },
+    {
+      "diagram_id": "p4_d77",
+      "bounding_box_norm": [
+        495,
+        125,
+        570,
+        860
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "77",
+      "diagram_type": "illustration",
+      "visual_description": "Series completion problem 77. Question Figures show: 1 horizontal line, 2 horizontal lines, 3 horizontal lines, '?'. Answer Figures show: (a) 4 vertical lines, (b) 4 horizontal lines, (c) 4 diagonal lines, (d) 5 horizontal lines."
+    },
+    {
+      "diagram_id": "p4_d78",
+      "bounding_box_norm": [
+        580,
+        125,
+        655,
+        860
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "78",
+      "diagram_type": "illustration",
+      "visual_description": "Series completion problem 78. Question Figures show polygon shapes increasing in line count: 2 lines (angle), 3 lines (triangle), 4 lines (square), '?'. Answer Figures show: (a) square with top bar, (b) triangle, (c) hexagon, (d) pentagon (5 sides)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "72",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d72"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "73",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d73"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "74",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d74"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "75",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d75"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "76",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d76"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "77",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d77"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "78",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d78"
+      ],
+      "math_latex": []
+    }
+  ]
+}

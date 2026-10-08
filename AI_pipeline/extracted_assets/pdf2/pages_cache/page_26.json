@@ -1,0 +1,111 @@
+{
+  "page_number": 26,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_26.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 09 Simple Interest\n\nInterest\nInterest is the extra money paid for using else's money for a certain period of time.\n• Principal (P): Principal is the money borrowed or deposited for a certain time period.\n• Amount (A): The sum of principal and interest is called an amount.\n  ∴ Amount = Principal + Simple Interest (SI)\n• Rate of Interest (R): It is the rate at which the interest is charged on principal. It is always specified in percentage terms.\n• Time (T): The period, for which money is borrowed or deposited, is called time.\n\nSimple Interest\nIf the interest is calculated on the original principal for any length of time, then it is called simple interest.\nSimple Interest (SI) = (Principal (P) × Rate (R) × Time (T)) / 100\n\nToppers Formulae\n■ P = (SI × 100) / (R × T)\n■ R = (SI × 100) / (P × T)\n■ T = (SI × 100) / (P × R)\n■ A = P + SI\n■ A = P (1 + RT / 100)\n■ P = (100 × A) / (100 + RT)\n■ Where, SI = Simple Interest, P = Principal, R = Rate of Interest, T = Time and A = Amount.\n\nEx. 1 Find the simple interest, if P = ₹ 1000, R = 20% per annum, T = 4 yr.\n(a) ₹ 800\n(b) ₹ 700\n(c) ₹ 850\n(d) ₹ 900\nSol. (a) SI = (P × R × T) / 100\n⇒ SI = (1000 × 20 × 4) / 100 = ₹ 800\n\nEx. 2 Find the simple interest, if P = ₹ 700, rate = 6% per annum and time = 6 months.\n(a) ₹ 50\n(b) ₹ 21\n(c) ₹ 40\n(d) ₹ 100\nSol. (b) SI = (P × R × T) / 100\nP = ₹ 700, R = 6%\nT = 6 months = 6 / 12 = 1 / 2 yr\n∴ SI = (700 × 6 × (1/2)) / 100 = ₹ 21\n\nEx. 3 Find the amount, if P = ₹ 100, R = 3% per annum and T = 2 yr.\n(a) ₹ 250\n(b) ₹ 200\n(c) ₹ 106\n(d) ₹ 105\nSol. (c) SI = (P × R × T) / 100 = (100 × 3 × 2) / 100 = ₹ 6\n∴ Amount = Principal + Interest = 100 + 6 = ₹ 106\n\nEx. 4 In how many years will a sum of money double itself at 18.75% per annum simple interest?\n(a) 4 yr 3 months\n(b) 5 yr 4 months\n(c) 3 yr 4 months\n(d) 4 yr 5 months",
+  "math_latex": [
+    "\\text{Amount} = \\text{Principal} + \\text{Simple Interest (SI)}",
+    "\\text{Simple Interest (SI)} = \\frac{\\text{Principal } (P) \\times \\text{Rate } (R) \\times \\text{Time } (T)}{100}",
+    "P = \\frac{SI \\times 100}{R \\times T}",
+    "R = \\frac{SI \\times 100}{P \\times T}",
+    "T = \\frac{SI \\times 100}{P \\times R}",
+    "A = P + SI",
+    "A = P \\left(1 + \\frac{RT}{100}\\right)",
+    "P = \\frac{100 \\times A}{100 + RT}",
+    "P = \\text{₹ } 1000, R = 20\\%, T = 4 \\text{ yr}",
+    "SI = \\frac{P \\times R \\times T}{100}",
+    "SI = \\frac{1000 \\times 20 \\times 4}{100} = \\text{₹ } 800",
+    "P = \\text{₹ } 700, \\text{rate} = 6\\%, \\text{time} = 6 \\text{ months}",
+    "T = 6 \\text{ months} = \\frac{6}{12} = \\frac{1}{2} \\text{ yr}",
+    "SI = \\frac{700 \\times 6 \\times \\frac{1}{2}}{100} = \\text{₹ } 21",
+    "P = \\text{₹ } 100, R = 3\\%, T = 2 \\text{ yr}",
+    "SI = \\frac{P \\times R \\times T}{100} = \\frac{100 \\times 3 \\times 2}{100} = \\text{₹ } 6",
+    "\\text{Amount} = \\text{Principal} + \\text{Interest} = 100 + 6 = \\text{₹ } 106",
+    "18.75\\%"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the simple interest, if $P = \\text{₹ } 1000$, $R = 20\\%$ per annum, $T = 4\\text{ yr}$.",
+      "options": {
+        "a": "₹ 800",
+        "b": "₹ 700",
+        "c": "₹ 850",
+        "d": "₹ 900"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (a) $SI = \\frac{P \\times R \\times T}{100} \\Rightarrow SI = \\frac{1000 \\times 20 \\times 4}{100} = \\text{₹ } 800$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 1000",
+        "R = 20\\%",
+        "T = 4\\text{ yr}",
+        "SI = \\frac{P \\times R \\times T}{100}",
+        "SI = \\frac{1000 \\times 20 \\times 4}{100} = \\text{₹ } 800"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the simple interest, if $P = \\text{₹ } 700$, $\\text{rate} = 6\\%$ per annum and $\\text{time} = 6\\text{ months}$.",
+      "options": {
+        "a": "₹ 50",
+        "b": "₹ 21",
+        "c": "₹ 40",
+        "d": "₹ 100"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) $SI = \\frac{P \\times R \\times T}{100}$\n$P = \\text{₹ } 700$, $R = 6\\%$\n$T = 6\\text{ months} = \\frac{6}{12} = \\frac{1}{2}\\text{ yr}$\n$\\therefore SI = \\frac{700 \\times 6 \\times \\frac{1}{2}}{100} = \\text{₹ } 21$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 700",
+        "\\text{rate} = 6\\%",
+        "\\text{time} = 6\\text{ months}",
+        "SI = \\frac{P \\times R \\times T}{100}",
+        "T = 6\\text{ months} = \\frac{6}{12} = \\frac{1}{2}\\text{ yr}",
+        "SI = \\frac{700 \\times 6 \\times \\frac{1}{2}}{100} = \\text{₹ } 21"
+      ]
+    },
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the amount, if $P = \\text{₹ } 100$, $R = 3\\%$ per annum and $T = 2\\text{ yr}$.",
+      "options": {
+        "a": "₹ 250",
+        "b": "₹ 200",
+        "c": "₹ 106",
+        "d": "₹ 105"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Sol. (c) $SI = \\frac{P \\times R \\times T}{100} = \\frac{100 \\times 3 \\times 2}{100} = \\text{₹ } 6$\n$\\therefore \\text{Amount} = \\text{Principal} + \\text{Interest} = 100 + 6 = \\text{₹ } 106$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = \\text{₹ } 100",
+        "R = 3\\%",
+        "T = 2\\text{ yr}",
+        "SI = \\frac{P \\times R \\times T}{100} = \\frac{100 \\times 3 \\times 2}{100} = \\text{₹ } 6",
+        "\\text{Amount} = \\text{Principal} + \\text{Interest} = 100 + 6 = \\text{₹ } 106"
+      ]
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Mathematics",
+      "question_text": "In how many years will a sum of money double itself at $18.75\\%$ per annum simple interest?",
+      "options": {
+        "a": "4 yr 3 months",
+        "b": "5 yr 4 months",
+        "c": "3 yr 4 months",
+        "d": "4 yr 5 months"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "18.75\\%"
+      ]
+    }
+  ]
+}

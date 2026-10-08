@@ -1,0 +1,113 @@
+{
+  "page_number": 1,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_1.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 08\nRatio\nJNV Syllabus: Ratio\n\nRatio\nThe ratio of two quantities in the same units is the fraction that one quantity is of the other.\nOr\nIt is a method to compare two or more numbers of same quantities. Thus, the ratio a to b is the fraction a/b written as a : b.\nIn the ratio a : b, the first term a is antecedent and second term b is consequent.\n\nProperties of Ratio\n(i) The value of a ratio remains unchanged, if each one of its term is multiplied or divided by a same non-zero number.\n(ii) If any amount A (say) is distributed among P and Q in the ratio x : y respectively, then share of each is given as follows\nshare of P = x / (x + y) * A and share of Q = y / (x + y) * A\n\nEx. 1 If p : q = 3 : 4 and q : r = 8 : 9. Find the ratio of p : q : r.\n(a) 2 : 4 : 3\n(b) 9 : 6 : 8\n(c) 6 : 8 : 9\n(d) 9 : 8 : 6\nSol. (c) p/q = 3/4 and q/r = 8/9\n=> p/q = (3 * 2) / (4 * 2) = 6/8 and q/r = 8/9\n∴ p : q : r = 6 : 8 : 9\n\nEx. 2 If A : B = 3 : 4, B : C = 5 : 6 and C : D = 11 : 9, then find the ratio of A : D.\n(a) 55 : 72\n(b) 73 : 55\n(c) 11 : 9\n(d) 55 : 73\nSol. (a) A/D = (A/B * B/C * C/D) = (3/4 * 5/6 * 11/9) = 55/72\n=> A : D = 55 : 72\n\nEx. 3 Salaries of Vivek and Vimal are ₹ 1400 and ₹ 1600. Find out the ratio of their salaries.\n(a) 7 : 8\n(b) 15 : 16\n(c) 4 : 5\n(d) 3 : 4\nSol. (a) Ratio = Vivek's salary / Vimal's salary = 1400 / 1600 = 14 / 16 = 7 / 8\n∴ Ratio = 7 : 8\n\nEx. 4 Find the ratio in between 20 paise and ₹ 3.\n(a) 2 : 3\n(b) 15 : 1\n(c) 1 : 15\n(d) 3 : 2\nSol. (c) ₹ 3 = 300 paise\n∴ Required ratio = 20 / 300 = 1 / 15 = 1 : 15",
+  "math_latex": [
+    "\\frac{a}{b}",
+    "a : b",
+    "x : y",
+    "\\text{share of } P = \\frac{x}{x + y} \\times A",
+    "\\text{share of } Q = \\frac{y}{x + y} \\times A",
+    "p : q = 3 : 4",
+    "q : r = 8 : 9",
+    "p : q : r",
+    "\\frac{p}{q} = \\frac{3}{4}",
+    "\\frac{q}{r} = \\frac{8}{9}",
+    "\\frac{p}{q} = \\frac{3 \\times 2}{4 \\times 2} = \\frac{6}{8}",
+    "p : q : r = 6 : 8 : 9",
+    "A : B = 3 : 4",
+    "B : C = 5 : 6",
+    "C : D = 11 : 9",
+    "A : D",
+    "\\frac{A}{D} = \\left(\\frac{A}{B} \\times \\frac{B}{C} \\times \\frac{C}{D}\\right) = \\left(\\frac{3}{4} \\times \\frac{5}{6} \\times \\frac{11}{9}\\right) = \\frac{55}{72}",
+    "A : D = 55 : 72",
+    "\\text{Ratio} = \\frac{\\text{Vivek's salary}}{\\text{Vimal's salary}} = \\frac{1400}{1600} = \\frac{14}{16} = \\frac{7}{8}",
+    "\\text{Ratio} = 7 : 8",
+    "\\text{Required ratio} = \\frac{20}{300} = \\frac{1}{15} = 1 : 15"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $p : q = 3 : 4$ and $q : r = 8 : 9$. Find the ratio of $p : q : r$.",
+      "options": {
+        "a": "2 : 4 : 3",
+        "b": "9 : 6 : 8",
+        "c": "6 : 8 : 9",
+        "d": "9 : 8 : 6"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "$\\frac{p}{q} = \\frac{3}{4}$ and $\\frac{q}{r} = \\frac{8}{9}$\n$\\Rightarrow \\frac{p}{q} = \\frac{3 \\times 2}{4 \\times 2} = \\frac{6}{8}$ and $\\frac{q}{r} = \\frac{8}{9}$\n$\\therefore p : q : r = 6 : 8 : 9$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "p : q = 3 : 4",
+        "q : r = 8 : 9",
+        "p : q : r",
+        "\\frac{p}{q} = \\frac{3}{4}",
+        "\\frac{q}{r} = \\frac{8}{9}",
+        "\\frac{p}{q} = \\frac{3 \\times 2}{4 \\times 2} = \\frac{6}{8}",
+        "p : q : r = 6 : 8 : 9"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $A : B = 3 : 4$, $B : C = 5 : 6$ and $C : D = 11 : 9$, then find the ratio of $A : D$.",
+      "options": {
+        "a": "55 : 72",
+        "b": "73 : 55",
+        "c": "11 : 9",
+        "d": "55 : 73"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "$\\frac{A}{D} = \\left(\\frac{A}{B} \\times \\frac{B}{C} \\times \\frac{C}{D}\\right) = \\left(\\frac{3}{4} \\times \\frac{5}{6} \\times \\frac{11}{9}\\right) = \\frac{55}{72}$\n$\\Rightarrow A : D = 55 : 72$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "A : B = 3 : 4",
+        "B : C = 5 : 6",
+        "C : D = 11 : 9",
+        "A : D",
+        "\\frac{A}{D} = \\left(\\frac{A}{B} \\times \\frac{B}{C} \\times \\frac{C}{D}\\right) = \\left(\\frac{3}{4} \\times \\frac{5}{6} \\times \\frac{11}{9}\\right) = \\frac{55}{72}",
+        "A : D = 55 : 72"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Salaries of Vivek and Vimal are ₹ 1400 and ₹ 1600. Find out the ratio of their salaries.",
+      "options": {
+        "a": "7 : 8",
+        "b": "15 : 16",
+        "c": "4 : 5",
+        "d": "3 : 4"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Ratio = $\\frac{\\text{Vivek's salary}}{\\text{Vimal's salary}} = \\frac{1400}{1600} = \\frac{14}{16} = \\frac{7}{8}$\n$\\therefore$ Ratio = 7 : 8",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Ratio} = \\frac{\\text{Vivek's salary}}{\\text{Vimal's salary}} = \\frac{1400}{1600} = \\frac{14}{16} = \\frac{7}{8}",
+        "\\text{Ratio} = 7 : 8"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the ratio in between 20 paise and ₹ 3.",
+      "options": {
+        "a": "2 : 3",
+        "b": "15 : 1",
+        "c": "1 : 15",
+        "d": "3 : 2"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "₹ 3 = 300 paise\n$\\therefore$ Required ratio = $\\frac{20}{300} = \\frac{1}{15} = 1 : 15$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required ratio} = \\frac{20}{300} = \\frac{1}{15} = 1 : 15"
+      ]
+    }
+  ]
+}

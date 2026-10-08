@@ -1,0 +1,195 @@
+{
+  "page_number": 6,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_6.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 04\n\n• When numbers have equal digits, compare digits from left to right until a difference is found.\nAscending Order Numbers are arranged from smallest to greatest.\nDescending Order Numbers are arranged from greatest to smallest.\n\nEx. 9 Which of the following numbers are arranged in ascending order?\n(a) 5234, 4321, 6543, 7890\n(b) 3210, 4321, 5432, 6543\n(c) 9876, 8765, 7654, 6543\n(d) 2345, 1234, 3456, 4567\nSol. (b) In ascending order, numbers go from smallest to greatest.\nSo, correct option is (b) - 3210, 4321, 5432, 6543.\n\nRoman Numbers\nThe numbers are represented by Latin alphabets and are called Roman numbers. We normally use Hindu-Arabic numbers, but another system is the Roman numeral system, where letters represent fixed numbers. The Romans used I, V, X, L, C, D, M.\nValues I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000\n\nHindu-Arabic | Roman | Hindu-Arabic | Roman\n1 | I | 13 | XIII\n2 | II | 14 | XIV\n3 | III | 15 | XV\n4 | IV | 16 | XVI\n5 | V | 17 | XVII\n6 | VI | 18 | XVIII\n7 | VII | 19 | XIX\n8 | VIII | 20 | XX\n9 | IX | 50 | L\n10 | X | 100 | C\n11 | XI | 500 | D\n12 | XII | 1000 | M\n\nRules of Roman Numerals\nRule 1 If a lower value digit is written to the left of a higher value digit, then it is subtracted.\ne.g., XC = 100 - 10 = 90,\nCD = 500 - 100 = 400,\nDM = 1000 - 500 = 500\n\nRule 2 If a lower value digit is written to the right of a higher value digit, then it is added.\ne.g., CX = 100 + 10 = 110,\nDC = 500 + 100 = 600,\nMC = 1000 + 100 = 1100\n\nEx. 10 A number written using Roman numerals (XXI - XV) - VI + MCLXXIII is equal to\n(a) MCLXXIII\n(b) MCLXVII\n(c) MLL\n(d) MCXLIII\nSol. (a) (XXI - XV) - VI + MCLXXIII\n= [(10 + 10 + 1) - (10 + 5)] - (5 + 1) + MCLXXIII\n= [21 - 15] - 6 + MCLXXIII\n= 6 - 6 + MCLXXIII\n= MCLXXIII\n\nCheck Points\nFill in the blanks.\n1. The sum of two even numbers is an .......... number.\n2. Every natural number is a .......... number.\n3. The product of the place values of two 2's and face value of '3' in 527823 is .........\n4. The whole number which does not have a predecessor is ...........\n5. The smallest composite number is ......\n\nAnswers\n1. Even\n2. Whole\n3. 1200000\n4. Zero\n5. 4",
+  "math_latex": [
+    "XC = 100 - 10 = 90",
+    "CD = 500 - 100 = 400",
+    "DM = 1000 - 500 = 500",
+    "CX = 100 + 10 = 110",
+    "DC = 500 + 100 = 600",
+    "MC = 1000 + 100 = 1100",
+    "(XXI - XV) - VI + MCLXXIII",
+    "=[(10 + 10 + 1) - (10 + 5)] - (5 + 1) + MCLXXIII",
+    "=[21 - 15] - 6 + MCLXXIII",
+    "= 6 - 6 + MCLXXIII",
+    "= MCLXXIII"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Hindu-Arabic",
+        "Roman",
+        "Hindu-Arabic",
+        "Roman"
+      ],
+      "rows": [
+        [
+          "1",
+          "I",
+          "13",
+          "XIII"
+        ],
+        [
+          "2",
+          "II",
+          "14",
+          "XIV"
+        ],
+        [
+          "3",
+          "III",
+          "15",
+          "XV"
+        ],
+        [
+          "4",
+          "IV",
+          "16",
+          "XVI"
+        ],
+        [
+          "5",
+          "V",
+          "17",
+          "XVII"
+        ],
+        [
+          "6",
+          "VI",
+          "18",
+          "XVIII"
+        ],
+        [
+          "7",
+          "VII",
+          "19",
+          "XIX"
+        ],
+        [
+          "8",
+          "VIII",
+          "20",
+          "XX"
+        ],
+        [
+          "9",
+          "IX",
+          "50",
+          "L"
+        ],
+        [
+          "10",
+          "X",
+          "100",
+          "C"
+        ],
+        [
+          "11",
+          "XI",
+          "500",
+          "D"
+        ],
+        [
+          "12",
+          "XII",
+          "1000",
+          "M"
+        ]
+      ],
+      "markdown": "| Hindu-Arabic | Roman | Hindu-Arabic | Roman |\n|---|---|---|---|\n| 1 | I | 13 | XIII |\n| 2 | II | 14 | XIV |\n| 3 | III | 15 | XV |\n| 4 | IV | 16 | XVI |\n| 5 | V | 17 | XVII |\n| 6 | VI | 18 | XVIII |\n| 7 | VII | 19 | XIX |\n| 8 | VIII | 20 | XX |\n| 9 | IX | 50 | L |\n| 10 | X | 100 | C |\n| 11 | XI | 500 | D |\n| 12 | XII | 1000 | M |",
+      "caption": null
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 9",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following numbers are arranged in ascending order?",
+      "options": {
+        "a": "5234, 4321, 6543, 7890",
+        "b": "3210, 4321, 5432, 6543",
+        "c": "9876, 8765, 7654, 6543",
+        "d": "2345, 1234, 3456, 4567"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "In ascending order, numbers go from smallest to greatest. So, correct option is (b) - 3210, 4321, 5432, 6543.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 10",
+      "section_or_subject": "Mathematics",
+      "question_text": "A number written using Roman numerals $(XXI - XV) - VI + MCLXXIII$ is equal to",
+      "options": {
+        "a": "MCLXXIII",
+        "b": "MCLXVII",
+        "c": "MLL",
+        "d": "MCXLIII"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "$(XXI - XV) - VI + MCLXXIII$\n$= [(10 + 10 + 1) - (10 + 5)] - (5 + 1) + MCLXXIII$\n$= [21 - 15] - 6 + MCLXXIII$\n$= 6 - 6 + MCLXXIII$\n$= MCLXXIII$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(XXI - XV) - VI + MCLXXIII",
+        "=[(10 + 10 + 1) - (10 + 5)] - (5 + 1) + MCLXXIII",
+        "=[21 - 15] - 6 + MCLXXIII",
+        "= 6 - 6 + MCLXXIII",
+        "= MCLXXIII"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "The sum of two even numbers is an .......... number.",
+      "options": {},
+      "correct_answer": "Even",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "Every natural number is a .......... number.",
+      "options": {},
+      "correct_answer": "Whole",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Check Points",
+      "question_text": "The product of the place values of two 2's and face value of '3' in 527823 is .........",
+      "options": {},
+      "correct_answer": "1200000",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Check Points",
+      "question_text": "The whole number which does not have a predecessor is ...........",
+      "options": {},
+      "correct_answer": "Zero",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Check Points",
+      "question_text": "The smallest composite number is ......",
+      "options": {},
+      "correct_answer": "4",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

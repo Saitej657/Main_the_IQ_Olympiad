@@ -1,0 +1,286 @@
+{
+  "page_number": 11,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_11.png",
+  "page_type": "solutions",
+  "raw_text": "Average 818\n\nTotal age when class teacher's age is included\n= 15 × 31 = 465 yr\n∴ Age of class teacher = 465 - 420 = 45 yr\n\n23. (c) Let the average of 4 men be x and new man's marks be y.\nThen, 4x - 120 + y = 4(x + 3)\n⇒ 4x - 120 + y = 4x + 12\n⇒ y = 120 + 12\n∴ y = 132\n\n24. (b) Total of 11 results = 11 × 30 = 330\nTotal of first 5 results = 25 × 5 = 125\nTotal of last 5 results = 28 × 5 = 140\nSo, the value of the 6th number = 330 - (125 + 140) = 330 - 265 = 65\n\n25. (a) Let the average of Sachin's of 16th innings be x.\nThen, the sum of 17th innings = 16x + 85\nand (16x + 85) = 17(x + 3)\n⇒ 17x - 16x = 85 - 51\n∴ x = 85 - 51 = 34\n∴ Average after 17th innings = 34 + 3 = 37\n\n26. (b) Total of 67 values = 67 × 35 = 2345\nValue to be added in all = 4 × 67 = 268\n∴ Now total value = 2345 + 268 = 2613\n∴ Average = 2613 / 67 = 39\n\nAlternate Method\nIf each observation is increased by a.\nThen, the new average is also increased by a.\n∴ New average = 35 + 4 = 39\n\n27. (a) Previous total = 25 × 78.4 = 1960\n∴ New total = 1960 + 96 - 69 = 1987\n∴ New average = 1987 / 25 = 79.48\n\n28. (c) Average temperature from Monday to Thursday = 48°\n∴ Total temperature = 48° × 4 = 192°\nTemperature of Monday = 42°\n∴ Temperature of Tuesday to Thursday = 192° - 42° = 150°\nNow, total temperature from Tuesday to Friday = 52° × 4 = 208°\n∴ Temperature of Friday = 208° - 150° = 58°\n\n29. (d) Average weight = (42 + 72 + 85 + 64 + 54 + 73) / 6 = 390 / 6 = 65 kg\n\n30. (c) Total age of 5 officers = 32 × 5 = 160\nLet the age of their supervisor be x.\nAccording to the question,\n160 + x = 6 × (32 + 1)\n⇒ 160 + x = 198\n⇒ x = 198 - 160 = 38 yr\n\n31. (c) Total age of brother and sister 5 yr ago = 35 × 2 = 70 yr\nTotal age in present = 70 + 5 × 2 = 80 yr\n∴ Average age present = 80 / 2 = 40 yr\n\n32. (c) Total age of 11 players + 1 coach = 12 × 18 = 216 yr\nTotal age of 11 players = 11 × 17 = 187 yr\n∴ Age of coach = 216 - 187 = 29 yr\n\n33. (b) Let the average price of a pen is ₹ x.\n∴ Total cost of 30 pens = ₹ 30x\nand total cost of 75 pencils = ₹ 75 × 2 = ₹ 150\nAccording to the question,\n30x + 150 = 510\n⇒ 30x = 510 - 150\n⇒ 30x = 360\n⇒ x = 360 / 30 = 12\n∴ Average price of a pen = ₹ 12\n\n34. (c) The value of 5 quantities = 5 × 6 = 30\nThe value of three quantities = 3 × 4 = 12\n∴ The value of remaining two quantities = 30 - 12 = 18\n∴ Average of remaining two quantities = 18 / 2 = 9\n\n35. (d) Total age of 40 students = (40 × 15) = 600 yr\nNow, number of students = 40 + 10 = 50\nNow, Average = 15.2\n∵ Total age of 50 students = (50 × 15.2) = 760 yr\nTotal age of 10 students = (760 - 600) = 160 yr\n∴ Average age of 10 students = 160 / 10 = 16 yr\n\n36. (b) Average age of 4 sisters = 7 yr\n∴ Total age of 4 sisters = 7 × 4 = 28 yr\nAverage age of 4 sisters and mother = (7 + 6) = 13 yr",
+  "math_latex": [
+    "15 \\times 31 = 465 \\text{ yr}",
+    "465 - 420 = 45 \\text{ yr}",
+    "4x - 120 + y = 4(x + 3)",
+    "4x - 120 + y = 4x + 12",
+    "y = 120 + 12",
+    "y = 132",
+    "11 \\times 30 = 330",
+    "25 \\times 5 = 125",
+    "28 \\times 5 = 140",
+    "330 - (125 + 140) = 330 - 265 = 65",
+    "16x + 85",
+    "(16x + 85) = 17(x + 3)",
+    "17x - 16x = 85 - 51",
+    "x = 85 - 51 = 34",
+    "34 + 3 = 37",
+    "67 \\times 35 = 2345",
+    "4 \\times 67 = 268",
+    "2345 + 268 = 2613",
+    "\\text{Average} = \\frac{2613}{67} = 39",
+    "35 + 4 = 39",
+    "25 \\times 78.4 = 1960",
+    "1960 + 96 - 69 = 1987",
+    "\\text{New average} = \\frac{1987}{25} = 79.48",
+    "48^\\circ",
+    "48^\\circ \\times 4 = 192^\\circ",
+    "42^\\circ",
+    "192^\\circ - 42^\\circ = 150^\\circ",
+    "52^\\circ \\times 4 = 208^\\circ",
+    "208^\\circ - 150^\\circ = 58^\\circ",
+    "\\text{Average weight} = \\frac{42 + 72 + 85 + 64 + 54 + 73}{6} = \\frac{390}{6} = 65 \\text{ kg}",
+    "32 \\times 5 = 160",
+    "160 + x = 6 \\times (32 + 1)",
+    "160 + x = 198",
+    "x = 198 - 160 = 38 \\text{ yr}",
+    "35 \\times 2 = 70 \\text{ yr}",
+    "70 + 5 \\times 2 = 80 \\text{ yr}",
+    "\\text{Average age present} = \\frac{80}{2} = 40 \\text{ yr}",
+    "12 \\times 18 = 216 \\text{ yr}",
+    "11 \\times 17 = 187 \\text{ yr}",
+    "216 - 187 = 29 \\text{ yr}",
+    "\\text{₹ } x",
+    "\\text{₹ } 30x",
+    "\\text{₹ } 75 \\times 2 = \\text{₹ } 150",
+    "30x + 150 = 510",
+    "30x = 510 - 150",
+    "30x = 360",
+    "x = \\frac{360}{30} = 12",
+    "\\text{₹ } 12",
+    "5 \\times 6 = 30",
+    "3 \\times 4 = 12",
+    "30 - 12 = 18",
+    "\\frac{18}{2} = 9",
+    "(40 \\times 15) = 600 \\text{ yr}",
+    "40 + 10 = 50",
+    "15.2",
+    "(50 \\times 15.2) = 760 \\text{ yr}",
+    "(760 - 600) = 160 \\text{ yr}",
+    "\\frac{160}{10} = 16 \\text{ yr}",
+    "7 \\text{ yr}",
+    "7 \\times 4 = 28 \\text{ yr}",
+    "(7 + 6) = 13 \\text{ yr}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Let the average of 4 men be x and new man's marks be y.\nThen, 4x - 120 + y = 4(x + 3)\n⇒ 4x - 120 + y = 4x + 12\n⇒ y = 120 + 12\n∴ y = 132",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4x - 120 + y = 4(x + 3)",
+        "4x - 120 + y = 4x + 12",
+        "y = 120 + 12",
+        "y = 132"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Total of 11 results = 11 × 30 = 330\nTotal of first 5 results = 25 × 5 = 125\nTotal of last 5 results = 28 × 5 = 140\nSo, the value of the 6th number = 330 - (125 + 140) = 330 - 265 = 65",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "11 \\times 30 = 330",
+        "25 \\times 5 = 125",
+        "28 \\times 5 = 140",
+        "330 - (125 + 140) = 330 - 265 = 65"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Let the average of Sachin's of 16th innings be x.\nThen, the sum of 17th innings = 16x + 85\nand (16x + 85) = 17(x + 3)\n⇒ 17x - 16x = 85 - 51\n∴ x = 85 - 51 = 34\n∴ Average after 17th innings = 34 + 3 = 37",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "16x + 85",
+        "(16x + 85) = 17(x + 3)",
+        "17x - 16x = 85 - 51",
+        "x = 85 - 51 = 34",
+        "34 + 3 = 37"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Total of 67 values = 67 × 35 = 2345\nValue to be added in all = 4 × 67 = 268\n∴ Now total value = 2345 + 268 = 2613\n∴ Average = 2613 / 67 = 39\n\nAlternate Method\nIf each observation is increased by a.\nThen, the new average is also increased by a.\n∴ New average = 35 + 4 = 39",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "67 \\times 35 = 2345",
+        "4 \\times 67 = 268",
+        "2345 + 268 = 2613",
+        "\\text{Average} = \\frac{2613}{67} = 39",
+        "35 + 4 = 39"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Previous total = 25 × 78.4 = 1960\n∴ New total = 1960 + 96 - 69 = 1987\n∴ New average = 1987 / 25 = 79.48",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "25 \\times 78.4 = 1960",
+        "1960 + 96 - 69 = 1987",
+        "\\text{New average} = \\frac{1987}{25} = 79.48"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Average temperature from Monday to Thursday = 48°\n∴ Total temperature = 48° × 4 = 192°\nTemperature of Monday = 42°\n∴ Temperature of Tuesday to Thursday = 192° - 42° = 150°\nNow, total temperature from Tuesday to Friday = 52° × 4 = 208°\n∴ Temperature of Friday = 208° - 150° = 58°",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "48^\\circ",
+        "48^\\circ \\times 4 = 192^\\circ",
+        "42^\\circ",
+        "192^\\circ - 42^\\circ = 150^\\circ",
+        "52^\\circ \\times 4 = 208^\\circ",
+        "208^\\circ - 150^\\circ = 58^\\circ"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Average weight = (42 + 72 + 85 + 64 + 54 + 73) / 6 = 390 / 6 = 65 kg",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Average weight} = \\frac{42 + 72 + 85 + 64 + 54 + 73}{6} = \\frac{390}{6} = 65 \\text{ kg}"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Total age of 5 officers = 32 × 5 = 160\nLet the age of their supervisor be x.\nAccording to the question,\n160 + x = 6 × (32 + 1)\n⇒ 160 + x = 198\n⇒ x = 198 - 160 = 38 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "32 \\times 5 = 160",
+        "160 + x = 6 \\times (32 + 1)",
+        "160 + x = 198",
+        "x = 198 - 160 = 38 \\text{ yr}"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Total age of brother and sister 5 yr ago = 35 × 2 = 70 yr\nTotal age in present = 70 + 5 × 2 = 80 yr\n∴ Average age present = 80 / 2 = 40 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "35 \\times 2 = 70 \\text{ yr}",
+        "70 + 5 \\times 2 = 80 \\text{ yr}",
+        "\\text{Average age present} = \\frac{80}{2} = 40 \\text{ yr}"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Total age of 11 players + 1 coach = 12 × 18 = 216 yr\nTotal age of 11 players = 11 × 17 = 187 yr\n∴ Age of coach = 216 - 187 = 29 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 \\times 18 = 216 \\text{ yr}",
+        "11 \\times 17 = 187 \\text{ yr}",
+        "216 - 187 = 29 \\text{ yr}"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Let the average price of a pen is ₹ x.\n∴ Total cost of 30 pens = ₹ 30x\nand total cost of 75 pencils = ₹ 75 × 2 = ₹ 150\nAccording to the question,\n30x + 150 = 510\n⇒ 30x = 510 - 150\n⇒ 30x = 360\n⇒ x = 360 / 30 = 12\n∴ Average price of a pen = ₹ 12",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{₹ } x",
+        "\\text{₹ } 30x",
+        "\\text{₹ } 75 \\times 2 = \\text{₹ } 150",
+        "30x + 150 = 510",
+        "30x = 510 - 150",
+        "30x = 360",
+        "x = \\frac{360}{30} = 12",
+        "\\text{₹ } 12"
+      ]
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The value of 5 quantities = 5 × 6 = 30\nThe value of three quantities = 3 × 4 = 12\n∴ The value of remaining two quantities = 30 - 12 = 18\n∴ Average of remaining two quantities = 18 / 2 = 9",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\times 6 = 30",
+        "3 \\times 4 = 12",
+        "30 - 12 = 18",
+        "\\frac{18}{2} = 9"
+      ]
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Total age of 40 students = (40 × 15) = 600 yr\nNow, number of students = 40 + 10 = 50\nNow, Average = 15.2\n∵ Total age of 50 students = (50 × 15.2) = 760 yr\nTotal age of 10 students = (760 - 600) = 160 yr\n∴ Average age of 10 students = 160 / 10 = 16 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(40 \\times 15) = 600 \\text{ yr}",
+        "40 + 10 = 50",
+        "15.2",
+        "(50 \\times 15.2) = 760 \\text{ yr}",
+        "(760 - 600) = 160 \\text{ yr}",
+        "\\frac{160}{10} = 16 \\text{ yr}"
+      ]
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Average age of 4 sisters = 7 yr\n∴ Total age of 4 sisters = 7 × 4 = 28 yr\nAverage age of 4 sisters and mother = (7 + 6) = 13 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 \\text{ yr}",
+        "7 \\times 4 = 28 \\text{ yr}",
+        "(7 + 6) = 13 \\text{ yr}"
+      ]
+    }
+  ]
+}

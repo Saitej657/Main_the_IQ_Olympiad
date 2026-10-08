@@ -1,0 +1,282 @@
+{
+  "page_number": 1,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_1.png",
+  "page_type": "questions",
+  "raw_text": "Figure Series Completion\n27\n\n45. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\nJNV 2017\n\n46.\n(a) (b) (c) (d)\nJNV 2017\n\n47.\n(a) (b) (c) (d)\nJNV 2016\n\n48.\n(a) (b) (c) (d)\nJNV 2016\n\n49.\n(a) (b) (c) (d)\nJNV 2016\n\n50.\n(a) (b) (c) (d)\nJNV 2015\n\n51.\n(a) (b) (c) (d)\nJNV 2015\n\n52.\n(a) (b) (c) (d)\nJNV 2015\n\n53.\n(a) (b) (c) (d)\nJNV 2014",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p1_d45",
+      "bounding_box_norm": [
+        96,
+        120,
+        168,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "45",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: A series showing a cross with circles added sequentially to the quadrants in counter-clockwise order. First figure has 1 circle in upper-left quadrant. Second figure has circles in upper-left and upper-right quadrants. Third figure has circles in upper-left, upper-right, and lower-right. Fourth frame contains '?'. Answer Figures (a), (b), (c), (d) show different combinations of 4 circles in the quadrants."
+    },
+    {
+      "diagram_id": "p1_d46",
+      "bounding_box_norm": [
+        178,
+        120,
+        252,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "46",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: Four connected circles in a cross shape. One circle is shaded black in the top position in frame 1, moving clockwise to the right in frame 2, and to the bottom-right/bottom in frame 3. The 4th frame is '?'. Answer Figures show variations with different circles shaded."
+    },
+    {
+      "diagram_id": "p1_d47",
+      "bounding_box_norm": [
+        260,
+        120,
+        335,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "47",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: A vertical line. Frame 1: simple vertical line. Frame 2: L-hook with small circle at top end. Frame 3: L-hooks attached on left and right with circles. Frame 4: '?'. Answer Figures show various extensions of vertical lines with circular endpoints."
+    },
+    {
+      "diagram_id": "p1_d48",
+      "bounding_box_norm": [
+        344,
+        130,
+        418,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "48",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: Inside a square, a solid black circle moves to different corners. Frame 1: top-left. Frame 2: top-right. Frame 3: bottom-right. Frame 4: '?'. Answer Figures (a)-(d) show the dot in different corner positions inside the square."
+    },
+    {
+      "diagram_id": "p1_d49",
+      "bounding_box_norm": [
+        427,
+        130,
+        502,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "49",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: Frame 1 has an arrow pointing towards top-right within an L-shape. Frame 2 has arrow pointing towards bottom-right. Frame 3 has arrow pointing towards top-right. Frame 4: '?'. Answer figures show L-shapes with arrows pointing in different diagonal directions."
+    },
+    {
+      "diagram_id": "p1_d50",
+      "bounding_box_norm": [
+        510,
+        130,
+        582,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "50",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: A grid of symbols (Square, Triangle, Plus, Circle) shifting positions across frames. Frame 4 contains '?'. Answer Figures show 4 possible configurations of the 3x2 grid of symbols."
+    },
+    {
+      "diagram_id": "p1_d51",
+      "bounding_box_norm": [
+        590,
+        130,
+        665,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "51",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: Figure-8 loop figure rotating or adding small geometric elements (circle and triangle at ends). Frame 4 contains '?'. Answer Figures show figure-8 shapes with different orientations and attached circles/triangles."
+    },
+    {
+      "diagram_id": "p1_d52",
+      "bounding_box_norm": [
+        673,
+        130,
+        747,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "52",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: Parallel horizontal lines connected by vertical/diagonal line segments moving/shifting position across 3 steps. Frame 4 is '?'. Answer Figures display four options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p1_d53",
+      "bounding_box_norm": [
+        755,
+        130,
+        830,
+        875
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "53",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: Divided circle with diagonally shaded quadrant rotating step-by-step. Frame 4 is '?'. Answer Figures (a), (b), (c), (d) show different rotation states of the shaded sectors."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "45",
+      "section_or_subject": null,
+      "question_text": "Select the correct figure from the Answer Figures that completes the series given in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d45"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": null,
+      "question_text": "Select the correct figure from the Answer Figures that completes the series given in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d46"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": null,
+      "question_text": "Select the correct figure from the Answer Figures that completes the series given in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d47"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": null,
+      "question_text": "Select the correct figure from the Answer Figures that completes the series given in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d48"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": null,
+      "question_text": "Select the correct figure from the Answer Figures that completes the series given in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d49"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": null,
+      "question_text": "Select the correct figure from the Answer Figures that completes the series given in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d50"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": null,
+      "question_text": "Select the correct figure from the Answer Figures that completes the series given in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d51"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": null,
+      "question_text": "Select the correct figure from the Answer Figures that completes the series given in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d52"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": null,
+      "question_text": "Select the correct figure from the Answer Figures that completes the series given in the Question Figures.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d53"
+      ],
+      "math_latex": []
+    }
+  ]
+}

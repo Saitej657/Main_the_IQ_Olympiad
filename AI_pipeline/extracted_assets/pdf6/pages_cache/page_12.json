@@ -1,0 +1,612 @@
+{
+  "page_number": 12,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_12.png",
+  "page_type": "questions",
+  "raw_text": "38\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n41. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n42.\n(a) (b) (c) (d)\n\n43.\n(a) (b) (c) (d)\n\n44.\n(a) (b) (c) (d)\n\n45.\n(a) (b) (c) (d)\n\n46.\n(a) (b) (c) (d)\n\n47.\n(a) (b) (c) (d)\n\n48.\n(a) (b) (c) (d)\n\n49.\n(a) (b) (c) (d)\n\n50.\n(a) (b) (c) (d)\n\n51. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n52.\n(a) (b) (c) (d)\n\n53.\n(a) (b) (c) (d)\n\n54.\n(a) (b) (c) (d)\n\n55.\n(a) (b) (c) (d)\n\n56.\n(a) (b) (c) (d)\n\n57.\n(a) (b) (c) (d)\n\n58.\n(a) (b) (c) (d)\n\n59.\n(a) (b) (c) (d)\n\n60.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p12_d41",
+      "bounding_box_norm": [
+        85,
+        95,
+        155,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "41",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a square with an incomplete geometry at the top. Answer figures (a), (b), (c), (d) show potential pieces to complete the square."
+    },
+    {
+      "diagram_id": "p12_d42",
+      "bounding_box_norm": [
+        160,
+        95,
+        225,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "42",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing an incomplete square profile on the left. Answer options (a), (b), (c), (d) show corresponding fitting geometric pieces."
+    },
+    {
+      "diagram_id": "p12_d43",
+      "bounding_box_norm": [
+        235,
+        95,
+        295,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "43",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with a P-like cut out shape. Answer figures (a), (b), (c), (d) show different geometric shapes."
+    },
+    {
+      "diagram_id": "p12_d44",
+      "bounding_box_norm": [
+        305,
+        95,
+        365,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "44",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing an inverted L/hook cutout. Options (a), (b), (c), (d) show completing shapes."
+    },
+    {
+      "diagram_id": "p12_d45",
+      "bounding_box_norm": [
+        375,
+        95,
+        435,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "45",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing a stepped inner shape. Options (a)-(d) show different matching shapes."
+    },
+    {
+      "diagram_id": "p12_d46",
+      "bounding_box_norm": [
+        445,
+        95,
+        505,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "46",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with an E-like cutout. Options (a)-(d) show candidate pieces."
+    },
+    {
+      "diagram_id": "p12_d47",
+      "bounding_box_norm": [
+        515,
+        95,
+        575,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "47",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with a side cutout. Options (a)-(d) show geometric completion shapes."
+    },
+    {
+      "diagram_id": "p12_d48",
+      "bounding_box_norm": [
+        585,
+        95,
+        645,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "48",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with top and bottom indentations. Options (a)-(d) show completion shapes."
+    },
+    {
+      "diagram_id": "p12_d49",
+      "bounding_box_norm": [
+        655,
+        95,
+        715,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "49",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with a triangular indent on the right side. Options (a)-(d) show matching triangles."
+    },
+    {
+      "diagram_id": "p12_d50",
+      "bounding_box_norm": [
+        725,
+        95,
+        785,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "50",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with an inner square missing shape. Options (a)-(d) show triangle, circle, square, triangle shapes."
+    },
+    {
+      "diagram_id": "p12_d51",
+      "bounding_box_norm": [
+        80,
+        560,
+        145,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "51",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing an anvil/trapezoid shape outline. Options (a)-(d) show rotated or fitted shapes."
+    },
+    {
+      "diagram_id": "p12_d52",
+      "bounding_box_norm": [
+        150,
+        560,
+        215,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "52",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with irregular polygon cutout on the upper left. Options (a)-(d) show candidate shapes."
+    },
+    {
+      "diagram_id": "p12_d53",
+      "bounding_box_norm": [
+        220,
+        560,
+        285,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "53",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure containing a zigzag line pattern. Options (a)-(d) show zigzag variations."
+    },
+    {
+      "diagram_id": "p12_d54",
+      "bounding_box_norm": [
+        295,
+        560,
+        355,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "54",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with a curved/angular cutout. Options (a)-(d) show matching shapes."
+    },
+    {
+      "diagram_id": "p12_d55",
+      "bounding_box_norm": [
+        365,
+        560,
+        425,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "55",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with a zig-zag indent. Options (a)-(d) show candidate options."
+    },
+    {
+      "diagram_id": "p12_d56",
+      "bounding_box_norm": [
+        435,
+        560,
+        495,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "56",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with vertical line cutouts forming a pattern. Options (a)-(d) show jagged/roof-like shapes."
+    },
+    {
+      "diagram_id": "p12_d57",
+      "bounding_box_norm": [
+        505,
+        560,
+        565,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "57",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with an E-like/W-like pattern. Options (a)-(d) show corresponding completion pieces."
+    },
+    {
+      "diagram_id": "p12_d58",
+      "bounding_box_norm": [
+        575,
+        560,
+        635,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "58",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with an F-like shape. Options (a)-(d) show corner/bracket shapes."
+    },
+    {
+      "diagram_id": "p12_d59",
+      "bounding_box_norm": [
+        645,
+        560,
+        705,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "59",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with a curved C-like indentation. Options (a)-(d) show corresponding shapes."
+    },
+    {
+      "diagram_id": "p12_d60",
+      "bounding_box_norm": [
+        715,
+        560,
+        775,
+        925
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "60",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with a zig-zag right edge. Options (a)-(d) show complementary jagged blocks."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "41",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d41"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d42"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d43"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d44"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d45"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d46"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d47"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d48"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d49"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d50"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d51"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d52"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d53"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d54"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d55"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d56"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d57"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d58"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d59"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the Answer Figure from (a), (b), (c), and (d) that fits into the Question Figure to complete the square.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p12_d60"
+      ],
+      "math_latex": []
+    }
+  ]
+}

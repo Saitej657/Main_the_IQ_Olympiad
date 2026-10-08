@@ -1,0 +1,74 @@
+{
+  "page_number": 29,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_29.png",
+  "page_type": "instruction",
+  "raw_text": "Chapter 02 Figure Series Completion\n\nFigure series means, 'arranging the figure in sequential order.' In this chapter some figures are given in the form of question figures and a relationship is formed between them, on this basis a series is formed.\nThis type of problem on series consists of three figures forming the set of question figures followed by four other figures forming the set of answer figures.\nThe students are required to find that pattern and select the figure from answer figures which will continue the given series.\nWhile solving the questions, the students should remember following points.\n\nRemember This!\n• Every next figure of question figures follows a certain pattern.\n• The pattern of the series must be logical.\n• If first and third figure of a series are similar, then mostly second and fourth figure are also similar.\n• If second figure is the mirror image of first figure, then mostly fourth figure will be the mirror image of third figure.\n\nRotational Direction\nThe rotational direction basically states the clockwise and anti-clockwise directions.\n\nClockwise movement | Anti-clockwise movement\n\nDirectional Movement of Designs\nThis provides the knowledge of angular movement of designs in clockwise and anti-clockwise directions.\n\nClockwise Movement\nA B C\nH D\nG F E\n360° 45° 90° 135° 180° 225° 270° 315°\n\nA → B = 45°; A → C = 90°\nA → D = 135°; A → E = 180°\nA → F = 225°; A → G = 270°\nA → H = 315°; A → A = 360°\n\nAnti-clockwise Movement\nA B C\nH D\nG F E\n360° 315° 270° 225° 180° 135° 90° 45°\n\nA → H = 45°; A → G = 90°\nA → F = 135°; A → E = 180°\nA → D = 225°; A → C = 270°\nA → B = 315°; A → A = 360°",
+  "math_latex": [
+    "45^\\circ",
+    "90^\\circ",
+    "135^\\circ",
+    "180^\\circ",
+    "225^\\circ",
+    "270^\\circ",
+    "315^\\circ",
+    "360^\\circ",
+    "A \\rightarrow B = 45^\\circ",
+    "A \\rightarrow C = 90^\\circ",
+    "A \\rightarrow D = 135^\\circ",
+    "A \\rightarrow E = 180^\\circ",
+    "A \\rightarrow F = 225^\\circ",
+    "A \\rightarrow G = 270^\\circ",
+    "A \\rightarrow H = 315^\\circ",
+    "A \\rightarrow A = 360^\\circ",
+    "A \\rightarrow H = 45^\\circ",
+    "A \\rightarrow G = 90^\\circ",
+    "A \\rightarrow F = 135^\\circ",
+    "A \\rightarrow E = 180^\\circ",
+    "A \\rightarrow D = 225^\\circ",
+    "A \\rightarrow C = 270^\\circ",
+    "A \\rightarrow B = 315^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p29_d1",
+      "bounding_box_norm": [
+        715,
+        105,
+        815,
+        455
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Two clock face diagrams demonstrating rotational direction: the left clock shows an arrow indicating clockwise movement from 12 around to 3, 6, 9; the right clock shows an arrow indicating anti-clockwise movement."
+    },
+    {
+      "diagram_id": "p29_d2",
+      "bounding_box_norm": [
+        380,
+        655,
+        510,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "A square divided into 8 sectors by diagonals and perpendicular bisectors with points labelled A at top-left corner, B at top-middle, C at top-right corner, D at right-middle, E at bottom-right corner, F at bottom-middle, G at bottom-left corner, and H at left-middle. Shows angular increments in clockwise direction from A: 45° at B, 90° at C, 135° at D, 180° at E, 225° at F, 270° at G, 315° at H, and 360° back at A."
+    },
+    {
+      "diagram_id": "p29_d3",
+      "bounding_box_norm": [
+        630,
+        655,
+        755,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "A square divided into 8 sectors with points labelled A to H. Shows angular increments in anti-clockwise direction starting from A: 45° at H, 90° at G, 135° at F, 180° at E, 225° at D, 270° at C, 315° at B, and 360° back at A."
+    }
+  ],
+  "items": []
+}

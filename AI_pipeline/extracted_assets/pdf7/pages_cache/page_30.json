@@ -1,0 +1,101 @@
+{
+  "page_number": 30,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_30.png",
+  "page_type": "mixed",
+  "raw_text": "116 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nTable\n\nA table is a systematic way of arranging data in rows and columns. Representing data in a table makes it easy to compare, read, and analyse information at a glance. Every table has a title and the data is usually organised under column headings.\n\ne.g., Meena recorded the number of ice-creams sold by a shop during a week. The information collected by her is as follows:\n\nMonday 25, Tuesday 30, Wednesday 20, Thursday 35, Friday 40, Saturday 55, Sunday 60\n\nRepresent the given information in the form of a table.\n\nGiven, information by Meena:\n• Monday : 25\n• Tuesday : 30\n• Wednesday : 20\n• Thursday : 35\n• Friday : 40\n• Saturday : 55\n• Sunday : 60\n\nThe given data can be represented in a table as shown below:\n\nDay | Number of Ice-creams Sold\nMonday | 25\nTuesday | 30\nWednesday | 20\nThursday | 35\nFriday | 40\nSaturday | 55\nSunday | 60\n\nDirection (Example 4) Read the given information carefully and answer the question given below.\nThe table shows the number of books sold by a bookstore over five months.\n\nMonths | Books Sold\nJanuary | 120\nFebruary | 150\nMarch | 180\nApril | 90\nMay | 210\n\nEx. 4 What is the total number of books sold during all the given months?\n(a) 650\n(b) 700\n(c) 750\n(d) 800\n\nSol. (c) Total number of books sold = 120 + 150 + 180 + 90 + 210 = 750.",
+  "math_latex": [
+    "120 + 150 + 180 + 90 + 210 = 750"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Day",
+        "Number of Ice-creams Sold"
+      ],
+      "rows": [
+        [
+          "Monday",
+          "25"
+        ],
+        [
+          "Tuesday",
+          "30"
+        ],
+        [
+          "Wednesday",
+          "20"
+        ],
+        [
+          "Thursday",
+          "35"
+        ],
+        [
+          "Friday",
+          "40"
+        ],
+        [
+          "Saturday",
+          "55"
+        ],
+        [
+          "Sunday",
+          "60"
+        ]
+      ],
+      "markdown": "| Day | Number of Ice-creams Sold |\n|---|---|\n| Monday | 25 |\n| Tuesday | 30 |\n| Wednesday | 20 |\n| Thursday | 35 |\n| Friday | 40 |\n| Saturday | 55 |\n| Sunday | 60 |",
+      "caption": "Number of ice-creams sold"
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "Months",
+        "Books Sold"
+      ],
+      "rows": [
+        [
+          "January",
+          "120"
+        ],
+        [
+          "February",
+          "150"
+        ],
+        [
+          "March",
+          "180"
+        ],
+        [
+          "April",
+          "90"
+        ],
+        [
+          "May",
+          "210"
+        ]
+      ],
+      "markdown": "| Months | Books Sold |\n|---|---|\n| January | 120 |\n| February | 150 |\n| March | 180 |\n| April | 90 |\n| May | 210 |",
+      "caption": "Books sold over five months"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the total number of books sold during all the given months?",
+      "options": {
+        "a": "650",
+        "b": "700",
+        "c": "750",
+        "d": "800"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) Total number of books sold = 120 + 150 + 180 + 90 + 210 = 750.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "120 + 150 + 180 + 90 + 210 = 750"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "page_number": 11,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_11.png",
+  "page_type": "questions",
+  "raw_text": "Blood Relations / 59\n\n9. Akash said to Mohit, \"That boy in blue shirt is younger of the two brothers of the daughter of my father's wife\". How is the boy in blue shirt related to Akash?\n(a) Father (b) Uncle\n(c) Brother (d) Nephew\n\n10. Looking at the photo of a man, Sunil said, \"His mother is the wife of my father's son. Brothers and sisters, I have none.\" How the man in the photo is related to Sunil?\n(a) Sunil's son (b) Sunil's uncle\n(c) Sunil's nephew (d) Sunil's cousin\n\n11. A is grandson of B, C and D are sons of B. A is son of C, how is A related to D?\n(a) Niece (b) Father\n(c) Aunt (d) Nephew\n\n12. D is B's father. B is C's sister-in-law and A's daughter. How is A related to D?\n(a) Wife (b) Mother\n(c) Father (d) Husband\n\n13. Moni is daughter of Sheela. Sheela is wife of my wife's brother. How Moni is related to my wife?\n(a) Cousin (b) Niece\n(c) Sister (d) Sister-in-law\n\n14. Let A and B are sisters. C is brother of A. D is brother of E. If E is daughter of B, then who is aunt of D?\n(a) E (b) C (c) A (d) B\n\n15. A is the brother of B, B is the brother of C, C is the husband of D and E is the father of A. D is related to E as\n(a) Daughter (b) Daughter-in-law\n(c) Sister-in-law (d) Sister\n\n16. Annu is daughter of my mother's brother Abahi. Pari is granddaughter of my mother. Pari should call Annu as\n(a) maternal aunt (b) sister\n(c) cousin (d) niece\n\n17. Ramesh is the brother of Amit. Sushma is the sister of Satish. Amit is the son of Sushma. How is Ramesh related to Sushma?\n(a) Father (b) Brother (c) Son (d) Nephew\n\n18. D is K's brother. M is K's sister. T is R's father who is M's brother, F is K's mother. Atleast how many sons do T and F have?\n(a) 2 (b) 3\n(c) 4 (d) Data inadequate\n\n19. Ritesh is son of Varun. Sarika, Varun's sister has a son Rahul and a daughter Riya. Sahil is the maternal uncle of Rahul. How is Ritesh related to Rahul?\n(a) Nephew (b) Cousin (c) Uncle (d) Father\n\n20. There are six members namely A, B, C, D, E and F. A and E are brothers. F and D are the sisters of E. C is the only son of A's uncle. B and D are the daughters of the brother of C's father. How is D related to A?\n(a) Uncle (b) Sister (c) Niece (d) Cousin\n\nDirections (Q. Nos. 21 and 22) Read the following information carefully to answer the questions that follow.\nThere is a family of six members A, B, C, D, E and F. A and B are married couple, B being the female member. B is the daughter-in-law of F. D is the only son of C. E and D are siblings. F's husband is not alive. C is A's brother.\n\n21. How is F related to C?\n(a) Sister (b) Mother\n(c) Aunt (d) Mother-in-law\n\n22. Who is C to B?\n(a) Nephew (b) Brother\n(c) Brother-in-law (d) Son-in-law\n\n23. If Neena says, \"Anita's father Raman is the only son of my father-in-law, Mahipal\", then how is Bindu, who is the sister of Anita, related to Mahipal?\n(a) Niece (b) Daughter\n(c) Wife (d) Granddaughter\n\nRMS PYQs\n\n24. Sara is the wife of Harry. George and Peter are brothers. George is the brother of Harry. How is Peter related to Sara?\nRMS 2024\n(a) Brother-in-law (b) Paternal Uncle\n(c) Paternal Cousin (d) Brother\n\n25. A and B are sisters, R and S are brothers, daughter of A is a sister of R, then what is the relation of B with S?\nRMS 2023\n(a) Mother (b) Grandmother (c) Sister (d) Aunt\n\n26. C is a nephew of A's father. D is A's cousin, but not C's brother. How D is related to C?\nRMS 2023\n(a) Father (b) Sister (c) Mother (d) Aunt\n\n27. Reena said \"The woman walking on the road is my father's wife\". How is the woman related to Reena?\nRMS 2023\n(a) Sister (b) Aunt\n(c) Mother (d) Daughter",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "Akash said to Mohit, \"That boy in blue shirt is younger of the two brothers of the daughter of my father's wife\". How is the boy in blue shirt related to Akash?",
+      "options": {
+        "a": "Father",
+        "b": "Uncle",
+        "c": "Brother",
+        "d": "Nephew"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "Looking at the photo of a man, Sunil said, \"His mother is the wife of my father's son. Brothers and sisters, I have none.\" How the man in the photo is related to Sunil?",
+      "options": {
+        "a": "Sunil's son",
+        "b": "Sunil's uncle",
+        "c": "Sunil's nephew",
+        "d": "Sunil's cousin"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "A is grandson of B, C and D are sons of B. A is son of C, how is A related to D?",
+      "options": {
+        "a": "Niece",
+        "b": "Father",
+        "c": "Aunt",
+        "d": "Nephew"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "D is B's father. B is C's sister-in-law and A's daughter. How is A related to D?",
+      "options": {
+        "a": "Wife",
+        "b": "Mother",
+        "c": "Father",
+        "d": "Husband"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "Moni is daughter of Sheela. Sheela is wife of my wife's brother. How Moni is related to my wife?",
+      "options": {
+        "a": "Cousin",
+        "b": "Niece",
+        "c": "Sister",
+        "d": "Sister-in-law"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "Let A and B are sisters. C is brother of A. D is brother of E. If E is daughter of B, then who is aunt of D?",
+      "options": {
+        "a": "E",
+        "b": "C",
+        "c": "A",
+        "d": "B"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "A is the brother of B, B is the brother of C, C is the husband of D and E is the father of A. D is related to E as",
+      "options": {
+        "a": "Daughter",
+        "b": "Daughter-in-law",
+        "c": "Sister-in-law",
+        "d": "Sister"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "Annu is daughter of my mother's brother Abahi. Pari is granddaughter of my mother. Pari should call Annu as",
+      "options": {
+        "a": "maternal aunt",
+        "b": "sister",
+        "c": "cousin",
+        "d": "niece"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "Ramesh is the brother of Amit. Sushma is the sister of Satish. Amit is the son of Sushma. How is Ramesh related to Sushma?",
+      "options": {
+        "a": "Father",
+        "b": "Brother",
+        "c": "Son",
+        "d": "Nephew"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "D is K's brother. M is K's sister. T is R's father who is M's brother, F is K's mother. Atleast how many sons do T and F have?",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "Data inadequate"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "Ritesh is son of Varun. Sarika, Varun's sister has a son Rahul and a daughter Riya. Sahil is the maternal uncle of Rahul. How is Ritesh related to Rahul?",
+      "options": {
+        "a": "Nephew",
+        "b": "Cousin",
+        "c": "Uncle",
+        "d": "Father"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "There are six members namely A, B, C, D, E and F. A and E are brothers. F and D are the sisters of E. C is the only son of A's uncle. B and D are the daughters of the brother of C's father. How is D related to A?",
+      "options": {
+        "a": "Uncle",
+        "b": "Sister",
+        "c": "Niece",
+        "d": "Cousin"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 21 and 22) Read the following information carefully to answer the questions that follow.\nThere is a family of six members A, B, C, D, E and F. A and B are married couple, B being the female member. B is the daughter-in-law of F. D is the only son of C. E and D are siblings. F's husband is not alive. C is A's brother.\n\nHow is F related to C?",
+      "options": {
+        "a": "Sister",
+        "b": "Mother",
+        "c": "Aunt",
+        "d": "Mother-in-law"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 21 and 22) Read the following information carefully to answer the questions that follow.\nThere is a family of six members A, B, C, D, E and F. A and B are married couple, B being the female member. B is the daughter-in-law of F. D is the only son of C. E and D are siblings. F's husband is not alive. C is A's brother.\n\nWho is C to B?",
+      "options": {
+        "a": "Nephew",
+        "b": "Brother",
+        "c": "Brother-in-law",
+        "d": "Son-in-law"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "If Neena says, \"Anita's father Raman is the only son of my father-in-law, Mahipal\", then how is Bindu, who is the sister of Anita, related to Mahipal?",
+      "options": {
+        "a": "Niece",
+        "b": "Daughter",
+        "c": "Wife",
+        "d": "Granddaughter"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Sara is the wife of Harry. George and Peter are brothers. George is the brother of Harry. How is Peter related to Sara?",
+      "options": {
+        "a": "Brother-in-law",
+        "b": "Paternal Uncle",
+        "c": "Paternal Cousin",
+        "d": "Brother"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "A and B are sisters, R and S are brothers, daughter of A is a sister of R, then what is the relation of B with S?",
+      "options": {
+        "a": "Mother",
+        "b": "Grandmother",
+        "c": "Sister",
+        "d": "Aunt"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "C is a nephew of A's father. D is A's cousin, but not C's brother. How D is related to C?",
+      "options": {
+        "a": "Father",
+        "b": "Sister",
+        "c": "Mother",
+        "d": "Aunt"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Reena said \"The woman walking on the road is my father's wife\". How is the woman related to Reena?",
+      "options": {
+        "a": "Sister",
+        "b": "Aunt",
+        "c": "Mother",
+        "d": "Daughter"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

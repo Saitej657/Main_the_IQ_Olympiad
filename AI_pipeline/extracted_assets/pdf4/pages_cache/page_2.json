@@ -1,0 +1,237 @@
+{
+  "page_number": 2,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf4\\page_2.png",
+  "page_type": "questions",
+  "raw_text": "Solved Paper 2025 / 08\n\n115. There are four trees - lemon, coconut, mango and neem each at a different corner of a rectangular plot. A well is located at one corner and a cabin at another corner. The lemon and coconut trees are on either side of the gate which is located at the center of the side opposite to the side at whose extremes, the well and the cabin are located. The mango tree is not at the corner where the cabin is located.\nWhich of the following is definitely false?\n(a) Mango tree is with the well at one corner.\n(b) Neem tree is with the cabin at one corner.\n(c) Coconut tree is at the corner adjacent to the well.\n(d) Lemon tree is not on the same side of the plot as the gate.\n\n116. Which of the images from Answer Figures (i) to (iv) is next in the sequences?\n[Sequence] ?\nAnswer Figures\n(i) (ii) (iii) (iv)\n(a) (i)\n(b) (ii)\n(c) (iii)\n(d) (iv)\n\n117. Find the number that continues the series in the most sensible way?\n28, 32, 25, 27, 22, 19, 17, 16, ?\n(a) 12\n(b) 15\n(c) 13\n(d) 14\n\n118. Find the next pair of letters in the series?\nCQ, DQ, EP, FP, ?\n(a) GP\n(b) GO\n(c) HO\n(d) GR\n\n119. Find the odd one out from the given options.\n(i) (ii) (iii) (iv)\n(a) (i)\n(b) (ii)\n(c) (iii)\n(d) (iv)\n\n120. Arrange the following words in English alphabetical order.\nI. Apple\nII. Apricot\nIII. Avocado\nIV. Almond\n(a) I, II, III, IV\n(b) I, II, IV, III\n(c) IV, I, II, III\n(d) IV, I, III, II\n\n121. Read the information and answer the question below.\nI. There is a group of five students with their Mathematics scores.\nII. S has scored second highest marks.\nIII. P has scored more marks than M, but less than S.\nIV. H is the topper.\nV. Q has scored less than M.\nWho has got the least score?\n(a) P\n(b) M\n(c) Q\n(d) S\n\n122. A train travels from city A to city B. The train leaves at 05:06 pm. It takes 78 h 19 min for the train to reach city B. When would the train arrive in city B?\n(a) 11:19 am (after 3 days)\n(b) 05:25 am (after 4 days)\n(c) 11:25 pm (after 3 days)\n(d) 10:45 pm (after 2 days)\n\n123. Read the following information, then find the correct answer to the question.\nA cinema is open every night from 7 pm. The latest time a film begins is 11 pm.\nFilms start at 7:15 pm, 8:15 pm and 9:15 pm on Tuesday and Thursday. On Monday and Wednesday films start on the hour, every hour. On the weekend, including Friday, Saturday and Sunday, films start every half hour from 7 pm.\nIf these statements are true, only one of the sentences below must be true. Which is the statement which must be true?\n(a) No films start at 9:30 pm\n(b) On Tuesday, a film starts at 9 pm\n(c) All films finish before 11 pm\n(d) A film starts at 9 pm on Monday, Wednesday and at the weekend\n\n124. Latika forgets her three-letter locker code. She knows the code uses the three letters A, I and T exactly once each. How many different combination of letters, she could try to unlock her locker?\n(a) 8\n(b) 12\n(c) 9\n(d) 6\n\n125. Flood : Drought :: Genius : ?\n(a) Brain\n(b) Think\n(c) Idiot\n(d) Intelligence\n\n126. In a certain code, 32974 is written as 10752. How is 46295 written in the same code?\n(a) 68407\n(b) 24077\n(c) 24073\n(d) 24407\n\n127. If you count numbers from 100 to 200, how many times will the number 2 appear in the count?\n(a) 10\n(b) 18\n(c) 21\n(d) 20",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p2_d1",
+      "bounding_box_norm": [
+        338,
+        73,
+        452,
+        320
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "116",
+      "diagram_type": "illustration",
+      "visual_description": "A figure sequence problem containing a problem series: a triangle with horizontal line, a pentagon with vertical line, a circle with an inscribed cross, a house-like pentagon with horizontal lines, followed by a question mark. Below are four Answer Figures labeled (i) a trapezoid with vertical line, (ii) a pentagon with vertical line, (iii) a diamond with an inscribed cross, (iv) a trapezoid/polygon with slanted line shading."
+    },
+    {
+      "diagram_id": "p2_d2",
+      "bounding_box_norm": [
+        658,
+        73,
+        712,
+        318
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "119",
+      "diagram_type": "illustration",
+      "visual_description": "Four options shown inside square borders labeled (i) to (iv): (i) square with a filled black circle inside, (ii) square with a filled black triangle inside, (iii) square with two filled black diamond shapes inside, (iv) square with a filled black vertical rectangle inside."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "115",
+      "section_or_subject": null,
+      "question_text": "There are four trees - lemon, coconut, mango and neem each at a different corner of a rectangular plot. A well is located at one corner and a cabin at another corner. The lemon and coconut trees are on either side of the gate which is located at the center of the side opposite to the side at whose extremes, the well and the cabin are located. The mango tree is not at the corner where the cabin is located.\nWhich of the following is definitely false?",
+      "options": {
+        "(a)": "Mango tree is with the well at one corner.",
+        "(b)": "Neem tree is with the cabin at one corner.",
+        "(c)": "Coconut tree is at the corner adjacent to the well.",
+        "(d)": "Lemon tree is not on the same side of the plot as the gate."
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "116",
+      "section_or_subject": null,
+      "question_text": "Which of the images from Answer Figures (i) to (iv) is next in the sequences?",
+      "options": {
+        "(a)": "(i)",
+        "(b)": "(ii)",
+        "(c)": "(iii)",
+        "(d)": "(iv)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "117",
+      "section_or_subject": null,
+      "question_text": "Find the number that continues the series in the most sensible way?\n28, 32, 25, 27, 22, 19, 17, 16, ?",
+      "options": {
+        "(a)": "12",
+        "(b)": "15",
+        "(c)": "13",
+        "(d)": "14"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "118",
+      "section_or_subject": null,
+      "question_text": "Find the next pair of letters in the series?\nCQ, DQ, EP, FP, ?",
+      "options": {
+        "(a)": "GP",
+        "(b)": "GO",
+        "(c)": "HO",
+        "(d)": "GR"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "119",
+      "section_or_subject": null,
+      "question_text": "Find the odd one out from the given options.",
+      "options": {
+        "(a)": "(i)",
+        "(b)": "(ii)",
+        "(c)": "(iii)",
+        "(d)": "(iv)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p2_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "120",
+      "section_or_subject": null,
+      "question_text": "Arrange the following words in English alphabetical order.\nI. Apple\nII. Apricot\nIII. Avocado\nIV. Almond",
+      "options": {
+        "(a)": "I, II, III, IV",
+        "(b)": "I, II, IV, III",
+        "(c)": "IV, I, II, III",
+        "(d)": "IV, I, III, II"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "121",
+      "section_or_subject": null,
+      "question_text": "Read the information and answer the question below.\nI. There is a group of five students with their Mathematics scores.\nII. S has scored second highest marks.\nIII. P has scored more marks than M, but less than S.\nIV. H is the topper.\nV. Q has scored less than M.\nWho has got the least score?",
+      "options": {
+        "(a)": "P",
+        "(b)": "M",
+        "(c)": "Q",
+        "(d)": "S"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "122",
+      "section_or_subject": null,
+      "question_text": "A train travels from city A to city B. The train leaves at 05:06 pm. It takes 78 h 19 min for the train to reach city B. When would the train arrive in city B?",
+      "options": {
+        "(a)": "11:19 am (after 3 days)",
+        "(b)": "05:25 am (after 4 days)",
+        "(c)": "11:25 pm (after 3 days)",
+        "(d)": "10:45 pm (after 2 days)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "123",
+      "section_or_subject": null,
+      "question_text": "Read the following information, then find the correct answer to the question.\nA cinema is open every night from 7 pm. The latest time a film begins is 11 pm.\nFilms start at 7:15 pm, 8:15 pm and 9:15 pm on Tuesday and Thursday. On Monday and Wednesday films start on the hour, every hour. On the weekend, including Friday, Saturday and Sunday, films start every half hour from 7 pm.\nIf these statements are true, only one of the sentences below must be true. Which is the statement which must be true?",
+      "options": {
+        "(a)": "No films start at 9:30 pm",
+        "(b)": "On Tuesday, a film starts at 9 pm",
+        "(c)": "All films finish before 11 pm",
+        "(d)": "A film starts at 9 pm on Monday, Wednesday and at the weekend"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "124",
+      "section_or_subject": null,
+      "question_text": "Latika forgets her three-letter locker code. She knows the code uses the three letters A, I and T exactly once each. How many different combination of letters, she could try to unlock her locker?",
+      "options": {
+        "(a)": "8",
+        "(b)": "12",
+        "(c)": "9",
+        "(d)": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "125",
+      "section_or_subject": null,
+      "question_text": "Flood : Drought :: Genius : ?",
+      "options": {
+        "(a)": "Brain",
+        "(b)": "Think",
+        "(c)": "Idiot",
+        "(d)": "Intelligence"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "126",
+      "section_or_subject": null,
+      "question_text": "In a certain code, 32974 is written as 10752. How is 46295 written in the same code?",
+      "options": {
+        "(a)": "68407",
+        "(b)": "24077",
+        "(c)": "24073",
+        "(d)": "24407"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "127",
+      "section_or_subject": null,
+      "question_text": "If you count numbers from 100 to 200, how many times will the number 2 appear in the count?",
+      "options": {
+        "(a)": "10",
+        "(b)": "18",
+        "(c)": "21",
+        "(d)": "20"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

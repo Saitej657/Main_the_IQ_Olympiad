@@ -1,0 +1,333 @@
+{
+  "page_number": 41,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_41.png",
+  "page_type": "mixed",
+  "raw_text": "LCM and HCF of Numbers | 51\n\nSome Important Points\n(i) The largest number which when divides the numbers a, b and c, leaving the same remainders, is HCF of (a-b), (b-c) and (c-a).\n(ii) The largest number which when divides the numbers a, b and c leaving remainders p, q and r respectively, is HCF of (a-p), (b-q) and (c-r).\n(iii) When a number is divided by a, b and c leaving same remainder r in each case, the number will be [LCM of (a, b and c) + r].\n(iv) When a number is divided by a, b and c leaving remainders p, q and r respectively such that a-p = b-q = c-r = k (say) then, number is given by = [LCM of (a, b and c) - k].\n\nEx. 8 The least number which when divide by 4, 6, 8, 12 and 16 leaves a remainder of 2 in each case, is\n(a) 46\n(b) 48\n(c) 50\n(d) 56\nSol. (c) Factorising the given number\n4 = 2 x 2, 6 = 2 x 3\n8 = 2 x 2 x 2\n12 = 2 x 2 x 3\nand 16 = 2 x 2 x 2 x 2\nLCM of 4, 6, 8, 12 and 16 = 2^4 x 3 = 48\nRequired number = 48 + 2 = 50\n\nPractice Exercise\n\n1. LCM of 2 x 3 x 5 and 3 x 5 x 7 is equal to\n(a) 3\n(b) 3 x 5\n(c) 2 x 3 x 5 x 7\n(d) 2 x 3 x 5 x 3 x 5 x 7\n\n2. The LCM of 8,14 and 26 is\n(a) 728\n(b) 782\n(c) 872\n(d) 278\n\n3. The LCM of 2 x 3 x 5 x 7 and 3 x 5 x 7 x 11 is\n(a) 2 x 3 x 5 x 7 x 11\n(b) 2 x 3^2 x 5^2 x 7^2 x 11\n(c) 3 x 5 x 7\n(d) None of these\n\n4. The LCM of 12, 20, 30, 60 is\n(a) 20\n(b) 30\n(c) 60\n(d) 80\n\n5. The LCM of 18, 24 and 60 is\n(a) 120\n(b) 360\n(c) 480\n(d) 520\n\n6. The LCM of 20, 40, 60 is\n(a) 100\n(b) 120\n(c) 140\n(d) 240\n\n7. The HCF of 84 and 105, is\n(a) 19\n(b) 20\n(c) 21\n(d) 22\n\n8. The HCF of 15, 30, 45, is\n(a) 10\n(b) 15\n(c) 20\n(d) 25\n\n9. HCF of 5 x 7 x 9 x 11 x 13 and 9 x 11 x 13 x 17 is equal to\n(a) 13\n(b) 33\n(c) 9 x 11 x 13\n(d) 5 x 7 x 9 x 11 x 13 x 17\n\n10. The LCM and HCF of two numbers are 96 and 8, respectively. One number is 32, then the other number is\n(a) 256\n(b) 24\n(c) 12\n(d) 768\n\n11. The LCM and HCF of two numbers are 180 and 3, respectively. If one of the two numbers be 45, then the other number is\n(a) 12\n(b) 60\n(c) 135\n(d) 540\n\n12. The product of two numbers is 216 and their HCF is 3, then their LCM is\n(a) 648\n(b) 219\n(c) 213\n(d) 72\n\n13. HCF of two numbers is 20 and their LCM is 120. If one number is 60, then find the other.\n(a) 40\n(b) 50\n(c) 30\n(d) 60\n\n14. Two numbers are in the ratio 3 : 4 and the product of their LCM and HCF is 10800. Find the sum of the numbers.\n(a) 190\n(b) 70\n(c) 210\n(d) 200\n\n15. The LCM of two numbers is 1820 and their HCF is 26. If one number is 130, then the other number is\n(a) 70\n(b) 1690\n(c) 364\n(d) 1264\n\n16. Vishal, Monu and Puneet start running around a circular ground and complete one round in 24 s, 6 s and 14 s respectively, in how much time will they meet again at the starting point?\n(a) 1 min 32 s\n(b) 4 min 8 s\n(c) 3 min 25 s\n(d) 2 min 48 s\n\n17. Hemu, Anshul and Gaurav start running around a circular stadium and complete one round in 27 s, 9 s, and 36 s, respectively. In how much time will they meet again at starting point?\n(a) 2 min 36 s\n(b) 2 min 25 s\n(c) 3 min 11 s\n(d) 1 min 48 s",
+  "math_latex": [
+    "(a-b), (b-c) \\text{ and } (c-a)",
+    "(a-p), (b-q) \\text{ and } (c-r)",
+    "[\\text{LCM of } (a, b \\text{ and } c) + r]",
+    "a-p = b-q = c-r = k",
+    "=[\\text{LCM of } (a, b \\text{ and } c) - k]",
+    "4 = 2 \\times 2",
+    "6 = 2 \\times 3",
+    "8 = 2 \\times 2 \\times 2",
+    "12 = 2 \\times 2 \\times 3",
+    "16 = 2 \\times 2 \\times 2 \\times 2",
+    "2^4 \\times 3 = 48",
+    "48 + 2 = 50",
+    "2 \\times 3 \\times 5",
+    "3 \\times 5 \\times 7",
+    "2 \\times 3 \\times 5 \\times 7",
+    "2 \\times 3 \\times 5 \\times 3 \\times 5 \\times 7",
+    "2 \\times 3 \\times 5 \\times 7",
+    "3 \\times 5 \\times 7 \\times 11",
+    "2 \\times 3^2 \\times 5^2 \\times 7^2 \\times 11",
+    "5 \\times 7 \\times 9 \\times 11 \\times 13",
+    "9 \\times 11 \\times 13 \\times 17",
+    "9 \\times 11 \\times 13",
+    "5 \\times 7 \\times 9 \\times 11 \\times 13 \\times 17",
+    "3 : 4"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 8",
+      "section_or_subject": "Mathematics",
+      "question_text": "The least number which when divide by 4, 6, 8, 12 and 16 leaves a remainder of 2 in each case, is",
+      "options": {
+        "a": "46",
+        "b": "48",
+        "c": "50",
+        "d": "56"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Factorising the given number\n$4 = 2 \\times 2, 6 = 2 \\times 3$\n$8 = 2 \\times 2 \\times 2$\n$12 = 2 \\times 2 \\times 3$\nand $16 = 2 \\times 2 \\times 2 \\times 2$\n$\\text{LCM of } 4, 6, 8, 12 \\text{ and } 16 = 2^4 \\times 3 = 48$\n$\\therefore \\text{Required number} = 48 + 2 = 50$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 = 2 \\times 2",
+        "6 = 2 \\times 3",
+        "8 = 2 \\times 2 \\times 2",
+        "12 = 2 \\times 2 \\times 3",
+        "16 = 2 \\times 2 \\times 2 \\times 2",
+        "2^4 \\times 3 = 48",
+        "48 + 2 = 50"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "LCM of $2 \\times 3 \\times 5$ and $3 \\times 5 \\times 7$ is equal to",
+      "options": {
+        "a": "3",
+        "b": "3 \\times 5",
+        "c": "2 \\times 3 \\times 5 \\times 7",
+        "d": "2 \\times 3 \\times 5 \\times 3 \\times 5 \\times 7"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 3 \\times 5",
+        "3 \\times 5 \\times 7",
+        "3 \\times 5",
+        "2 \\times 3 \\times 5 \\times 7",
+        "2 \\times 3 \\times 5 \\times 3 \\times 5 \\times 7"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 8,14 and 26 is",
+      "options": {
+        "a": "728",
+        "b": "782",
+        "c": "872",
+        "d": "278"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of $2 \\times 3 \\times 5 \\times 7$ and $3 \\times 5 \\times 7 \\times 11$ is",
+      "options": {
+        "a": "2 \\times 3 \\times 5 \\times 7 \\times 11",
+        "b": "2 \\times 3^2 \\times 5^2 \\times 7^2 \\times 11",
+        "c": "3 \\times 5 \\times 7",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 3 \\times 5 \\times 7",
+        "3 \\times 5 \\times 7 \\times 11",
+        "2 \\times 3 \\times 5 \\times 7 \\times 11",
+        "2 \\times 3^2 \\times 5^2 \\times 7^2 \\times 11",
+        "3 \\times 5 \\times 7"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 12, 20, 30, 60 is",
+      "options": {
+        "a": "20",
+        "b": "30",
+        "c": "60",
+        "d": "80"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 18, 24 and 60 is",
+      "options": {
+        "a": "120",
+        "b": "360",
+        "c": "480",
+        "d": "520"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 20, 40, 60 is",
+      "options": {
+        "a": "100",
+        "b": "120",
+        "c": "140",
+        "d": "240"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "The HCF of 84 and 105, is",
+      "options": {
+        "a": "19",
+        "b": "20",
+        "c": "21",
+        "d": "22"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "The HCF of 15, 30, 45, is",
+      "options": {
+        "a": "10",
+        "b": "15",
+        "c": "20",
+        "d": "25"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "HCF of $5 \\times 7 \\times 9 \\times 11 \\times 13$ and $9 \\times 11 \\times 13 \\times 17$ is equal to",
+      "options": {
+        "a": "13",
+        "b": "33",
+        "c": "9 \\times 11 \\times 13",
+        "d": "5 \\times 7 \\times 9 \\times 11 \\times 13 \\times 17"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\times 7 \\times 9 \\times 11 \\times 13",
+        "9 \\times 11 \\times 13 \\times 17",
+        "9 \\times 11 \\times 13",
+        "5 \\times 7 \\times 9 \\times 11 \\times 13 \\times 17"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM and HCF of two numbers are 96 and 8, respectively. One number is 32, then the other number is",
+      "options": {
+        "a": "256",
+        "b": "24",
+        "c": "12",
+        "d": "768"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM and HCF of two numbers are 180 and 3, respectively. If one of the two numbers be 45, then the other number is",
+      "options": {
+        "a": "12",
+        "b": "60",
+        "c": "135",
+        "d": "540"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "The product of two numbers is 216 and their HCF is 3, then their LCM is",
+      "options": {
+        "a": "648",
+        "b": "219",
+        "c": "213",
+        "d": "72"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "HCF of two numbers is 20 and their LCM is 120. If one number is 60, then find the other.",
+      "options": {
+        "a": "40",
+        "b": "50",
+        "c": "30",
+        "d": "60"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "Two numbers are in the ratio $3 : 4$ and the product of their LCM and HCF is 10800. Find the sum of the numbers.",
+      "options": {
+        "a": "190",
+        "b": "70",
+        "c": "210",
+        "d": "200"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 4"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of two numbers is 1820 and their HCF is 26. If one number is 130, then the other number is",
+      "options": {
+        "a": "70",
+        "b": "1690",
+        "c": "364",
+        "d": "1264"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "Vishal, Monu and Puneet start running around a circular ground and complete one round in 24 s, 6 s and 14 s respectively, in how much time will they meet again at the starting point?",
+      "options": {
+        "a": "1 min 32 s",
+        "b": "4 min 8 s",
+        "c": "3 min 25 s",
+        "d": "2 min 48 s"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "Hemu, Anshul and Gaurav start running around a circular stadium and complete one round in 27 s, 9 s, and 36 s, respectively. In how much time will they meet again at starting point?",
+      "options": {
+        "a": "2 min 36 s",
+        "b": "2 min 25 s",
+        "c": "3 min 11 s",
+        "d": "1 min 48 s"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

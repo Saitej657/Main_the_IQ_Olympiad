@@ -1,0 +1,146 @@
+{
+  "page_number": 18,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_18.png",
+  "page_type": "solutions",
+  "raw_text": "88 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n10. (c) Total cost price of TV = ₹ (18200 + 1800) = ₹ 20000\nProfit = ₹ 3000 [given]\n∴ Selling price = Cost price + Profit\n= 20000 + 3000 = ₹ 23000\n\n11. (d) Cost price of radio = 680 + 120 = ₹ 800\n∴ Selling price = 800 + 120 = 920\n\n12. (a) Cost price of 15 tables = 500 × 15 = ₹ 7500\nCost price of 20 chairs = 300 × 20 = ₹ 6000\nExpenditure on transportation = ₹ 40\nTotal cost price = 7500 + 6000 + 40\n(Including expenditure on transportation) = ₹ 13540\nSelling price = 380 × 35 = ₹ 13300\n∴ Loss = CP - SP = 13540 - 13300 = ₹ 240\n\n13. (d) ∵ CP of radio = ₹ 900, SP of radio = ₹ 1200\n∴ Profit = 1200 - 900 = ₹ 300\n∴ Profit percentage = (Profit × 100) / CP\n= (300 × 100) / 900 = 100 / 3 = 33 1/3 %\n\n14. (d) ∵ The CP of 2 dozen brushes = 2 × 10 = ₹ 20\nSP of 1 brush = ₹ 1\nSP of 2 dozen or 24 brushes = 1 × 24 = ₹ 24\n∴ Profit = 24 - 20 = ₹ 4\n\n15. (b) CP of 1 dozen oranges = ₹ 21\n∵ CP of 60 oranges or 5 dozen oranges\n= 21 × 5 = ₹ 105 [∵ 1 dozen = 12]\nSP of 1 dozen oranges = ₹ 24\nSP of 5 dozen oranges = 24 × 5 = ₹ 120\n∴ Profit = SP - CP = 120 - 105 = ₹ 15\n\n16. (c) Profit = 100 - 80 = ₹ 20\n∴ Profit percentage = (20 / 80) × 100 = 25%\n\n17. (a) Loss = 300 - 250 = ₹ 50\nLoss percentage = (50 / 300) × 100\n= 50 / 3 = 16 2/3 %",
+  "math_latex": [
+    "18200 + 1800 = 20000",
+    "20000 + 3000 = 23000",
+    "680 + 120 = 800",
+    "800 + 120 = 920",
+    "500 \\times 15 = 7500",
+    "300 \\times 20 = 6000",
+    "7500 + 6000 + 40 = 13540",
+    "380 \\times 35 = 13300",
+    "\\text{Loss} = \\text{CP} - \\text{SP} = 13540 - 13300 = 240",
+    "1200 - 900 = 300",
+    "\\text{Profit percentage} = \\frac{\\text{Profit} \\times 100}{\\text{CP}}",
+    "\\frac{300 \\times 100}{900} = \\frac{100}{3} = 33\\frac{1}{3}\\%",
+    "2 \\times 10 = 20",
+    "1 \\times 24 = 24",
+    "24 - 20 = 4",
+    "21 \\times 5 = 105",
+    "24 \\times 5 = 120",
+    "\\text{Profit} = \\text{SP} - \\text{CP} = 120 - 105 = 15",
+    "100 - 80 = 20",
+    "\\text{Profit percentage} = \\frac{20}{80} \\times 100 = 25\\%",
+    "300 - 250 = 50",
+    "\\text{Loss percentage} = \\frac{50}{300} \\times 100",
+    "\\frac{50}{3} = 16\\frac{2}{3}\\%"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Total cost price of TV = ₹ (18200 + 1800) = ₹ 20000\nProfit = ₹ 3000 [given]\n∴ Selling price = Cost price + Profit\n= 20000 + 3000 = ₹ 23000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "18200 + 1800 = 20000",
+        "20000 + 3000 = 23000"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Cost price of radio = 680 + 120 = ₹ 800\n∴ Selling price = 800 + 120 = 920",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "680 + 120 = 800",
+        "800 + 120 = 920"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Cost price of 15 tables = 500 × 15 = ₹ 7500\nCost price of 20 chairs = 300 × 20 = ₹ 6000\nExpenditure on transportation = ₹ 40\nTotal cost price = 7500 + 6000 + 40\n(Including expenditure on transportation) = ₹ 13540\nSelling price = 380 × 35 = ₹ 13300\n∴ Loss = CP - SP = 13540 - 13300 = ₹ 240",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "500 \\times 15 = 7500",
+        "300 \\times 20 = 6000",
+        "7500 + 6000 + 40 = 13540",
+        "380 \\times 35 = 13300",
+        "\\text{Loss} = \\text{CP} - \\text{SP} = 13540 - 13300 = 240"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "∵ CP of radio = ₹ 900, SP of radio = ₹ 1200\n∴ Profit = 1200 - 900 = ₹ 300\n∴ Profit percentage = \\frac{\\text{Profit} \\times 100}{\\text{CP}}\n= \\frac{300 \\times 100}{900} = \\frac{100}{3} = 33\\frac{1}{3}\\%",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1200 - 900 = 300",
+        "\\text{Profit percentage} = \\frac{\\text{Profit} \\times 100}{\\text{CP}}",
+        "\\frac{300 \\times 100}{900} = \\frac{100}{3} = 33\\frac{1}{3}\\%"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "∵ The CP of 2 dozen brushes = 2 × 10 = ₹ 20\nSP of 1 brush = ₹ 1\nSP of 2 dozen or 24 brushes = 1 × 24 = ₹ 24\n∴ Profit = 24 - 20 = ₹ 4",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 10 = 20",
+        "1 \\times 24 = 24",
+        "24 - 20 = 4"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "CP of 1 dozen oranges = ₹ 21\n∵ CP of 60 oranges or 5 dozen oranges\n= 21 × 5 = ₹ 105 [∵ 1 dozen = 12]\nSP of 1 dozen oranges = ₹ 24\nSP of 5 dozen oranges = 24 × 5 = ₹ 120\n∴ Profit = SP - CP = 120 - 105 = ₹ 15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "21 \\times 5 = 105",
+        "24 \\times 5 = 120",
+        "\\text{Profit} = \\text{SP} - \\text{CP} = 120 - 105 = 15"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Profit = 100 - 80 = ₹ 20\n∴ Profit percentage = \\frac{20}{80} \\times 100 = 25\\%",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "100 - 80 = 20",
+        "\\text{Profit percentage} = \\frac{20}{80} \\times 100 = 25\\%"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Loss = 300 - 250 = ₹ 50\nLoss percentage = \\frac{50}{300} \\times 100\n= \\frac{50}{3} = 16\\frac{2}{3}\\%",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "300 - 250 = 50",
+        "\\text{Loss percentage} = \\frac{50}{300} \\times 100",
+        "\\frac{50}{3} = 16\\frac{2}{3}\\%"
+      ]
+    }
+  ]
+}

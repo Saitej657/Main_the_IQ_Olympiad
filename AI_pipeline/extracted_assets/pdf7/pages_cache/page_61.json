@@ -1,0 +1,111 @@
+{
+  "page_number": 61,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_61.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 01 Number and Numeric System\n\nJNV Syllabus | Number | Roman Numbers | Types of Numbers\n\nNumber\nIn Hindu Arabic system, there are ten digits (i.e. 0, 1, 2, 3, 4, 5, 6, 7, 8, 9). A number is formed by considering these digits as a group, which is called as number or numeral.\n\nSystems\nA numeric system is a set of characters and mathematical rules that are used to represent a number.\n1. Indian system\n2. International system\n\nIndian/Hindu Arabic System\nPeriods: Crores | Lakhs | Thousands | Ones\nColumns:\nTen Crore (100000000)\nCrore (10000000)\nTen Lakh (1000000)\nLakh (100000)\nTen Thousand (10000)\nThousand (1000)\nHundred (100)\nTen (10)\nOne (1)\nNumeral: 4 | 3 | 2 | 5 | 2 | 3 | 7 | 1 | 6\n\nAccording to the Indian system, the above numeral is written as 43,25,23,716. It is read as \"forty three crore twenty five lakh twenty three thousand seven hundred sixteen\".\n\nInternational System\nPeriods: Millions | Thousands | Ones\nColumns:\nHundred Million (100000000)\nTen Million (10000000)\nMillion (1000000)\nHundred Thousand (100000)\nTen Thousand (10000)\nThousand (1000)\nHundred (100)\nTen (10)\nOne (1)\nNumeral: 4 | 3 | 2 | 5 | 2 | 3 | 7 | 1 | 6\n\nIt is most commonly used system in the world. In this system above numeral is written as 432,523,716. It is read as \"four hundred thirty two million five hundred twenty three thousand seven hundred sixteen\".\n\nEx. 1 Write the following in words.\n(i) 8275 (ii) 76901 (iii) 1234578\nSol. (i) 8275 = Eight thousand two hundred seventy five\n(ii) 76901 = Seventy six thousand nine hundred one\n(iii) 1234578 = Twelve lakh thirty four thousand five hundred seventy eight\n\nEx. 2 Write the following in figures.\n(i) Seventy thousand three hundred sixty four\n(ii) One lakh twenty five thousand four hundred twenty\n(iii) Five crore fifty lakh five thousand five hundred five\nSol. (i) 70364 (ii) 125420 (iii) 55005505",
+  "math_latex": [
+    "43,25,23,716",
+    "432,523,716",
+    "8275",
+    "76901",
+    "1234578",
+    "70364",
+    "125420",
+    "55005505"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Periods",
+        "Ten Crore (100000000)",
+        "Crore (10000000)",
+        "Ten Lakh (1000000)",
+        "Lakh (100000)",
+        "Ten Thousand (10000)",
+        "Thousand (1000)",
+        "Hundred (100)",
+        "Ten (10)",
+        "One (1)"
+      ],
+      "rows": [
+        [
+          "Numeral",
+          "4",
+          "3",
+          "2",
+          "5",
+          "2",
+          "3",
+          "7",
+          "1",
+          "6"
+        ]
+      ],
+      "markdown": "| Periods | Ten Crore (100000000) | Crore (10000000) | Ten Lakh (1000000) | Lakh (100000) | Ten Thousand (10000) | Thousand (1000) | Hundred (100) | Ten (10) | One (1) |\n|---|---|---|---|---|---|---|---|---|---|\n| Numeral | 4 | 3 | 2 | 5 | 2 | 3 | 7 | 1 | 6 |",
+      "caption": "Indian/Hindu Arabic System"
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "Periods",
+        "Hundred Million (100000000)",
+        "Ten Million (10000000)",
+        "Million (1000000)",
+        "Hundred Thousand (100000)",
+        "Ten Thousand (10000)",
+        "Thousand (1000)",
+        "Hundred (100)",
+        "Ten (10)",
+        "One (1)"
+      ],
+      "rows": [
+        [
+          "Numeral",
+          "4",
+          "3",
+          "2",
+          "5",
+          "2",
+          "3",
+          "7",
+          "1",
+          "6"
+        ]
+      ],
+      "markdown": "| Periods | Hundred Million (100000000) | Ten Million (10000000) | Million (1000000) | Hundred Thousand (100000) | Ten Thousand (10000) | Thousand (1000) | Hundred (100) | Ten (10) | One (1) |\n|---|---|---|---|---|---|---|---|---|---|\n| Numeral | 4 | 3 | 2 | 5 | 2 | 3 | 7 | 1 | 6 |",
+      "caption": "International System"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write the following in words.\n(i) 8275 (ii) 76901 (iii) 1234578",
+      "options": {},
+      "correct_answer": null,
+      "solution_or_explanation": "Sol. (i) 8275 = Eight thousand two hundred seventy five\n(ii) 76901 = Seventy six thousand nine hundred one\n(iii) 1234578 = Twelve lakh thirty four thousand five hundred seventy eight",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8275",
+        "76901",
+        "1234578"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write the following in figures.\n(i) Seventy thousand three hundred sixty four\n(ii) One lakh twenty five thousand four hundred twenty\n(iii) Five crore fifty lakh five thousand five hundred five",
+      "options": {},
+      "correct_answer": null,
+      "solution_or_explanation": "Sol. (i) 70364\n(ii) 125420\n(iii) 55005505",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "70364",
+        "125420",
+        "55005505"
+      ]
+    }
+  ]
+}

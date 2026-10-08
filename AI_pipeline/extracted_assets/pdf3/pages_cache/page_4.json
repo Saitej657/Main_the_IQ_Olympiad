@@ -1,0 +1,322 @@
+{
+  "page_number": 4,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_4.png",
+  "page_type": "solutions",
+  "raw_text": "Rashtriya Military School - Class 6 / 52\n\nNumber of boys after Jeevan = 11 - 1 = 10\nTotal number of boys in Jeevan's row = 6 + 10 + 1 = 17\nNow,\nNumber of boys before Vikas = 10 - 1 = 9\nNumber of boys after Vikas = 12 - 1 = 11\nTotal number of boys in Vikas's row = 9 + 11 + 1 = 21\n∴ Total number of boys in both the rows together = 17 + 21 = 38\n\n15. (b) According to the question,\nLeft --(20th)--> Ramesh --(14th)<-- Mahesh -- Right\nNumber of students to the left of Ramesh = 30 - 20 = 10\nRamesh's position from left = 10 + 1 = 11th\nMahesh's position from left = 14th\nClearly, there are 2 students in between Ramesh and Mahesh.\n\n16. (c) Total number of girls in row 1 = 11 + 18 + 1 = 30\nTotal number of girls in row 2 = 13 + 19 + 1 = 33\n∴ Total girls in both rows = 30 + 33 = 63\n\n17. (d) Vivek is 18th from the right end and Gagan is third to the right of Vivek. So, Gagan is 15th from the right end. There are 15 boys to the left of Aman, 10 boys between Aman and Gagan and 14 boys to the right of Gagan.\n∴ Number of boys in the row = 15 + 1 + 10 + 1 + 14 = 41\n\n18. (b) According to the question,\nFrom left 15th -> P -- 5 Boys -- Q <- 6th From right\n∴ Total number of boys in the row = 15 + 5 + 6 = 26\n\n19. (b) Vinay is 37th from top, i.e., he has 36 students above him and (90 - 37) = 53 students below him.\n∴ Vinay's rank from bottom = 53 + 1 = 54\n∴ Ajay's rank from bottom = 41 + 1 = 42\nSimilarly, Ajay has 48 students above him and (90 - 49) = 41 students below him.\nWe see that Vinay is 54th and Ajay is 42nd from the bottom.\n\n20. (d) According to the question,\nVinay > Hansika ...(i)\nHansika > Abhay ...(ii)\nAalok > Ashok ...(iii)\nAshok > Vinay ...(iv)\nFrom Eqs. (i), (ii), (iii) and (iv),\nAalok > Ashok > Vinay > Hansika > Abhay\nHence, Abhay is the shortest in the group.\n\n21. (a) According to the question,\nB > D, A/C > E\n∴ B > D > A/C > E\nClearly, shortest = E\n\n22. (a) According to the question,\nB > A > E\nC is the longest one.\nA > D > E\nOn arranging the above data, we get C > B > A > D > E\nSo, A is the 3rd river.\n\n23. (d) According to the question,\nSubhi > Vishal > Aakash ...(i)\nDeepak > Yaksh > Aakash ...(ii)\nDeepak > Subhi ...(iii)\nFrom Eqs. (i), (ii) and (iii),\nDeepak > Subhi > Vishal/Yaksh > Yaksh/Vishal > Aakash\nDeepak is eldest.\n\n24. (a) According to the question,\nSita > Renu, Renu > Geeta, Priya > Sati\nOn arranging the above data, we get\nPriya > Sati > Renu > Geeta\n\n25. (c) According to the question,\nVihaan rank from the bottom of the class = (Total number of student in class - Vihaan rank form the top) - 1\nVihaan rank from the bottom of the class = (45 - 9) - 1 = 36 + 1 = 37\n\n26. (b) Total number of students in class = (Rank from top + Rank from bottom) - 1 = (8 + 36) - 1 = 36 + 1 = 37\n\nSol. (27 and 28) According to the question,\nAditya > Devesh > Gautam ...(I)\nChandra > Janvi > Harish ...(II)\nDevesh > Om > Atul ...(III)\nGautam > Chandra ...(IV)\nAtul > Chandra ...(V)\nAfter combining all we get;\nAditya > Devesh > Gautam > Om > Atul > Chandra > Janvi > Harish\n\n27. (c) Harish is shortest among all of them.\n\n28. (a) Devesh is the second tallest among all of them.\n\n29. (b) Number of girls to the left of Rashmi = 40 - 14 = 26\n∴ Rashmi's position from the left end = 26 + 1 = 27th\n\n30. (a) According to the question,\nArsh > Samay ...(i)\nSamay > Pratik ...(ii)\nNikhil > Arsh ...(iii)\nArsh/Samay > Kabir > Arsh/Samay ...(iv)\nFrom Eqs. (i), (ii), (iii) and (iv)\nNikhil > Arsh > Kabir > Samay > Pratik\nHence, Nikhil ranked the highest.\n\n31. (b) Position of Sonali from top = 9th\nPosition of Kunal from bottom = 7th\nStudents between Sonali and Kunal = 35 - (9 + 7) = 35 - 16 = 19\nNow, Pulkit is placed exactly in between Sonali and Kunal.\nSo, position of Pulkit from Kunal's position = (19 + 1) ÷ 2 = 20 ÷ 2 = 10th\n\n32. (c) According to the given information,\nE > A > C > B > D\n∴ E is the heaviest.\n\n33. (a) Number of students ahead of Atul = 16 - 1 = 15\nNumber of students below Sohan = 49 - 1 = 48\n∴ Total number of students in the class = 15 + 48 + 1 = 64",
+  "math_latex": [
+    "11 - 1 = 10",
+    "6 + 10 + 1 = 17",
+    "10 - 1 = 9",
+    "12 - 1 = 11",
+    "9 + 11 + 1 = 21",
+    "17 + 21 = 38",
+    "30 - 20 = 10",
+    "10 + 1 = 11",
+    "11 + 18 + 1 = 30",
+    "13 + 19 + 1 = 33",
+    "30 + 33 = 63",
+    "15 + 1 + 10 + 1 + 14 = 41",
+    "15 + 5 + 6 = 26",
+    "90 - 37 = 53",
+    "53 + 1 = 54",
+    "41 + 1 = 42",
+    "90 - 49 = 41",
+    "40 - 14 = 26",
+    "26 + 1 = 27",
+    "35 - (9 + 7) = 35 - 16 = 19",
+    "(19 + 1) \\div 2 = 20 \\div 2 = 10",
+    "16 - 1 = 15",
+    "49 - 1 = 48",
+    "15 + 48 + 1 = 64"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p4_d1",
+      "bounding_box_norm": [
+        265,
+        98,
+        305,
+        345
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Horizontal line indicating positions: 'Left' on left end, 'Right' on right end. An arrow pointing right labeled '20th' to 'Ramesh', and an arrow pointing left labeled '14th' to 'Mahesh'."
+    },
+    {
+      "diagram_id": "p4_d2",
+      "bounding_box_norm": [
+        630,
+        105,
+        660,
+        345
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Horizontal axis with points P and Q. An arrow from left labeled '15th' points to P, '5 Boys' labeled between P and Q, and an arrow from right labeled '6th' points to Q."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "Solution for question 15",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "According to the question, Ramesh is 20th from left and Mahesh is 14th from right. Number of students to the left of Ramesh = 30 - 20 = 10. Ramesh's position from left = 10 + 1 = 11th. Mahesh's position from left = 14th. Clearly, there are 2 students in between Ramesh and Mahesh.",
+      "associated_diagram_ids": [
+        "p4_d1"
+      ],
+      "math_latex": [
+        "30 - 20 = 10",
+        "10 + 1 = 11"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "Solution for question 16",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Total number of girls in row 1 = 11 + 18 + 1 = 30. Total number of girls in row 2 = 13 + 19 + 1 = 33. Total girls in both rows = 30 + 33 = 63.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "11 + 18 + 1 = 30",
+        "13 + 19 + 1 = 33",
+        "30 + 33 = 63"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "Solution for question 17",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Vivek is 18th from the right end and Gagan is third to the right of Vivek. So, Gagan is 15th from the right end. There are 15 boys to the left of Aman, 10 boys between Aman and Gagan and 14 boys to the right of Gagan. Number of boys in the row = 15 + 1 + 10 + 1 + 14 = 41.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 + 1 + 10 + 1 + 14 = 41"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "Solution for question 18",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "According to the question, P is 15th from left, Q is 6th from right, and there are 5 boys between P and Q. Total number of boys in the row = 15 + 5 + 6 = 26.",
+      "associated_diagram_ids": [
+        "p4_d2"
+      ],
+      "math_latex": [
+        "15 + 5 + 6 = 26"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "Solution for question 19",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Vinay is 37th from top, i.e., he has 36 students above him and (90 - 37) = 53 students below him. Vinay's rank from bottom = 53 + 1 = 54. Ajay's rank from bottom = 41 + 1 = 42. Similarly, Ajay has 48 students above him and (90 - 49) = 41 students below him. We see that Vinay is 54th and Ajay is 42nd from the bottom.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90 - 37 = 53",
+        "53 + 1 = 54",
+        "41 + 1 = 42",
+        "90 - 49 = 41"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "Solution for question 20",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question:\nVinay > Hansika ...(i)\nHansika > Abhay ...(ii)\nAalok > Ashok ...(iii)\nAshok > Vinay ...(iv)\nFrom Eqs. (i), (ii), (iii) and (iv), Aalok > Ashok > Vinay > Hansika > Abhay. Hence, Abhay is the shortest in the group.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Vinay} > \\text{Hansika}",
+        "\\text{Hansika} > \\text{Abhay}",
+        "\\text{Aalok} > \\text{Ashok}",
+        "\\text{Ashok} > \\text{Vinay}",
+        "\\text{Aalok} > \\text{Ashok} > \\text{Vinay} > \\text{Hansika} > \\text{Abhay}"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "Solution for question 21",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question, B > D, A/C > E. ∴ B > D > A/C > E. Clearly, shortest = E.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "B > D, A/C > E",
+        "B > D > A/C > E"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "Solution for question 22",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question, B > A > E, C is the longest one, A > D > E. On arranging the above data, we get C > B > A > D > E. So, A is the 3rd river.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "B > A > E",
+        "A > D > E",
+        "C > B > A > D > E"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "Solution for question 23",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question:\nSubhi > Vishal > Aakash ...(i)\nDeepak > Yaksh > Aakash ...(ii)\nDeepak > Subhi ...(iii)\nFrom Eqs. (i), (ii) and (iii),\nDeepak > Subhi > Vishal/Yaksh > Yaksh/Vishal > Aakash.\nDeepak is eldest.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Subhi} > \\text{Vishal} > \\text{Aakash}",
+        "\\text{Deepak} > \\text{Yaksh} > \\text{Aakash}",
+        "\\text{Deepak} > \\text{Subhi}"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": null,
+      "question_text": "Solution for question 24",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question, Sita > Renu, Renu > Geeta, Priya > Sati. On arranging the above data, we get Priya > Sati > Renu > Geeta.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Sita} > \\text{Renu}",
+        "\\text{Renu} > \\text{Geeta}",
+        "\\text{Priya} > \\text{Sati}",
+        "\\text{Priya} > \\text{Sati} > \\text{Renu} > \\text{Geeta}"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": null,
+      "question_text": "Solution for question 25",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Vihaan rank from the bottom of the class = (Total number of student in class - Vihaan rank form the top) - 1. Vihaan rank from the bottom of the class = (45 - 9) - 1 = 36 + 1 = 37.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(45 - 9) - 1 = 36 + 1 = 37"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": null,
+      "question_text": "Solution for question 26",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Total number of students in class = (Rank from top + Rank from bottom) - 1 = (8 + 36) - 1 = 36 + 1 = 37.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(8 + 36) - 1 = 36 + 1 = 37"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": null,
+      "question_text": "Solution for question 27",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Sol. (27 and 28) According to the question:\nAditya > Devesh > Gautam ...(I)\nChandra > Janvi > Harish ...(II)\nDevesh > Om > Atul ...(III)\nGautam > Chandra ...(IV)\nAtul > Chandra ...(V)\nAfter combining all we get: Aditya > Devesh > Gautam > Om > Atul > Chandra > Janvi > Harish.\nHarish is shortest among all of them.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Aditya} > \\text{Devesh} > \\text{Gautam}",
+        "\\text{Chandra} > \\text{Janvi} > \\text{Harish}",
+        "\\text{Devesh} > \\text{Om} > \\text{Atul}",
+        "\\text{Gautam} > \\text{Chandra}",
+        "\\text{Atul} > \\text{Chandra}"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": null,
+      "question_text": "Solution for question 28",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Based on the arrangement from Sol. (27 and 28), Devesh is the second tallest among all of them.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": null,
+      "question_text": "Solution for question 29",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Number of girls to the left of Rashmi = 40 - 14 = 26. ∴ Rashmi's position from the left end = 26 + 1 = 27th.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "40 - 14 = 26",
+        "26 + 1 = 27"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": null,
+      "question_text": "Solution for question 30",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question:\nArsh > Samay ...(i)\nSamay > Pratik ...(ii)\nNikhil > Arsh ...(iii)\nArsh/Samay > Kabir > Arsh/Samay ...(iv)\nFrom Eqs. (i), (ii), (iii) and (iv),\nNikhil > Arsh > Kabir > Samay > Pratik.\nHence, Nikhil ranked the highest.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Arsh} > \\text{Samay}",
+        "\\text{Samay} > \\text{Pratik}",
+        "\\text{Nikhil} > \\text{Arsh}",
+        "\\text{Nikhil} > \\text{Arsh} > \\text{Kabir} > \\text{Samay} > \\text{Pratik}"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": null,
+      "question_text": "Solution for question 31",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Position of Sonali from top = 9th. Position of Kunal from bottom = 7th. Students between Sonali and Kunal = 35 - (9 + 7) = 35 - 16 = 19. Now, Pulkit is placed exactly in between Sonali and Kunal. So, position of Pulkit from Kunal's position = (19 + 1) ÷ 2 = 20 ÷ 2 = 10th.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "35 - (9 + 7) = 35 - 16 = 19",
+        "(19 + 1) \\div 2 = 20 \\div 2 = 10"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": null,
+      "question_text": "Solution for question 32",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the given information, E > A > C > B > D. ∴ E is the heaviest.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "E > A > C > B > D"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": null,
+      "question_text": "Solution for question 33",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Number of students ahead of Atul = 16 - 1 = 15. Number of students below Sohan = 49 - 1 = 48. ∴ Total number of students in the class = 15 + 48 + 1 = 64.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "16 - 1 = 15",
+        "49 - 1 = 48",
+        "15 + 48 + 1 = 64"
+      ]
+    }
+  ]
+}

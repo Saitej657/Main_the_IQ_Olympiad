@@ -1,0 +1,481 @@
+{
+  "page_number": 59,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_59.png",
+  "page_type": "solutions",
+  "raw_text": "69 |\nSimplification of Numerical Expressions\n\n58. (a) Sum = 111 + 222 + 333 + 444 + 555 = 1665\nDigit just after 6 is 6 (more than 5).\nHence, nearest hundred of 1665 = 1700\n\n59. (c) Approximation of 3.28 = 3\nApproximation of 1.25 = 1\n∴ 3.28 × 1.25 ≈ 3 × 1 = 3\n\n60. (a) Approximation of 7.89 = 8\nApproximation of 3.90 = 4\n∴ 7.89 × 3.90 ≈ 8 × 4 = 32\n\n61. (d) Approximation of 8.34 = 8\nApproximation of 4.97 = 5\nApproximation of 1.89 = 2\nApproximation of 7.19 = 7\nApproximation of 6.90 = 7\n∴ 8.34 + 4.97 + 1.89 + 7.19 - 6.90 ≈ 8 + 5 + 2 + 7 - 7 = 15\n\n62. (a) The digit just right to 7 is 2, which is less than 5.\nTherefore, in nearest hundred it will be written as 700.\n\n63. (d) ∴ The digit at the thousand place is 5 and the digit just right to it is 5.\n∴ In nearest thousand it will be written as 6000.\n\n64. (a) ∴ The number 8320 is less than 8500.\nTherefore, in nearest thousand it will be written as 8000.\n\n65. (b) ∴ The digit just right to 5 is 0.\n∴ In nearest hundred it will be written as 37500.\n\n66. (b) 18.24 × 20.2 = 368.448\nThe digit at hundredth place is 4 which is < 5.\nSo, making all the digits after decimal 0, the result is 368.000 or 368.\n\n67. (d) In 76.0684, 6 is greater than 5, so we add 1 to 7. Then, value of 76.0684, rounded to the nearest ten = 80\n\nJNV PYQs Section\n\n1. (d) 1/7 [17 + 36 × 3 × 7 - 5 × 2]\n= 1/7 [17 + 756 - 10]\n= 1/7 [773 - 10] = 1/7 × 763 = 109\n\n2. (c) 8 - [18 - {16 - (5 - 4 - 1)}]\n= 8 - [18 - {16 - (5 - 3)}] [using VBODMAS rule]\n= 8 - [18 - {16 - 2}]\n= 8 - [18 - 14] = 8 - 4 = 4\n\n3. (b) Given, 5/22 + 7/22 - 3/22 + 9/22 - 1/22\n= 5/22 + 7/22 + 9/22 - 3/22 - 1/22\n= 21/22 - 4/22 = 17/22\n\n4. (a) Sumit weight = 107 kg\nSumit weight in nearest tens = 110 kg\nSanjay weight = 82 kg\nSanjay weight in the nearest tens = 80 kg\n∴ Required difference = 110 - 80 = 30 kg\n\n5. (d) 10 × 10 + [400 ÷ {100 - (50 - 3 × 10)}]\n= 100 + [400 ÷ {100 - (50 - 30)}]\n= 100 + [400 ÷ {100 - 20}]\n= 100 + [400 ÷ 80] = 100 + 5 = 105\n\n6. (c) (20 ÷ 5) ÷ 2 + (16 ÷ 8) × 2 + (10 ÷ 5) × (3 + 2)\n= 4 ÷ 2 + 2 × 2 + 2 × 5\n= 2 + 2 × 2 + 2 × 5\n= 2 + 4 + 10 = 16\n\n7. (c) 1/13 [7 + 2 × 5 × 11 + 2 × 13]\n= 1/13 [7 + 110 + 26]\n= 1/13 × 143 = 11\n\n8. (a) 2 1/17 ÷ 7/10 × 1 1/33 = 35/17 × 10/7 × 34/33\n= 100/33 = 3 1/33\n\n9. (b) 3(13 + 6 × 7) ÷ (11 × 3) - (12 - 4 × 2)\n= 3(13 + 42) ÷ (33) - (12 - 8)\n= (3 × 55)/33 - 4 = 5 - 4 = 1\n\n10. (c) 349 × 51 + (632 ÷ 31) = 17799 + 20.387\n= 17819.387\n≈ 17821\n\n11. (c) 3.003 × 15 + 0.0123 + 5.002575\n= 45.045 + 0.0123 + 5.002575\n= 50.059875\n≈ 50\n\n12. (b) (3 7/11 × 11/5) ÷ (3/7 × x) = 4/3\n⇒ (40/11 × 11/5) ÷ (3x/7) = 4/3\n⇒ 8 × 7/(3x) = 4/3\n⇒ 12x = 8 × 7 × 3\n⇒ x = (8 × 7 × 3)/12 = 14\n\n13. (c) 3/8 ÷ (5/3 - 1/6) + 5/8 = 3/8 ÷ ((10 - 1)/6) + 5/8\n= 3/8 × 6/9 + 5/8 = 1/4 + 5/8 = (2 + 5)/8 = 7/8",
+  "math_latex": [
+    "111 + 222 + 333 + 444 + 555 = 1665",
+    "1665 \\approx 1700",
+    "3.28 \\approx 3",
+    "1.25 \\approx 1",
+    "3.28 \\times 1.25 \\approx 3 \\times 1 = 3",
+    "7.89 \\approx 8",
+    "3.90 \\approx 4",
+    "7.89 \\times 3.90 \\approx 8 \\times 4 = 32",
+    "8.34 \\approx 8",
+    "4.97 \\approx 5",
+    "1.89 \\approx 2",
+    "7.19 \\approx 7",
+    "6.90 \\approx 7",
+    "8.34 + 4.97 + 1.89 + 7.19 - 6.90 \\approx 8 + 5 + 2 + 7 - 7 = 15",
+    "18.24 \\times 20.2 = 368.448",
+    "368.448 \\approx 368",
+    "76.0684 \\approx 80",
+    "\\frac{1}{7} [17 + 36 \\times 3 \\times 7 - 5 \\times 2]",
+    "\\frac{1}{7} [17 + 756 - 10]",
+    "\\frac{1}{7} [773 - 10] = \\frac{1}{7} \\times 763 = 109",
+    "8 - [18 - \\{16 - (5 - \\overline{4 - 1})\\}]",
+    "8 - [18 - \\{16 - (5 - 3)\\}]",
+    "8 - [18 - \\{16 - 2\\}]",
+    "8 - [18 - 14] = 8 - 4 = 4",
+    "\\frac{5}{22} + \\frac{7}{22} - \\frac{3}{22} + \\frac{9}{22} - \\frac{1}{22}",
+    "\\frac{5}{22} + \\frac{7}{22} + \\frac{9}{22} - \\frac{3}{22} - \\frac{1}{22}",
+    "\\frac{21}{22} - \\frac{4}{22} = \\frac{17}{22}",
+    "110 - 80 = 30",
+    "10 \\times 10 + [400 \\div \\{100 - (50 - 3 \\times 10)\\}]",
+    "100 + [400 \\div \\{100 - (50 - 30)\\}]",
+    "100 + [400 \\div \\{100 - 20\\}]",
+    "100 + [400 \\div 80] = 100 + 5 = 105",
+    "(20 \\div 5) \\div 2 + (16 \\div 8) \\times 2 + (10 \\div 5) \\times (3 + 2)",
+    "4 \\div 2 + 2 \\times 2 + 2 \\times 5",
+    "2 + 2 \\times 2 + 2 \\times 5",
+    "2 + 4 + 10 = 16",
+    "\\frac{1}{13} [7 + 2 \\times 5 \\times 11 + 2 \\times 13]",
+    "\\frac{1}{13} [7 + 110 + 26]",
+    "\\frac{1}{13} \\times 143 = 11",
+    "2\\frac{1}{17} \\div \\frac{7}{10} \\times 1\\frac{1}{33} = \\frac{35}{17} \\times \\frac{10}{7} \\times \\frac{34}{33}",
+    "\\frac{100}{33} = 3\\frac{1}{33}",
+    "3(13 + 6 \\times 7) \\div (11 \\times 3) - (12 - 4 \\times 2)",
+    "3(13 + 42) \\div (33) - (12 - 8)",
+    "\\frac{3 \\times 55}{33} - 4 = 5 - 4 = 1",
+    "349 \\times 51 + (632 \\div 31) = 17799 + 20.387",
+    "17819.387 \\approx 17821",
+    "3.003 \\times 15 + 0.0123 + 5.002575",
+    "45.045 + 0.0123 + 5.002575 = 50.059875 \\approx 50",
+    "\\left(3\\frac{7}{11} \\times \\frac{11}{5}\\right) \\div \\left(\\frac{3}{7} \\times x\\right) = \\frac{4}{3}",
+    "\\left(\\frac{40}{11} \\times \\frac{11}{5}\\right) \\div \\left(\\frac{3x}{7}\\right) = \\frac{4}{3}",
+    "8 \\times \\frac{7}{3x} = \\frac{4}{3}",
+    "12x = 8 \\times 7 \\times 3",
+    "x = \\frac{8 \\times 7 \\times 3}{12} = 14",
+    "\\frac{3}{8} \\div \\left(\\frac{5}{3} - \\frac{1}{6}\\right) + \\frac{5}{8} = \\frac{3}{8} \\div \\left(\\frac{10 - 1}{6}\\right) + \\frac{5}{8}",
+    "\\frac{3}{8} \\times \\frac{6}{9} + \\frac{5}{8} = \\frac{1}{4} + \\frac{5}{8} = \\frac{2 + 5}{8} = \\frac{7}{8}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "58",
+      "section_or_subject": "Simplification of Numerical Expressions",
+      "question_text": "Find the sum of 111 + 222 + 333 + 444 + 555 rounded to the nearest hundred.",
+      "options": {
+        "a": "1700",
+        "b": "1600",
+        "c": "1660",
+        "d": "1670"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) Sum = 111 + 222 + 333 + 444 + 555 = 1665\nDigit just after 6 is 6 (more than 5).\nHence, nearest hundred of 1665 = 1700",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "111 + 222 + 333 + 444 + 555 = 1665",
+        "1665 \\approx 1700"
+      ]
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": "Simplification of Numerical Expressions",
+      "question_text": "Find the approximation of $3.28 \\times 1.25$.",
+      "options": {
+        "a": "4",
+        "b": "2",
+        "c": "3",
+        "d": "1"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) Approximation of 3.28 = 3\nApproximation of 1.25 = 1\n∴ 3.28 × 1.25 ≈ 3 × 1 = 3",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3.28 \\approx 3",
+        "1.25 \\approx 1",
+        "3.28 \\times 1.25 \\approx 3 \\times 1 = 3"
+      ]
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": "Simplification of Numerical Expressions",
+      "question_text": "Find the approximation of $7.89 \\times 3.90$.",
+      "options": {
+        "a": "32",
+        "b": "28",
+        "c": "30",
+        "d": "36"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) Approximation of 7.89 = 8\nApproximation of 3.90 = 4\n∴ 7.89 × 3.90 ≈ 8 × 4 = 32",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7.89 \\approx 8",
+        "3.90 \\approx 4",
+        "7.89 \\times 3.90 \\approx 8 \\times 4 = 32"
+      ]
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": "Simplification of Numerical Expressions",
+      "question_text": "Find the approximation of $8.34 + 4.97 + 1.89 + 7.19 - 6.90$.",
+      "options": {
+        "a": "12",
+        "b": "14",
+        "c": "16",
+        "d": "15"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) Approximation of 8.34 = 8\nApproximation of 4.97 = 5\nApproximation of 1.89 = 2\nApproximation of 7.19 = 7\nApproximation of 6.90 = 7\n∴ 8.34 + 4.97 + 1.89 + 7.19 - 6.90 ≈ 8 + 5 + 2 + 7 - 7 = 15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8.34 + 4.97 + 1.89 + 7.19 - 6.90 \\approx 8 + 5 + 2 + 7 - 7 = 15"
+      ]
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": "Simplification of Numerical Expressions",
+      "question_text": "Rounding to nearest hundred.",
+      "options": {
+        "a": "700",
+        "b": "800",
+        "c": "600",
+        "d": "750"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) The digit just right to 7 is 2, which is less than 5.\nTherefore, in nearest hundred it will be written as 700.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": "Simplification of Numerical Expressions",
+      "question_text": "Rounding to nearest thousand.",
+      "options": {
+        "a": "5000",
+        "b": "5500",
+        "c": "6500",
+        "d": "6000"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) ∴ The digit at the thousand place is 5 and the digit just right to it is 5.\n∴ In nearest thousand it will be written as 6000.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": "Simplification of Numerical Expressions",
+      "question_text": "Rounding 8320 to the nearest thousand.",
+      "options": {
+        "a": "8000",
+        "b": "9000",
+        "c": "8300",
+        "d": "8500"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) ∴ The number 8320 is less than 8500.\nTherefore, in nearest thousand it will be written as 8000.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "65",
+      "section_or_subject": "Simplification of Numerical Expressions",
+      "question_text": "Rounding to nearest hundred.",
+      "options": {
+        "a": "37000",
+        "b": "37500",
+        "c": "38000",
+        "d": "37600"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) ∴ The digit just right to 5 is 0.\n∴ In nearest hundred it will be written as 37500.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "66",
+      "section_or_subject": "Simplification of Numerical Expressions",
+      "question_text": "Simplification of $18.24 \\times 20.2$.",
+      "options": {
+        "a": "368.4",
+        "b": "368",
+        "c": "369",
+        "d": "370"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) 18.24 × 20.2 = 368.448\nThe digit at hundredth place is 4 which is < 5.\nSo, making all the digits after decimal 0, the result is 368.000 or 368.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "18.24 \\times 20.2 = 368.448",
+        "368.448 \\approx 368"
+      ]
+    },
+    {
+      "item_number": "67",
+      "section_or_subject": "Simplification of Numerical Expressions",
+      "question_text": "Rounding 76.0684 to the nearest ten.",
+      "options": {
+        "a": "70",
+        "b": "76",
+        "c": "76.1",
+        "d": "80"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) In 76.0684, 6 is greater than 5, so we add 1 to 7. Then, value of 76.0684, rounded to the nearest ten = 80",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "76.0684 \\approx 80"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Simplify $\\frac{1}{7} [17 + 36 \\times 3 \\times 7 - 5 \\times 2]$.",
+      "options": {
+        "a": "100",
+        "b": "105",
+        "c": "112",
+        "d": "109"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) $\\frac{1}{7} [17 + 36 \\times 3 \\times 7 - 5 \\times 2]$\n= $\\frac{1}{7} [17 + 756 - 10]$\n= $\\frac{1}{7} [773 - 10] = \\frac{1}{7} \\times 763 = 109$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{7} [17 + 36 \\times 3 \\times 7 - 5 \\times 2]",
+        "\\frac{1}{7} [17 + 756 - 10]",
+        "\\frac{1}{7} [773 - 10] = \\frac{1}{7} \\times 763 = 109"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Simplify $8 - [18 - \\{16 - (5 - \\overline{4 - 1})\\}]$.",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "5"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) $8 - [18 - \\{16 - (5 - \\overline{4 - 1})\\}]$\n= $8 - [18 - \\{16 - (5 - 3)\\}]$   [using VBODMAS rule]\n= $8 - [18 - \\{16 - 2\\}]$\n= $8 - [18 - 14] = 8 - 4 = 4$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 - [18 - \\{16 - (5 - \\overline{4 - 1})\\}]",
+        "8 - [18 - \\{16 - (5 - 3)\\}]",
+        "8 - [18 - \\{16 - 2\\}]",
+        "8 - [18 - 14] = 8 - 4 = 4"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Simplify $\\frac{5}{22} + \\frac{7}{22} - \\frac{3}{22} + \\frac{9}{22} - \\frac{1}{22}$.",
+      "options": {
+        "a": "\\frac{15}{22}",
+        "b": "\\frac{17}{22}",
+        "c": "\\frac{19}{22}",
+        "d": "\\frac{21}{22}"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) Given, $\\frac{5}{22} + \\frac{7}{22} - \\frac{3}{22} + \\frac{9}{22} - \\frac{1}{22}$\n= $\\frac{5}{22} + \\frac{7}{22} + \\frac{9}{22} - \\frac{3}{22} - \\frac{1}{22}$\n= $\\frac{21}{22} - \\frac{4}{22} = \\frac{17}{22}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{5}{22} + \\frac{7}{22} - \\frac{3}{22} + \\frac{9}{22} - \\frac{1}{22}",
+        "\\frac{5}{22} + \\frac{7}{22} + \\frac{9}{22} - \\frac{3}{22} - \\frac{1}{22}",
+        "\\frac{21}{22} - \\frac{4}{22} = \\frac{17}{22}"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Sumit's weight is 107 kg and Sanjay's weight is 82 kg. Find the difference between their weights rounded to the nearest tens.",
+      "options": {
+        "a": "30 kg",
+        "b": "25 kg",
+        "c": "20 kg",
+        "d": "35 kg"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) Sumit weight = 107 kg\nSumit weight in nearest tens = 110 kg\nSanjay weight = 82 kg\nSanjay weight in the nearest tens = 80 kg\n∴ Required difference = 110 - 80 = 30 kg",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "110 - 80 = 30"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Simplify $10 \\times 10 + [400 \\div \\{100 - (50 - 3 \\times 10)\\}]$.",
+      "options": {
+        "a": "100",
+        "b": "110",
+        "c": "120",
+        "d": "105"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) $10 \\times 10 + [400 \\div \\{100 - (50 - 3 \\times 10)\\}]$\n= $100 + [400 \\div \\{100 - (50 - 30)\\}]$\n= $100 + [400 \\div \\{100 - 20\\}]$\n= $100 + [400 \\div 80] = 100 + 5 = 105$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10 \\times 10 + [400 \\div \\{100 - (50 - 3 \\times 10)\\}]",
+        "100 + [400 \\div \\{100 - (50 - 30)\\}]",
+        "100 + [400 \\div \\{100 - 20\\}]",
+        "100 + [400 \\div 80] = 100 + 5 = 105"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Simplify $(20 \\div 5) \\div 2 + (16 \\div 8) \\times 2 + (10 \\div 5) \\times (3 + 2)$.",
+      "options": {
+        "a": "12",
+        "b": "14",
+        "c": "16",
+        "d": "18"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) $(20 \\div 5) \\div 2 + (16 \\div 8) \\times 2 + (10 \\div 5) \\times (3 + 2)$\n= $4 \\div 2 + 2 \\times 2 + 2 \\times 5$\n= $2 + 2 \\times 2 + 2 \\times 5$\n= $2 + 4 + 10 = 16$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(20 \\div 5) \\div 2 + (16 \\div 8) \\times 2 + (10 \\div 5) \\times (3 + 2)",
+        "4 \\div 2 + 2 \\times 2 + 2 \\times 5",
+        "2 + 2 \\times 2 + 2 \\times 5",
+        "2 + 4 + 10 = 16"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Simplify $\\frac{1}{13} [7 + 2 \\times 5 \\times 11 + 2 \\times 13]$.",
+      "options": {
+        "a": "9",
+        "b": "10",
+        "c": "11",
+        "d": "12"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) $\\frac{1}{13} [7 + 2 \\times 5 \\times 11 + 2 \\times 13]$\n= $\\frac{1}{13} [7 + 110 + 26]$\n= $\\frac{1}{13} \\times 143 = 11$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{13} [7 + 2 \\times 5 \\times 11 + 2 \\times 13]",
+        "\\frac{1}{13} [7 + 110 + 26]",
+        "\\frac{1}{13} \\times 143 = 11"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Simplify $2\\frac{1}{17} \\div \\frac{7}{10} \\times 1\\frac{1}{33}$.",
+      "options": {
+        "a": "3\\frac{1}{33}",
+        "b": "3\\frac{2}{33}",
+        "c": "4\\frac{1}{33}",
+        "d": "2\\frac{1}{33}"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) $2\\frac{1}{17} \\div \\frac{7}{10} \\times 1\\frac{1}{33} = \\frac{35}{17} \\times \\frac{10}{7} \\times \\frac{34}{33}$\n= $\\frac{100}{33} = 3\\frac{1}{33}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2\\frac{1}{17} \\div \\frac{7}{10} \\times 1\\frac{1}{33} = \\frac{35}{17} \\times \\frac{10}{7} \\times \\frac{34}{33}",
+        "\\frac{100}{33} = 3\\frac{1}{33}"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Simplify $3(13 + 6 \\times 7) \\div (11 \\times 3) - (12 - 4 \\times 2)$.",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "2",
+        "d": "3"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) $3(13 + 6 \\times 7) \\div (11 \\times 3) - (12 - 4 \\times 2)$\n= $3(13 + 42) \\div (33) - (12 - 8)$\n= $\\frac{3 \\times 55}{33} - 4 = 5 - 4 = 1$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3(13 + 6 \\times 7) \\div (11 \\times 3) - (12 - 4 \\times 2)",
+        "3(13 + 42) \\div (33) - (12 - 8)",
+        "\\frac{3 \\times 55}{33} - 4 = 5 - 4 = 1"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the approximate value of $349 \\times 51 + (632 \\div 31)$.",
+      "options": {
+        "a": "17500",
+        "b": "17800",
+        "c": "17821",
+        "d": "18000"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) $349 \\times 51 + (632 \\div 31) = 17799 + 20.387$\n= $17819.387 \\approx 17821$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "349 \\times 51 + (632 \\div 31) = 17799 + 20.387",
+        "17819.387 \\approx 17821"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Find the approximate value of $3.003 \\times 15 + 0.0123 + 5.002575$.",
+      "options": {
+        "a": "45",
+        "b": "48",
+        "c": "50",
+        "d": "52"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) $3.003 \\times 15 + 0.0123 + 5.002575$\n= $45.045 + 0.0123 + 5.002575$\n= $50.059875 \\approx 50$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3.003 \\times 15 + 0.0123 + 5.002575",
+        "45.045 + 0.0123 + 5.002575 = 50.059875 \\approx 50"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "If $\\left(3\\frac{7}{11} \\times \\frac{11}{5}\\right) \\div \\left(\\frac{3}{7} \\times x\\right) = \\frac{4}{3}$, find the value of $x$.",
+      "options": {
+        "a": "12",
+        "b": "14",
+        "c": "16",
+        "d": "18"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) $\\left(3\\frac{7}{11} \\times \\frac{11}{5}\\right) \\div \\left(\\frac{3}{7} \\times x\\right) = \\frac{4}{3}$\n$\\Rightarrow \\left(\\frac{40}{11} \\times \\frac{11}{5}\\right) \\div \\left(\\frac{3x}{7}\\right) = \\frac{4}{3}$\n$\\Rightarrow 8 \\times \\frac{7}{3x} = \\frac{4}{3}$\n$\\Rightarrow 12x = 8 \\times 7 \\times 3$\n$\\Rightarrow x = \\frac{8 \\times 7 \\times 3}{12} = 14$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\left(3\\frac{7}{11} \\times \\frac{11}{5}\\right) \\div \\left(\\frac{3}{7} \\times x\\right) = \\frac{4}{3}",
+        "\\left(\\frac{40}{11} \\times \\frac{11}{5}\\right) \\div \\left(\\frac{3x}{7}\\right) = \\frac{4}{3}",
+        "8 \\times \\frac{7}{3x} = \\frac{4}{3}",
+        "12x = 8 \\times 7 \\times 3",
+        "x = \\frac{8 \\times 7 \\times 3}{12} = 14"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "Simplify $\\frac{3}{8} \\div \\left(\\frac{5}{3} - \\frac{1}{6}\\right) + \\frac{5}{8}$.",
+      "options": {
+        "a": "\\frac{3}{8}",
+        "b": "\\frac{5}{8}",
+        "c": "\\frac{7}{8}",
+        "d": "1"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) $\\frac{3}{8} \\div \\left(\\frac{5}{3} - \\frac{1}{6}\\right) + \\frac{5}{8} = \\frac{3}{8} \\div \\left(\\frac{10 - 1}{6}\\right) + \\frac{5}{8}$\n= $\\frac{3}{8} \\times \\frac{6}{9} + \\frac{5}{8} = \\frac{1}{4} + \\frac{5}{8} = \\frac{2 + 5}{8} = \\frac{7}{8}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{8} \\div \\left(\\frac{5}{3} - \\frac{1}{6}\\right) + \\frac{5}{8} = \\frac{3}{8} \\div \\left(\\frac{10 - 1}{6}\\right) + \\frac{5}{8}",
+        "\\frac{3}{8} \\times \\frac{6}{9} + \\frac{5}{8} = \\frac{1}{4} + \\frac{5}{8} = \\frac{2 + 5}{8} = \\frac{7}{8}"
+      ]
+    }
+  ]
+}

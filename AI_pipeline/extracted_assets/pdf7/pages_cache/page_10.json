@@ -1,0 +1,290 @@
+{
+  "page_number": 10,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_10.png",
+  "page_type": "solutions",
+  "raw_text": "80 Navodaya Vidyalaya (Class 6) Entrance Exam\n\n5. (a) Average = (1/2 + 1/4 + 1/6 + 1/8) / 4 = ((12 + 6 + 4 + 3) / 24) / 4 = (25 / 24) / 4 = 25 / (24 x 4) = 25 / 96 = 0.26\n\n6. (b) Average length = (5 + 5.2 + 6.3 + 7.2 + 6.3) / 5 = 30 / 5 = 6\n\n7. (a) Average = (4 + 5 + 3.5 + 7.5 + 9.5 + 6.5) / 6 = 36 / 6 = 6\n\n8. (d) Average of two numbers = 17\n.. Sum of two numbers = 17 x 2 = 34\nOne number = 21\nThen, other number = 34 - 21 = 13\n\n9. (d) Sum of the age of 5 boys = 15 x 5 = 75 yr\nIf another boy of 15yr joins them\nthen sum of the ages of whole group = 75 + 15 = 90 yr\n.. Average age of the whole group = 90 / 6 = 15 yr\n\n10. (b) Average of 3 numbers = 24\n.. Sum of 3 numbers = 24 x 3 = 72\n.. Third number = 72 - (18 + 29) = 72 - 47 = 25\n\n11. (d) Average income of family member = (4000 + 3000 + 4400) / 3 = 11400 / 3 = ₹ 3800\n\n12. (a) .'. Average score in 10 matches = 45.6 runs\n.. Total score in 10 matches = 45.6 x 10 = 456 runs\n.'. Average score in 6 matches = 48 runs\n.. Total score in 6 matches = 48 x 6 = 288 runs\n.. Sum of the runs scored in last 4 matches = 456 - 288 = 168 runs\n.. Average score in last 4 matches = 168 / 4 = 42 runs\n\n13. (b) Sum of 5 consecutive even numbers starting with 2 = 2 + 4 + 6 + 8 + 10 = 30\nAverage = 30 / 5 = 6\n\n14. (d) Total sum of 7 months expenditure = 7 x 800 = ₹ 5600\nTotal sum of 5 months expenditure = 5 x 900 = ₹ 4500\n.. Average expenditure = (5600 + 4500) / 12 = 10100 / 12 = 2525 / 3 = ₹ 841 2/3\n\n15. (b) Total students in class I to V = 29 x 5 = 145\nTotal students in class I to III = 31 x 3 = 93\nTotal students in class IV to V = 145 - 93 = 52\n.. Average of class IV and V = 52 / 2 = 26\n\n16. (d) .'. Sum of all natural numbers from 521 to 525 = 521 + 522 + 523 + 524 + 525 = 2615\nTherefore, average of all natural numbers from 521 to 525 = 2615 / 5 = 523\n\n17. (d) The average of first 9 prime numbers = (2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23) / 9 = 100 / 9 = 11 1/9\n\n18. (a) .'. Sum of first 6 even numbers = 2 + 4 + 6 + 8 + 10 + 12 = 42\nTherefore, average of first 6 even numbers = 42 / 6 = 7\nAlternate Method\nAverage of first 6 even number = n + 1 = 6 + 1 = 7\n\n19. (b) .'. Sum of first 10 natural numbers = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55\nTherefore, average of first 10 natural numbers = 55 / 10 = 5.5\nAlternate Method\nAverage of first 10 natural numbers = (n + 1) / 2 = (10 + 1) / 2 = 11 / 2 = 5.5\n\n20. (b) Required average = (3 + 6 + 9 + 12 + 15) / 5 = 45 / 5 = 9\n\n21. (b) Let the average age of 25 boys be x and the age of new boy be y.\nThen, total age of 25 boys = 25x\nWhen a new boy takes place of a 20 yr old boy,\n25x - 20 + y = 25(x - 6/12)\n=> 25x - 20 + y = 25x - 12.5\n=> y = 20 - 12.5\n.. y = 7.5 yr\n\n22. (d) Total age of the boys of a class = 14 x 30 = 420 yr",
+  "math_latex": [
+    "\\text{Average} = \\frac{\\frac{1}{2} + \\frac{1}{4} + \\frac{1}{6} + \\frac{1}{8}}{4} = \\frac{\\frac{12 + 6 + 4 + 3}{24}}{4} = \\frac{\\frac{25}{24}}{4} = \\frac{25}{24 \\times 4} = \\frac{25}{96} = 0.26",
+    "\\text{Average length} = \\frac{5 + 5.2 + 6.3 + 7.2 + 6.3}{5} = \\frac{30}{5} = 6",
+    "\\text{Average} = \\frac{4 + 5 + 3.5 + 7.5 + 9.5 + 6.5}{6} = \\frac{36}{6} = 6",
+    "17 \\times 2 = 34",
+    "34 - 21 = 13",
+    "15 \\times 5 = 75",
+    "75 + 15 = 90",
+    "\\frac{90}{6} = 15",
+    "24 \\times 3 = 72",
+    "72 - (18 + 29) = 72 - 47 = 25",
+    "\\frac{4000 + 3000 + 4400}{3} = \\frac{11400}{3} = 3800",
+    "45.6 \\times 10 = 456",
+    "48 \\times 6 = 288",
+    "456 - 288 = 168",
+    "\\frac{168}{4} = 42",
+    "2 + 4 + 6 + 8 + 10 = 30",
+    "\\text{Average} = \\frac{30}{5} = 6",
+    "7 \\times 800 = 5600",
+    "5 \\times 900 = 4500",
+    "\\text{Average expenditure} = \\frac{5600 + 4500}{12} = \\frac{10100}{12} = \\frac{2525}{3} = 841\\frac{2}{3}",
+    "29 \\times 5 = 145",
+    "31 \\times 3 = 93",
+    "145 - 93 = 52",
+    "\\frac{52}{2} = 26",
+    "521 + 522 + 523 + 524 + 525 = 2615",
+    "\\frac{2615}{5} = 523",
+    "\\frac{2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23}{9} = \\frac{100}{9} = 11\\frac{1}{9}",
+    "2 + 4 + 6 + 8 + 10 + 12 = 42",
+    "\\frac{42}{6} = 7",
+    "n + 1 = 6 + 1 = 7",
+    "1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55",
+    "\\frac{55}{10} = 5.5",
+    "\\frac{n+1}{2} = \\frac{10+1}{2} = \\frac{11}{2} = 5.5",
+    "\\frac{3 + 6 + 9 + 12 + 15}{5} = \\frac{45}{5} = 9",
+    "25x",
+    "25x - 20 + y = 25\\left(x - \\frac{6}{12}\\right)",
+    "25x - 20 + y = 25x - 12.5",
+    "y = 20 - 12.5",
+    "y = 7.5",
+    "14 \\times 30 = 420"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 5",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "\\text{Average} = \\frac{\\frac{1}{2} + \\frac{1}{4} + \\frac{1}{6} + \\frac{1}{8}}{4} = \\frac{\\frac{12 + 6 + 4 + 3}{24}}{4} = \\frac{\\frac{25}{24}}{4} = \\frac{25}{24 \\times 4} = \\frac{25}{96} = 0.26",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Average} = \\frac{\\frac{1}{2} + \\frac{1}{4} + \\frac{1}{6} + \\frac{1}{8}}{4} = \\frac{\\frac{12 + 6 + 4 + 3}{24}}{4} = \\frac{\\frac{25}{24}}{4} = \\frac{25}{24 \\times 4} = \\frac{25}{96} = 0.26"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 6",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "\\text{Average length} = \\frac{5 + 5.2 + 6.3 + 7.2 + 6.3}{5} = \\frac{30}{5} = 6",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Average length} = \\frac{5 + 5.2 + 6.3 + 7.2 + 6.3}{5} = \\frac{30}{5} = 6"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 7",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "\\text{Average} = \\frac{4 + 5 + 3.5 + 7.5 + 9.5 + 6.5}{6} = \\frac{36}{6} = 6",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Average} = \\frac{4 + 5 + 3.5 + 7.5 + 9.5 + 6.5}{6} = \\frac{36}{6} = 6"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 8",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Average of two numbers = 17\n\\therefore Sum of two numbers = 17 \\times 2 = 34\nOne number = 21\nThen, other number = 34 - 21 = 13",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "17 \\times 2 = 34",
+        "34 - 21 = 13"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 9",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Sum of the age of 5 boys = 15 \\times 5 = 75 yr\nIf another boy of 15yr joins them\nthen sum of the ages of whole group = 75 + 15 = 90 yr\n\\therefore Average age of the whole group = \\frac{90}{6} = 15 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 \\times 5 = 75",
+        "75 + 15 = 90",
+        "\\frac{90}{6} = 15"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 10",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Average of 3 numbers = 24\n\\therefore Sum of 3 numbers = 24 \\times 3 = 72\n\\therefore Third number = 72 - (18 + 29) = 72 - 47 = 25",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24 \\times 3 = 72",
+        "72 - (18 + 29) = 72 - 47 = 25"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 11",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Average income of family member = \\frac{4000 + 3000 + 4400}{3} = \\frac{11400}{3} = ₹ 3800",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{4000 + 3000 + 4400}{3} = \\frac{11400}{3} = 3800"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 12",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "\\because Average score in 10 matches = 45.6 runs\n\\therefore Total score in 10 matches = 45.6 \\times 10 = 456 runs\n\\because Average score in 6 matches = 48 runs\n\\therefore Total score in 6 matches = 48 \\times 6 = 288 runs\n\\therefore Sum of the runs scored in last 4 matches = 456 - 288 = 168 runs\n\\therefore Average score in last 4 matches = \\frac{168}{4} = 42 runs",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45.6 \\times 10 = 456",
+        "48 \\times 6 = 288",
+        "456 - 288 = 168",
+        "\\frac{168}{4} = 42"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 13",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Sum of 5 consecutive even numbers starting with 2 = 2 + 4 + 6 + 8 + 10 = 30\nAverage = \\frac{30}{5} = 6",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 + 4 + 6 + 8 + 10 = 30",
+        "\\text{Average} = \\frac{30}{5} = 6"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 14",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Total sum of 7 months expenditure = 7 \\times 800 = ₹ 5600\nTotal sum of 5 months expenditure = 5 \\times 900 = ₹ 4500\n\\therefore Average expenditure = \\frac{5600 + 4500}{12} = \\frac{10100}{12} = \\frac{2525}{3} = ₹ 841\\frac{2}{3}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 \\times 800 = 5600",
+        "5 \\times 900 = 4500",
+        "\\text{Average expenditure} = \\frac{5600 + 4500}{12} = \\frac{10100}{12} = \\frac{2525}{3} = 841\\frac{2}{3}"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 15",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Total students in class I to V = 29 \\times 5 = 145\nTotal students in class I to III = 31 \\times 3 = 93\nTotal students in class IV to V = 145 - 93 = 52\n\\therefore Average of class IV and V = \\frac{52}{2} = 26",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "29 \\times 5 = 145",
+        "31 \\times 3 = 93",
+        "145 - 93 = 52",
+        "\\frac{52}{2} = 26"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 16",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "\\because Sum of all natural numbers from 521 to 525 = 521 + 522 + 523 + 524 + 525 = 2615\nTherefore, average of all natural numbers from 521 to 525 = \\frac{2615}{5} = 523",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "521 + 522 + 523 + 524 + 525 = 2615",
+        "\\frac{2615}{5} = 523"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 17",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The average of first 9 prime numbers = \\frac{2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23}{9} = \\frac{100}{9} = 11\\frac{1}{9}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23}{9} = \\frac{100}{9} = 11\\frac{1}{9}"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 18",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "\\because Sum of first 6 even numbers = 2 + 4 + 6 + 8 + 10 + 12 = 42\nTherefore, average of first 6 even numbers = \\frac{42}{6} = 7\n\nAlternate Method:\nAverage of first 6 even number = n + 1 = 6 + 1 = 7",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 + 4 + 6 + 8 + 10 + 12 = 42",
+        "\\frac{42}{6} = 7",
+        "n + 1 = 6 + 1 = 7"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 19",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "\\because Sum of first 10 natural numbers = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55\nTherefore, average of first 10 natural numbers = \\frac{55}{10} = 5.5\n\nAlternate Method:\nAverage of first 10 natural numbers = \\frac{n+1}{2} = \\frac{10+1}{2} = \\frac{11}{2} = 5.5",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55",
+        "\\frac{55}{10} = 5.5",
+        "\\frac{n+1}{2} = \\frac{10+1}{2} = \\frac{11}{2} = 5.5"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 20",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Required average = \\frac{3 + 6 + 9 + 12 + 15}{5} = \\frac{45}{5} = 9",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3 + 6 + 9 + 12 + 15}{5} = \\frac{45}{5} = 9"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 21",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Let the average age of 25 boys be x and the age of new boy be y.\nThen, total age of 25 boys = 25x\nWhen a new boy takes place of a 20 yr old boy,\n25x - 20 + y = 25\\left(x - \\frac{6}{12}\\right)\n\\Rightarrow 25x - 20 + y = 25x - 12.5\n\\Rightarrow y = 20 - 12.5\n\\therefore y = 7.5 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "25x",
+        "25x - 20 + y = 25\\left(x - \\frac{6}{12}\\right)",
+        "25x - 20 + y = 25x - 12.5",
+        "y = 20 - 12.5",
+        "y = 7.5"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for question 22",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Total age of the boys of a class = 14 \\times 30 = 420 yr",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "14 \\times 30 = 420"
+      ]
+    }
+  ]
+}

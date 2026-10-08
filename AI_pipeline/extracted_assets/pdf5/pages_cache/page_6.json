@@ -1,0 +1,234 @@
+{
+  "page_number": 6,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_6.png",
+  "page_type": "questions",
+  "raw_text": "Section 2 Arithmetic Ability Test\nDirection (Q. No. 41) For every question, four probable answers as (a), (b), (c) and (d) are given. Only one out of these is correct. Choose the correct answer and darken the circle in the OMR answer sheet against the number corresponding to the question.\n\n41. The school result for three years is shown in the bar chart. What is the percent increase in 2022 compared to 2020?\n90%\n70%\n50%\n2020 2021 2022\n(a) 90%\n(b) 40%\n(c) 20%\n(d) 50%\n\n42. If an angle is 20° more than its complement, then the measure of the angle is\n(a) 100\n(b) 45°\n(c) 55°\n(d) 35°\n\n43. A 600 m long train at a speed of 60 km/h passes through a platform 1400 m long. The time taken by the train to pass through the platform is\n(a) 1 min\n(b) 2 min\n(c) 3 min\n(d) 5 min\n\n44. The sum of five numbers is 255. If the sum of the first three numbers is 126 and the sum of the last three numbers is 177, then the third number is\n(a) 47\n(b) 48\n(c) 50\n(d) 51\n\n45. By selling a watch for ₹ 1440 a man loses ₹ 160. At what price should he sell it in order to gain ₹ 240?\n(a) ₹ 1821\n(b) ₹ 1800\n(c) ₹ 1840\n(d) ₹ 1880\n\n46. The salary of a worker is first increased by 1/20 of his salary and then next year it is decreased by 1/20 of his salary. What is the change in his salary, if the original salary was ₹ 4000?\n(a) No change\n(b) ₹ 100 decrease\n(c) ₹ 10 increase\n(d) ₹ 10 decrease\n\n47. Three-fourths of one-fifth of a number is 60. The number is\n(a) 300\n(b) 400\n(c) 450\n(d) 1200\n\n48. 15/240 expressed in decimals is\n(a) 0.0562\n(b) 0.0652\n(c) 0.6250\n(d) 0.0625\n\n49. Seven equal packets of biscuits have a total weight of 5 kg 628 g. The weight of one packet is\n(a) 840 g\n(b) 804 g\n(c) 84 g\n(d) 814 g\n\n50. The difference of two numbers is 1/9 of their sum. If their sum is 45, then the lowest common multiple of the two numbers is\n(a) 225\n(b) 200\n(c) 150\n(d) 100\n\n51. The sum of the two digits of a 2-digit number is 14 and the difference of the two digits is 2. The product of the two digits is\n(a) 56\n(b) 48\n(c) 45\n(d) 36\n\n52. The product (1 + 1/2)(1 + 1/3)(1 + 1/4)(1 + 1/5)......(1 + 1/150) is\n(a) 65 1/2\n(b) 50 1/2\n(c) 105\n(d) 75 1/2",
+  "math_latex": [
+    "20^\\circ",
+    "45^\\circ",
+    "55^\\circ",
+    "35^\\circ",
+    "\\frac{1}{20}",
+    "\\frac{1}{9}",
+    "\\left(1+\\frac{1}{2}\\right)\\left(1+\\frac{1}{3}\\right)\\left(1+\\frac{1}{4}\\right)\\left(1+\\frac{1}{5}\\right)......\\left(1+\\frac{1}{150}\\right)",
+    "65\\frac{1}{2}",
+    "50\\frac{1}{2}",
+    "75\\frac{1}{2}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p6_d1",
+      "bounding_box_norm": [
+        235,
+        185,
+        375,
+        415
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "41",
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar chart with y-axis marked 50%, 70%, 90% and x-axis showing years 2020, 2021, and 2022. The bar for 2020 reaches 50%, 2021 reaches 70%, and 2022 reaches 90%."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "41",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The school result for three years is shown in the bar chart. What is the percent increase in 2022 compared to 2020?",
+      "options": {
+        "a": "90%",
+        "b": "40%",
+        "c": "20%",
+        "d": "50%"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p6_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "If an angle is $20^\\circ$ more than its complement, then the measure of the angle is",
+      "options": {
+        "a": "100",
+        "b": "$45^\\circ$",
+        "c": "$55^\\circ$",
+        "d": "$35^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20^\\circ",
+        "45^\\circ",
+        "55^\\circ",
+        "35^\\circ"
+      ]
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "A 600 m long train at a speed of 60 km/h passes through a platform 1400 m long. The time taken by the train to pass through the platform is",
+      "options": {
+        "a": "1 min",
+        "b": "2 min",
+        "c": "3 min",
+        "d": "5 min"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The sum of five numbers is 255. If the sum of the first three numbers is 126 and the sum of the last three numbers is 177, then the third number is",
+      "options": {
+        "a": "47",
+        "b": "48",
+        "c": "50",
+        "d": "51"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "By selling a watch for ₹ 1440 a man loses ₹ 160. At what price should he sell it in order to gain ₹ 240?",
+      "options": {
+        "a": "₹ 1821",
+        "b": "₹ 1800",
+        "c": "₹ 1840",
+        "d": "₹ 1880"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The salary of a worker is first increased by $\\frac{1}{20}$ of his salary and then next year it is decreased by $\\frac{1}{20}$ of his salary. What is the change in his salary, if the original salary was ₹ 4000?",
+      "options": {
+        "a": "No change",
+        "b": "₹ 100 decrease",
+        "c": "₹ 10 increase",
+        "d": "₹ 10 decrease"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{20}"
+      ]
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "Three-fourths of one-fifth of a number is 60. The number is",
+      "options": {
+        "a": "300",
+        "b": "400",
+        "c": "450",
+        "d": "1200"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "$\\frac{15}{240}$ expressed in decimals is",
+      "options": {
+        "a": "0.0562",
+        "b": "0.0652",
+        "c": "0.6250",
+        "d": "0.0625"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{15}{240}"
+      ]
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "Seven equal packets of biscuits have a total weight of 5 kg 628 g. The weight of one packet is",
+      "options": {
+        "a": "840 g",
+        "b": "804 g",
+        "c": "84 g",
+        "d": "814 g"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The difference of two numbers is $\\frac{1}{9}$ of their sum. If their sum is 45, then the lowest common multiple of the two numbers is",
+      "options": {
+        "a": "225",
+        "b": "200",
+        "c": "150",
+        "d": "100"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{9}"
+      ]
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The sum of the two digits of a 2-digit number is 14 and the difference of the two digits is 2. The product of the two digits is",
+      "options": {
+        "a": "56",
+        "b": "48",
+        "c": "45",
+        "d": "36"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": "Arithmetic Ability Test",
+      "question_text": "The product $\\left(1+\\frac{1}{2}\\right)\\left(1+\\frac{1}{3}\\right)\\left(1+\\frac{1}{4}\\right)\\left(1+\\frac{1}{5}\\right)......\\left(1+\\frac{1}{150}\\right)$ is",
+      "options": {
+        "a": "$65\\frac{1}{2}$",
+        "b": "$50\\frac{1}{2}$",
+        "c": "105",
+        "d": "$75\\frac{1}{2}$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\left(1+\\frac{1}{2}\\right)\\left(1+\\frac{1}{3}\\right)\\left(1+\\frac{1}{4}\\right)\\left(1+\\frac{1}{5}\\right)......\\left(1+\\frac{1}{150}\\right)",
+        "65\\frac{1}{2}",
+        "50\\frac{1}{2}",
+        "75\\frac{1}{2}"
+      ]
+    }
+  ]
+}

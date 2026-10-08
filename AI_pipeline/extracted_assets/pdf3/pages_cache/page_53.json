@@ -1,0 +1,202 @@
+{
+  "page_number": 53,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_53.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 98\n\nWater Image\n\nThe reflection of an object into water is called its water image. It is obtained by inverting an object vertically, i.e., upside down.\nLet us consider an example\nReal Image\nTop\nLHS RHS\nBottom\nWater Source\nTop\nLHS RHS\nBottom\nWater Image\n\nDirection (Ex. No. 7) In each of the following questions, find the water image of the set of letters and/or digits given in the question figure out of the four answer choices (a), (b), (c) and (d).\n\nEx. 7 MOTIVE\n(a) WOTIAE (b) MOLIAE (c) WOLIAE (d) MOLIVE\n\nSol. (c) The given word's reflection would be seen in water as\nMOTIVE\n------\nWOLIAE\n\nFigure Completion\n\nFigure completion is a process to find out the missing part of an incomplete figure to complete it, generally 1/4th part of the figure and a candidate is asked to find the missing part from the given option figures.\n\nEx. 8 Which answer figure will complete the pattern in the question figure?\nQuestion Figure Answer Figures\n(a) (b) (c) (d)\nSol. (d) Clearly, option (d) figure will complete the pattern of the given figure.\n\nFormation of Figures\n\nIn this type, two sets of figures are provided namely question figure and answer figures. A candidate is asked to select the answer figure, which includes the components from which the question figure is formed.\n\nEx. 9 In each of the following questions, find the figure from the given options (a), (b), (c) and (d) that can from the question figure.\nQuestion Figure\nAnswer Figures\n(a) (b) (c) (d)\n\nSol. (a) The question figure can be formed by joining the pieces given in option (a).\n\nEmbedded Figures\n\nWhen a simple figure is hidden in a complex figure, such figure is called embedded figure. Usually one question figure with four answer figure are given, out of these answer figure, that figure has to be chosen in which the question figure is hiddens or which is itself embedded in the question figure.\n\nEx. 10 Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\nSol. (c) Clearly, question figure is embedded in answer figure (c), as shown below.",
+  "math_latex": [
+    "\\frac{1}{4}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p53_d1",
+      "bounding_box_norm": [
+        178,
+        171,
+        373,
+        401
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Diagram demonstrating water image concept showing 'Real Image' with top, bottom, LHS, RHS, mirrored across 'Water Source' to form 'Water Image'."
+    },
+    {
+      "diagram_id": "p53_d2",
+      "bounding_box_norm": [
+        708,
+        83,
+        762,
+        163
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 8",
+      "diagram_type": "grid",
+      "visual_description": "A 2x2 grid where three quadrants contain triangular pattern elements and the bottom-left quadrant has a question mark ('?')."
+    },
+    {
+      "diagram_id": "p53_d3",
+      "bounding_box_norm": [
+        708,
+        221,
+        752,
+        477
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 8",
+      "diagram_type": "grid",
+      "visual_description": "Four options (a), (b), (c), (d) containing 1/4th pattern squares with different orientations of triangles to complete the grid."
+    },
+    {
+      "diagram_id": "p53_d4",
+      "bounding_box_norm": [
+        238,
+        549,
+        283,
+        611
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 9",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure containing a box with two circles and a triangle inside."
+    },
+    {
+      "diagram_id": "p53_d5",
+      "bounding_box_norm": [
+        310,
+        549,
+        351,
+        808
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 9",
+      "diagram_type": "geometry",
+      "visual_description": "Four option boxes (a), (b), (c), (d) showing various separated geometrical shapes (circles, triangles, semicircles)."
+    },
+    {
+      "diagram_id": "p53_d6",
+      "bounding_box_norm": [
+        410,
+        650,
+        453,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 9",
+      "diagram_type": "illustration",
+      "visual_description": "An explanatory diagram showing how components 1, 2, 3, 4, 5 combine from answer choice (a) to form the question figure."
+    },
+    {
+      "diagram_id": "p53_d7",
+      "bounding_box_norm": [
+        629,
+        549,
+        674,
+        610
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 10",
+      "diagram_type": "geometry",
+      "visual_description": "A square containing a diagonal line and an inclined inner triangle/line segment."
+    },
+    {
+      "diagram_id": "p53_d8",
+      "bounding_box_norm": [
+        698,
+        549,
+        742,
+        804
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 10",
+      "diagram_type": "geometry",
+      "visual_description": "Four square options (a), (b), (c), (d) with different internal diagonal and line patterns."
+    },
+    {
+      "diagram_id": "p53_d9",
+      "bounding_box_norm": [
+        794,
+        723,
+        843,
+        786
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 10",
+      "diagram_type": "geometry",
+      "visual_description": "Explanation diagram highlighting the embedded target shape inside option (c)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 7",
+      "section_or_subject": "Water Image",
+      "question_text": "MOTIVE",
+      "options": {
+        "a": "WOTIAE",
+        "b": "MOLIAE",
+        "c": "WOLIAE",
+        "d": "MOLIVE"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "The given word's reflection would be seen in water as\nMOTIVE\n------\nWOLIAE",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 8",
+      "section_or_subject": "Figure Completion",
+      "question_text": "Which answer figure will complete the pattern in the question figure?",
+      "options": {
+        "a": "Option (a) pattern square",
+        "b": "Option (b) pattern square",
+        "c": "Option (c) pattern square",
+        "d": "Option (d) pattern square"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Clearly, option (d) figure will complete the pattern of the given figure.",
+      "associated_diagram_ids": [
+        "p53_d2",
+        "p53_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 9",
+      "section_or_subject": "Formation of Figures",
+      "question_text": "In each of the following questions, find the figure from the given options (a), (b), (c) and (d) that can from the question figure.",
+      "options": {
+        "a": "Option (a) set of components",
+        "b": "Option (b) set of components",
+        "c": "Option (c) set of components",
+        "d": "Option (d) set of components"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "The question figure can be formed by joining the pieces given in option (a).",
+      "associated_diagram_ids": [
+        "p53_d4",
+        "p53_d5",
+        "p53_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 10",
+      "section_or_subject": "Embedded Figures",
+      "question_text": "Question Figure",
+      "options": {
+        "a": "Option (a) complex figure",
+        "b": "Option (b) complex figure",
+        "c": "Option (c) complex figure",
+        "d": "Option (d) complex figure"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Clearly, question figure is embedded in answer figure (c), as shown below.",
+      "associated_diagram_ids": [
+        "p53_d7",
+        "p53_d8",
+        "p53_d9"
+      ],
+      "math_latex": []
+    }
+  ]
+}

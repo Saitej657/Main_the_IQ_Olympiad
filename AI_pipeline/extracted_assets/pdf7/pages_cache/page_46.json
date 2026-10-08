@@ -1,0 +1,194 @@
+{
+  "page_number": 46,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_46.png",
+  "page_type": "solutions",
+  "raw_text": "56 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n23. (a) By division method,\n18) 30 (1\n    18\n    12) 18 (1\n        12\n         6) 12 (2\n            12\n             x\n.. The greatest number is 6.\n\n24. (a) .. Other number = (HCF x LCM) / First number\n= (4 x 48) / 12 = 16\n\n25. (c) 36) 48 (1\n         36\n         12) 36 (3\n             36\n              x\n.. Greatest number is 12.\n\n26. (a) LCM of 16 and 18\n16 = 2 x 2 x 2 x 2\n18 = 2 x 3 x 3\nLCM = 2 x 2 x 2 x 2 x 3 x 3\n= 144\nOn dividing 1500 by 144, then the remainder is 60.\nHence, required number = 1500 - 60 = 1440\n\n27. (c)\n2 | 8, 12, 15\n2 | 4, 6, 15\n3 | 2, 3, 15\n  | 2, 1, 5\n.. LCM = 2 x 2 x 3 x 2 x 5 = 120\n.. To get remainder 3 in each case, the required number\n= 120 + 3 = 123\n\n28. (a)\n2 | 2, 3, 4, 5, 6, 7\n2 | 1, 3, 2, 5, 3, 7\n3 | 1, 3, 1, 5, 3, 7\n5 | 1, 1, 1, 5, 1, 7\n  | 1, 1, 1, 1, 1, 7\n.. LCM = 2 x 3 x 2 x 5 x 7 = 420\nSmallest 4-digit number = 1000\nNow, 420)1000(2\n     840\n     160\n.. Required number = 1000 + (420 - 160)\n= 1000 + 260 = 1260\n\n29. (a) Required number = HCF of (2112 - 4) and (2792 - 4)\n= HCF of 2108 and 2788\n2108) 2788 (1\n      2108\n       680) 2108 (3\n            2040\n              68) 680 (10\n                  680\n                    x\nHence, the required greatest number is 68.\n\n30. (c) LCM of 12, 18, 21 and 28 = 252\nSmallest 4-digit number = 1000\nSo, 252 )1000( 3\n    756\n    244\n.. The required number = 1000 + (252 - 244) + 3\n= 1000 + 8 + 3 = 1011\n\n31. (b)\n2 | 25, 40, 60\n2 | 25, 20, 30\n2 | 25, 10, 15\n3 | 25, 5, 15\n5 | 25, 5, 5\n  | 5, 1, 1\n.. LCM = 5 x 2 x 2 x 5 x 2 x 3 = 600\n.. Required number = 600 + 7 = 607\n\n32. (a) LCM of 10, 12, 16 and 18 = 720\nSmallest 5-digit number = 10000\nOn, dividing 10000 by 720, we get\n720)10000( 13\n    720\n   2800\n   2160\n    640\n.. Required number = 10000 + (720 - 640) + 27\n= 10000 + 80 + 27 = 10107\n\nJNV PYQs Section\n\n1. (b) Number divisible by 3, 4, 5 and 6 = LCM of 3, 4,\n5 and 6 = 60\n\n2. (d) Given, 2^2 x 3^3 x 5^5, 2^3 x 3^2 x 5^2 x 7\nand 2^4 x 3^4 x 5 x 7^2 x 13\n.. Required HCF = 2^2 x 3^2 x 5 = 180\n\n3. (b) First number = 72,\nSecond number = 180\nand HCF = 36\n.. Required LCM = (First number x Second number) / HCF\n= (72 x 180) / 36 = 360",
+  "math_latex": [
+    "\\text{Other number} = \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{4 \\times 48}{12} = 16",
+    "16 = 2 \\times 2 \\times 2 \\times 2",
+    "18 = 2 \\times 3 \\times 3",
+    "\\text{LCM} = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3 = 144",
+    "1500 - 60 = 1440",
+    "\\text{LCM} = 2 \\times 2 \\times 3 \\times 2 \\times 5 = 120",
+    "120 + 3 = 123",
+    "\\text{LCM} = 2 \\times 3 \\times 2 \\times 5 \\times 7 = 420",
+    "1000 + (420 - 160) = 1000 + 260 = 1260",
+    "\\text{HCF of } (2112 - 4) \\text{ and } (2792 - 4) = \\text{HCF of } 2108 \\text{ and } 2788",
+    "\\text{LCM of } 12, 18, 21 \\text{ and } 28 = 252",
+    "1000 + (252 - 244) + 3 = 1000 + 8 + 3 = 1011",
+    "\\text{LCM} = 5 \\times 2 \\times 2 \\times 5 \\times 2 \\times 3 = 600",
+    "600 + 7 = 607",
+    "\\text{LCM of } 10, 12, 16 \\text{ and } 18 = 720",
+    "10000 + (720 - 640) + 27 = 10000 + 80 + 27 = 10107",
+    "2^2 \\times 3^3 \\times 5^5",
+    "2^3 \\times 3^2 \\times 5^2 \\times 7",
+    "2^4 \\times 3^4 \\times 5 \\times 7^2 \\times 13",
+    "\\text{Required HCF} = 2^2 \\times 3^2 \\times 5 = 180",
+    "\\text{Required LCM} = \\frac{\\text{First number} \\times \\text{Second number}}{\\text{HCF}} = \\frac{72 \\times 180}{36} = 360"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "By division method,\n18) 30 (1\n    18\n    12) 18 (1\n        12\n         6) 12 (2\n            12\n             x\n\\therefore The greatest number is 6.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "\\because \\text{Other number} = \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{4 \\times 48}{12} = 16",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Other number} = \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{4 \\times 48}{12} = 16"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "36) 48 (1\n    36\n    12) 36 (3\n        36\n         x\n\\therefore Greatest number is 12.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "LCM of 16 and 18\n16 = 2 \\times 2 \\times 2 \\times 2\n18 = 2 \\times 3 \\times 3\nLCM = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3 = 144\nOn dividing 1500 by 144, then the remainder is 60.\nHence, required number = 1500 - 60 = 1440",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "16 = 2 \\times 2 \\times 2 \\times 2",
+        "18 = 2 \\times 3 \\times 3",
+        "\\text{LCM} = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3 = 144",
+        "1500 - 60 = 1440"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Division table:\n2 | 8, 12, 15\n2 | 4, 6, 15\n3 | 2, 3, 15\n  | 2, 1, 5\n\\therefore LCM = 2 \\times 2 \\times 3 \\times 2 \\times 5 = 120\n\\therefore To get remainder 3 in each case, the required number = 120 + 3 = 123",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = 2 \\times 2 \\times 3 \\times 2 \\times 5 = 120",
+        "120 + 3 = 123"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Division table:\n2 | 2, 3, 4, 5, 6, 7\n2 | 1, 3, 2, 5, 3, 7\n3 | 1, 3, 1, 5, 3, 7\n5 | 1, 1, 1, 5, 1, 7\n  | 1, 1, 1, 1, 1, 7\n\\therefore LCM = 2 \\times 3 \\times 2 \\times 5 \\times 7 = 420\nSmallest 4-digit number = 1000\nNow, 420)1000(2\n     840\n     160\n\\therefore Required number = 1000 + (420 - 160) = 1000 + 260 = 1260",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = 2 \\times 3 \\times 2 \\times 5 \\times 7 = 420",
+        "1000 + (420 - 160) = 1000 + 260 = 1260"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Required number = HCF of (2112 - 4) and (2792 - 4) = HCF of 2108 and 2788\n2108) 2788 (1\n      2108\n       680) 2108 (3\n            2040\n              68) 680 (10\n                  680\n                    x\nHence, the required greatest number is 68.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF of } (2112 - 4) \\text{ and } (2792 - 4) = \\text{HCF of } 2108 \\text{ and } 2788"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "LCM of 12, 18, 21 and 28 = 252\nSmallest 4-digit number = 1000\nSo, 252 )1000( 3\n    756\n    244\n\\therefore The required number = 1000 + (252 - 244) + 3 = 1000 + 8 + 3 = 1011",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of } 12, 18, 21 \\text{ and } 28 = 252",
+        "1000 + (252 - 244) + 3 = 1000 + 8 + 3 = 1011"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Division table:\n2 | 25, 40, 60\n2 | 25, 20, 30\n2 | 25, 10, 15\n3 | 25, 5, 15\n5 | 25, 5, 5\n  | 5, 1, 1\n\\therefore LCM = 5 \\times 2 \\times 2 \\times 5 \\times 2 \\times 3 = 600\n\\therefore Required number = 600 + 7 = 607",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = 5 \\times 2 \\times 2 \\times 5 \\times 2 \\times 3 = 600",
+        "600 + 7 = 607"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "LCM of 10, 12, 16 and 18 = 720\nSmallest 5-digit number = 10000\nOn, dividing 10000 by 720, we get\n720)10000( 13\n    720\n   2800\n   2160\n    640\n\\therefore Required number = 10000 + (720 - 640) + 27 = 10000 + 80 + 27 = 10107",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of } 10, 12, 16 \\text{ and } 18 = 720",
+        "10000 + (720 - 640) + 27 = 10000 + 80 + 27 = 10107"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Number divisible by 3, 4, 5 and 6 = LCM of 3, 4, 5 and 6 = 60",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Given, $2^2 \\times 3^3 \\times 5^5$, $2^3 \\times 3^2 \\times 5^2 \\times 7$ and $2^4 \\times 3^4 \\times 5 \\times 7^2 \\times 13$\n\\therefore Required HCF = $2^2 \\times 3^2 \\times 5 = 180$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2^2 \\times 3^3 \\times 5^5",
+        "2^3 \\times 3^2 \\times 5^2 \\times 7",
+        "2^4 \\times 3^4 \\times 5 \\times 7^2 \\times 13",
+        "\\text{Required HCF} = 2^2 \\times 3^2 \\times 5 = 180"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "First number = 72, Second number = 180 and HCF = 36\n\\therefore Required LCM = \\frac{\\text{First number} \\times \\text{Second number}}{\\text{HCF}} = \\frac{72 \\times 180}{36} = 360",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required LCM} = \\frac{\\text{First number} \\times \\text{Second number}}{\\text{HCF}} = \\frac{72 \\times 180}{36} = 360"
+      ]
+    }
+  ]
+}

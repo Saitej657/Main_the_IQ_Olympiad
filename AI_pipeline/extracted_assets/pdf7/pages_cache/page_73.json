@@ -1,0 +1,75 @@
+{
+  "page_number": 73,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_73.png",
+  "page_type": "mixed",
+  "raw_text": "Four Fundamental Operations on Whole Numbers 15\n\nDivisibility by 3\nIf the sum of the digits of a number is divisible by 3, then the number is also divisible by 3.\ne.g., 426\n4 + 2 + 6 = 12, which is divisible by 3.\nHence, 426 is divisible by 3.\n\nDivisibility by 4\nIf the last two digits of a number are zero or divisible by 4, then the number is divisible by 4.\ne.g., 324, 824, 5632, 3500, 4320 are divisible by 4.\n\nDivisibility by 5\nIf a number ends in 5 or 0, the number is divisible by 5.\ne.g., 1345\nAs, its last digit is 5, it is divisible by 5.\n\nDivisibility by 6\nA number is divisible by 6, when it is divisible by 2 as well as 3. This rule can be obtained from the fact that 2 and 3 are the two factors or submultiples of 6.\ne.g., 4554\nHere, as the last digit of the number is even, so it is divisibly by 2.\nAlso, the sum of digits = 4 + 5 + 5 + 4 = 18\nWhich is divisible by 3.\nSo, the number 4554 is divisible by 6.\n\nDivisibility by 8\nIf the last three digits of a number are zeros or divisible by 8, then the number is also divisible by 8.\ne.g., 3648\nSince, 648 is divisible by 8, 3648 is divisible by 8.\n\nDivisibility by 9\nIf the sum of all the digits of a number is divisible by 9, then the number is also divisible by 9.\ne.g., 39681 : 3 + 9 + 6 + 8 + 1 = 27 is divisible by 9.\nHence, the number is also divisible by 9.\n\nDivisibility by 10\nAny number which ends with zero is divisible by 10.\ne.g., The numbers 150, 540, 1860, 2210 etc. are divisible by 10.\n\nDivisibility by 11\nA number is divisible by 11 if the difference of sums of digits at even and odd places is 0 (zero) or a multiple of 11.\ne.g., 3245682 : Sum of digits at odd places = 3 + 4 + 6 + 2 = 15 and sum of digits at even places = 2 + 5 + 8 = 15\n∴ Difference = 15 - 15 = 0\nHence, the number is divisible by 11.\n\nRemember This !\n• If a number is made by writing a digit 6 times, then the number is divisible by 7, 11 and 13.\ne.g., 888888 is divisible by 7, 11 and 13.\n• If a number is made by writing a 2 digit number 3 times, then the number is divisible by 7 and 13.\ne.g., 939393 is divisible by both 7 and 13.\n• If a number is made by repeating a 3 digit number 2 times, then the number is divisible by 7, 11 and 13.\n13. e.g., 973973 is divisible by 7, 11 and 13.\n\nEx. 1 85536 is divisible by which number, without actual division?\n(a) 5 (b) 3 (c) 7 (d) 13\nSol. (b) Sum of the digits = 8 + 5 + 5 + 3 + 6 = 27\nAs 27 is divisible by 3, so the given number 85536 is divisible by 3.\n\nOther Important Formulae\n• Dividend = Divisor × Quotient + Remainder\n• Divisor = (Dividend - Remainder) / Quotient\n\nEx. 2 On dividing 18270 by a certain number, the quotient is 186 and the remainder is 42. Find the divisor.\n(a) 48 (b) 79 (c) 98 (d) 108\nSol. (c) Divisor = (Dividend - Remainder) / Quotient\n= (18270 - 42) / 186 = 18228 / 186 = 98\nSo, divisor is 98.\n\nEx. 3 What least number should be added to the least number of four digits, so that the resulting number is exactly divisible by 89?\n(a) 68 (b) 64 (c) 51 (d) 52\nSol. (a) Least number of four digits = 1000\n89 ) 1000 ( 11\n89\n---\n110\n89\n---\n21\n∴ Required number = 89 - 21 = 68",
+  "math_latex": [
+    "4 + 2 + 6 = 12",
+    "4 + 5 + 5 + 4 = 18",
+    "3 + 9 + 6 + 8 + 1 = 27",
+    "3 + 4 + 6 + 2 = 15",
+    "2 + 5 + 8 = 15",
+    "15 - 15 = 0",
+    "8 + 5 + 5 + 3 + 6 = 27",
+    "\\text{Dividend} = \\text{Divisor} \\times \\text{Quotient} + \\text{Remainder}",
+    "\\text{Divisor} = \\frac{\\text{Dividend} - \\text{Remainder}}{\\text{Quotient}}",
+    "\\text{Divisor} = \\frac{18270 - 42}{186} = \\frac{18228}{186} = 98",
+    "89 - 21 = 68"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Four Fundamental Operations on Whole Numbers",
+      "question_text": "85536 is divisible by which number, without actual division?",
+      "options": {
+        "a": "5",
+        "b": "3",
+        "c": "7",
+        "d": "13"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) Sum of the digits = 8 + 5 + 5 + 3 + 6 = 27\nAs 27 is divisible by 3, so the given number 85536 is divisible by 3.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 + 5 + 5 + 3 + 6 = 27"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Four Fundamental Operations on Whole Numbers",
+      "question_text": "On dividing 18270 by a certain number, the quotient is 186 and the remainder is 42. Find the divisor.",
+      "options": {
+        "a": "48",
+        "b": "79",
+        "c": "98",
+        "d": "108"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) Divisor = \\frac{\\text{Dividend} - \\text{Remainder}}{\\text{Quotient}} = \\frac{18270 - 42}{186} = \\frac{18228}{186} = 98\nSo, divisor is 98.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Divisor} = \\frac{\\text{Dividend} - \\text{Remainder}}{\\text{Quotient}}",
+        "\\frac{18270 - 42}{186} = \\frac{18228}{186} = 98"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Four Fundamental Operations on Whole Numbers",
+      "question_text": "What least number should be added to the least number of four digits, so that the resulting number is exactly divisible by 89?",
+      "options": {
+        "a": "68",
+        "b": "64",
+        "c": "51",
+        "d": "52"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) Least number of four digits = 1000\nWhen 1000 is divided by 89, the quotient is 11 and remainder is 21.\n∴ Required number = 89 - 21 = 68",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "89 - 21 = 68"
+      ]
+    }
+  ]
+}

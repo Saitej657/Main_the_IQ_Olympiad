@@ -1,0 +1,359 @@
+{
+  "page_number": 7,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_7.png",
+  "page_type": "questions",
+  "raw_text": "Practice Exercise\n\n1. Find the average of 10, 9, 8, 7 and 6.\n(a) 6\n(b) 7\n(c) 8\n(d) 9\n\n2. The heights of 5 students are 140, 135, 142, 138, 140. Their average height is\n(a) 136\n(b) 138\n(c) 139\n(d) 140\n\n3. Marks obtained by 10 students are 23, 25, 37, 36, 27, 28, 29, 34, 36, 38. The average marks are\n(a) 30\n(b) 30.3\n(c) 31\n(d) 31.3\n\n4. Average of 8, 6, 0, 9 and 7 is\n(a) 6\n(b) 8\n(c) 3\n(d) 5\n\n5. Find the average of 1/2, 1/4, 1/6, 1/8.\n(a) 0.26\n(b) 4.17\n(c) 4.18\n(d) 4.19\n\n6. The lengths (in m) of 5 pieces of a string are 5, 5.2, 6.3, 7.2, 6.3. The average length (in m) of a piece is\n(a) 5.8\n(b) 6.0\n(c) 6.1\n(d) 6.2\n\n7. The average of 4, 5, 3.5, 7.5, 9.5 and 6.5 is\n(a) 6.0\n(b) 5.2\n(c) 5.5\n(d) 5.0\n\n8. Average of 2 numbers is 17. If one number is 21, find the other number.\n(a) 7\n(b) 8\n(c) 12\n(d) 13\n\n9. The average age of a group of 5 boys is 15 yr. If an other boy of 15 yr joins them, find the average of the whole group.\n(a) 14 yr\n(b) 16 yr\n(c) 17 yr\n(d) 15 yr\n\n10. The average of 3 numbers is 24. If one of the numbers is 18 and the other is 29, find the third number.\n(a) 24\n(b) 25\n(c) 26\n(d) 27\n\n11. In a family consisting of 3 persons father, mother and the eldest son earn ₹ 4000, ₹ 3000 and ₹ 4400 per month. What is the average monthly income of a family member?\n(a) ₹ 1260\n(b) ₹ 1600\n(c) ₹ 1140\n(d) ₹ 3800\n\n12. Average score in 10 matches of a cricket player was 45.6 runs. If the average score in first 6 matches was 48 runs, find the average score in last 4 matches.\n(a) 42 runs\n(b) 44 runs\n(c) 46 runs\n(d) 48 runs\n\n13. The average of 5 consecutive even numbers, starting with 2 is\n(a) 4\n(b) 6\n(c) 7\n(d) 5\n\n14. The average expenditure of a man for first 7 months is ₹ 800 and for the next 5 months is ₹ 900. Find his average monthly expenditure.\n(a) ₹ 600\n(b) ₹ 700\n(c) ₹ 800\n(d) ₹ 841 2/3\n\n15. Average of class I to class V is 29. Average of class I to class III is 31. Average of class IV to class V is\n(a) 25\n(b) 26\n(c) 27\n(d) 28\n\n16. The average of all natural numbers from 521 and 525, is\n(a) 525\n(b) 251\n(c) 526\n(d) 523\n\n17. The average of first 9 prime numbers is\n(a) 9\n(b) 11\n(c) 11 2/9\n(d) 11 1/9\n\n18. The average of first 6 even numbers is\n(a) 7\n(b) 6\n(c) 8\n(d) 5\n\n19. Find the average of first 10 natural numbers.\n(a) 5\n(b) 5.5\n(c) 4.5\n(d) 6\n\n20. Find the average of first 5 multiples of 3.\n(a) 45\n(b) 9\n(c) 10\n(d) 15\n\n21. The average age of 25 boys in a class decreases by 6 months when a new boy takes the place of a 20 yr old boy. Find the age of new boy.\n(a) 7 yr\n(b) 7.5 yr\n(c) 8 yr\n(d) 8.5 yr\n\n22. The average age of 30 boys of a class is equal to 14 yr. When the age of the class teacher is included the average becomes 15 yr. The age of the class teacher is\n(a) 40 yr\n(b) 42 yr\n(c) 48 yr\n(d) 45 yr",
+  "math_latex": [
+    "\\frac{1}{2}",
+    "\\frac{1}{4}",
+    "\\frac{1}{6}",
+    "\\frac{1}{8}",
+    "841\\frac{2}{3}",
+    "11\\frac{2}{9}",
+    "11\\frac{1}{9}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "Find the average of 10, 9, 8, 7 and 6.",
+      "options": {
+        "a": "6",
+        "b": "7",
+        "c": "8",
+        "d": "9"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "The heights of 5 students are 140, 135, 142, 138, 140. Their average height is",
+      "options": {
+        "a": "136",
+        "b": "138",
+        "c": "139",
+        "d": "140"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "Marks obtained by 10 students are 23, 25, 37, 36, 27, 28, 29, 34, 36, 38. The average marks are",
+      "options": {
+        "a": "30",
+        "b": "30.3",
+        "c": "31",
+        "d": "31.3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "Average of 8, 6, 0, 9 and 7 is",
+      "options": {
+        "a": "6",
+        "b": "8",
+        "c": "3",
+        "d": "5"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "Find the average of $\\frac{1}{2}, \\frac{1}{4}, \\frac{1}{6}, \\frac{1}{8}$.",
+      "options": {
+        "a": "0.26",
+        "b": "4.17",
+        "c": "4.18",
+        "d": "4.19"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{2}",
+        "\\frac{1}{4}",
+        "\\frac{1}{6}",
+        "\\frac{1}{8}"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "The lengths (in m) of 5 pieces of a string are 5, 5.2, 6.3, 7.2, 6.3. The average length (in m) of a piece is",
+      "options": {
+        "a": "5.8",
+        "b": "6.0",
+        "c": "6.1",
+        "d": "6.2"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "The average of 4, 5, 3.5, 7.5, 9.5 and 6.5 is",
+      "options": {
+        "a": "6.0",
+        "b": "5.2",
+        "c": "5.5",
+        "d": "5.0"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "Average of 2 numbers is 17. If one number is 21, find the other number.",
+      "options": {
+        "a": "7",
+        "b": "8",
+        "c": "12",
+        "d": "13"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "The average age of a group of 5 boys is 15 yr. If an other boy of 15 yr joins them, find the average of the whole group.",
+      "options": {
+        "a": "14 yr",
+        "b": "16 yr",
+        "c": "17 yr",
+        "d": "15 yr"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "The average of 3 numbers is 24. If one of the numbers is 18 and the other is 29, find the third number.",
+      "options": {
+        "a": "24",
+        "b": "25",
+        "c": "26",
+        "d": "27"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "In a family consisting of 3 persons father, mother and the eldest son earn ₹ 4000, ₹ 3000 and ₹ 4400 per month. What is the average monthly income of a family member?",
+      "options": {
+        "a": "₹ 1260",
+        "b": "₹ 1600",
+        "c": "₹ 1140",
+        "d": "₹ 3800"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "Average score in 10 matches of a cricket player was 45.6 runs. If the average score in first 6 matches was 48 runs, find the average score in last 4 matches.",
+      "options": {
+        "a": "42 runs",
+        "b": "44 runs",
+        "c": "46 runs",
+        "d": "48 runs"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "The average of 5 consecutive even numbers, starting with 2 is",
+      "options": {
+        "a": "4",
+        "b": "6",
+        "c": "7",
+        "d": "5"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "The average expenditure of a man for first 7 months is ₹ 800 and for the next 5 months is ₹ 900. Find his average monthly expenditure.",
+      "options": {
+        "a": "₹ 600",
+        "b": "₹ 700",
+        "c": "₹ 800",
+        "d": "₹ $841\\frac{2}{3}$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "841\\frac{2}{3}"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "Average of class I to class V is 29. Average of class I to class III is 31. Average of class IV to class V is",
+      "options": {
+        "a": "25",
+        "b": "26",
+        "c": "27",
+        "d": "28"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "The average of all natural numbers from 521 and 525, is",
+      "options": {
+        "a": "525",
+        "b": "251",
+        "c": "526",
+        "d": "523"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "The average of first 9 prime numbers is",
+      "options": {
+        "a": "9",
+        "b": "11",
+        "c": "$11\\frac{2}{9}$",
+        "d": "$11\\frac{1}{9}$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "11\\frac{2}{9}",
+        "11\\frac{1}{9}"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "The average of first 6 even numbers is",
+      "options": {
+        "a": "7",
+        "b": "6",
+        "c": "8",
+        "d": "5"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "Find the average of first 10 natural numbers.",
+      "options": {
+        "a": "5",
+        "b": "5.5",
+        "c": "4.5",
+        "d": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "Find the average of first 5 multiples of 3.",
+      "options": {
+        "a": "45",
+        "b": "9",
+        "c": "10",
+        "d": "15"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "The average age of 25 boys in a class decreases by 6 months when a new boy takes the place of a 20 yr old boy. Find the age of new boy.",
+      "options": {
+        "a": "7 yr",
+        "b": "7.5 yr",
+        "c": "8 yr",
+        "d": "8.5 yr"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "The average age of 30 boys of a class is equal to 14 yr. When the age of the class teacher is included the average becomes 15 yr. The age of the class teacher is",
+      "options": {
+        "a": "40 yr",
+        "b": "42 yr",
+        "c": "48 yr",
+        "d": "45 yr"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

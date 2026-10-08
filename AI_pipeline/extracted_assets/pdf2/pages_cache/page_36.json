@@ -1,0 +1,117 @@
+{
+  "page_number": 36,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_36.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 66\n\nRelative Speed\n• When two bodies A and B are moving with x km/h and y km/h respectively, then the relative speed of two bodies is\n(i) (x + y) km/h [If they are moving in opposite direction]\n(ii) (x - y) km/h [If they are moving in same direction]\n\nEx. 4 Two cyclists start at the same time from opposite ends of a 200 km long straight road. One cyclist travels at the speed of 20km/h and the other at the speed of 30 km/h. How long will they take to meet?\n(a) 5h\n(b) 10h\n(c) 4h\n(d) 7 h\nSol. (c) Relative speed = 20 + 30 = 50 km/h\nSo, required time = 200 / 50 = 4h\n\nTrain\nProblems based on train involve the application of concepts of time, speed and distance along with some other formulae.\n\nToppers Tips\n■ If a train crosses a man or a pole or any other stationary object, whose length is negligible as compared to train, then the distance travelled by the train is equal to its length. [Distance travelled by train = Length of the train]\n■ If a train crosses a tunnel or a bridge, then the distance travelled by the train is equal to the sum of length of the tunnel or bridge and its length.\n[Distance travelled by train = Length of train + Length of bridge/tunnel]\n\nEx. 5 A 270 m long goods train is running with speed of 40.5 km/h. How much time will it take to cross a tree?\n(a) 12 sec\n(b) 15 sec\n(c) 24 sec\n(d) 13 sec\nSol. (c) Speed of the train = 40.5 km/h = (40.5 × 5 / 18) m/s = 45 / 4 m/s\nLength of the train = 270 m\n∴ Time taken by the train = Distance / Speed = 270 / (45 / 4) = 24 sec\n\nEx. 6 A train is running at 36 km/h. If it crosses a pole in 25 sec. Find its length.\n(a) 300 m\n(b) 240 m\n(c) 500 m\n(d) 250 m\nSol. (d) Speed = 36 km/h = (36 × 5 / 18) = 10m/s\nTime taken by the train to cross a pole = 25 sec\n∴ Length of the train = (Speed × Time) = (10 × 25) = 250 m\nHence, the length of the train is 250 m.\n\nCheck Points\nDirections (Q. Nos. 1 - 4) In each of the following questions, find the value of a, b, c, d, e, f, g and h.\n1. John travels 300 km in 3 h.\nSpeed = [ a ] Distance = [ b ] Time = [ c ]\nSpeed = [ d ] ÷ [ e ] = [ f ] m/s\n2. Samantha runs at a speed of 15 km/h for 2 h and 30 min.\nSpeed = [ a ] Distance = [ b ] Time = [ c ]\nDistance = [ d ] × [ e ] = [ f ] m\n3. Jeanette rows at an average speed of 2 m/s. How long does it take her to row 1.5 km?\nSpeed = [ a ] Distance = [ b ] Time = [ c ]\nTime = [ d ] ÷ [ e ] = [ f ] h [ g ] min [ h ] s\n4. A plane flies 800 km/h for 9 h.\nSpeed = [ a ] Distance = [ b ] Time = [ c ]\nDistance = [ d ] × [ e ] = [ f ] km\n\nAnswers\n1. a = 100 km/h, b = 300 km, c = 3 h, d = 300, e = 3, f = 250/9 m/s\n2. a = 15 km/h, b = 37.5 km, c = 2 h 30 min, d = 15 km/h, e = 2 h 30 min, f = 37.5 km\n3. a = 2 m/s, b = 1.5 km, c = 12 min 30 sec, d = 1500 m, e = 2 m/sec, f = 0, g = 12, h = 30\n4. a = 800 km/h, b = 7200 km, c = 9 h, d = 800, e = 9, f = 7200 km",
+  "math_latex": [
+    "(x + y) \\text{ km/h}",
+    "(x - y) \\text{ km/h}",
+    "20 + 30 = 50 \\text{ km/h}",
+    "\\frac{200}{50} = 4 \\text{h}",
+    "40.5 \\text{ km/h} = \\left(40.5 \\times \\frac{5}{18}\\right) \\text{ m/s} = \\frac{45}{4} \\text{ m/s}",
+    "\\text{Time taken by the train} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{270}{45/4} = 24 \\text{ sec}",
+    "36 \\text{ km/h} = \\left(36 \\times \\frac{5}{18}\\right) = 10 \\text{ m/s}",
+    "\\text{Length of the train} = (\\text{Speed} \\times \\text{Time}) = (10 \\times 25) = 250 \\text{ m}",
+    "f = \\frac{250}{9} \\text{ m/s}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Two cyclists start at the same time from opposite ends of a 200 km long straight road. One cyclist travels at the speed of 20km/h and the other at the speed of 30 km/h. How long will they take to meet?",
+      "options": {
+        "(a)": "5h",
+        "(b)": "10h",
+        "(c)": "4h",
+        "(d)": "7 h"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Relative speed = 20 + 30 = 50 km/h\nSo, required time = \\frac{200}{50} = 4\\text{h}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20 + 30 = 50 \\text{ km/h}",
+        "\\frac{200}{50} = 4 \\text{h}"
+      ]
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Mathematics",
+      "question_text": "A 270 m long goods train is running with speed of 40.5 km/h. How much time will it take to cross a tree?",
+      "options": {
+        "(a)": "12 sec",
+        "(b)": "15 sec",
+        "(c)": "24 sec",
+        "(d)": "13 sec"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Speed of the train = 40.5 km/h = \\left(40.5 \\times \\frac{5}{18}\\right) \\text{ m/s} = \\frac{45}{4} \\text{ m/s}\nLength of the train = 270 m\n\\therefore \\text{Time taken by the train} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{270}{45/4} = 24 \\text{ sec}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "40.5 \\text{ km/h} = \\left(40.5 \\times \\frac{5}{18}\\right) \\text{ m/s} = \\frac{45}{4} \\text{ m/s}",
+        "\\text{Time taken by the train} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{270}{45/4} = 24 \\text{ sec}"
+      ]
+    },
+    {
+      "item_number": "Ex. 6",
+      "section_or_subject": "Mathematics",
+      "question_text": "A train is running at 36 km/h. If it crosses a pole in 25 sec. Find its length.",
+      "options": {
+        "(a)": "300 m",
+        "(b)": "240 m",
+        "(c)": "500 m",
+        "(d)": "250 m"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Speed = 36 km/h = \\left(36 \\times \\frac{5}{18}\\right) = 10 \\text{ m/s}\nTime taken by the train to cross a pole = 25 sec\n\\therefore \\text{Length of the train} = (\\text{Speed} \\times \\text{Time}) = (10 \\times 25) = 250 \\text{ m}\nHence, the length of the train is 250 m.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "36 \\text{ km/h} = \\left(36 \\times \\frac{5}{18}\\right) = 10 \\text{ m/s}",
+        "\\text{Length of the train} = (\\text{Speed} \\times \\text{Time}) = (10 \\times 25) = 250 \\text{ m}"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "John travels 300 km in 3 h.\nSpeed = [ a ] Distance = [ b ] Time = [ c ]\nSpeed = [ d ] ÷ [ e ] = [ f ] m/s",
+      "options": null,
+      "correct_answer": null,
+      "solution_or_explanation": "a = 100 km/h, b = 300 km, c = 3 h, d = 300, e = 3, f = 250/9 m/s",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "f = \\frac{250}{9} \\text{ m/s}"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Samantha runs at a speed of 15 km/h for 2 h and 30 min.\nSpeed = [ a ] Distance = [ b ] Time = [ c ]\nDistance = [ d ] × [ e ] = [ f ] m",
+      "options": null,
+      "correct_answer": null,
+      "solution_or_explanation": "a = 15 km/h, b = 37.5 km, c = 2 h 30 min, d = 15 km/h, e = 2 h 30 min, f = 37.5 km",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Jeanette rows at an average speed of 2 m/s. How long does it take her to row 1.5 km?\nSpeed = [ a ] Distance = [ b ] Time = [ c ]\nTime = [ d ] ÷ [ e ] = [ f ] h [ g ] min [ h ] s",
+      "options": null,
+      "correct_answer": null,
+      "solution_or_explanation": "a = 2 m/s, b = 1.5 km, c = 12 min 30 sec, d = 1500 m, e = 2 m/sec, f = 0, g = 12, h = 30",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "A plane flies 800 km/h for 9 h.\nSpeed = [ a ] Distance = [ b ] Time = [ c ]\nDistance = [ d ] × [ e ] = [ f ] km",
+      "options": null,
+      "correct_answer": null,
+      "solution_or_explanation": "a = 800 km/h, b = 7200 km, c = 9 h, d = 800, e = 9, f = 7200 km",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

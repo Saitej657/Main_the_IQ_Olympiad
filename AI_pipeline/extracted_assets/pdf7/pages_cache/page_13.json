@@ -1,0 +1,62 @@
+{
+  "page_number": 13,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_13.png",
+  "page_type": "mixed",
+  "raw_text": "Profit and Loss\nJNV Syllabus | Profit or Gain | Loss\n\nTo understand the concept of profit and loss, students must be aware about the following terms and formulae.\n\nCost Price (CP) The price at which a person buys an article is called the Cost Price (CP) of the article.\nSelling Price (SP) The price at which an article is sold, is called the Selling Price (SP) of the article.\nMarked Price (MP) The list price of an article is the price which is marked on the article.\n\nProfit or Gain [here, SP > CP]\nWhen an article is sold at a price more than its cost price, then profit or gain is earned.\nProfit or Gain = SP - CP\n\nLoss [Here, CP > SP]\nWhen an article is sold at a price lower than its cost price, then loss is incurred.\nLoss = CP - SP\n\nEx. 1 Ranu buys a toy for ₹ 150 and sells it for ₹ 165. Find her profit (in ₹)\n(a) 15\n(b) 20\n(c) 35\n(d) 40\n\nSol. (a) Here, CP = ₹ 150\nSP = ₹ 165\nAs, SP > CP, so there will be a profit.\nProfit amount = SP - CP = 165 - 150 = ₹ 15\n\nEx. 2 Yash purchased a saree for ₹ 2000 and sells it for ₹ 1500. Find his loss (in ₹)\n(a) ₹ 525\n(b) ₹ 200\n(c) ₹ 400\n(d) ₹ 500\n\nSol. (d) Cost price (CP) = ₹ 2000\nSelling price (SP) = ₹ 1500\nAs, CP > SP, so there will be a loss.\nLoss amount = CP - SP = 2000 - 1500 = ₹ 500\n\nRemember This !\n• If there are any overhead expenses i.e., rent, transportation, repair cost, etc, then that expenses will be added in the cost price of an item.\n• There will be neither profit nor loss if an item is sold at the same price at which it was purchased.",
+  "math_latex": [
+    "\\text{SP} > \\text{CP}",
+    "\\text{Profit or Gain} = \\text{SP} - \\text{CP}",
+    "\\text{CP} > \\text{SP}",
+    "\\text{Loss} = \\text{CP} - \\text{SP}",
+    "\\text{CP} = \\text{₹ } 150",
+    "\\text{SP} = \\text{₹ } 165",
+    "\\text{Profit amount} = \\text{SP} - \\text{CP} = 165 - 150 = \\text{₹ } 15",
+    "\\text{Cost price (CP)} = \\text{₹ } 2000",
+    "\\text{Selling price (SP)} = \\text{₹ } 1500",
+    "\\text{Loss amount} = \\text{CP} - \\text{SP} = 2000 - 1500 = \\text{₹ } 500"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Ranu buys a toy for ₹ 150 and sells it for ₹ 165. Find her profit (in ₹)",
+      "options": {
+        "a": "15",
+        "b": "20",
+        "c": "35",
+        "d": "40"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Here, CP = ₹ 150\nSP = ₹ 165\nAs, SP > CP, so there will be a profit.\nProfit amount = SP - CP = 165 - 150 = ₹ 15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{CP} = \\text{₹ } 150",
+        "\\text{SP} = \\text{₹ } 165",
+        "\\text{SP} > \\text{CP}",
+        "\\text{Profit amount} = \\text{SP} - \\text{CP} = 165 - 150 = \\text{₹ } 15"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Yash purchased a saree for ₹ 2000 and sells it for ₹ 1500. Find his loss (in ₹)",
+      "options": {
+        "a": "₹ 525",
+        "b": "₹ 200",
+        "c": "₹ 400",
+        "d": "₹ 500"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Cost price (CP) = ₹ 2000\nSelling price (SP) = ₹ 1500\nAs, CP > SP, so there will be a loss.\nLoss amount = CP - SP = 2000 - 1500 = ₹ 500",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Cost price (CP)} = \\text{₹ } 2000",
+        "\\text{Selling price (SP)} = \\text{₹ } 1500",
+        "\\text{CP} > \\text{SP}",
+        "\\text{Loss amount} = \\text{CP} - \\text{SP} = 2000 - 1500 = \\text{₹ } 500"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "page_number": 16,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_16.png",
+  "page_type": "solutions",
+  "raw_text": "26. (b) According to the question,\nA's father (+)\nFather -> Cousin (+) -> D (-)\nA\nC (-)\n[+ -> Male, - -> Female]\nClearly, D is the sister of C.\n\n27. (c) According to the question,\nMarried Couple\nFather (+) <--> Woman (-)\nReena\n[+ -> Male, - -> Female]\nClearly, woman is the mother of Reena.\n\n28. (b) According to the question,\nBrother (+)\nBrother (+) <--> Brother (+)\nUncle (mama)\nMother (-)\nBrother (+)\n[+ -> Male, - -> Female]\nUncle (Mama)\nBoy (+)\nSo, the woman is the mother of the boy.\n\n29. (a) According to the question,\nFather (+)\nMarried Couple\nAbhishek (+) <--> Abhishek's Wife (-)\n[+ -> Male, - -> Female]\nDaughter\nGirl (-)\nClearly, Abhishek's wife is the mother of the girl.\n\n30. (d) According to the question,\nIn a joint family, there are father, mother, 3 married sons and one unmarried daughter.\nOf the sons, two have 2 daughters each and one has a son.\n[+ -> Male, - -> Female]\nMarried Couple\nFather (+) <--> Mother (-)\nSon (+) <--> Wife (-) ; Son (+) <--> Wife (-) ; Son (+) <--> Wife (-) ; Daughter (-)\nDaughter (-) , Daughter (-) ; Daughter (-) , Daughter (-) ; Son (+)\nSo, clearly there are 9 female members in the family.\n\nSol. (Q. Nos. 31-33) According to the question,\nAmit (+)\nSon\nRahul (+) -- Sister --> Sarika (-) -- Brother --> Rana (+) -- Sister --> Supriya (-)\nChildren\nSonu (+) , Jayati (-)\nUncle\n\n31. (a) Rahul has only one nephew, Sonu.\n32. (a) Supriya is the sister of Sarika.\n33. (b) Rana is the brother of Sarika.\n\n34. (d) According to the question,\nMrs. (-) Dixit <==> Husband (+) -- Sister (-) --> Brother (+) (Man)\nBrother-in-law\nHence, the man is 'brother-in-law' of Mrs. Dixit.\n\n35. (c) According to the question,\nKavinder\nDaughter\nNikita -- Sister --> Jyoti <== Couple ==> Mukesh (+)\nMother\nAmit (+) -- Brother --> Sonia -- Brother --> Satish (+)\n∴ Satish is the grandson of Kavinder.\n\n36. (a) According to the question,\nMan's father (+)\nSon\nMan (+)\nSon\nMan's son (Photograph) (+)\nClearly, it is the photo of his son.\n\n37. (a) According to the question,\nA (-) -- Sisters --> B (-)\nDaughter -> Sister -> D (-) -- Brother --> C (+)\nBy diagram, B is the aunt of C.\n\n38. (c) According to the question,\nMan's father\nOnly son\nMan\nFather\nWoman\nClearly, the man is the father of the woman.",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p16_d1",
+      "bounding_box_norm": [
+        120,
+        130,
+        180,
+        400
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "illustration",
+      "visual_description": "Blood relation flowchart showing relationship between A's father, A, C, and D."
+    },
+    {
+      "diagram_id": "p16_d2",
+      "bounding_box_norm": [
+        230,
+        160,
+        290,
+        380
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "illustration",
+      "visual_description": "Blood relation diagram showing Father, Woman (married couple), and Reena."
+    },
+    {
+      "diagram_id": "p16_d3",
+      "bounding_box_norm": [
+        345,
+        180,
+        475,
+        385
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "illustration",
+      "visual_description": "Blood relation tree diagram connecting Boy, Brother, Mother, and Uncle."
+    },
+    {
+      "diagram_id": "p16_d4",
+      "bounding_box_norm": [
+        530,
+        140,
+        620,
+        440
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "illustration",
+      "visual_description": "Blood relation diagram depicting Father, Abhishek and Wife (Married Couple), and Girl (Daughter)."
+    },
+    {
+      "diagram_id": "p16_d5",
+      "bounding_box_norm": [
+        720,
+        100,
+        835,
+        525
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree structure with Father, Mother, 3 Sons, 3 Wives, Daughter, and Grandchildren (4 Daughters, 1 Son)."
+    },
+    {
+      "diagram_id": "p16_d6",
+      "bounding_box_norm": [
+        95,
+        550,
+        200,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31-33",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree diagram for questions 31-33 featuring Amit, Rahul, Sarika, Rana, Supriya, Sonu, and Jayati."
+    },
+    {
+      "diagram_id": "p16_d7",
+      "bounding_box_norm": [
+        275,
+        535,
+        325,
+        960
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "illustration",
+      "visual_description": "Flowchart showing Mrs. Dixit, Husband, Sister, and Brother (Man) with gender annotations."
+    },
+    {
+      "diagram_id": "p16_d8",
+      "bounding_box_norm": [
+        365,
+        590,
+        465,
+        905
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree showing Kavinder, Nikita, Jyoti, Mukesh, Amit, Sonia, and Satish."
+    },
+    {
+      "diagram_id": "p16_d9",
+      "bounding_box_norm": [
+        505,
+        680,
+        600,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "illustration",
+      "visual_description": "Vertical generational chain showing Man's father -> Man -> Man's son."
+    },
+    {
+      "diagram_id": "p16_d10",
+      "bounding_box_norm": [
+        640,
+        665,
+        705,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "Flowchart showing sisters A and B, Daughter, Sister D, and Brother C."
+    },
+    {
+      "diagram_id": "p16_d11",
+      "bounding_box_norm": [
+        745,
+        700,
+        835,
+        860
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Flowchart showing Man's father -> Only son (Man) -> Woman."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "26",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "According to the question,\nA's father (+)\nFather -> Cousin (+) -> D (-)\nA\nC (-)\nClearly, D is the sister of C.",
+      "associated_diagram_ids": [
+        "p16_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\nMarried Couple: Father (+) <--> Woman (-)\nReena\nClearly, woman is the mother of Reena.",
+      "associated_diagram_ids": [
+        "p16_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "According to the question,\nBrother (+) <--> Brother (+)\nBrother (+) <--> Mother (-)\nBrother (+) <--> Uncle (mama)\nBoy (+)\nSo, the woman is the mother of the boy.",
+      "associated_diagram_ids": [
+        "p16_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question,\nFather (+) -> Married Couple (Abhishek (+) <--> Abhishek's Wife (-)) -> Girl (-) / Daughter\nClearly, Abhishek's wife is the mother of the girl.",
+      "associated_diagram_ids": [
+        "p16_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question,\nIn a joint family, there are father, mother, 3 married sons and one unmarried daughter.\nOf the sons, two have 2 daughters each and one has a son.\nSo, clearly there are 9 female members in the family.",
+      "associated_diagram_ids": [
+        "p16_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Rahul has only one nephew, Sonu.",
+      "associated_diagram_ids": [
+        "p16_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Supriya is the sister of Sarika.",
+      "associated_diagram_ids": [
+        "p16_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Rana is the brother of Sarika.",
+      "associated_diagram_ids": [
+        "p16_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question,\nMrs. (-) Dixit <==> Husband (+) -> Sister (-) -> Brother (+) (Man)\nHence, the man is 'brother-in-law' of Mrs. Dixit.",
+      "associated_diagram_ids": [
+        "p16_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\nKavinder -> Daughter -> Nikita -> Sister -> Jyoti <== Couple ==> Mukesh (+)\nJyoti -> Mother -> Amit (+) -> Brother -> Sonia -> Brother -> Satish (+)\n∴ Satish is the grandson of Kavinder.",
+      "associated_diagram_ids": [
+        "p16_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question,\nMan's father (+) -> Son -> Man (+) -> Son -> Man's son (Photograph) (+)\nClearly, it is the photo of his son.",
+      "associated_diagram_ids": [
+        "p16_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question,\nA (-) -- Sisters --> B (-)\nDaughter -> Sister -> D (-) -- Brother --> C (+)\nBy diagram, B is the aunt of C.",
+      "associated_diagram_ids": [
+        "p16_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "General Intelligence",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\nMan's father -> Only son -> Man -> Father -> Woman\nClearly, the man is the father of the woman.",
+      "associated_diagram_ids": [
+        "p16_d11"
+      ],
+      "math_latex": []
+    }
+  ]
+}

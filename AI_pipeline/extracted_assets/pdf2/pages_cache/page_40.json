@@ -1,0 +1,119 @@
+{
+  "page_number": 40,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_40.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 12 Linear Equation in One Variable\n\nEquations\n• An equation is a mathematical statement that shows the equality of two expressions.\n• It typically contains an unknown value represented by a variable.\n• Linear equations are equations in which the highest power of the variable is 1.\n\nLinear Equation in One Variable\n• A linear equation in one variable is an equation that can be written in the form ax + b = c where a is coefficients and 'b', and 'c' are constants (numbers).\n• 'x' is the variable, and it appears only to the power of 1.\n\nOperation  equality sign\nCoefficient  5 x + 8 = 193\nVariable  Constant\n\nSteps to Solve Linear Equations\nStep 1. Separate the variable Move all terms containing the variable to one side of the equation and constants to the other side.\nStep 2. Simplify both sides Combine like terms and simplify each side of the equation.\nStep 3. Solve for the variable Use the properties of equality to isolate the variable on one side of the equation.\nStep 4. Check Your solution Substitute the found value back into the original equation to ensure it satisfies the equation.\n\nEx. 1 Find the value of x.\n3x + 15 = 27\n(a) 3 (b) 4\n(c) 5 (d) 6\nSol. (b) Substract 15 from both sides\n⇒ 3x + 15 - 15 = 27 - 15 ⇒ 3x = 12\nDivide both sides by 3 ⇒ 3x/3 = 12/3\n∴ x = 4\n\nEx. 7 Find the value of x.\n4x/5 + 6 = 10\n(a) 5 (b) 6\n(c) 7 (d) 8\nSol. (a) Substract '6' from both sides\n4x/5 = 10 - 6\n∴ 4x/5 = 4 ⇒ x = (5 × 4)/4 ⇒ x = 5\n\nCheck Points\n1. Match the following.\nEquation I | | Value of x\n(a) 2x + 5 = 25 | (V) | 18.3\n(b) (2x + 5)/(3x + 7) = 3/5 | (W) | 10\n(c) 0.16(5x - 2) = 0.4x + 7 | (X) | -4\n\nAnswers\n1. (a) → (W)\n(b) → (X)\n(c) → (V)",
+  "math_latex": [
+    "ax + b = c",
+    "5x + 8 = 193",
+    "3x + 15 = 27",
+    "3x + 15 - 15 = 27 - 15 \\Rightarrow 3x = 12",
+    "\\frac{3x}{3} = \\frac{12}{3}",
+    "x = 4",
+    "\\frac{4x}{5} + 6 = 10",
+    "\\frac{4x}{5} = 10 - 6",
+    "\\frac{4x}{5} = 4 \\Rightarrow x = \\frac{5 \\times 4}{4} \\Rightarrow x = 5",
+    "2x + 5 = 25",
+    "\\frac{2x + 5}{3x + 7} = \\frac{3}{5}",
+    "0.16(5x - 2) = 0.4x + 7"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Equation I",
+        "",
+        "Value of x"
+      ],
+      "rows": [
+        [
+          "(a) 2x + 5 = 25",
+          "(V)",
+          "18.3"
+        ],
+        [
+          "(b) \\frac{2x + 5}{3x + 7} = \\frac{3}{5}",
+          "(W)",
+          "10"
+        ],
+        [
+          "(c) 0.16(5x - 2) = 0.4x + 7",
+          "(X)",
+          "-4"
+        ]
+      ],
+      "markdown": "| Equation I | | Value of x |\n|---|---|---|\n| (a) $2x + 5 = 25$ | (V) | 18.3 |\n| (b) $\\frac{2x + 5}{3x + 7} = \\frac{3}{5}$ | (W) | 10 |\n| (c) $0.16(5x - 2) = 0.4x + 7$ | (X) | -4 |",
+      "caption": null
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p40_d1",
+      "bounding_box_norm": [
+        548,
+        150,
+        615,
+        426
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "An annotated algebraic equation '5x + 8 = 193'. Arrows point from labels to parts of the equation: 'Coefficient' points to 5, 'Variable' points to x, 'Operation' points to +, 'equality sign' points to =, and 'Constant' points to 8 and 193."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of $x$.\n$$3x + 15 = 27$$",
+      "options": {
+        "(a)": "3",
+        "(b)": "4",
+        "(c)": "5",
+        "(d)": "6"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Substract 15 from both sides\n$$\\Rightarrow 3x + 15 - 15 = 27 - 15 \\Rightarrow 3x = 12$$\nDivide both sides by 3 $\\Rightarrow \\frac{3x}{3} = \\frac{12}{3}$\n$$\\therefore x = 4$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3x + 15 = 27",
+        "3x + 15 - 15 = 27 - 15 \\Rightarrow 3x = 12",
+        "\\frac{3x}{3} = \\frac{12}{3}",
+        "x = 4"
+      ]
+    },
+    {
+      "item_number": "Ex. 7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of $x$.\n$$\\frac{4x}{5} + 6 = 10$$",
+      "options": {
+        "(a)": "5",
+        "(b)": "6",
+        "(c)": "7",
+        "(d)": "8"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Substract '6' from both sides\n$$\\frac{4x}{5} = 10 - 6$$\n$$\\therefore \\frac{4x}{5} = 4 \\Rightarrow x = \\frac{5 \\times 4}{4} \\Rightarrow x = 5$$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{4x}{5} + 6 = 10",
+        "\\frac{4x}{5} = 10 - 6",
+        "\\frac{4x}{5} = 4 \\Rightarrow x = \\frac{5 \\times 4}{4} \\Rightarrow x = 5"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Match the following.",
+      "options": null,
+      "correct_answer": "(a) → (W), (b) → (X), (c) → (V)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2x + 5 = 25",
+        "\\frac{2x + 5}{3x + 7} = \\frac{3}{5}",
+        "0.16(5x - 2) = 0.4x + 7"
+      ]
+    }
+  ]
+}

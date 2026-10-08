@@ -1,0 +1,188 @@
+{
+  "page_number": 43,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_43.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 74\n\nRelation between Two Angles\nComplementary Angles\nIf the sum of two angles is 90°, is called complementary angles.\n\\theta_1 + \\theta_2 = 90^\n\nSupplementary Angles\nIf sum of two angles is 180°, is called supplementary angle.\n\\theta_1 + \\theta_2 = 180^\n\nVertically Opposite Angles\nWhen two lines intersect each other, then angles formed by them is known as vertically opposite angles. Vertically opposite angles are equal.\n\\angle 1 = \\angle 3\n\\angle 2 = \\angle 4\n\nParallel Lines\nLines which do not intersect each other are known as parallel lines. Distance between two parallel lines always remains constant.\n\nTransversal Line\nA line which cuts any two or more than two lines.\nIf a transversal line cuts two parallel lines, then\n1. Alternate angles are equal.\n\\angle 4 = \\angle 5\n\\angle 3 = \\angle 6\n2. Corresponding angles are equal.\n\\angle 1 = \\angle 6\n\\angle 2 = \\angle 5\n\\angle 4 = \\angle 7\n\\angle 3 = \\angle 8\n3. Interior angles on the same side of transversal are supplementary.\n\\angle 4 + \\angle 6 = 180^\n\\Rightarrow \\angle 3 + \\angle 5 = 180^\n\nEx. 1 An angle \\theta is one-fourth of its supplementary angle. What is the measure of the angle \\theta^\n(a) 36°\n(b) 50°\n(c) 54°\n(d) 40°\n\nSol. (a) If the sum of two angles is 180°, the angles are said to be supplementary.\n\\therefore The supplementary angle of \\theta = (180^\n - \\theta)\nGiven that, \\theta = \\frac{1}{4}(180^\n - \\theta) \\Rightarrow 4\\theta = 180^\n - \\theta\n\\Rightarrow 5\\theta = 180^\n\n\\therefore \\theta = \\frac{180^\n}{5} = 36^\n\nEx. 2 In the figure given below, LOM is a straight line. What is the value of x?\n(a) 60°\n(b) 50°\n(c) 40°\n(d) 45°\nSol. (a) From the given figure,\n\\angle LOQ + \\angle QOP + \\angle POM = 180^\n (straight line)\n\\therefore (x + 20^\n) + 50^\n + (x - 10^\n) = 180^\n\n\\Rightarrow 2x + 60 = 180^\n\n\\Rightarrow 2x = 120^\n\n\\Rightarrow x = 60^\n\nTriangle\nFigure which is surrounded by three sides is called a triangle. There are three sides and three angles in a triangle.\n• Sum of three angles of a triangle is 180°.\n\\angle A + \\angle B + \\angle C = 180^\n\n• Sum of any two sides of a triangle is greater than the third side.\n• Difference of any two sides of a triangle must be less than the third side.\n\nTypes on the Basis of Sides\n(i) Scalene Triangle A triangle having all sides of different length is called scalene triangle.\nAB \\neq BC \\neq CA\n(ii) Isosceles Triangle A triangle having any two sides equal and angles opposite to equal sides are also equal.\nAC = CB\n\\angle CAB = \\angle CBA",
+  "math_latex": [
+    "\\theta_1 + \\theta_2 = 90^\\circ",
+    "\\theta_1 + \\theta_2 = 180^\\circ",
+    "\\angle 1 = \\angle 3",
+    "\\angle 2 = \\angle 4",
+    "\\angle 4 = \\angle 5",
+    "\\angle 3 = \\angle 6",
+    "\\angle 1 = \\angle 6",
+    "\\angle 2 = \\angle 5",
+    "\\angle 4 = \\angle 7",
+    "\\angle 3 = \\angle 8",
+    "\\angle 4 + \\angle 6 = 180^\\circ",
+    "\\angle 3 + \\angle 5 = 180^\\circ",
+    "\\theta = \\frac{1}{4}(180^\\circ - \\theta)",
+    "4\\theta = 180^\\circ - \\theta",
+    "5\\theta = 180^\\circ",
+    "\\theta = \\frac{180^\\circ}{5} = 36^\\circ",
+    "\\angle LOQ + \\angle QOP + \\angle POM = 180^\\circ",
+    "(x + 20^\\circ) + 50^\\circ + (x - 10^\\circ) = 180^\\circ",
+    "2x + 60 = 180^\\circ",
+    "2x = 120^\\circ",
+    "x = 60^\\circ",
+    "\\angle A + \\angle B + \\angle C = 180^\\circ",
+    "AB \\neq BC \\neq CA",
+    "AC = CB",
+    "\\angle CAB = \\angle CBA"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p43_d1",
+      "bounding_box_norm": [
+        160,
+        230,
+        225,
+        320
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Complementary angles diagram showing two adjacent angles theta_1 and theta_2 making a right angle."
+    },
+    {
+      "diagram_id": "p43_d2",
+      "bounding_box_norm": [
+        268,
+        415,
+        308,
+        495
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Supplementary angles diagram showing two adjacent angles theta_1 and theta_2 on a straight line."
+    },
+    {
+      "diagram_id": "p43_d3",
+      "bounding_box_norm": [
+        347,
+        417,
+        413,
+        498
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Vertically opposite angles formed by two intersecting lines, labeled 1, 2, 3, and 4."
+    },
+    {
+      "diagram_id": "p43_d4",
+      "bounding_box_norm": [
+        583,
+        375,
+        652,
+        502
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Two parallel horizontal lines intersected by a transversal line, forming 8 labeled angles (1 to 8)."
+    },
+    {
+      "diagram_id": "p43_d5",
+      "bounding_box_norm": [
+        239,
+        650,
+        335,
+        825
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 2",
+      "diagram_type": "geometry",
+      "visual_description": "Straight line LOM with rays OQ and OP. Angle LOQ is (x + 20) degrees, angle QOP is 50 degrees, and angle POM is (x - 10) degrees."
+    },
+    {
+      "diagram_id": "p43_d6",
+      "bounding_box_norm": [
+        483,
+        843,
+        550,
+        968
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "General triangle ABC with vertices labeled A, B, C."
+    },
+    {
+      "diagram_id": "p43_d7",
+      "bounding_box_norm": [
+        665,
+        836,
+        727,
+        968
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Scalene triangle ABC with vertices A, B, C."
+    },
+    {
+      "diagram_id": "p43_d8",
+      "bounding_box_norm": [
+        743,
+        860,
+        807,
+        970
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Isosceles triangle ABC with sides AC and CB marked as equal."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "An angle $\\theta$ is one-fourth of its supplementary angle. What is the measure of the angle $\\theta^\\circ$?",
+      "options": {
+        "a": "36°",
+        "b": "50°",
+        "c": "54°",
+        "d": "40°"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "If the sum of two angles is 180°, the angles are said to be supplementary.\n\\therefore \\text{The supplementary angle of } \\theta = (180^\\circ - \\theta)\nGiven that, \\theta = \\frac{1}{4}(180^\\circ - \\theta) \\Rightarrow 4\\theta = 180^\\circ - \\theta\n\\Rightarrow 5\\theta = 180^\\circ\n\\therefore \\theta = \\frac{180^\\circ}{5} = 36^\\circ",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\theta",
+        "\\theta^\\circ",
+        "180^\\circ - \\theta",
+        "\\theta = \\frac{1}{4}(180^\\circ - \\theta)",
+        "4\\theta = 180^\\circ - \\theta",
+        "5\\theta = 180^\\circ",
+        "\\theta = \\frac{180^\\circ}{5} = 36^\\circ"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Mathematics",
+      "question_text": "In the figure given below, LOM is a straight line. What is the value of x?",
+      "options": {
+        "a": "60°",
+        "b": "50°",
+        "c": "40°",
+        "d": "45°"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "From the given figure,\n\\angle LOQ + \\angle QOP + \\angle POM = 180^\\circ \\text{ (straight line)}\n\\therefore (x + 20^\\circ) + 50^\\circ + (x - 10^\\circ) = 180^\\circ\n\\Rightarrow 2x + 60 = 180^\\circ\n\\Rightarrow 2x = 120^\\circ\n\\Rightarrow x = 60^\\circ",
+      "associated_diagram_ids": [
+        "p43_d5"
+      ],
+      "math_latex": [
+        "\\angle LOQ + \\angle QOP + \\angle POM = 180^\\circ",
+        "(x + 20^\\circ) + 50^\\circ + (x - 10^\\circ) = 180^\\circ",
+        "2x + 60 = 180^\\circ",
+        "2x = 120^\\circ",
+        "x = 60^\\circ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3224 @@
+{
+  "paper_id": "19cac42596b84c4cb73ef70b",
+  "title": "THE IQ OLYMPIAD — Cognitive Mathematics Assessment (Set 2)",
+  "target_audience": "Classes 7–12",
+  "total_questions": 50,
+  "total_marks": 100,
+  "duration_minutes": 90,
+  "marks_per_question": 2,
+  "questions": [
+    {
+      "question_id": "THINK_001_s2",
+      "section": "THINK",
+      "cognitive_skill": "Number Theory & Modular Deduction",
+      "construction_type": "Deductive Logic",
+      "difficulty": "hard",
+      "question": "A positive integer N leaves a remainder of 3 when divided by 5, a remainder of 4 when divided by 6, and a remainder of 6 when divided by 7. What is the smallest possible value of N?",
+      "options": {
+        "A": "212",
+        "B": "208",
+        "C": "206",
+        "D": "418"
+      },
+      "correct_answer": "B",
+      "verification": "1. N = 5 * k + 3 => N + 2 = 5 * (k + 1), so (N + 2) is divisible by 5.\n2. N = 6 * m + 4 => N + 2 = 6 * (m + 1), so (N + 2) is divisible by 6.\n3. N = 7 * p + 6 => N + 2 = 7 * (p + 1), so (N + 2) is divisible by 7.\n4. Thus (N + 2) is a common multiple of 5, 6, and 7.\n5. Smallest positive common multiple = LCM(5, 6, 7) = 5 * 6 * 7 = 210.\n6. So N + 2 = 210 => N = 208.\n7. Verification: 208 = 5 * 41 + 3; 208 = 6 * 34 + 4; 208 = 7 * 29 + 6.\n8. Hence, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 1,
+      "topic": "System of Divisibility & Remainder Deductions",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:01:14.301671+00:00",
+      "text": "A positive integer N leaves a remainder of 3 when divided by 5, a remainder of 4 when divided by 6, and a remainder of 6 when divided by 7. What is the smallest possible value of N?",
+      "questionText": "A positive integer N leaves a remainder of 3 when divided by 5, a remainder of 4 when divided by 6, and a remainder of 6 when divided by 7. What is the smallest possible value of N?",
+      "explanation": "1. N = 5 * k + 3 => N + 2 = 5 * (k + 1), so (N + 2) is divisible by 5.\n2. N = 6 * m + 4 => N + 2 = 6 * (m + 1), so (N + 2) is divisible by 6.\n3. N = 7 * p + 6 => N + 2 = 7 * (p + 1), so (N + 2) is divisible by 7.\n4. Thus (N + 2) is a common multiple of 5, 6, and 7.\n5. Smallest positive common multiple = LCM(5, 6, 7) = 5 * 6 * 7 = 210.\n6. So N + 2 = 210 => N = 208.\n7. Verification: 208 = 5 * 41 + 3; 208 = 6 * 34 + 4; 208 = 7 * 29 + 6.\n8. Hence, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "THINK_002_s2",
+      "section": "THINK",
+      "cognitive_skill": "Rate & Ratio Deduction",
+      "construction_type": "Multi-step Word Problem",
+      "difficulty": "medium",
+      "question": "Diya has a water tank with two inlet pipes, P and Q, and one outlet pipe R.\n- Pipe P alone fills the empty tank in 6 hours.\n- Pipe Q alone fills the empty tank in 12 hours.\n- Pipe R alone empties the full tank in 8 hours.\nIf all three pipes are opened simultaneously when the tank is empty, how many hours will it take to fill the tank completely?",
+      "options": {
+        "A": "6 hours",
+        "B": "10 hours",
+        "C": "8 hours",
+        "D": "12 hours"
+      },
+      "correct_answer": "C",
+      "verification": "1. Assume tank capacity = LCM(6, 12, 8) = 24 units.\n2. Rate of P = 24 / 6 = +4 units/hour.\n3. Rate of Q = 24 / 12 = +2 units/hour.\n4. Rate of R = -24 / 8 = -3 units/hour.\n5. Combined net rate = 4 + 2 - 3 = +3 units/hour.\n6. Time required to fill 24 units = 24 / 3 = 8 hours.\n7. Hence, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 2,
+      "topic": "Constant Rate Filling & Drainage",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:01:14.301610+00:00",
+      "text": "Diya has a water tank with two inlet pipes, P and Q, and one outlet pipe R.\n- Pipe P alone fills the empty tank in 6 hours.\n- Pipe Q alone fills the empty tank in 12 hours.\n- Pipe R alone empties the full tank in 8 hours.\nIf all three pipes are opened simultaneously when the tank is empty, how many hours will it take to fill the tank completely?",
+      "questionText": "Diya has a water tank with two inlet pipes, P and Q, and one outlet pipe R.\n- Pipe P alone fills the empty tank in 6 hours.\n- Pipe Q alone fills the empty tank in 12 hours.\n- Pipe R alone empties the full tank in 8 hours.\nIf all three pipes are opened simultaneously when the tank is empty, how many hours will it take to fill the tank completely?",
+      "explanation": "1. Assume tank capacity = LCM(6, 12, 8) = 24 units.\n2. Rate of P = 24 / 6 = +4 units/hour.\n3. Rate of Q = 24 / 12 = +2 units/hour.\n4. Rate of R = -24 / 8 = -3 units/hour.\n5. Combined net rate = 4 + 2 - 3 = +3 units/hour.\n6. Time required to fill 24 units = 24 / 3 = 8 hours.\n7. Hence, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "THINK_003_s2",
+      "section": "THINK",
+      "cognitive_skill": "Logical Transitivity & Relative Ordering",
+      "construction_type": "Logic Puzzle",
+      "difficulty": "easy",
+      "question": "Five friends — Kavya, Sunita, Kabir, Dev, and Meera — compare their heights:\n1. Kavya is taller than Sunita but shorter than Dev.\n2. Kabir is taller than Dev.\n3. Meera is shorter than Sunita.\nIf they stand in a line ordered from shortest to tallest, who is in the middle (3rd position)?",
+      "options": {
+        "A": "Kavya",
+        "B": "Sunita",
+        "C": "Dev",
+        "D": "Kabir"
+      },
+      "correct_answer": "A",
+      "verification": "1. From statement 1: Dev > Kavya > Sunita.\n2. From statement 2: Kabir > Dev. Combining gives Kabir > Dev > Kavya > Sunita.\n3. From statement 3: Sunita > Meera. Combining gives Kabir > Dev > Kavya > Sunita > Meera.\n4. Ordering from shortest to tallest: 1st: Meera, 2nd: Sunita, 3rd: Kavya, 4th: Dev, 5th: Kabir.\n5. The 3rd person (middle) is Kavya.\n6. Hence, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 3,
+      "topic": "Transitive Height Orderings & Relative Positions",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:01:14.301572+00:00",
+      "text": "Five friends — Kavya, Sunita, Kabir, Dev, and Meera — compare their heights:\n1. Kavya is taller than Sunita but shorter than Dev.\n2. Kabir is taller than Dev.\n3. Meera is shorter than Sunita.\nIf they stand in a line ordered from shortest to tallest, who is in the middle (3rd position)?",
+      "questionText": "Five friends — Kavya, Sunita, Kabir, Dev, and Meera — compare their heights:\n1. Kavya is taller than Sunita but shorter than Dev.\n2. Kabir is taller than Dev.\n3. Meera is shorter than Sunita.\nIf they stand in a line ordered from shortest to tallest, who is in the middle (3rd position)?",
+      "explanation": "1. From statement 1: Dev > Kavya > Sunita.\n2. From statement 2: Kabir > Dev. Combining gives Kabir > Dev > Kavya > Sunita.\n3. From statement 3: Sunita > Meera. Combining gives Kabir > Dev > Kavya > Sunita > Meera.\n4. Ordering from shortest to tallest: 1st: Meera, 2nd: Sunita, 3rd: Kavya, 4th: Dev, 5th: Kabir.\n5. The 3rd person (middle) is Kavya.\n6. Hence, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "THINK_004_s2",
+      "section": "THINK",
+      "cognitive_skill": "Algebraic Parity & Divisibility Reasoning",
+      "construction_type": "Abstract Algebraic Logic",
+      "difficulty": "hard",
+      "question": "For any three consecutive integers n, (n + 1), and (n + 2), consider the expression E(n) = n * (n + 1) * (n + 2) + (n + 1). Which of the following statements is ALWAYS true for all integer values of n?",
+      "options": {
+        "A": "E(n) is always equal to n^3 + 3 * n + 1",
+        "B": "E(n) is always a prime number",
+        "C": "E(n) is always equal to (n + 1)^3",
+        "D": "E(n) is always divisible by 4"
+      },
+      "correct_answer": "C",
+      "verification": "1. Factor out common term (n + 1): E(n) = (n + 1) * [ n * (n + 2) + 1 ].\n2. Expand inner bracket: n * (n + 2) + 1 = n^2 + 2 * n + 1.\n3. Recognize perfect square: n^2 + 2 * n + 1 = (n + 1)^2.\n4. Thus, E(n) = (n + 1) * (n + 1)^2 = (n + 1)^3.\n5. This holds for all integers n, so E(n) is always equal to (n + 1)^3.\n6. Hence, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 4,
+      "topic": "Consecutive Integer Algebraic Parity Proofs",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:01:14.301650+00:00",
+      "text": "For any three consecutive integers n, (n + 1), and (n + 2), consider the expression E(n) = n * (n + 1) * (n + 2) + (n + 1). Which of the following statements is ALWAYS true for all integer values of n?",
+      "questionText": "For any three consecutive integers n, (n + 1), and (n + 2), consider the expression E(n) = n * (n + 1) * (n + 2) + (n + 1). Which of the following statements is ALWAYS true for all integer values of n?",
+      "explanation": "1. Factor out common term (n + 1): E(n) = (n + 1) * [ n * (n + 2) + 1 ].\n2. Expand inner bracket: n * (n + 2) + 1 = n^2 + 2 * n + 1.\n3. Recognize perfect square: n^2 + 2 * n + 1 = (n + 1)^2.\n4. Thus, E(n) = (n + 1) * (n + 1)^2 = (n + 1)^3.\n5. This holds for all integers n, so E(n) is always equal to (n + 1)^3.\n6. Hence, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "THINK_005_s2",
+      "section": "THINK",
+      "cognitive_skill": "Pattern Recognition & Arithmetic Progressions",
+      "construction_type": "Direct Application",
+      "difficulty": "easy",
+      "question": "Priya builds a pyramid-shaped tower using identical square blocks. The top layer (Layer 1) has 3 blocks, Layer 2 has 7 blocks, Layer 3 has 11 blocks, and each subsequent layer has 4 more blocks than the layer directly above it. If the tower has 10 layers in total, how many total blocks did Priya use?",
+      "options": {
+        "A": "190",
+        "B": "220",
+        "C": "240",
+        "D": "210"
+      },
+      "correct_answer": "D",
+      "verification": "1. The number of blocks in layer n forms an arithmetic progression with first term T_1 = 3 and common difference d = 4.\n2. The 10th term is T_10 = T_1 + (10 - 1) * d = 3 + 9 * 4 = 3 + 36 = 39.\n3. The total number of blocks in 10 layers is the sum S_10 = 10 * (T_1 + T_10) / 2 = 10 * (3 + 39) / 2 = 10 * 42 / 2 = 210.\n4. Hence, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 5,
+      "topic": "Tower Layer Block Counting & Arithmetic Progressions",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:01:14.301468+00:00",
+      "text": "Priya builds a pyramid-shaped tower using identical square blocks. The top layer (Layer 1) has 3 blocks, Layer 2 has 7 blocks, Layer 3 has 11 blocks, and each subsequent layer has 4 more blocks than the layer directly above it. If the tower has 10 layers in total, how many total blocks did Priya use?",
+      "questionText": "Priya builds a pyramid-shaped tower using identical square blocks. The top layer (Layer 1) has 3 blocks, Layer 2 has 7 blocks, Layer 3 has 11 blocks, and each subsequent layer has 4 more blocks than the layer directly above it. If the tower has 10 layers in total, how many total blocks did Priya use?",
+      "explanation": "1. The number of blocks in layer n forms an arithmetic progression with first term T_1 = 3 and common difference d = 4.\n2. The 10th term is T_10 = T_1 + (10 - 1) * d = 3 + 9 * 4 = 3 + 36 = 39.\n3. The total number of blocks in 10 layers is the sum S_10 = 10 * (T_1 + T_10) / 2 = 10 * (3 + 39) / 2 = 10 * 42 / 2 = 210.\n4. Hence, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "THINK_006_s2",
+      "section": "THINK",
+      "cognitive_skill": "Combinatorics & Exclusion",
+      "construction_type": "Counting / Logic",
+      "difficulty": "easy",
+      "question": "Arjun is packing 4 distinct shirts (Red, Blue, Green, Yellow) into 4 distinct compartments numbered 1, 2, 3, and 4 (one shirt per compartment). If the Red shirt cannot go into compartment 1, and the Yellow shirt cannot go into compartment 4, how many valid arrangements are possible?",
+      "options": {
+        "A": "14",
+        "B": "10",
+        "C": "12",
+        "D": "16"
+      },
+      "correct_answer": "A",
+      "verification": "1. Total unrestricted permutations of 4 shirts in 4 compartments = 4! = 24.\n2. Let A be the set of arrangements with Red in compartment 1: |A| = 3! = 6.\n3. Let B be the set of arrangements with Yellow in compartment 4: |B| = 3! = 6.\n4. Set (A and B) has Red in compartment 1 AND Yellow in compartment 4: |A and B| = 2! = 2.\n5. By Inclusion-Exclusion, total invalid arrangements = |A| + |B| - |A and B| = 6 + 6 - 2 = 10.\n6. Total valid arrangements = 24 - 10 = 14.\n7. Hence, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 6,
+      "topic": "Wardrobe Permutations with Forbidden Pairs",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:01:14.301591+00:00",
+      "text": "Arjun is packing 4 distinct shirts (Red, Blue, Green, Yellow) into 4 distinct compartments numbered 1, 2, 3, and 4 (one shirt per compartment). If the Red shirt cannot go into compartment 1, and the Yellow shirt cannot go into compartment 4, how many valid arrangements are possible?",
+      "questionText": "Arjun is packing 4 distinct shirts (Red, Blue, Green, Yellow) into 4 distinct compartments numbered 1, 2, 3, and 4 (one shirt per compartment). If the Red shirt cannot go into compartment 1, and the Yellow shirt cannot go into compartment 4, how many valid arrangements are possible?",
+      "explanation": "1. Total unrestricted permutations of 4 shirts in 4 compartments = 4! = 24.\n2. Let A be the set of arrangements with Red in compartment 1: |A| = 3! = 6.\n3. Let B be the set of arrangements with Yellow in compartment 4: |B| = 3! = 6.\n4. Set (A and B) has Red in compartment 1 AND Yellow in compartment 4: |A and B| = 2! = 2.\n5. By Inclusion-Exclusion, total invalid arrangements = |A| + |B| - |A and B| = 6 + 6 - 2 = 10.\n6. Total valid arrangements = 24 - 10 = 14.\n7. Hence, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "THINK_007_s2",
+      "section": "THINK",
+      "cognitive_skill": "Geometric Spatial Reasoning",
+      "construction_type": "Direct Application",
+      "difficulty": "easy",
+      "question": "Rohan cuts a regular hexagon of perimeter 48 cm along its 3 main diagonals (connecting opposite vertices) into 6 identical small triangles. What is the perimeter of ONE such small triangle?",
+      "options": {
+        "A": "16 cm",
+        "B": "32 cm",
+        "C": "48 cm",
+        "D": "24 cm"
+      },
+      "correct_answer": "D",
+      "verification": "1. The perimeter of the regular hexagon is 48 cm, so each side length is 48 / 6 = 8 cm.\n2. The 3 main diagonals meet at the geometric center of the hexagon, dividing it into 6 identical equilateral triangles.\n3. Each small triangle has sides equal to the hexagon's side length, which is 8 cm.\n4. The perimeter of one small triangle is 8 + 8 + 8 = 24 cm.\n5. Hence, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 7,
+      "topic": "Hexagon Cutting & Triangle Perimeters",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:01:14.301552+00:00",
+      "text": "Rohan cuts a regular hexagon of perimeter 48 cm along its 3 main diagonals (connecting opposite vertices) into 6 identical small triangles. What is the perimeter of ONE such small triangle?",
+      "questionText": "Rohan cuts a regular hexagon of perimeter 48 cm along its 3 main diagonals (connecting opposite vertices) into 6 identical small triangles. What is the perimeter of ONE such small triangle?",
+      "explanation": "1. The perimeter of the regular hexagon is 48 cm, so each side length is 48 / 6 = 8 cm.\n2. The 3 main diagonals meet at the geometric center of the hexagon, dividing it into 6 identical equilateral triangles.\n3. Each small triangle has sides equal to the hexagon's side length, which is 8 cm.\n4. The perimeter of one small triangle is 8 + 8 + 8 = 24 cm.\n5. Hence, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "THINK_008_s2",
+      "section": "THINK",
+      "cognitive_skill": "Structural Pattern Analysis",
+      "construction_type": "Sequence / Iteration",
+      "difficulty": "medium",
+      "question": "A sequence of positive integers T_1, T_2, T_3, ... is defined by T_1 = 2, T_2 = 5, and T_n = T_(n-1) + 2 * T_(n-2) for all n >= 3. What is the value of T_6?",
+      "options": {
+        "A": "75",
+        "B": "65",
+        "C": "71",
+        "D": "83"
+      },
+      "correct_answer": "A",
+      "verification": "1. T_1 = 2\n2. T_2 = 5\n3. T_3 = T_2 + 2 * T_1 = 5 + 2 * 2 = 9\n4. T_4 = T_3 + 2 * T_2 = 9 + 2 * 5 = 19\n5. T_5 = T_4 + 2 * T_3 = 19 + 2 * 9 = 37\n6. T_6 = T_5 + 2 * T_4 = 37 + 2 * 19 = 37 + 38 = 75\n7. Hence, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 8,
+      "topic": "Sum-of-Preceding Fibonacci Variations",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:01:14.301628+00:00",
+      "text": "A sequence of positive integers T_1, T_2, T_3, ... is defined by T_1 = 2, T_2 = 5, and T_n = T_(n-1) + 2 * T_(n-2) for all n >= 3. What is the value of T_6?",
+      "questionText": "A sequence of positive integers T_1, T_2, T_3, ... is defined by T_1 = 2, T_2 = 5, and T_n = T_(n-1) + 2 * T_(n-2) for all n >= 3. What is the value of T_6?",
+      "explanation": "1. T_1 = 2\n2. T_2 = 5\n3. T_3 = T_2 + 2 * T_1 = 5 + 2 * 2 = 9\n4. T_4 = T_3 + 2 * T_2 = 9 + 2 * 5 = 19\n5. T_5 = T_4 + 2 * T_3 = 19 + 2 * 9 = 37\n6. T_6 = T_5 + 2 * T_4 = 37 + 2 * 19 = 37 + 38 = 75\n7. Hence, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "THINK_009_s2",
+      "section": "THINK",
+      "cognitive_skill": "Invariant Reasoning",
+      "construction_type": "Logic/Deduction",
+      "difficulty": "easy",
+      "question": "Aarav places 15 coins on a table, all initially showing Heads. In each move, he must flip exactly 4 coins simultaneously. Which of the following states is possible for Aarav to achieve after a sequence of such moves?",
+      "options": {
+        "A": "Exactly 15 Tails",
+        "B": "Exactly 11 Tails",
+        "C": "Exactly 7 Tails",
+        "D": "Exactly 10 Tails"
+      },
+      "correct_answer": "D",
+      "verification": "1. Initially, there are 0 Tails (an even number).\n2. Flipping 4 coins consisting of k Heads and (4 - k) Tails changes the total number of Tails by (+k - (4 - k)) = 2 * k - 4.\n3. Since 2 * k - 4 is always an even number, the parity of the count of Tails remains invariant (always even).\n4. Options A (15), B (11), and D (7) are odd, which are impossible.\n5. 10 Tails can be achieved: Move 1 flips 4 Heads to Tails (4 Tails). Move 2 flips 4 Heads to Tails (8 Tails). Move 3 flips 1 Head to Tail and 3 Tails to Heads (6 Tails). Move 4 flips 4 Heads to Tails (10 Tails).\n6. Hence, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 9,
+      "topic": "Coin Flip Parity Invariants",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:01:14.301504+00:00",
+      "text": "Aarav places 15 coins on a table, all initially showing Heads. In each move, he must flip exactly 4 coins simultaneously. Which of the following states is possible for Aarav to achieve after a sequence of such moves?",
+      "questionText": "Aarav places 15 coins on a table, all initially showing Heads. In each move, he must flip exactly 4 coins simultaneously. Which of the following states is possible for Aarav to achieve after a sequence of such moves?",
+      "explanation": "1. Initially, there are 0 Tails (an even number).\n2. Flipping 4 coins consisting of k Heads and (4 - k) Tails changes the total number of Tails by (+k - (4 - k)) = 2 * k - 4.\n3. Since 2 * k - 4 is always an even number, the parity of the count of Tails remains invariant (always even).\n4. Options A (15), B (11), and D (7) are odd, which are impossible.\n5. 10 Tails can be achieved: Move 1 flips 4 Heads to Tails (4 Tails). Move 2 flips 4 Heads to Tails (8 Tails). Move 3 flips 1 Head to Tail and 3 Tails to Heads (6 Tails). Move 4 flips 4 Heads to Tails (10 Tails).\n6. Hence, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "THINK_010_s2",
+      "section": "THINK",
+      "cognitive_skill": "Algorithmic Execution",
+      "construction_type": "Step-by-Step Logic",
+      "difficulty": "easy",
+      "question": "Ananya inputs an integer n into a machine. If n is even, the machine outputs n / 2. If n is odd, the machine outputs 3 * n + 1. Ananya inputs 7 and feeds each output back into the machine. What is the output after 5 operations?",
+      "options": {
+        "A": "26",
+        "B": "34",
+        "C": "52",
+        "D": "17"
+      },
+      "correct_answer": "C",
+      "verification": "1. Start = 7 (odd).\n2. Operation 1: 3 * 7 + 1 = 22.\n3. Operation 2: 22 / 2 = 11.\n4. Operation 3: 3 * 11 + 1 = 34.\n5. Operation 4: 34 / 2 = 17.\n6. Operation 5: 3 * 17 + 1 = 52.\n7. Hence, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 10,
+      "topic": "Odd-Even Transformation Machine",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:01:14.301532+00:00",
+      "text": "Ananya inputs an integer n into a machine. If n is even, the machine outputs n / 2. If n is odd, the machine outputs 3 * n + 1. Ananya inputs 7 and feeds each output back into the machine. What is the output after 5 operations?",
+      "questionText": "Ananya inputs an integer n into a machine. If n is even, the machine outputs n / 2. If n is odd, the machine outputs 3 * n + 1. Ananya inputs 7 and feeds each output back into the machine. What is the output after 5 operations?",
+      "explanation": "1. Start = 7 (odd).\n2. Operation 1: 3 * 7 + 1 = 22.\n3. Operation 2: 22 / 2 = 11.\n4. Operation 3: 3 * 11 + 1 = 34.\n5. Operation 4: 34 / 2 = 17.\n6. Operation 5: 3 * 17 + 1 = 52.\n7. Hence, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "ANALYSE_011_s2",
+      "section": "ANALYSE",
+      "cognitive_skill": "Grid Transformation & Spatial Structural Logic",
+      "construction_type": "Matrix Neighbor Operations",
+      "difficulty": "medium",
+      "question": "A 3x3 grid contains an initial central token value X. The four orthogonally adjacent neighbors (Top, Bottom, Left, Right) of X are 12, 4, 8, and 16 respectively. Initially, X equals the arithmetic mean of its four orthogonal neighbors. \n\nNext, the grid undergoes a transformation rule: the central cell's value increases by the average of its four diagonal corner neighbors. If the four diagonal corner values are 10, 14, 6, and 18, what is the new transformed value of the central cell?",
+      "options": {
+        "A": "20",
+        "B": "24",
+        "C": "22",
+        "D": "18"
+      },
+      "correct_answer": "C",
+      "verification": "1. Calculate initial value X:\n   X = (Top + Bottom + Left + Right) / 4\n   X = (12 + 4 + 8 + 16) / 4 = 40 / 4 = 10.\n2. Calculate the average of the four diagonal corner neighbors:\n   Diagonal Average = (10 + 14 + 6 + 18) / 4 = 48 / 4 = 12.\n3. Calculate the transformed value of the central cell:\n   New Value = Initial X + Diagonal Average = 10 + 12 = 22.\nTherefore, the correct option is A.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 11,
+      "topic": "3x3 Adjacent Neighbor Token Grid Matrix",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:07.072380+00:00",
+      "text": "A 3x3 grid contains an initial central token value X. The four orthogonally adjacent neighbors (Top, Bottom, Left, Right) of X are 12, 4, 8, and 16 respectively. Initially, X equals the arithmetic mean of its four orthogonal neighbors. \n\nNext, the grid undergoes a transformation rule: the central cell's value increases by the average of its four diagonal corner neighbors. If the four diagonal corner values are 10, 14, 6, and 18, what is the new transformed value of the central cell?",
+      "questionText": "A 3x3 grid contains an initial central token value X. The four orthogonally adjacent neighbors (Top, Bottom, Left, Right) of X are 12, 4, 8, and 16 respectively. Initially, X equals the arithmetic mean of its four orthogonal neighbors. \n\nNext, the grid undergoes a transformation rule: the central cell's value increases by the average of its four diagonal corner neighbors. If the four diagonal corner values are 10, 14, 6, and 18, what is the new transformed value of the central cell?",
+      "explanation": "1. Calculate initial value X:\n   X = (Top + Bottom + Left + Right) / 4\n   X = (12 + 4 + 8 + 16) / 4 = 40 / 4 = 10.\n2. Calculate the average of the four diagonal corner neighbors:\n   Diagonal Average = (10 + 14 + 6 + 18) / 4 = 48 / 4 = 12.\n3. Calculate the transformed value of the central cell:\n   New Value = Initial X + Diagonal Average = 10 + 12 = 22.\nTherefore, the correct option is A.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "ANALYSE_012_s2",
+      "section": "ANALYSE",
+      "cognitive_skill": "Kinematic Modeling & Multi-Stage Deconstruction",
+      "construction_type": "Segmented Motion Analysis",
+      "difficulty": "hard",
+      "question": "Rohan completes a total journey of 180 km divided into three distinct stages:\n- Stage 1: He travels at a constant speed of 60 km/h for exactly 1 hour.\n- Stage 2: He travels a distance of 80 km at a constant speed of 40 km/h.\n- Stage 3: He covers the remaining distance in exactly 1 hour.\n\nWhat was Rohan's average speed for the ENTIRE 180 km journey, and what was his speed during Stage 3?",
+      "options": {
+        "A": "Average Speed: 50 km/h, Stage 3 Speed: 40 km/h",
+        "B": "Average Speed: 45 km/h, Stage 3 Speed: 50 km/h",
+        "C": "Average Speed: 48 km/h, Stage 3 Speed: 45 km/h",
+        "D": "Average Speed: 45 km/h, Stage 3 Speed: 40 km/h"
+      },
+      "correct_answer": "D",
+      "verification": "1. Stage 1 Analysis:\n   Distance d_1 = 60 km/h * 1 h = 60 km. Time t_1 = 1 h.\n2. Stage 2 Analysis:\n   Distance d_2 = 80 km. Time t_2 = 80 km / 40 km/h = 2 hours.\n3. Stage 3 Analysis:\n   Remaining distance d_3 = Total Distance - (d_1 + d_2) = 180 - (60 + 80) = 40 km.\n   Time t_3 = 1 hour.\n   Speed in Stage 3 = d_3 / t_3 = 40 km / 1 h = 40 km/h.\n4. Entire Journey Analysis:\n   Total Distance = 180 km.\n   Total Time = t_1 + t_2 + t_3 = 1 + 2 + 1 = 4 hours.\n   Overall Average Speed = 180 km / 4 h = 45 km/h.\nTherefore, the correct option is A.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 12,
+      "topic": "Three-Stage Travel Time & Velocity Model",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:07.072410+00:00",
+      "text": "Rohan completes a total journey of 180 km divided into three distinct stages:\n- Stage 1: He travels at a constant speed of 60 km/h for exactly 1 hour.\n- Stage 2: He travels a distance of 80 km at a constant speed of 40 km/h.\n- Stage 3: He covers the remaining distance in exactly 1 hour.\n\nWhat was Rohan's average speed for the ENTIRE 180 km journey, and what was his speed during Stage 3?",
+      "questionText": "Rohan completes a total journey of 180 km divided into three distinct stages:\n- Stage 1: He travels at a constant speed of 60 km/h for exactly 1 hour.\n- Stage 2: He travels a distance of 80 km at a constant speed of 40 km/h.\n- Stage 3: He covers the remaining distance in exactly 1 hour.\n\nWhat was Rohan's average speed for the ENTIRE 180 km journey, and what was his speed during Stage 3?",
+      "explanation": "1. Stage 1 Analysis:\n   Distance d_1 = 60 km/h * 1 h = 60 km. Time t_1 = 1 h.\n2. Stage 2 Analysis:\n   Distance d_2 = 80 km. Time t_2 = 80 km / 40 km/h = 2 hours.\n3. Stage 3 Analysis:\n   Remaining distance d_3 = Total Distance - (d_1 + d_2) = 180 - (60 + 80) = 40 km.\n   Time t_3 = 1 hour.\n   Speed in Stage 3 = d_3 / t_3 = 40 km / 1 h = 40 km/h.\n4. Entire Journey Analysis:\n   Total Distance = 180 km.\n   Total Time = t_1 + t_2 + t_3 = 1 + 2 + 1 = 4 hours.\n   Overall Average Speed = 180 km / 4 h = 45 km/h.\nTherefore, the correct option is A.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "ANALYSE_013_s2",
+      "section": "ANALYSE",
+      "cognitive_skill": "System Quality Control & Weighted Rate Analysis",
+      "construction_type": "Multi-Group Defect Function Evaluation",
+      "difficulty": "hard",
+      "question": "A factory operates three shifts (Morning, Afternoon, and Night) to produce light bulbs:\n- Morning Shift: Produces 40% of the total daily output with a 2% defect rate.\n- Afternoon Shift: Produces 35% of the total daily output with a 4% defect rate.\n- Night Shift: Produces 25% of the total daily output with a 6% defect rate.\n\nIf the factory produces a total of 10,000 bulbs in a day, how many NON-DEFECTIVE bulbs are produced in total, and what is the overall defect rate of the factory?",
+      "options": {
+        "A": "Non-defective Bulbs: 9,630; Overall Defect Rate: 3.7%",
+        "B": "Non-defective Bulbs: 9,600; Overall Defect Rate: 4.0%",
+        "C": "Non-defective Bulbs: 9,580; Overall Defect Rate: 4.2%",
+        "D": "Non-defective Bulbs: 9,650; Overall Defect Rate: 3.5%"
+      },
+      "correct_answer": "A",
+      "verification": "1. Calculate production breakdown for 10,000 total bulbs:\n   - Morning Shift = 0.40 * 10,000 = 4,000 bulbs.\n   - Afternoon Shift = 0.35 * 10,000 = 3,500 bulbs.\n   - Night Shift = 0.25 * 10,000 = 2,500 bulbs.\n2. Calculate defective bulbs per shift:\n   - Morning Defects = 2% of 4,000 = 80 bulbs.\n   - Afternoon Defects = 4% of 3,500 = 140 bulbs.\n   - Night Defects = 6% of 2,500 = 150 bulbs.\n3. Total Defective Bulbs = 80 + 140 + 150 = 370 bulbs.\n4. Total Non-Defective Bulbs = 10,000 - 370 = 9,630 bulbs.\n5. Overall Defect Rate = (370 / 10,000) * 100 = 3.7%.\nTherefore, the correct option is A.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 13,
+      "topic": "Multi-Shift Factory Production & Defect Rates",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:07.072440+00:00",
+      "text": "A factory operates three shifts (Morning, Afternoon, and Night) to produce light bulbs:\n- Morning Shift: Produces 40% of the total daily output with a 2% defect rate.\n- Afternoon Shift: Produces 35% of the total daily output with a 4% defect rate.\n- Night Shift: Produces 25% of the total daily output with a 6% defect rate.\n\nIf the factory produces a total of 10,000 bulbs in a day, how many NON-DEFECTIVE bulbs are produced in total, and what is the overall defect rate of the factory?",
+      "questionText": "A factory operates three shifts (Morning, Afternoon, and Night) to produce light bulbs:\n- Morning Shift: Produces 40% of the total daily output with a 2% defect rate.\n- Afternoon Shift: Produces 35% of the total daily output with a 4% defect rate.\n- Night Shift: Produces 25% of the total daily output with a 6% defect rate.\n\nIf the factory produces a total of 10,000 bulbs in a day, how many NON-DEFECTIVE bulbs are produced in total, and what is the overall defect rate of the factory?",
+      "explanation": "1. Calculate production breakdown for 10,000 total bulbs:\n   - Morning Shift = 0.40 * 10,000 = 4,000 bulbs.\n   - Afternoon Shift = 0.35 * 10,000 = 3,500 bulbs.\n   - Night Shift = 0.25 * 10,000 = 2,500 bulbs.\n2. Calculate defective bulbs per shift:\n   - Morning Defects = 2% of 4,000 = 80 bulbs.\n   - Afternoon Defects = 4% of 3,500 = 140 bulbs.\n   - Night Defects = 6% of 2,500 = 150 bulbs.\n3. Total Defective Bulbs = 80 + 140 + 150 = 370 bulbs.\n4. Total Non-Defective Bulbs = 10,000 - 370 = 9,630 bulbs.\n5. Overall Defect Rate = (370 / 10,000) * 100 = 3.7%.\nTherefore, the correct option is A.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "ANALYSE_014_s2",
+      "section": "ANALYSE",
+      "cognitive_skill": "Spatial Grid Mapping & Distance Calculation",
+      "construction_type": "Coordinate Sequence Analysis",
+      "difficulty": "easy",
+      "question": "Meera starts at point (2, 3) on a Cartesian grid. She makes four sequential moves:\n1. Move 5 units East\n2. Move 4 units North\n3. Move 2 units West\n4. Move 8 units South\n\nWhat are her final coordinates, and what is the shortest straight-line distance from her starting point to her final position?",
+      "options": {
+        "A": "Final Position: (5, -1), Distance: 5 units",
+        "B": "Final Position: (5, 1), Distance: 5 units",
+        "C": "Final Position: (7, -1), Distance: 7 units",
+        "D": "Final Position: (3, -1), Distance: 4 units"
+      },
+      "correct_answer": "A",
+      "verification": "1. Start: (x_0, y_0) = (2, 3).\n2. Move 1 (5 units East): x_1 = 2 + 5 = 7, y_1 = 3.\n3. Move 2 (4 units North): x_2 = 7, y_2 = 3 + 4 = 7.\n4. Move 3 (2 units West): x_3 = 7 - 2 = 5, y_3 = 7.\n5. Move 4 (8 units South): x_4 = 5, y_4 = 7 - 8 = -1.\nFinal coordinates are (5, -1).\n6. Distance from (2, 3) to (5, -1):\n   dx = 5 - 2 = 3\n   dy = -1 - 3 = -4\n   Distance = sqrt(dx^2 + dy^2) = sqrt(3^2 + (-4)^2) = sqrt(9 + 16) = sqrt(25) = 5 units.\nTherefore, the correct option is A.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 14,
+      "topic": "Sequential Coordinate Grid Displacement",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:07.072247+00:00",
+      "text": "Meera starts at point (2, 3) on a Cartesian grid. She makes four sequential moves:\n1. Move 5 units East\n2. Move 4 units North\n3. Move 2 units West\n4. Move 8 units South\n\nWhat are her final coordinates, and what is the shortest straight-line distance from her starting point to her final position?",
+      "questionText": "Meera starts at point (2, 3) on a Cartesian grid. She makes four sequential moves:\n1. Move 5 units East\n2. Move 4 units North\n3. Move 2 units West\n4. Move 8 units South\n\nWhat are her final coordinates, and what is the shortest straight-line distance from her starting point to her final position?",
+      "explanation": "1. Start: (x_0, y_0) = (2, 3).\n2. Move 1 (5 units East): x_1 = 2 + 5 = 7, y_1 = 3.\n3. Move 2 (4 units North): x_2 = 7, y_2 = 3 + 4 = 7.\n4. Move 3 (2 units West): x_3 = 7 - 2 = 5, y_3 = 7.\n5. Move 4 (8 units South): x_4 = 5, y_4 = 7 - 8 = -1.\nFinal coordinates are (5, -1).\n6. Distance from (2, 3) to (5, -1):\n   dx = 5 - 2 = 3\n   dy = -1 - 3 = -4\n   Distance = sqrt(dx^2 + dy^2) = sqrt(3^2 + (-4)^2) = sqrt(9 + 16) = sqrt(25) = 5 units.\nTherefore, the correct option is A.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "ANALYSE_015_s2",
+      "section": "ANALYSE",
+      "cognitive_skill": "Data Interpretation & Percentage Analysis",
+      "construction_type": "Table-Based Reasoning",
+      "difficulty": "easy",
+      "question": "The table below shows the book inventory for three stores (A, B, and C) across three categories:\n\n| Store | Fiction | Non-Fiction | Science |\n|---|---|---|---|\n| Store A | 120 | 80 | 40 |\n| Store B | 90 | 110 | 70 |\n| Store C | 150 | 70 | 90 |\n\nWhat percentage of the total Science books across all three stores is held in Store C?",
+      "options": {
+        "A": "45%",
+        "B": "35%",
+        "C": "40%",
+        "D": "50%"
+      },
+      "correct_answer": "A",
+      "verification": "1. Calculate the total number of Science books across all three stores: 40 + 70 + 90 = 200 books.\n2. Identify the number of Science books in Store C: 90 books.\n3. Compute the percentage: (90 / 200) * 100 = 45%.\nTherefore, the correct option is C.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 15,
+      "topic": "Three-Store Book Inventory Multi-Category Table",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:07.072172+00:00",
+      "text": "The table below shows the book inventory for three stores (A, B, and C) across three categories:\n\n| Store | Fiction | Non-Fiction | Science |\n|---|---|---|---|\n| Store A | 120 | 80 | 40 |\n| Store B | 90 | 110 | 70 |\n| Store C | 150 | 70 | 90 |\n\nWhat percentage of the total Science books across all three stores is held in Store C?",
+      "questionText": "The table below shows the book inventory for three stores (A, B, and C) across three categories:\n\n| Store | Fiction | Non-Fiction | Science |\n|---|---|---|---|\n| Store A | 120 | 80 | 40 |\n| Store B | 90 | 110 | 70 |\n| Store C | 150 | 70 | 90 |\n\nWhat percentage of the total Science books across all three stores is held in Store C?",
+      "explanation": "1. Calculate the total number of Science books across all three stores: 40 + 70 + 90 = 200 books.\n2. Identify the number of Science books in Store C: 90 books.\n3. Compute the percentage: (90 / 200) * 100 = 45%.\nTherefore, the correct option is C.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "ANALYSE_016_s2",
+      "section": "ANALYSE",
+      "cognitive_skill": "Rate of Change & Cumulative Integration Analysis",
+      "construction_type": "Piecewise Function Evaluation",
+      "difficulty": "easy",
+      "question": "The line graph shows the total volume of water stored in a community reservoir at each hour from Hour 0 to Hour 4.\n\nDuring which one-hour interval was water filling into the reservoir at the fastest rate?",
+      "options": {
+        "A": "Hour 0 to Hour 1",
+        "B": "Hour 2 to Hour 3",
+        "C": "Hour 1 to Hour 2",
+        "D": "Hour 3 to Hour 4"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Calculate the hourly volume increase (rate of filling):\n- Hour 0 to Hour 1: 25 - 10 = 15 kL/h\n- Hour 1 to Hour 2: 65 - 25 = 40 kL/h\n- Hour 2 to Hour 3: 80 - 65 = 15 kL/h\n- Hour 3 to Hour 4: 100 - 80 = 20 kL/h\nStep 2: The maximum rate of filling is 40 kL/h, occurring between Hour 1 and Hour 2.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "chart",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\ANALYSE_015_s2.png",
+        "description": "A line graph showing Reservoir Water Volume Over Time.",
+        "alt_text": "Line graph of Reservoir Water Volume Over Time",
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "spec": {
+          "kind": "chart_line",
+          "data": {
+            "x_axis": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "y_axis": [
+              10,
+              25,
+              65,
+              80,
+              100
+            ],
+            "xlabel": "Time (Hours)",
+            "ylabel": "Volume (kL)",
+            "title": "Reservoir Water Volume Over Time"
+          }
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 16,
+      "topic": "Reservoir Water Volume Rate of Change Graph",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:07.072301+00:00",
+      "text": "The line graph shows the total volume of water stored in a community reservoir at each hour from Hour 0 to Hour 4.\n\nDuring which one-hour interval was water filling into the reservoir at the fastest rate?",
+      "questionText": "The line graph shows the total volume of water stored in a community reservoir at each hour from Hour 0 to Hour 4.\n\nDuring which one-hour interval was water filling into the reservoir at the fastest rate?",
+      "explanation": "Step 1: Calculate the hourly volume increase (rate of filling):\n- Hour 0 to Hour 1: 25 - 10 = 15 kL/h\n- Hour 1 to Hour 2: 65 - 25 = 40 kL/h\n- Hour 2 to Hour 3: 80 - 65 = 15 kL/h\n- Hour 3 to Hour 4: 100 - 80 = 20 kL/h\nStep 2: The maximum rate of filling is 40 kL/h, occurring between Hour 1 and Hour 2.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "ANALYSE_017_s2",
+      "section": "ANALYSE",
+      "cognitive_skill": "Multi-Criteria Decision Matrix Analysis",
+      "construction_type": "Weighted Scoring Evaluation",
+      "difficulty": "medium",
+      "question": "Four candidates (Diya, Arjun, Sunita, Dev) are being evaluated for a scholarship based on three weighted criteria:\n- Academics (Weight: 50%)\n- Leadership (Weight: 30%)\n- Community Service (Weight: 20%)\n\nTheir raw scores out of 100 are given below:\n- Diya: Academics = 90, Leadership = 70, Community = 80\n- Arjun: Academics = 80, Leadership = 90, Community = 90\n- Sunita: Academics = 95, Leadership = 60, Community = 70\n- Dev: Academics = 85, Leadership = 85, Community = 80\n\nWhich candidate wins the scholarship with the highest weighted score, and what is that score?",
+      "options": {
+        "A": "Diya with a weighted score of 82.0",
+        "B": "Arjun with a weighted score of 85.0",
+        "C": "Sunita with a weighted score of 79.5",
+        "D": "Dev with a weighted score of 84.0"
+      },
+      "correct_answer": "B",
+      "verification": "1. Diya's Score = (90 * 0.50) + (70 * 0.30) + (80 * 0.20) = 45 + 21 + 16 = 82.0.\n2. Arjun's Score = (80 * 0.50) + (90 * 0.30) + (90 * 0.20) = 40 + 27 + 18 = 85.0.\n3. Sunita's Score = (95 * 0.50) + (60 * 0.30) + (70 * 0.20) = 47.5 + 18 + 14 = 79.5.\n4. Dev's Score = (85 * 0.50) + (85 * 0.30) + (80 * 0.20) = 42.5 + 25.5 + 16 = 84.0.\n5. Highest score belongs to Arjun (85.0).\nTherefore, the correct option is B.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 17,
+      "topic": "Scholarship Candidate Multi-Criteria Table",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:07.072352+00:00",
+      "text": "Four candidates (Diya, Arjun, Sunita, Dev) are being evaluated for a scholarship based on three weighted criteria:\n- Academics (Weight: 50%)\n- Leadership (Weight: 30%)\n- Community Service (Weight: 20%)\n\nTheir raw scores out of 100 are given below:\n- Diya: Academics = 90, Leadership = 70, Community = 80\n- Arjun: Academics = 80, Leadership = 90, Community = 90\n- Sunita: Academics = 95, Leadership = 60, Community = 70\n- Dev: Academics = 85, Leadership = 85, Community = 80\n\nWhich candidate wins the scholarship with the highest weighted score, and what is that score?",
+      "questionText": "Four candidates (Diya, Arjun, Sunita, Dev) are being evaluated for a scholarship based on three weighted criteria:\n- Academics (Weight: 50%)\n- Leadership (Weight: 30%)\n- Community Service (Weight: 20%)\n\nTheir raw scores out of 100 are given below:\n- Diya: Academics = 90, Leadership = 70, Community = 80\n- Arjun: Academics = 80, Leadership = 90, Community = 90\n- Sunita: Academics = 95, Leadership = 60, Community = 70\n- Dev: Academics = 85, Leadership = 85, Community = 80\n\nWhich candidate wins the scholarship with the highest weighted score, and what is that score?",
+      "explanation": "1. Diya's Score = (90 * 0.50) + (70 * 0.30) + (80 * 0.20) = 45 + 21 + 16 = 82.0.\n2. Arjun's Score = (80 * 0.50) + (90 * 0.30) + (90 * 0.20) = 40 + 27 + 18 = 85.0.\n3. Sunita's Score = (95 * 0.50) + (60 * 0.30) + (70 * 0.20) = 47.5 + 18 + 14 = 79.5.\n4. Dev's Score = (85 * 0.50) + (85 * 0.30) + (80 * 0.20) = 42.5 + 25.5 + 16 = 84.0.\n5. Highest score belongs to Arjun (85.0).\nTherefore, the correct option is B.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "ANALYSE_018_s2",
+      "section": "ANALYSE",
+      "cognitive_skill": "Comparative Growth Analysis",
+      "construction_type": "Bar Chart / Sequential Data Analysis",
+      "difficulty": "easy",
+      "question": "The comparative bar chart displays the number of trees planted by Eco-Club Alpha and Eco-Club Beta from July to September.\n\nIn which month was the difference in the number of trees planted between the two clubs the largest?",
+      "options": {
+        "A": "August",
+        "B": "July",
+        "C": "September",
+        "D": "July and September"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Determine the absolute difference in trees planted for each month:\n- July: |35 - 25| = 10 trees\n- August: |50 - 20| = 30 trees\n- September: |20 - 45| = 25 trees\nStep 2: Compare the differences: 30 > 25 > 10. The largest difference occurred in August (30 trees).\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "chart",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\ANALYSE_012_s2.png",
+        "description": "Comparative bar chart showing Trees Planted by Eco-Club Alpha and Beta.",
+        "alt_text": "Comparative bar chart for Trees Planted by Eco-Club Alpha and Beta",
+        "labels": [
+          "July",
+          "August",
+          "September"
+        ],
+        "spec": {
+          "kind": "chart_bar",
+          "data": {
+            "categories": [
+              "July",
+              "August",
+              "September"
+            ],
+            "series": [
+              {
+                "name": "Club Alpha",
+                "values": [
+                  35,
+                  50,
+                  20
+                ]
+              },
+              {
+                "name": "Club Beta",
+                "values": [
+                  25,
+                  20,
+                  45
+                ]
+              }
+            ],
+            "title": "Trees Planted by Eco-Club Alpha and Beta",
+            "ylabel": "Count"
+          }
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 18,
+      "topic": "Eco-Club Tree Planting Comparative Bar Chart",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:07.072212+00:00",
+      "text": "The comparative bar chart displays the number of trees planted by Eco-Club Alpha and Eco-Club Beta from July to September.\n\nIn which month was the difference in the number of trees planted between the two clubs the largest?",
+      "questionText": "The comparative bar chart displays the number of trees planted by Eco-Club Alpha and Eco-Club Beta from July to September.\n\nIn which month was the difference in the number of trees planted between the two clubs the largest?",
+      "explanation": "Step 1: Determine the absolute difference in trees planted for each month:\n- July: |35 - 25| = 10 trees\n- August: |50 - 20| = 30 trees\n- September: |20 - 45| = 25 trees\nStep 2: Compare the differences: 30 > 25 > 10. The largest difference occurred in August (30 trees).\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "ANALYSE_019_s2",
+      "section": "ANALYSE",
+      "cognitive_skill": "Algebraic Modeling & System Decomposition",
+      "construction_type": "Multi-Variable Linear Deduction",
+      "difficulty": "easy",
+      "question": "Aarav, Dev, and Priya have a combined collection of 130 marbles. Aarav has 10 more marbles than Dev, while Priya has twice as many marbles as Dev. How many marbles does Priya have?",
+      "options": {
+        "A": "30",
+        "B": "40",
+        "C": "60",
+        "D": "70"
+      },
+      "correct_answer": "C",
+      "verification": "1. Let D be the number of marbles Dev has.\n2. Aarav's marbles: A = D + 10.\n3. Priya's marbles: P = 2 * D.\n4. Total marbles: A + D + P = 130.\n5. Substitute in terms of D: (D + 10) + D + (2 * D) = 130.\n   4 * D + 10 = 130\n   4 * D = 120\n   D = 30.\n6. Priya's total: P = 2 * D = 2 * 30 = 60.\nTherefore, the correct option is C.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 19,
+      "topic": "Three-Person Marble Collection Equations",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:07.072273+00:00",
+      "text": "Aarav, Dev, and Priya have a combined collection of 130 marbles. Aarav has 10 more marbles than Dev, while Priya has twice as many marbles as Dev. How many marbles does Priya have?",
+      "questionText": "Aarav, Dev, and Priya have a combined collection of 130 marbles. Aarav has 10 more marbles than Dev, while Priya has twice as many marbles as Dev. How many marbles does Priya have?",
+      "explanation": "1. Let D be the number of marbles Dev has.\n2. Aarav's marbles: A = D + 10.\n3. Priya's marbles: P = 2 * D.\n4. Total marbles: A + D + P = 130.\n5. Substitute in terms of D: (D + 10) + D + (2 * D) = 130.\n   4 * D + 10 = 130\n   4 * D = 120\n   D = 30.\n6. Priya's total: P = 2 * D = 2 * 30 = 60.\nTherefore, the correct option is C.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "ANALYSE_020_s2",
+      "section": "ANALYSE",
+      "cognitive_skill": "Statistical Outlier Identification & Mean Adjustment",
+      "construction_type": "Data Filtering & Measure of Central Tendency",
+      "difficulty": "easy",
+      "question": "Kabir recorded the scores of 8 students in a mathematics test: 72, 75, 78, 80, 82, 85, 88, and 12. By identifying and removing the obvious outlier score, by how much does the mean score of the group increase?",
+      "options": {
+        "A": "8.5",
+        "B": "6.5",
+        "C": "7.0",
+        "D": "9.5"
+      },
+      "correct_answer": "A",
+      "verification": "1. Calculate initial mean with all 8 scores:\n   Sum = 72 + 75 + 78 + 80 + 82 + 85 + 88 + 12 = 572.\n   Initial Mean = 572 / 8 = 71.5.\n2. Identify outlier: 12 is significantly lower than all other scores.\n3. Calculate adjusted sum without outlier (7 remaining scores):\n   Adjusted Sum = 572 - 12 = 560.\n   Adjusted Mean = 560 / 7 = 80.0.\n4. Increase in mean = Adjusted Mean - Initial Mean = 80.0 - 71.5 = 8.5.\nTherefore, the correct option is C.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 20,
+      "topic": "Quiz Score Outlier Detection & Adjusted Mean",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:07.072328+00:00",
+      "text": "Kabir recorded the scores of 8 students in a mathematics test: 72, 75, 78, 80, 82, 85, 88, and 12. By identifying and removing the obvious outlier score, by how much does the mean score of the group increase?",
+      "questionText": "Kabir recorded the scores of 8 students in a mathematics test: 72, 75, 78, 80, 82, 85, 88, and 12. By identifying and removing the obvious outlier score, by how much does the mean score of the group increase?",
+      "explanation": "1. Calculate initial mean with all 8 scores:\n   Sum = 72 + 75 + 78 + 80 + 82 + 85 + 88 + 12 = 572.\n   Initial Mean = 572 / 8 = 71.5.\n2. Identify outlier: 12 is significantly lower than all other scores.\n3. Calculate adjusted sum without outlier (7 remaining scores):\n   Adjusted Sum = 572 - 12 = 560.\n   Adjusted Mean = 560 / 7 = 80.0.\n4. Increase in mean = Adjusted Mean - Initial Mean = 80.0 - 71.5 = 8.5.\nTherefore, the correct option is C.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "SOLVE_021_s2",
+      "section": "SOLVE",
+      "cognitive_skill": "Cost Optimization & Arithmetic",
+      "construction_type": "Word Problem",
+      "difficulty": "easy",
+      "question": "Ananya needs to buy 12 notebooks for her class. She can either buy individual notebooks for ₹45 each or buy multipacks of 6 notebooks for ₹240 per pack. How much money does Ananya save in total by purchasing two 6-notebook multipacks instead of 12 individual notebooks?",
+      "options": {
+        "A": "₹40",
+        "B": "₹60",
+        "C": "₹50",
+        "D": "₹80"
+      },
+      "correct_answer": "B",
+      "verification": "1. Cost of 12 individual notebooks = 12 * 45 = ₹540.\n2. Cost of 2 multipacks (each with 6 notebooks) = 2 * 240 = ₹480.\n3. Total savings = 540 - 480 = ₹60.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 21,
+      "topic": "Notebook Multipack Savings & Unit Cost",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:46.911382+00:00",
+      "text": "Ananya needs to buy 12 notebooks for her class. She can either buy individual notebooks for ₹45 each or buy multipacks of 6 notebooks for ₹240 per pack. How much money does Ananya save in total by purchasing two 6-notebook multipacks instead of 12 individual notebooks?",
+      "questionText": "Ananya needs to buy 12 notebooks for her class. She can either buy individual notebooks for ₹45 each or buy multipacks of 6 notebooks for ₹240 per pack. How much money does Ananya save in total by purchasing two 6-notebook multipacks instead of 12 individual notebooks?",
+      "explanation": "1. Cost of 12 individual notebooks = 12 * 45 = ₹540.\n2. Cost of 2 multipacks (each with 6 notebooks) = 2 * 240 = ₹480.\n3. Total savings = 540 - 480 = ₹60.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_022_s2",
+      "section": "SOLVE",
+      "cognitive_skill": "Geometric Area Calculation",
+      "construction_type": "Word Problem",
+      "difficulty": "easy",
+      "question": "A rectangular garden measures 20 m in length and 15 m in width. A uniform pathway of width 2 m is constructed inside the garden along all four edges. What is the remaining area of the garden enclosed by the inner boundary of the pathway?",
+      "options": {
+        "A": "160 m^2",
+        "B": "184 m^2",
+        "C": "176 m^2",
+        "D": "210 m^2"
+      },
+      "correct_answer": "C",
+      "verification": "1. Original length = 20 m, Original width = 15 m.\n2. Inside pathway reduces length on both sides: Inner length = 20 - (2 * 2) = 16 m.\n3. Pathway reduces width on both sides: Inner width = 15 - (2 * 2) = 11 m.\n4. Remaining area = 16 * 11 = 176 m^2.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 22,
+      "topic": "Uniform Border Pathway Residual Area",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:46.911328+00:00",
+      "text": "A rectangular garden measures 20 m in length and 15 m in width. A uniform pathway of width 2 m is constructed inside the garden along all four edges. What is the remaining area of the garden enclosed by the inner boundary of the pathway?",
+      "questionText": "A rectangular garden measures 20 m in length and 15 m in width. A uniform pathway of width 2 m is constructed inside the garden along all four edges. What is the remaining area of the garden enclosed by the inner boundary of the pathway?",
+      "explanation": "1. Original length = 20 m, Original width = 15 m.\n2. Inside pathway reduces length on both sides: Inner length = 20 - (2 * 2) = 16 m.\n3. Pathway reduces width on both sides: Inner width = 15 - (2 * 2) = 11 m.\n4. Remaining area = 16 * 11 = 176 m^2.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "SOLVE_023_s2",
+      "section": "SOLVE",
+      "cognitive_skill": "Spatial Reasoning",
+      "construction_type": "3D Geometric Calculation",
+      "difficulty": "easy",
+      "question": "A large wooden crate has inner dimensions of 60 cm * 40 cm * 30 cm. How many small rectangular blocks, each measuring 10 cm * 8 cm * 5 cm, can be packed completely inside this crate without any overlap?",
+      "options": {
+        "A": "150",
+        "B": "160",
+        "C": "180",
+        "D": "200"
+      },
+      "correct_answer": "C",
+      "verification": "1. Crate volume = 60 * 40 * 30 = 72,000 cm^3.\n2. Single block volume = 10 * 8 * 5 = 400 cm^3.\n3. Check dimensional fit along each edge:\n   - Along 60 cm side: 60 / 10 = 6 blocks\n   - Along 40 cm side: 40 / 8 = 5 blocks\n   - Along 30 cm side: 30 / 5 = 6 blocks\n4. Total blocks = 6 * 5 * 6 = 180 blocks.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 23,
+      "topic": "Box Packing Volume & Dimension Constraints",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:46.911198+00:00",
+      "text": "A large wooden crate has inner dimensions of 60 cm * 40 cm * 30 cm. How many small rectangular blocks, each measuring 10 cm * 8 cm * 5 cm, can be packed completely inside this crate without any overlap?",
+      "questionText": "A large wooden crate has inner dimensions of 60 cm * 40 cm * 30 cm. How many small rectangular blocks, each measuring 10 cm * 8 cm * 5 cm, can be packed completely inside this crate without any overlap?",
+      "explanation": "1. Crate volume = 60 * 40 * 30 = 72,000 cm^3.\n2. Single block volume = 10 * 8 * 5 = 400 cm^3.\n3. Check dimensional fit along each edge:\n   - Along 60 cm side: 60 / 10 = 6 blocks\n   - Along 40 cm side: 40 / 8 = 5 blocks\n   - Along 30 cm side: 30 / 5 = 6 blocks\n4. Total blocks = 6 * 5 * 6 = 180 blocks.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "SOLVE_024_s2",
+      "section": "SOLVE",
+      "cognitive_skill": "Geometric Proportions & Logical Scaling",
+      "construction_type": "Grid Area Calculation",
+      "difficulty": "hard",
+      "question": "A rectangular board is partitioned into 4 smaller non-overlapping rectangular regions by two straight cut lines parallel to its sides. Three of these smaller regions have areas of 12 cm^2, 18 cm^2, and 20 cm^2. If the region with area 12 cm^2 is adjacent to both the 18 cm^2 region (horizontally) and the 20 cm^2 region (vertically), what is the area of the fourth rectangular region?",
+      "options": {
+        "A": "25 cm^2",
+        "B": "30 cm^2",
+        "C": "27 cm^2",
+        "D": "32 cm^2"
+      },
+      "correct_answer": "B",
+      "verification": "1. Let dimensions of top-left region (12 cm^2) be x1 * y1 = 12.\n2. Top-right region has area x2 * y1 = 18.\n3. Bottom-left region has area x1 * y2 = 20.\n4. Bottom-right region has area A_4 = x2 * y2.\n5. Note that (x1 * y1) * (x2 * y2) = (x1 * y2) * (x2 * y1).\n6. Therefore, 12 * A_4 = 20 * 18 = 360.\n7. A_4 = 360 / 12 = 30 cm^2.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 24,
+      "topic": "Four-Section Rectangular Panel Area Scaling",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:46.911620+00:00",
+      "text": "A rectangular board is partitioned into 4 smaller non-overlapping rectangular regions by two straight cut lines parallel to its sides. Three of these smaller regions have areas of 12 cm^2, 18 cm^2, and 20 cm^2. If the region with area 12 cm^2 is adjacent to both the 18 cm^2 region (horizontally) and the 20 cm^2 region (vertically), what is the area of the fourth rectangular region?",
+      "questionText": "A rectangular board is partitioned into 4 smaller non-overlapping rectangular regions by two straight cut lines parallel to its sides. Three of these smaller regions have areas of 12 cm^2, 18 cm^2, and 20 cm^2. If the region with area 12 cm^2 is adjacent to both the 18 cm^2 region (horizontally) and the 20 cm^2 region (vertically), what is the area of the fourth rectangular region?",
+      "explanation": "1. Let dimensions of top-left region (12 cm^2) be x1 * y1 = 12.\n2. Top-right region has area x2 * y1 = 18.\n3. Bottom-left region has area x1 * y2 = 20.\n4. Bottom-right region has area A_4 = x2 * y2.\n5. Note that (x1 * y1) * (x2 * y2) = (x1 * y2) * (x2 * y1).\n6. Therefore, 12 * A_4 = 20 * 18 = 360.\n7. A_4 = 360 / 12 = 30 cm^2.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_025_s2",
+      "section": "SOLVE",
+      "cognitive_skill": "Proportional Reasoning",
+      "construction_type": "Ratio Problem",
+      "difficulty": "medium",
+      "question": "A cash prize of ₹14,000 is divided among Kabir, Meera, and Arjun. The ratio of Kabir's share to Meera's share is 2 : 3, and the ratio of Meera's share to Arjun's share is 4 : 5. How much money does Arjun receive?",
+      "options": {
+        "A": "₹4,800",
+        "B": "₹5,400",
+        "C": "₹6,400",
+        "D": "₹6,000"
+      },
+      "correct_answer": "D",
+      "verification": "1. Kabir : Meera = 2 : 3 = 8 : 12.\n2. Meera : Arjun = 4 : 5 = 12 : 15.\n3. Combined ratio Kabir : Meera : Arjun = 8 : 12 : 15.\n4. Total ratio parts = 8 + 12 + 15 = 35.\n5. Value of 1 part = 14000 / 35 = ₹400.\n6. Arjun's share = 15 * 400 = ₹6,000.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 25,
+      "topic": "Compound Ratio Prize Sharing",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:46.911502+00:00",
+      "text": "A cash prize of ₹14,000 is divided among Kabir, Meera, and Arjun. The ratio of Kabir's share to Meera's share is 2 : 3, and the ratio of Meera's share to Arjun's share is 4 : 5. How much money does Arjun receive?",
+      "questionText": "A cash prize of ₹14,000 is divided among Kabir, Meera, and Arjun. The ratio of Kabir's share to Meera's share is 2 : 3, and the ratio of Meera's share to Arjun's share is 4 : 5. How much money does Arjun receive?",
+      "explanation": "1. Kabir : Meera = 2 : 3 = 8 : 12.\n2. Meera : Arjun = 4 : 5 = 12 : 15.\n3. Combined ratio Kabir : Meera : Arjun = 8 : 12 : 15.\n4. Total ratio parts = 8 + 12 + 15 = 35.\n5. Value of 1 part = 14000 / 35 = ₹400.\n6. Arjun's share = 15 * 400 = ₹6,000.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "SOLVE_026_s2",
+      "section": "SOLVE",
+      "cognitive_skill": "Workload Division & Ratios",
+      "construction_type": "Word Problem",
+      "difficulty": "easy",
+      "question": "Two teachers, Priya and Dev, need to grade a total of 180 test papers. Priya grades at a steady rate of 12 papers per hour, while Dev grades at a steady rate of 18 papers per hour. If they work simultaneously, how many test papers will Dev have graded by the time all 180 papers are completed?",
+      "options": {
+        "A": "72",
+        "B": "90",
+        "C": "108",
+        "D": "120"
+      },
+      "correct_answer": "C",
+      "verification": "1. Combined grading rate = 12 + 18 = 30 papers per hour.\n2. Total time required = 180 / 30 = 6 hours.\n3. Papers graded by Dev in 6 hours = 6 * 18 = 108 papers.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 26,
+      "topic": "Paper Grading Workload Splitting",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:46.911442+00:00",
+      "text": "Two teachers, Priya and Dev, need to grade a total of 180 test papers. Priya grades at a steady rate of 12 papers per hour, while Dev grades at a steady rate of 18 papers per hour. If they work simultaneously, how many test papers will Dev have graded by the time all 180 papers are completed?",
+      "questionText": "Two teachers, Priya and Dev, need to grade a total of 180 test papers. Priya grades at a steady rate of 12 papers per hour, while Dev grades at a steady rate of 18 papers per hour. If they work simultaneously, how many test papers will Dev have graded by the time all 180 papers are completed?",
+      "explanation": "1. Combined grading rate = 12 + 18 = 30 papers per hour.\n2. Total time required = 180 / 30 = 6 hours.\n3. Papers graded by Dev in 6 hours = 6 * 18 = 108 papers.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "SOLVE_027_s2",
+      "section": "SOLVE",
+      "cognitive_skill": "Combinatorial Probability",
+      "construction_type": "Probability Problem",
+      "difficulty": "hard",
+      "question": "A bag contains 5 red marbles, 4 blue marbles, and 3 green marbles. Diya draws two marbles randomly from the bag one after another, without replacing the first marble. What is the probability that both marbles drawn are blue?",
+      "options": {
+        "A": "1/9",
+        "B": "1/11",
+        "C": "4/33",
+        "D": "1/6"
+      },
+      "correct_answer": "B",
+      "verification": "1. Total marbles initially = 5 + 4 + 3 = 12.\n2. Probability that the 1st marble drawn is blue = 4 / 12 = 1 / 3.\n3. After drawing 1 blue marble, 3 blue marbles remain out of 11 total marbles.\n4. Probability that the 2nd marble drawn is blue = 3 / 11.\n5. Combined probability = (4 / 12) * (3 / 11) = (1 / 3) * (3 / 11) = 1 / 11.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 27,
+      "topic": "Multi-Color Marble Probability Without Replacement",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:46.911670+00:00",
+      "text": "A bag contains 5 red marbles, 4 blue marbles, and 3 green marbles. Diya draws two marbles randomly from the bag one after another, without replacing the first marble. What is the probability that both marbles drawn are blue?",
+      "questionText": "A bag contains 5 red marbles, 4 blue marbles, and 3 green marbles. Diya draws two marbles randomly from the bag one after another, without replacing the first marble. What is the probability that both marbles drawn are blue?",
+      "explanation": "1. Total marbles initially = 5 + 4 + 3 = 12.\n2. Probability that the 1st marble drawn is blue = 4 / 12 = 1 / 3.\n3. After drawing 1 blue marble, 3 blue marbles remain out of 11 total marbles.\n4. Probability that the 2nd marble drawn is blue = 3 / 11.\n5. Combined probability = (4 / 12) * (3 / 11) = (1 / 3) * (3 / 11) = 1 / 11.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_028_s2",
+      "section": "SOLVE",
+      "cognitive_skill": "Speed & Motion Reasoning",
+      "construction_type": "Word Problem",
+      "difficulty": "easy",
+      "question": "Aarav travels from City A to City B at a constant speed of 40 km/h, and immediately returns from City B to City A along the same route at a constant speed of 60 km/h. What is his average speed for the entire round trip?",
+      "options": {
+        "A": "50 km/h",
+        "B": "52 km/h",
+        "C": "48 km/h",
+        "D": "54 km/h"
+      },
+      "correct_answer": "C",
+      "verification": "1. Let distance between City A and City B be d km.\n2. Time taken for forward trip = d / 40 hours.\n3. Time taken for return trip = d / 60 hours.\n4. Total distance = 2 * d km.\n5. Total time = d / 40 + d / 60 = (3d + 2d) / 120 = 5d / 120 = d / 24 hours.\n6. Average Speed = Total Distance / Total Time = (2 * d) / (d / 24) = 48 km/h.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 28,
+      "topic": "Two-City Journey Average Speed",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:46.911271+00:00",
+      "text": "Aarav travels from City A to City B at a constant speed of 40 km/h, and immediately returns from City B to City A along the same route at a constant speed of 60 km/h. What is his average speed for the entire round trip?",
+      "questionText": "Aarav travels from City A to City B at a constant speed of 40 km/h, and immediately returns from City B to City A along the same route at a constant speed of 60 km/h. What is his average speed for the entire round trip?",
+      "explanation": "1. Let distance between City A and City B be d km.\n2. Time taken for forward trip = d / 40 hours.\n3. Time taken for return trip = d / 60 hours.\n4. Total distance = 2 * d km.\n5. Total time = d / 40 + d / 60 = (3d + 2d) / 120 = 5d / 120 = d / 24 hours.\n6. Average Speed = Total Distance / Total Time = (2 * d) / (d / 24) = 48 km/h.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "SOLVE_029_s2",
+      "section": "SOLVE",
+      "cognitive_skill": "Rate Analysis",
+      "construction_type": "Word Problem",
+      "difficulty": "easy",
+      "question": "Rohan can paint a fence alone in 6 hours, while Kavya can paint the exact same fence alone in 12 hours. If they work together at their respective constant rates, how many hours will it take them to finish painting the entire fence?",
+      "options": {
+        "A": "3 hours",
+        "B": "4.5 hours",
+        "C": "4 hours",
+        "D": "5 hours"
+      },
+      "correct_answer": "C",
+      "verification": "1. Rohan's rate of painting = 1/6 fence per hour.\n2. Kavya's rate of painting = 1/12 fence per hour.\n3. Combined rate = 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4 fence per hour.\n4. Time required = 1 / (1/4) = 4 hours.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 29,
+      "topic": "Collaborative Fence Painting Rates",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:46.911116+00:00",
+      "text": "Rohan can paint a fence alone in 6 hours, while Kavya can paint the exact same fence alone in 12 hours. If they work together at their respective constant rates, how many hours will it take them to finish painting the entire fence?",
+      "questionText": "Rohan can paint a fence alone in 6 hours, while Kavya can paint the exact same fence alone in 12 hours. If they work together at their respective constant rates, how many hours will it take them to finish painting the entire fence?",
+      "explanation": "1. Rohan's rate of painting = 1/6 fence per hour.\n2. Kavya's rate of painting = 1/12 fence per hour.\n3. Combined rate = 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4 fence per hour.\n4. Time required = 1 / (1/4) = 4 hours.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "SOLVE_030_s2",
+      "section": "SOLVE",
+      "cognitive_skill": "Percentage Depletion Analysis",
+      "construction_type": "Word Problem",
+      "difficulty": "medium",
+      "question": "A laptop battery loses 20% of its remaining charge at the end of each hour of continuous usage. If the battery is initially at 100% capacity, what percentage of its original capacity remains after 3 hours of continuous usage?",
+      "options": {
+        "A": "51.2%",
+        "B": "40%",
+        "C": "48.8%",
+        "D": "60%"
+      },
+      "correct_answer": "A",
+      "verification": "1. Initial capacity = 100%.\n2. After 1 hour: 100 * (1 - 0.20) = 80%.\n3. After 2 hours: 80 * (1 - 0.20) = 64%.\n4. After 3 hours: 64 * (1 - 0.20) = 51.2%.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 30,
+      "topic": "Compound Hourly Battery Depletion",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:02:46.911564+00:00",
+      "text": "A laptop battery loses 20% of its remaining charge at the end of each hour of continuous usage. If the battery is initially at 100% capacity, what percentage of its original capacity remains after 3 hours of continuous usage?",
+      "questionText": "A laptop battery loses 20% of its remaining charge at the end of each hour of continuous usage. If the battery is initially at 100% capacity, what percentage of its original capacity remains after 3 hours of continuous usage?",
+      "explanation": "1. Initial capacity = 100%.\n2. After 1 hour: 100 * (1 - 0.20) = 80%.\n3. After 2 hours: 80 * (1 - 0.20) = 64%.\n4. After 3 hours: 64 * (1 - 0.20) = 51.2%.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "DECIDE_031_s2",
+      "section": "DECIDE",
+      "cognitive_skill": "Constrained Optimization",
+      "construction_type": "Decision Making under Constraints",
+      "difficulty": "hard",
+      "question": "Meera has a total budget of ₹500 to purchase notebooks and pens for a school drive. Each notebook costs ₹45 and each pen costs ₹12. She must buy at least 3 notebooks and at least 5 pens. If Meera wants to maximize the total number of items (notebooks + pens) purchased without exceeding her budget, what is the maximum total number of items she can buy?",
+      "options": {
+        "A": "31",
+        "B": "32",
+        "C": "33",
+        "D": "34"
+      },
+      "correct_answer": "C",
+      "verification": "Let n be the number of notebooks and p be the number of pens.\nConstraints:\n1. 45 * n + 12 * p <= 500\n2. n >= 3\n3. p >= 5\nGoal: Maximize Total Items T = n + p.\n\nSince pens (₹12) are significantly cheaper than notebooks (₹45), purchasing fewer notebooks frees up budget to buy more pens, thereby increasing total items.\n\nLet's test values of n starting from the minimum n = 3:\n- If n = 3:\n  Cost of notebooks = 3 * 45 = ₹135.\n  Remaining budget = 500 - 135 = ₹365.\n  Maximum pens p = floor(365 / 12) = floor(30.416) = 30 pens.\n  Cost of pens = 30 * 12 = ₹360.\n  Total cost = 135 + 360 = ₹495 <= 500.\n  Total items T = 3 + 30 = 33 items.\n\n- If n = 4:\n  Cost of notebooks = 4 * 45 = ₹180.\n  Remaining budget = 500 - 180 = ₹320.\n  Maximum pens p = floor(320 / 12) = 26 pens.\n  Total items T = 4 + 26 = 30 items.\n\n- If n = 5:\n  Cost of notebooks = 5 * 45 = ₹225.\n  Remaining budget = 500 - 225 = ₹275.\n  Maximum pens p = floor(275 / 12) = 22 pens.\n  Total items T = 5 + 22 = 27 items.\n\nIncreasing n further decreases the total item count T.\nTherefore, the maximum total number of items Meera can buy is 33.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 31,
+      "topic": "Budget Constraint Maximum Item Optimization",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:03:29.866028+00:00",
+      "text": "Meera has a total budget of ₹500 to purchase notebooks and pens for a school drive. Each notebook costs ₹45 and each pen costs ₹12. She must buy at least 3 notebooks and at least 5 pens. If Meera wants to maximize the total number of items (notebooks + pens) purchased without exceeding her budget, what is the maximum total number of items she can buy?",
+      "questionText": "Meera has a total budget of ₹500 to purchase notebooks and pens for a school drive. Each notebook costs ₹45 and each pen costs ₹12. She must buy at least 3 notebooks and at least 5 pens. If Meera wants to maximize the total number of items (notebooks + pens) purchased without exceeding her budget, what is the maximum total number of items she can buy?",
+      "explanation": "Let n be the number of notebooks and p be the number of pens.\nConstraints:\n1. 45 * n + 12 * p <= 500\n2. n >= 3\n3. p >= 5\nGoal: Maximize Total Items T = n + p.\n\nSince pens (₹12) are significantly cheaper than notebooks (₹45), purchasing fewer notebooks frees up budget to buy more pens, thereby increasing total items.\n\nLet's test values of n starting from the minimum n = 3:\n- If n = 3:\n  Cost of notebooks = 3 * 45 = ₹135.\n  Remaining budget = 500 - 135 = ₹365.\n  Maximum pens p = floor(365 / 12) = floor(30.416) = 30 pens.\n  Cost of pens = 30 * 12 = ₹360.\n  Total cost = 135 + 360 = ₹495 <= 500.\n  Total items T = 3 + 30 = 33 items.\n\n- If n = 4:\n  Cost of notebooks = 4 * 45 = ₹180.\n  Remaining budget = 500 - 180 = ₹320.\n  Maximum pens p = floor(320 / 12) = 26 pens.\n  Total items T = 4 + 26 = 30 items.\n\n- If n = 5:\n  Cost of notebooks = 5 * 45 = ₹225.\n  Remaining budget = 500 - 225 = ₹275.\n  Maximum pens p = floor(275 / 12) = 22 pens.\n  Total items T = 5 + 22 = 27 items.\n\nIncreasing n further decreases the total item count T.\nTherefore, the maximum total number of items Meera can buy is 33.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "DECIDE_032_s2",
+      "section": "DECIDE",
+      "cognitive_skill": "Fallacy Detection",
+      "construction_type": "Error Analysis",
+      "difficulty": "medium",
+      "question": "Consider the following step-by-step 'proof' that 2 = 1:\nStep 1: Let a = b (where a and b are positive non-zero integers).\nStep 2: Multiply both sides by a: a^2 = a * b.\nStep 3: Subtract b^2 from both sides: a^2 - b^2 = a * b - b^2.\nStep 4: Factor both sides: (a - b) * (a + b) = b * (a - b).\nStep 5: Divide both sides by (a - b): a + b = b.\nStep 6: Substitute b for a (since a = b): b + b = b => 2 * b = b.\nStep 7: Divide both sides by b: 2 = 1.\n\nWhich step contains the logical fallacy that invalidates the proof?",
+      "options": {
+        "A": "Step 3",
+        "B": "Step 4",
+        "C": "Step 6",
+        "D": "Step 5"
+      },
+      "correct_answer": "D",
+      "verification": "1. In Step 1, it is stated that a = b, which implies that (a - b) = 0.\n2. In Step 5, both sides of the equation (a - b) * (a + b) = b * (a - b) are divided by (a - b).\n3. Since (a - b) = 0, Step 5 performs division by zero.\n4. Division by zero is mathematically undefined and invalidates all subsequent steps.\nTherefore, Step 5 contains the fallacy.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 32,
+      "topic": "Algebraic Fallacy in Zero Division Proof",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:03:29.865831+00:00",
+      "text": "Consider the following step-by-step 'proof' that 2 = 1:\nStep 1: Let a = b (where a and b are positive non-zero integers).\nStep 2: Multiply both sides by a: a^2 = a * b.\nStep 3: Subtract b^2 from both sides: a^2 - b^2 = a * b - b^2.\nStep 4: Factor both sides: (a - b) * (a + b) = b * (a - b).\nStep 5: Divide both sides by (a - b): a + b = b.\nStep 6: Substitute b for a (since a = b): b + b = b => 2 * b = b.\nStep 7: Divide both sides by b: 2 = 1.\n\nWhich step contains the logical fallacy that invalidates the proof?",
+      "questionText": "Consider the following step-by-step 'proof' that 2 = 1:\nStep 1: Let a = b (where a and b are positive non-zero integers).\nStep 2: Multiply both sides by a: a^2 = a * b.\nStep 3: Subtract b^2 from both sides: a^2 - b^2 = a * b - b^2.\nStep 4: Factor both sides: (a - b) * (a + b) = b * (a - b).\nStep 5: Divide both sides by (a - b): a + b = b.\nStep 6: Substitute b for a (since a = b): b + b = b => 2 * b = b.\nStep 7: Divide both sides by b: 2 = 1.\n\nWhich step contains the logical fallacy that invalidates the proof?",
+      "explanation": "1. In Step 1, it is stated that a = b, which implies that (a - b) = 0.\n2. In Step 5, both sides of the equation (a - b) * (a + b) = b * (a - b) are divided by (a - b).\n3. Since (a - b) = 0, Step 5 performs division by zero.\n4. Division by zero is mathematically undefined and invalidates all subsequent steps.\nTherefore, Step 5 contains the fallacy.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "DECIDE_033_s2",
+      "section": "DECIDE",
+      "cognitive_skill": "Multi-Claim Truth Evaluation",
+      "construction_type": "Logical Statement Verification",
+      "difficulty": "medium",
+      "question": "Kavya evaluates three mathematical statements regarding positive integers p and q:\nStatement I: If LCM(p, q) = p * q, then GCD(p, q) = 1.\nStatement II: If a positive integer is divisible by both 4 and 6, then it must be divisible by 24.\nStatement III: The product of any two consecutive positive integers is always divisible by 2.\n\nWhich of these statements is/are TRUE?",
+      "options": {
+        "A": "Statement I only",
+        "B": "Statements I and III only",
+        "C": "Statement III only",
+        "D": "Statements I, II, and III"
+      },
+      "correct_answer": "B",
+      "verification": "1. For Statement I: The relationship between LCM and GCD is LCM(p, q) * GCD(p, q) = p * q. If LCM(p, q) = p * q, then (p * q) * GCD(p, q) = p * q, which implies GCD(p, q) = 1. Statement I is TRUE.\n2. For Statement II: Consider the number 12. 12 is divisible by 4 (12 / 4 = 3) and by 6 (12 / 6 = 2), but 12 is NOT divisible by 24. A number divisible by 4 and 6 must be divisible by LCM(4, 6) = 12, not necessarily 24. Statement II is FALSE.\n3. For Statement III: Among any two consecutive positive integers n and (n + 1), exactly one is even (a multiple of 2). Therefore, their product n * (n + 1) is always divisible by 2. Statement III is TRUE.\nHence, Statements I and III are TRUE.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 33,
+      "topic": "Divisibility & LCM Statement Evaluation",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:03:29.865901+00:00",
+      "text": "Kavya evaluates three mathematical statements regarding positive integers p and q:\nStatement I: If LCM(p, q) = p * q, then GCD(p, q) = 1.\nStatement II: If a positive integer is divisible by both 4 and 6, then it must be divisible by 24.\nStatement III: The product of any two consecutive positive integers is always divisible by 2.\n\nWhich of these statements is/are TRUE?",
+      "questionText": "Kavya evaluates three mathematical statements regarding positive integers p and q:\nStatement I: If LCM(p, q) = p * q, then GCD(p, q) = 1.\nStatement II: If a positive integer is divisible by both 4 and 6, then it must be divisible by 24.\nStatement III: The product of any two consecutive positive integers is always divisible by 2.\n\nWhich of these statements is/are TRUE?",
+      "explanation": "1. For Statement I: The relationship between LCM and GCD is LCM(p, q) * GCD(p, q) = p * q. If LCM(p, q) = p * q, then (p * q) * GCD(p, q) = p * q, which implies GCD(p, q) = 1. Statement I is TRUE.\n2. For Statement II: Consider the number 12. 12 is divisible by 4 (12 / 4 = 3) and by 6 (12 / 6 = 2), but 12 is NOT divisible by 24. A number divisible by 4 and 6 must be divisible by LCM(4, 6) = 12, not necessarily 24. Statement II is FALSE.\n3. For Statement III: Among any two consecutive positive integers n and (n + 1), exactly one is even (a multiple of 2). Therefore, their product n * (n + 1) is always divisible by 2. Statement III is TRUE.\nHence, Statements I and III are TRUE.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "DECIDE_034_s2",
+      "section": "DECIDE",
+      "cognitive_skill": "Data Sufficiency Evaluation",
+      "construction_type": "Data Sufficiency",
+      "difficulty": "easy",
+      "question": "A teacher wants to determine the present age of Aarav. Consider the following two statements:\nStatement 1: Aarav is 4 years older than his sister Ananya.\nStatement 2: The sum of the present ages of Aarav and Ananya is 24 years.\n\nWhich of the following decisions correctly evaluates the sufficiency of the statements?",
+      "options": {
+        "A": "Statement 1 alone is sufficient, but Statement 2 alone is not sufficient.",
+        "B": "Both statements together are sufficient, but neither statement alone is sufficient.",
+        "C": "Statement 2 alone is sufficient, but Statement 1 alone is not sufficient.",
+        "D": "Either statement alone is sufficient."
+      },
+      "correct_answer": "B",
+      "verification": "Let A be Aarav's age and N be Ananya's age.\n- Statement 1 gives: A = N + 4. This is one linear equation in two variables, which has infinitely many solutions. Thus, Statement 1 alone is NOT sufficient.\n- Statement 2 gives: A + N = 24. This is also one linear equation in two variables, which has infinitely many solutions. Thus, Statement 2 alone is NOT sufficient.\n- Combining Statements 1 and 2: Substitute A = N + 4 into A + N = 24, giving (N + 4) + N = 24 => 2N + 4 = 24 => 2N = 20 => N = 10, so A = 14. This uniquely determines Aarav's age.\nTherefore, both statements together are sufficient, but neither statement alone is sufficient.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 34,
+      "topic": "Age Word Problem Data Sufficiency",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:03:29.865606+00:00",
+      "text": "A teacher wants to determine the present age of Aarav. Consider the following two statements:\nStatement 1: Aarav is 4 years older than his sister Ananya.\nStatement 2: The sum of the present ages of Aarav and Ananya is 24 years.\n\nWhich of the following decisions correctly evaluates the sufficiency of the statements?",
+      "questionText": "A teacher wants to determine the present age of Aarav. Consider the following two statements:\nStatement 1: Aarav is 4 years older than his sister Ananya.\nStatement 2: The sum of the present ages of Aarav and Ananya is 24 years.\n\nWhich of the following decisions correctly evaluates the sufficiency of the statements?",
+      "explanation": "Let A be Aarav's age and N be Ananya's age.\n- Statement 1 gives: A = N + 4. This is one linear equation in two variables, which has infinitely many solutions. Thus, Statement 1 alone is NOT sufficient.\n- Statement 2 gives: A + N = 24. This is also one linear equation in two variables, which has infinitely many solutions. Thus, Statement 2 alone is NOT sufficient.\n- Combining Statements 1 and 2: Substitute A = N + 4 into A + N = 24, giving (N + 4) + N = 24 => 2N + 4 = 24 => 2N = 20 => N = 10, so A = 14. This uniquely determines Aarav's age.\nTherefore, both statements together are sufficient, but neither statement alone is sufficient.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "DECIDE_035_s2",
+      "section": "DECIDE",
+      "cognitive_skill": "Claim Evaluation",
+      "construction_type": "Data Analysis & Decision",
+      "difficulty": "easy",
+      "question": "A shopkeeper, Rohan, marks up an item by 50% above its cost price and then offers a discount of 40% on the marked price. Rohan claims: 'I am making a 10% profit because 50% - 40% = 10%.' Evaluate Rohan's claim.",
+      "options": {
+        "A": "Rohan is correct; he makes a 10% profit.",
+        "B": "Rohan is incorrect; he breaks even with 0% profit/loss.",
+        "C": "Rohan is incorrect; he incurs a 20% loss.",
+        "D": "Rohan is incorrect; he incurs a 10% loss."
+      },
+      "correct_answer": "D",
+      "verification": "Let the cost price of the item be C = ₹100.\n1. Marked Price = 100 + 50% of 100 = ₹150.\n2. Discount of 40% on Marked Price = 40% of 150 = 0.40 * 150 = ₹60.\n3. Selling Price = Marked Price - Discount = 150 - 60 = ₹90.\n4. Profit/Loss = Selling Price - Cost Price = 90 - 100 = -₹10 (a loss of ₹10).\n5. Loss percentage = (10 / 100) * 100% = 10% loss.\nTherefore, Rohan's claim is incorrect; he actually incurs a 10% loss.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 35,
+      "topic": "Percentage Mark-up and Discount Claim Evaluation",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:03:29.865442+00:00",
+      "text": "A shopkeeper, Rohan, marks up an item by 50% above its cost price and then offers a discount of 40% on the marked price. Rohan claims: 'I am making a 10% profit because 50% - 40% = 10%.' Evaluate Rohan's claim.",
+      "questionText": "A shopkeeper, Rohan, marks up an item by 50% above its cost price and then offers a discount of 40% on the marked price. Rohan claims: 'I am making a 10% profit because 50% - 40% = 10%.' Evaluate Rohan's claim.",
+      "explanation": "Let the cost price of the item be C = ₹100.\n1. Marked Price = 100 + 50% of 100 = ₹150.\n2. Discount of 40% on Marked Price = 40% of 150 = 0.40 * 150 = ₹60.\n3. Selling Price = Marked Price - Discount = 150 - 60 = ₹90.\n4. Profit/Loss = Selling Price - Cost Price = 90 - 100 = -₹10 (a loss of ₹10).\n5. Loss percentage = (10 / 100) * 100% = 10% loss.\nTherefore, Rohan's claim is incorrect; he actually incurs a 10% loss.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "DECIDE_036_s2",
+      "section": "DECIDE",
+      "cognitive_skill": "Algebraic Parity Analysis",
+      "construction_type": "Hypothesis Verification",
+      "difficulty": "hard",
+      "question": "Let x and y be positive integers. Arjun considers the algebraic expression E = x^2 * y + 3 * x + y^2 and proposes four hypotheses:\nHypothesis 1: If x is odd and y is even, then E is even.\nHypothesis 2: If x is even and y is odd, then E is even.\nHypothesis 3: If x is odd and y is odd, then E is even.\nHypothesis 4: If x is even and y is even, then E is even.\n\nWhich of Arjun's hypotheses is TRUE?",
+      "options": {
+        "A": "Hypothesis 1",
+        "B": "Hypothesis 4",
+        "C": "Hypothesis 2",
+        "D": "Hypothesis 3"
+      },
+      "correct_answer": "B",
+      "verification": "Let's analyze the parity of E = x^2 * y + 3 * x + y^2 for each case:\n- Case 1 (x odd, y even): x^2 is odd, so x^2 * y = odd * even = even. 3 * x = 3 * odd = odd. y^2 = even^2 = even. E = even + odd + even = odd. Thus, Hypothesis 1 is FALSE.\n- Case 2 (x even, y odd): x^2 is even, so x^2 * y = even * odd = even. 3 * x = 3 * even = even. y^2 = odd^2 = odd. E = even + even + odd = odd. Thus, Hypothesis 2 is FALSE.\n- Case 3 (x odd, y odd): x^2 is odd, so x^2 * y = odd * odd = odd. 3 * x = 3 * odd = odd. y^2 = odd^2 = odd. E = odd + odd + odd = odd. Thus, Hypothesis 3 is FALSE.\n- Case 4 (x even, y even): x^2 is even, so x^2 * y = even * even = even. 3 * x = 3 * even = even. y^2 = even^2 = even. E = even + even + even = even. Thus, Hypothesis 4 is TRUE.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 36,
+      "topic": "Odd-Even Integer Expression Hypotheses",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:03:29.865963+00:00",
+      "text": "Let x and y be positive integers. Arjun considers the algebraic expression E = x^2 * y + 3 * x + y^2 and proposes four hypotheses:\nHypothesis 1: If x is odd and y is even, then E is even.\nHypothesis 2: If x is even and y is odd, then E is even.\nHypothesis 3: If x is odd and y is odd, then E is even.\nHypothesis 4: If x is even and y is even, then E is even.\n\nWhich of Arjun's hypotheses is TRUE?",
+      "questionText": "Let x and y be positive integers. Arjun considers the algebraic expression E = x^2 * y + 3 * x + y^2 and proposes four hypotheses:\nHypothesis 1: If x is odd and y is even, then E is even.\nHypothesis 2: If x is even and y is odd, then E is even.\nHypothesis 3: If x is odd and y is odd, then E is even.\nHypothesis 4: If x is even and y is even, then E is even.\n\nWhich of Arjun's hypotheses is TRUE?",
+      "explanation": "Let's analyze the parity of E = x^2 * y + 3 * x + y^2 for each case:\n- Case 1 (x odd, y even): x^2 is odd, so x^2 * y = odd * even = even. 3 * x = 3 * odd = odd. y^2 = even^2 = even. E = even + odd + even = odd. Thus, Hypothesis 1 is FALSE.\n- Case 2 (x even, y odd): x^2 is even, so x^2 * y = even * odd = even. 3 * x = 3 * even = even. y^2 = odd^2 = odd. E = even + even + odd = odd. Thus, Hypothesis 2 is FALSE.\n- Case 3 (x odd, y odd): x^2 is odd, so x^2 * y = odd * odd = odd. 3 * x = 3 * odd = odd. y^2 = odd^2 = odd. E = odd + odd + odd = odd. Thus, Hypothesis 3 is FALSE.\n- Case 4 (x even, y even): x^2 is even, so x^2 * y = even * even = even. 3 * x = 3 * even = even. y^2 = even^2 = even. E = even + even + even = even. Thus, Hypothesis 4 is TRUE.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "DECIDE_037_s2",
+      "section": "DECIDE",
+      "cognitive_skill": "Counterexample Identification",
+      "construction_type": "Hypothesis Testing",
+      "difficulty": "easy",
+      "question": "Ananya claims that the polynomial expression P(n) = n^2 + n + 11 produces a prime number for every positive integer n. Which of the following values of n serves as a valid counterexample to disprove Ananya's claim?",
+      "options": {
+        "A": "n = 3",
+        "B": "n = 4",
+        "C": "n = 6",
+        "D": "n = 10"
+      },
+      "correct_answer": "D",
+      "verification": "Let's test each given value of n:\n- For n = 3: P(3) = 3^2 + 3 + 11 = 9 + 3 + 11 = 23 (Prime)\n- For n = 4: P(4) = 4^2 + 4 + 11 = 16 + 4 + 11 = 31 (Prime)\n- For n = 6: P(6) = 6^2 + 6 + 11 = 36 + 6 + 11 = 53 (Prime)\n- For n = 10: P(10) = 10^2 + 10 + 11 = 100 + 10 + 11 = 121.\nSince 121 = 11 * 11, it is a composite number (not prime).\nTherefore, n = 10 disproves Ananya's claim.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 37,
+      "topic": "Polynomial Prime Counterexample Search",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:03:29.865724+00:00",
+      "text": "Ananya claims that the polynomial expression P(n) = n^2 + n + 11 produces a prime number for every positive integer n. Which of the following values of n serves as a valid counterexample to disprove Ananya's claim?",
+      "questionText": "Ananya claims that the polynomial expression P(n) = n^2 + n + 11 produces a prime number for every positive integer n. Which of the following values of n serves as a valid counterexample to disprove Ananya's claim?",
+      "explanation": "Let's test each given value of n:\n- For n = 3: P(3) = 3^2 + 3 + 11 = 9 + 3 + 11 = 23 (Prime)\n- For n = 4: P(4) = 4^2 + 4 + 11 = 16 + 4 + 11 = 31 (Prime)\n- For n = 6: P(6) = 6^2 + 6 + 11 = 36 + 6 + 11 = 53 (Prime)\n- For n = 10: P(10) = 10^2 + 10 + 11 = 100 + 10 + 11 = 121.\nSince 121 = 11 * 11, it is a composite number (not prime).\nTherefore, n = 10 disproves Ananya's claim.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "DECIDE_038_s2",
+      "section": "DECIDE",
+      "cognitive_skill": "Logical Decision Making",
+      "construction_type": "Logical Implication",
+      "difficulty": "easy",
+      "question": "Consider the conditional rule: 'If Priya scores above 90 in Mathematics, then she receives a Gold Medal.' Which of the following statements is logically equivalent to this rule?",
+      "options": {
+        "A": "If Priya does not receive a Gold Medal, then she did not score above 90 in Mathematics.",
+        "B": "If Priya receives a Gold Medal, then she scored above 90 in Mathematics.",
+        "C": "If Priya does not score above 90 in Mathematics, then she does not receive a Gold Medal.",
+        "D": "If Priya receives a Gold Medal, then she did not score above 90 in Mathematics."
+      },
+      "correct_answer": "A",
+      "verification": "The given rule is a conditional implication of the form P -> Q, where:\n- P: Priya scores above 90 in Mathematics.\n- Q: Priya receives a Gold Medal.\nIn formal logic, the contrapositive of P -> Q is NOT Q -> NOT P, which is logically equivalent to the original implication.\n- NOT Q: Priya does not receive a Gold Medal.\n- NOT P: Priya did not score above 90 in Mathematics.\nHence, the contrapositive is 'If Priya does not receive a Gold Medal, then she did not score above 90 in Mathematics.', corresponding to Option A.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 38,
+      "topic": "Logical Implication & Contrapositive Truth",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:03:29.865523+00:00",
+      "text": "Consider the conditional rule: 'If Priya scores above 90 in Mathematics, then she receives a Gold Medal.' Which of the following statements is logically equivalent to this rule?",
+      "questionText": "Consider the conditional rule: 'If Priya scores above 90 in Mathematics, then she receives a Gold Medal.' Which of the following statements is logically equivalent to this rule?",
+      "explanation": "The given rule is a conditional implication of the form P -> Q, where:\n- P: Priya scores above 90 in Mathematics.\n- Q: Priya receives a Gold Medal.\nIn formal logic, the contrapositive of P -> Q is NOT Q -> NOT P, which is logically equivalent to the original implication.\n- NOT Q: Priya does not receive a Gold Medal.\n- NOT P: Priya did not score above 90 in Mathematics.\nHence, the contrapositive is 'If Priya does not receive a Gold Medal, then she did not score above 90 in Mathematics.', corresponding to Option A.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "DECIDE_039_s2",
+      "section": "DECIDE",
+      "cognitive_skill": "Rule-Based Decision Optimization",
+      "construction_type": "Algorithm Execution",
+      "difficulty": "easy",
+      "question": "In a strategy game, Kabir starts with 50 action points. Performing a 'Move' adds 5 points, performing an 'Attack' costs 8 points, and using a 'Special Ability' incurs a penalty loss of 12 points. If Kabir performs 6 Moves, 3 Attacks, and 2 Special Abilities, what is his final total of action points?",
+      "options": {
+        "A": "38",
+        "B": "44",
+        "C": "26",
+        "D": "32"
+      },
+      "correct_answer": "D",
+      "verification": "1. Initial action points = 50.\n2. Gain from 6 Moves = 6 * 5 = +30 points.\n3. Cost from 3 Attacks = 3 * 8 = -24 points.\n4. Penalty from 2 Special Abilities = 2 * 12 = -24 points.\n5. Final score = 50 + 30 - 24 - 24 = 32 points.\nTherefore, Kabir's final total of action points is 32.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 39,
+      "topic": "Board Game Action Points with Penalty",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:03:29.865663+00:00",
+      "text": "In a strategy game, Kabir starts with 50 action points. Performing a 'Move' adds 5 points, performing an 'Attack' costs 8 points, and using a 'Special Ability' incurs a penalty loss of 12 points. If Kabir performs 6 Moves, 3 Attacks, and 2 Special Abilities, what is his final total of action points?",
+      "questionText": "In a strategy game, Kabir starts with 50 action points. Performing a 'Move' adds 5 points, performing an 'Attack' costs 8 points, and using a 'Special Ability' incurs a penalty loss of 12 points. If Kabir performs 6 Moves, 3 Attacks, and 2 Special Abilities, what is his final total of action points?",
+      "explanation": "1. Initial action points = 50.\n2. Gain from 6 Moves = 6 * 5 = +30 points.\n3. Cost from 3 Attacks = 3 * 8 = -24 points.\n4. Penalty from 2 Special Abilities = 2 * 12 = -24 points.\n5. Final score = 50 + 30 - 24 - 24 = 32 points.\nTherefore, Kabir's final total of action points is 32.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "DECIDE_040_s2",
+      "section": "DECIDE",
+      "cognitive_skill": "Algorithmic Efficiency Decision",
+      "construction_type": "Comparative Analysis",
+      "difficulty": "easy",
+      "question": "Dev needs to compute the sum S = 1 + 2 + 3 + ... + 100.\nMethod 1: Adds numbers sequentially from left to right, which requires 99 addition operations.\nMethod 2: Uses the Gauss sum formula S = n * (n + 1) / 2 with n = 100, requiring 1 addition, 1 multiplication, and 1 division (total 3 arithmetic operations).\n\nHow many fewer arithmetic operations does Method 2 perform compared to Method 1?",
+      "options": {
+        "A": "96 operations",
+        "B": "97 operations",
+        "C": "98 operations",
+        "D": "99 operations"
+      },
+      "correct_answer": "A",
+      "verification": "1. Number of operations in Method 1 = 99 additions.\n2. Number of operations in Method 2 = 1 addition + 1 multiplication + 1 division = 3 operations.\n3. Difference in number of operations = 99 - 3 = 96 operations.\nTherefore, Method 2 performs 96 fewer arithmetic operations than Method 1.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 40,
+      "topic": "Gauss Sum Formula vs Sequential Addition Efficiency",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:03:29.865777+00:00",
+      "text": "Dev needs to compute the sum S = 1 + 2 + 3 + ... + 100.\nMethod 1: Adds numbers sequentially from left to right, which requires 99 addition operations.\nMethod 2: Uses the Gauss sum formula S = n * (n + 1) / 2 with n = 100, requiring 1 addition, 1 multiplication, and 1 division (total 3 arithmetic operations).\n\nHow many fewer arithmetic operations does Method 2 perform compared to Method 1?",
+      "questionText": "Dev needs to compute the sum S = 1 + 2 + 3 + ... + 100.\nMethod 1: Adds numbers sequentially from left to right, which requires 99 addition operations.\nMethod 2: Uses the Gauss sum formula S = n * (n + 1) / 2 with n = 100, requiring 1 addition, 1 multiplication, and 1 division (total 3 arithmetic operations).\n\nHow many fewer arithmetic operations does Method 2 perform compared to Method 1?",
+      "explanation": "1. Number of operations in Method 1 = 99 additions.\n2. Number of operations in Method 2 = 1 addition + 1 multiplication + 1 division = 3 operations.\n3. Difference in number of operations = 99 - 3 = 96 operations.\nTherefore, Method 2 performs 96 fewer arithmetic operations than Method 1.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "CREATE_041_s2",
+      "section": "CREATE",
+      "cognitive_skill": "Logical Deduction",
+      "construction_type": "Seating Reconstruction",
+      "difficulty": "easy",
+      "question": "Five friends — Dev, Meera, Arjun, Diya, and Priya — sit in a straight row of 5 chairs numbered 1 to 5 from left to right according to these rules:\n1. Meera sits at position 3.\n2. Dev sits directly to the left of Meera.\n3. Arjun does NOT sit at either end of the row (position 1 or 5).\n4. Diya sits to the right of Priya.\nWho is sitting at position 5?",
+      "options": {
+        "A": "Diya",
+        "B": "Arjun",
+        "C": "Dev",
+        "D": "Priya"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Meera is at position 3.\nStep 2: Dev is directly left of Meera, so Dev is at position 2.\nStep 3: Remaining positions are 1, 4, 5. Arjun cannot sit at ends (1 or 5), so Arjun must sit at position 4.\nStep 4: Remaining positions are 1 and 5 for Priya and Diya. Since Diya is to the right of Priya, Priya must be at position 1 and Diya at position 5.\nFinal order: [Priya, Dev, Meera, Arjun, Diya]. Position 5 is occupied by Diya.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 41,
+      "topic": "Five-Person Seating Position Reconstruction",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:04:16.190906+00:00",
+      "text": "Five friends — Dev, Meera, Arjun, Diya, and Priya — sit in a straight row of 5 chairs numbered 1 to 5 from left to right according to these rules:\n1. Meera sits at position 3.\n2. Dev sits directly to the left of Meera.\n3. Arjun does NOT sit at either end of the row (position 1 or 5).\n4. Diya sits to the right of Priya.\nWho is sitting at position 5?",
+      "questionText": "Five friends — Dev, Meera, Arjun, Diya, and Priya — sit in a straight row of 5 chairs numbered 1 to 5 from left to right according to these rules:\n1. Meera sits at position 3.\n2. Dev sits directly to the left of Meera.\n3. Arjun does NOT sit at either end of the row (position 1 or 5).\n4. Diya sits to the right of Priya.\nWho is sitting at position 5?",
+      "explanation": "Step 1: Meera is at position 3.\nStep 2: Dev is directly left of Meera, so Dev is at position 2.\nStep 3: Remaining positions are 1, 4, 5. Arjun cannot sit at ends (1 or 5), so Arjun must sit at position 4.\nStep 4: Remaining positions are 1 and 5 for Priya and Diya. Since Diya is to the right of Priya, Priya must be at position 1 and Diya at position 5.\nFinal order: [Priya, Dev, Meera, Arjun, Diya]. Position 5 is occupied by Diya.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "CREATE_042_s2",
+      "section": "CREATE",
+      "cognitive_skill": "Grid Algebra",
+      "construction_type": "Grid Matrix Construction",
+      "difficulty": "easy",
+      "question": "A 2x2 grid contains four integers standardly arranged as:\n[a, b]\n[c, d]\nThe row sums are a + b = 12 and c + d = 18. The column sums are a + c = 15 and b + d = 15. If a = 7, what is the value of d?",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "9",
+        "D": "11"
+      },
+      "correct_answer": "B",
+      "verification": "Given a = 7:\nFrom a + b = 12, we find b = 12 - 7 = 5.\nFrom a + c = 15, we find c = 15 - 7 = 8.\nFrom c + d = 18, we substitute c = 8 to get 8 + d = 18 => d = 10.\nCheck using column 2: b + d = 5 + 10 = 15, which matches the given column sum.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 42,
+      "topic": "2x2 Integer Grid Row-Column Sum Construction",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:04:16.190960+00:00",
+      "text": "A 2x2 grid contains four integers standardly arranged as:\n[a, b]\n[c, d]\nThe row sums are a + b = 12 and c + d = 18. The column sums are a + c = 15 and b + d = 15. If a = 7, what is the value of d?",
+      "questionText": "A 2x2 grid contains four integers standardly arranged as:\n[a, b]\n[c, d]\nThe row sums are a + b = 12 and c + d = 18. The column sums are a + c = 15 and b + d = 15. If a = 7, what is the value of d?",
+      "explanation": "Given a = 7:\nFrom a + b = 12, we find b = 12 - 7 = 5.\nFrom a + c = 15, we find c = 15 - 7 = 8.\nFrom c + d = 18, we substitute c = 8 to get 8 + d = 18 => d = 10.\nCheck using column 2: b + d = 5 + 10 = 15, which matches the given column sum.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_043_s2",
+      "section": "CREATE",
+      "cognitive_skill": "Constraint Optimization",
+      "construction_type": "Inequality System Construction",
+      "difficulty": "easy",
+      "question": "Aarav is buying pens costing ₹15 each and notebooks costing ₹40 each. He has a total budget of ₹250 and must buy at least 3 notebooks. What is the maximum number of pens he can buy with his remaining budget?",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "7",
+        "D": "9"
+      },
+      "correct_answer": "B",
+      "verification": "Let p be the number of pens and n be the number of notebooks. The budget constraint is 15*p + 40*n <= 250, with n >= 3 and p >= 0. To maximize p, we minimize n by setting n = 3. Substituting n = 3 gives 15*p + 40*3 <= 250, which simplifies to 15*p + 120 <= 250, so 15*p <= 130. Dividing by 15 gives p <= 130 / 15 = 8.666... Since p must be an integer, the maximum value is p = 8. Total cost for 8 pens and 3 notebooks = 8 * 15 + 3 * 40 = 120 + 120 = 240 <= 250.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 43,
+      "topic": "Pen and Notebook Budget Inequality System",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:04:16.190578+00:00",
+      "text": "Aarav is buying pens costing ₹15 each and notebooks costing ₹40 each. He has a total budget of ₹250 and must buy at least 3 notebooks. What is the maximum number of pens he can buy with his remaining budget?",
+      "questionText": "Aarav is buying pens costing ₹15 each and notebooks costing ₹40 each. He has a total budget of ₹250 and must buy at least 3 notebooks. What is the maximum number of pens he can buy with his remaining budget?",
+      "explanation": "Let p be the number of pens and n be the number of notebooks. The budget constraint is 15*p + 40*n <= 250, with n >= 3 and p >= 0. To maximize p, we minimize n by setting n = 3. Substituting n = 3 gives 15*p + 40*3 <= 250, which simplifies to 15*p + 120 <= 250, so 15*p <= 130. Dividing by 15 gives p <= 130 / 15 = 8.666... Since p must be an integer, the maximum value is p = 8. Total cost for 8 pens and 3 notebooks = 8 * 15 + 3 * 40 = 120 + 120 = 240 <= 250.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_044_s2",
+      "section": "CREATE",
+      "cognitive_skill": "Sequence Analysis",
+      "construction_type": "AP Construction",
+      "difficulty": "easy",
+      "question": "Kavya constructs an arithmetic progression where the 3rd term a_3 is 14 and the 7th term a_7 is 34. What are the common difference d and the 1st term a_1 of this progression?",
+      "options": {
+        "A": "d = 4, a_1 = 5",
+        "B": "d = 5, a_1 = 3",
+        "C": "d = 6, a_1 = 2",
+        "D": "d = 5, a_1 = 4"
+      },
+      "correct_answer": "D",
+      "verification": "In an arithmetic progression, a_n = a_1 + (n - 1)*d. Given: a_3 = a_1 + 2*d = 14 and a_7 = a_1 + 6*d = 34. Subtracting the first equation from the second: (a_1 + 6*d) - (a_1 + 2*d) = 34 - 14, which gives 4*d = 20, so d = 5. Substituting d = 5 back into the first equation: a_1 + 2*5 = 14 => a_1 + 10 = 14 => a_1 = 4. Thus, d = 5 and a_1 = 4.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 44,
+      "topic": "Arithmetic Progression Common Difference Construction",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:04:16.190838+00:00",
+      "text": "Kavya constructs an arithmetic progression where the 3rd term a_3 is 14 and the 7th term a_7 is 34. What are the common difference d and the 1st term a_1 of this progression?",
+      "questionText": "Kavya constructs an arithmetic progression where the 3rd term a_3 is 14 and the 7th term a_7 is 34. What are the common difference d and the 1st term a_1 of this progression?",
+      "explanation": "In an arithmetic progression, a_n = a_1 + (n - 1)*d. Given: a_3 = a_1 + 2*d = 14 and a_7 = a_1 + 6*d = 34. Subtracting the first equation from the second: (a_1 + 6*d) - (a_1 + 2*d) = 34 - 14, which gives 4*d = 20, so d = 5. Substituting d = 5 back into the first equation: a_1 + 2*5 = 14 => a_1 + 10 = 14 => a_1 = 4. Thus, d = 5 and a_1 = 4.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "CREATE_045_s2",
+      "section": "CREATE",
+      "cognitive_skill": "Linear Modeling",
+      "construction_type": "Data Model Construction",
+      "difficulty": "hard",
+      "question": "Kabir measures the total weight W (in kg) of a container holding n identical steel balls. He records:\n- For n = 4 balls, W = 18 kg\n- For n = 7 balls, W = 27 kg\n- For n = 12 balls, W = 42 kg\nKnowing that W and n satisfy the linear relationship W = m*n + c (where m is the weight of one ball and c is the weight of the empty container), what is the total weight W when n = 20 balls?",
+      "options": {
+        "A": "60 kg",
+        "B": "64 kg",
+        "C": "72 kg",
+        "D": "66 kg"
+      },
+      "correct_answer": "D",
+      "verification": "Using two data points (4, 18) and (7, 27):\n4*m + c = 18\n7*m + c = 27\nSubtracting the first equation from the second gives 3*m = 9 => m = 3 kg per ball.\nSubstituting m = 3 into 4*m + c = 18 gives 4*3 + c = 18 => 12 + c = 18 => c = 6 kg.\nCheck with third point (12, 42): W = 3*12 + 6 = 36 + 6 = 42 kg (consistent).\nFor n = 20 balls: W = 3*20 + 6 = 60 + 6 = 66 kg.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 45,
+      "topic": "Linear Relation Formula Construction from Data",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:04:16.191067+00:00",
+      "text": "Kabir measures the total weight W (in kg) of a container holding n identical steel balls. He records:\n- For n = 4 balls, W = 18 kg\n- For n = 7 balls, W = 27 kg\n- For n = 12 balls, W = 42 kg\nKnowing that W and n satisfy the linear relationship W = m*n + c (where m is the weight of one ball and c is the weight of the empty container), what is the total weight W when n = 20 balls?",
+      "questionText": "Kabir measures the total weight W (in kg) of a container holding n identical steel balls. He records:\n- For n = 4 balls, W = 18 kg\n- For n = 7 balls, W = 27 kg\n- For n = 12 balls, W = 42 kg\nKnowing that W and n satisfy the linear relationship W = m*n + c (where m is the weight of one ball and c is the weight of the empty container), what is the total weight W when n = 20 balls?",
+      "explanation": "Using two data points (4, 18) and (7, 27):\n4*m + c = 18\n7*m + c = 27\nSubtracting the first equation from the second gives 3*m = 9 => m = 3 kg per ball.\nSubstituting m = 3 into 4*m + c = 18 gives 4*3 + c = 18 => 12 + c = 18 => c = 6 kg.\nCheck with third point (12, 42): W = 3*12 + 6 = 36 + 6 = 42 kg (consistent).\nFor n = 20 balls: W = 3*20 + 6 = 60 + 6 = 66 kg.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "CREATE_046_s2",
+      "section": "CREATE",
+      "cognitive_skill": "Spatial & Area Reasoning",
+      "construction_type": "Dimension Bounds Construction",
+      "difficulty": "easy",
+      "question": "Ananya designs a rectangular garden with integer length L meters and integer width W meters, where L > W. The perimeter of the garden is exactly 36 meters, and the area must be strictly greater than 60 square meters. How many possible distinct integer pairs of dimensions (L, W) satisfy these conditions?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "6",
+        "D": "4"
+      },
+      "correct_answer": "D",
+      "verification": "Perimeter = 2*(L + W) = 36, which implies L + W = 18. Since L > W and both are integers, the possible pairs (L, W) are: (17, 1) with Area = 17; (16, 2) with Area = 32; (15, 3) with Area = 45; (14, 4) with Area = 56; (13, 5) with Area = 65; (12, 6) with Area = 72; (11, 7) with Area = 77; (10, 8) with Area = 80. Checking Area > 60 gives the valid pairs (13, 5), (12, 6), (11, 7), and (10, 8). Thus, there are exactly 4 distinct pairs.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 46,
+      "topic": "Rectangular Garden Dimension Bounds",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:04:16.190695+00:00",
+      "text": "Ananya designs a rectangular garden with integer length L meters and integer width W meters, where L > W. The perimeter of the garden is exactly 36 meters, and the area must be strictly greater than 60 square meters. How many possible distinct integer pairs of dimensions (L, W) satisfy these conditions?",
+      "questionText": "Ananya designs a rectangular garden with integer length L meters and integer width W meters, where L > W. The perimeter of the garden is exactly 36 meters, and the area must be strictly greater than 60 square meters. How many possible distinct integer pairs of dimensions (L, W) satisfy these conditions?",
+      "explanation": "Perimeter = 2*(L + W) = 36, which implies L + W = 18. Since L > W and both are integers, the possible pairs (L, W) are: (17, 1) with Area = 17; (16, 2) with Area = 32; (15, 3) with Area = 45; (14, 4) with Area = 56; (13, 5) with Area = 65; (12, 6) with Area = 72; (11, 7) with Area = 77; (10, 8) with Area = 80. Checking Area > 60 gives the valid pairs (13, 5), (12, 6), (11, 7), and (10, 8). Thus, there are exactly 4 distinct pairs.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "CREATE_047_s2",
+      "section": "CREATE",
+      "cognitive_skill": "Algebraic Parity Analysis",
+      "construction_type": "Algebraic Selection",
+      "difficulty": "medium",
+      "question": "Let n be any integer. Which of the following expressions ALWAYS evaluates to an odd integer for every possible choice of integer n?",
+      "options": {
+        "A": "n^2 + 3*n + 2",
+        "B": "n^2 + n + 3",
+        "C": "2*n^2 + 3*n + 1",
+        "D": "n^2 + 5*n + 4"
+      },
+      "correct_answer": "B",
+      "verification": "Test option B: n^2 + n + 3 = n*(n + 1) + 3. The expression n*(n + 1) is the product of two consecutive integers, so one of them is always even, making n*(n + 1) always an even integer. An even integer plus 3 (an odd integer) is always odd.\nTesting counterexamples for other options:\nFor A: when n = 0, 0^2 + 3*0 + 2 = 2 (even).\nFor B: when n = 1, 2*1^2 + 3*1 + 1 = 6 (even).\nFor D: when n = 0, 0^2 + 5*0 + 4 = 4 (even).\nTherefore, only C is guaranteed to be odd for all integers n.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 47,
+      "topic": "Universal Odd Value Algebraic Expression Selection",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:04:16.191006+00:00",
+      "text": "Let n be any integer. Which of the following expressions ALWAYS evaluates to an odd integer for every possible choice of integer n?",
+      "questionText": "Let n be any integer. Which of the following expressions ALWAYS evaluates to an odd integer for every possible choice of integer n?",
+      "explanation": "Test option B: n^2 + n + 3 = n*(n + 1) + 3. The expression n*(n + 1) is the product of two consecutive integers, so one of them is always even, making n*(n + 1) always an even integer. An even integer plus 3 (an odd integer) is always odd.\nTesting counterexamples for other options:\nFor A: when n = 0, 0^2 + 3*0 + 2 = 2 (even).\nFor B: when n = 1, 2*1^2 + 3*1 + 1 = 6 (even).\nFor D: when n = 0, 0^2 + 5*0 + 4 = 4 (even).\nTherefore, only C is guaranteed to be odd for all integers n.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_048_s2",
+      "section": "CREATE",
+      "cognitive_skill": "Modular Cryptography",
+      "construction_type": "Decryption Inverse Reconstruction",
+      "difficulty": "hard",
+      "question": "Sunita encrypts letters using their alphabet positions (A = 1, B = 2, ..., Z = 26) with the rule: y = (3*x + 2) mod 26, where x is the original position and y is the encrypted position (with y = 0 representing 26/Z). If Sunita receives a 3-letter encrypted message with numerical positions (5, 11, 23), what was the original 3-letter word?",
+      "options": {
+        "A": "ACE",
+        "B": "ACG",
+        "C": "BAG",
+        "D": "CAT"
+      },
+      "correct_answer": "B",
+      "verification": "We need to solve 3*x + 2 = y (mod 26) for each y in {5, 11, 23}.\n1. For y = 5: 3*x + 2 = 5 => 3*x = 3 => x = 1. Letter 1 is 'A'.\n2. For y = 11: 3*x + 2 = 11 => 3*x = 9 => x = 3. Letter 3 is 'C'.\n3. For y = 23: 3*x + 2 = 23 => 3*x = 21 => x = 7. Letter 7 is 'G'.\nCombining the decrypted letters in order gives the word 'ACG'.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 48,
+      "topic": "Affine Shift Modular Cipher Word Decryption",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:04:16.191049+00:00",
+      "text": "Sunita encrypts letters using their alphabet positions (A = 1, B = 2, ..., Z = 26) with the rule: y = (3*x + 2) mod 26, where x is the original position and y is the encrypted position (with y = 0 representing 26/Z). If Sunita receives a 3-letter encrypted message with numerical positions (5, 11, 23), what was the original 3-letter word?",
+      "questionText": "Sunita encrypts letters using their alphabet positions (A = 1, B = 2, ..., Z = 26) with the rule: y = (3*x + 2) mod 26, where x is the original position and y is the encrypted position (with y = 0 representing 26/Z). If Sunita receives a 3-letter encrypted message with numerical positions (5, 11, 23), what was the original 3-letter word?",
+      "explanation": "We need to solve 3*x + 2 = y (mod 26) for each y in {5, 11, 23}.\n1. For y = 5: 3*x + 2 = 5 => 3*x = 3 => x = 1. Letter 1 is 'A'.\n2. For y = 11: 3*x + 2 = 11 => 3*x = 9 => x = 3. Letter 3 is 'C'.\n3. For y = 23: 3*x + 2 = 23 => 3*x = 21 => x = 7. Letter 7 is 'G'.\nCombining the decrypted letters in order gives the word 'ACG'.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_049_s2",
+      "section": "CREATE",
+      "cognitive_skill": "Partitioning Logic",
+      "construction_type": "Missing Element Partition",
+      "difficulty": "easy",
+      "question": "Rohan has a set of cards numbered 1, 2, 3, 4, 5, 6, 7, 8, 9. One card is removed, and the remaining 8 cards are partitioned into two groups of 4 cards each such that both groups have the exact same sum. If Group A contains the cards {1, 4, 7, 8}, which card was removed?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "9"
+      },
+      "correct_answer": "B",
+      "verification": "Sum of all 9 cards = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45. Sum of Group A = 1 + 4 + 7 + 8 = 20. Since Group B must also have a sum equal to Group A, the total sum of the 8 remaining cards is 20 + 20 = 40. Therefore, the removed card is 45 - 40 = 5. The remaining cards for Group B are {2, 3, 6, 9}, which sum to 2 + 3 + 6 + 9 = 20, confirming the solution.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 49,
+      "topic": "Numbered Card Set Partition with Missing Number",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:04:16.190771+00:00",
+      "text": "Rohan has a set of cards numbered 1, 2, 3, 4, 5, 6, 7, 8, 9. One card is removed, and the remaining 8 cards are partitioned into two groups of 4 cards each such that both groups have the exact same sum. If Group A contains the cards {1, 4, 7, 8}, which card was removed?",
+      "questionText": "Rohan has a set of cards numbered 1, 2, 3, 4, 5, 6, 7, 8, 9. One card is removed, and the remaining 8 cards are partitioned into two groups of 4 cards each such that both groups have the exact same sum. If Group A contains the cards {1, 4, 7, 8}, which card was removed?",
+      "explanation": "Sum of all 9 cards = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45. Sum of Group A = 1 + 4 + 7 + 8 = 20. Since Group B must also have a sum equal to Group A, the total sum of the 8 remaining cards is 20 + 20 = 40. Therefore, the removed card is 45 - 40 = 5. The remaining cards for Group B are {2, 3, 6, 9}, which sum to 2 + 3 + 6 + 9 = 20, confirming the solution.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_050_s2",
+      "section": "CREATE",
+      "cognitive_skill": "Coordinate Transformation",
+      "construction_type": "Transformation Inverse Rule",
+      "difficulty": "medium",
+      "question": "A point P with coordinates (x, y) undergoes two transformations in order:\n1. Reflection across the y-axis to get point P_1.\n2. A translation shift of 4 units right and 3 units down to get point P_2.\nIf the final point P_2 has coordinates (1, -5), what were the original coordinates (x, y) of point P?",
+      "options": {
+        "A": "(3, -2)",
+        "B": "(-3, -2)",
+        "C": "(3, 2)",
+        "D": "(-3, 2)"
+      },
+      "correct_answer": "A",
+      "verification": "Let P = (x, y).\nStep 1 (Reflection across y-axis): P_1 = (-x, y).\nStep 2 (Translation +4 in x, -3 in y): P_2 = (-x + 4, y - 3).\nWe are given P_2 = (1, -5).\nSo: -x + 4 = 1 => -x = -3 => x = 3.\nAnd: y - 3 = -5 => y = -2.\nOriginal coordinates (x, y) = (3, -2).\nVerification forward: (3, -2) reflected across y-axis gives (-3, -2). Shifted (+4, -3) gives (-3 + 4, -2 - 3) = (1, -5).",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-2.0-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": []
+        }
+      },
+      "is_fallback": false,
+      "fingerprint": "",
+      "q_number": 50,
+      "topic": "Two-Step Reflection and Shift Coordinate Rule",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-25T08:04:16.191033+00:00",
+      "text": "A point P with coordinates (x, y) undergoes two transformations in order:\n1. Reflection across the y-axis to get point P_1.\n2. A translation shift of 4 units right and 3 units down to get point P_2.\nIf the final point P_2 has coordinates (1, -5), what were the original coordinates (x, y) of point P?",
+      "questionText": "A point P with coordinates (x, y) undergoes two transformations in order:\n1. Reflection across the y-axis to get point P_1.\n2. A translation shift of 4 units right and 3 units down to get point P_2.\nIf the final point P_2 has coordinates (1, -5), what were the original coordinates (x, y) of point P?",
+      "explanation": "Let P = (x, y).\nStep 1 (Reflection across y-axis): P_1 = (-x, y).\nStep 2 (Translation +4 in x, -3 in y): P_2 = (-x + 4, y - 3).\nWe are given P_2 = (1, -5).\nSo: -x + 4 = 1 => -x = -3 => x = 3.\nAnd: y - 3 = -5 => y = -2.\nOriginal coordinates (x, y) = (3, -2).\nVerification forward: (3, -2) reflected across y-axis gives (-3, -2). Shifted (+4, -3) gives (-3 + 4, -2 - 3) = (1, -5).",
+      "correctOption": "A"
+    }
+  ],
+  "answer_key": {
+    "1": "B",
+    "2": "C",
+    "3": "A",
+    "4": "C",
+    "5": "D",
+    "6": "A",
+    "7": "D",
+    "8": "A",
+    "9": "D",
+    "10": "C",
+    "11": "C",
+    "12": "D",
+    "13": "A",
+    "14": "A",
+    "15": "A",
+    "16": "C",
+    "17": "B",
+    "18": "A",
+    "19": "C",
+    "20": "A",
+    "21": "B",
+    "22": "C",
+    "23": "C",
+    "24": "B",
+    "25": "D",
+    "26": "C",
+    "27": "B",
+    "28": "C",
+    "29": "C",
+    "30": "A",
+    "31": "C",
+    "32": "D",
+    "33": "B",
+    "34": "B",
+    "35": "D",
+    "36": "B",
+    "37": "D",
+    "38": "A",
+    "39": "D",
+    "40": "A",
+    "41": "A",
+    "42": "B",
+    "43": "B",
+    "44": "D",
+    "45": "D",
+    "46": "D",
+    "47": "B",
+    "48": "B",
+    "49": "B",
+    "50": "A"
+  },
+  "section_counts": {
+    "THINK": 10,
+    "ANALYSE": 10,
+    "SOLVE": 10,
+    "DECIDE": 10,
+    "CREATE": 10
+  },
+  "validation_status": "PASSED",
+  "validation_report": {
+    "passed": true,
+    "total_questions": 50,
+    "section_counts": {
+      "THINK": 10,
+      "ANALYSE": 10,
+      "SOLVE": 10,
+      "DECIDE": 10,
+      "CREATE": 10
+    },
+    "difficulty_distribution": {
+      "easy": 30,
+      "medium": 10,
+      "hard": 10
+    },
+    "answer_distribution": {
+      "A": 13,
+      "B": 13,
+      "C": 12,
+      "D": 12
+    },
+    "diagrams_included": 2,
+    "errors": [],
+    "warnings": []
+  },
+  "is_fallback": false,
+  "created_at": "2026-09-25T08:04:16.537053Z"
+}

@@ -1,0 +1,474 @@
+{
+  "page_number": 8,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_8.png",
+  "page_type": "solutions",
+  "raw_text": "34 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n39. (d) In each step, first letter becomes the last letter.\n40. (c) A pair of circle is added in each step.\n41. (b) One line is increasing in each step.\n42. (d) In question figures one small line is increasing in each figure. Therefore, answer figure (d) will occupy the blank space.\n43. (a) In each step, one white circle and shaded circle is increasing, alternatively and previous figure remain unchanged.\n44. (b) The figure is rotating 90° in clockwise direction in each step.\n45. (a) In question figures one small line and a small circle is increasing by one in subsequent figures. Therefore, answer figure (a) will occupy the blank space.\n46. (a) One white circle becomes dark in clockwise direction in each step.\n47. (a) In each step, previous figure rotates 90° in anti-clockwise direction and one pin (♀) added to the figure.\n48. (b) In each successive figure shaded circle moves half step in clockwise direction.\n49. (b) Each successive figure rotates 90° in clockwise direction to obtain the next figure.\n50. (a) In each successive figure all symbols are moving from one corner to other in clockwise direction.\n51. (c) In each successive figure one small circle appears outside the curved line.\n52. (a) In each successive figure one small vertical line increases outside the rectangle.\n53. (c) In each step, the question figure rotates through 90° clockwise.\n54. (c) In each successive figure, the slant line inside the small circle is increasing by one in each next figure.\n55. (a) In each successive figure, the design rotates 90° in anti-clockwise direction.\n56. (a) In each successive figure one upper and lower small rectangle is added, alternatively.\n57. (c) In each step, whole figure rotates 90° in clockwise direction.\n58. (b) In each step, boy is one step ahead of his previous step in same direction.\n59. (d) Square is moving one step and circle is moving half step in anti-clockwise direction.\n60. (c) One line is adding to geometrical design in each step.\n61. (c) In each step figure rotates 90° clockwise. So, answer figure (c) is the correct answer.\n62. (c) In each successive figure middle element rotates 45° clockwise and four corner elements move one position in clockwise direction.\n63. (b) In each step, elements are moving from one corner to other in clockwise direction.\n64. (c) In each successive figure, two pins (१) are adding at the top of the shaded semicircular design.\n65. (d) Figure rotates 90° clockwise and in the first figure triangle (Δ) is black, in second figure circle is black and in third figure square is black therefore in fourth figure triangle becomes black.\n66. (b) Shaded part is moving one step anti-clockwise and cross is moving one step clockwise.\n67. (d) Arrow is rotating 45°, 90°, 135°, ............. in clockwise direction. So, answer figure (d) will replace the question mark.\n68. (b) In each step, shaded and unshaded rectangles are added alternatively in a fixed pattern.\n69. (a) Black circle moves 1 section, 2 sections and 3 sections respectively.\n70. (b) Two lines are adding subsequently in the design.\n71. (b) The dice are following below pattern.\n[Dice Pattern Diagram]\n72. (a) In each successive figure, one design is increasing.\n73. (b) The figure is moving 90° in anti-clockwise direction and elements 'o' becomes 'X' in each step and vice-versa.\n74. (a) The shaded part is moving three blocks ahead in clockwise direction.\n75. (a) The design is moving 90° in clockwise direction and a small size of line is removed.\n76. (d) The middle design rotates 90° in each step and the elements at corner changes their position in each alternative step as follow.\n[Pattern Diagram]\n77. (b) In each successive figure, one horizontal line is increasing.\n78. (d) One line is adding in each subsequent figure.",
+  "math_latex": [
+    "90^\\circ",
+    "45^\\circ",
+    "135^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p8_d1",
+      "bounding_box_norm": [
+        468,
+        624,
+        538,
+        888
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "71",
+      "diagram_type": "illustration",
+      "visual_description": "Four dice faces arranged horizontally with arrows and '+1' annotations above and below them showing the increment pattern between successive dice states."
+    },
+    {
+      "diagram_id": "p8_d2",
+      "bounding_box_norm": [
+        698,
+        672,
+        730,
+        843
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "76",
+      "diagram_type": "illustration",
+      "visual_description": "Two square grids with corner dots/symbols and a central diagonal/vertical line connected by a bi-directional arrow illustrating position changes and rotational movement."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "39",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "In each step, first letter becomes the last letter.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "A pair of circle is added in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "One line is increasing in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "In question figures one small line is increasing in each figure. Therefore, answer figure (d) will occupy the blank space.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "In each step, one white circle and shaded circle is increasing, alternatively and previous figure remain unchanged.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "The figure is rotating 90° in clockwise direction in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "In question figures one small line and a small circle is increasing by one in subsequent figures. Therefore, answer figure (a) will occupy the blank space.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "One white circle becomes dark in clockwise direction in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "In each step, previous figure rotates 90° in anti-clockwise direction and one pin (♀) added to the figure.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "In each successive figure shaded circle moves half step in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Each successive figure rotates 90° in clockwise direction to obtain the next figure.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "In each successive figure all symbols are moving from one corner to other in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "In each successive figure one small circle appears outside the curved line.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "In each successive figure one small vertical line increases outside the rectangle.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "In each step, the question figure rotates through 90° clockwise.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "In each successive figure, the slant line inside the small circle is increasing by one in each next figure.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "In each successive figure, the design rotates 90° in anti-clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "In each successive figure one upper and lower small rectangle is added, alternatively.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "In each step, whole figure rotates 90° in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "In each step, boy is one step ahead of his previous step in same direction.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Square is moving one step and circle is moving half step in anti-clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "One line is adding to geometrical design in each step.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "In each step figure rotates 90° clockwise. So, answer figure (c) is the correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "In each successive figure middle element rotates 45° clockwise and four corner elements move one position in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45^\\circ"
+      ]
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "In each step, elements are moving from one corner to other in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "In each successive figure, two pins (१) are adding at the top of the shaded semicircular design.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "65",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Figure rotates 90° clockwise and in the first figure triangle (Δ) is black, in second figure circle is black and in third figure square is black therefore in fourth figure triangle becomes black.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "66",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Shaded part is moving one step anti-clockwise and cross is moving one step clockwise.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "67",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "Arrow is rotating 45°, 90°, 135°, ............. in clockwise direction. So, answer figure (d) will replace the question mark.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45^\\circ",
+        "90^\\circ",
+        "135^\\circ"
+      ]
+    },
+    {
+      "item_number": "68",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "In each step, shaded and unshaded rectangles are added alternatively in a fixed pattern.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "69",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "Black circle moves 1 section, 2 sections and 3 sections respectively.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "70",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "Two lines are adding subsequently in the design.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "71",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "The dice are following below pattern.",
+      "associated_diagram_ids": [
+        "p8_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "72",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "In each successive figure, one design is increasing.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "73",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "The figure is moving 90° in anti-clockwise direction and elements 'o' becomes 'X' in each step and vice-versa.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "74",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "The shaded part is moving three blocks ahead in clockwise direction.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "75",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "The design is moving 90° in clockwise direction and a small size of line is removed.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "76",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "The middle design rotates 90° in each step and the elements at corner changes their position in each alternative step as follow.",
+      "associated_diagram_ids": [
+        "p8_d2"
+      ],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "77",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "In each successive figure, one horizontal line is increasing.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "78",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "One line is adding in each subsequent figure.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "page_number": 2,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_2.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 32\n\n28. 12345 × 15 - 2469 × 25 equal to RMS 2023\n(a) 143350\n(b) 124460\n(c) 122420\n(d) 123450\n\n29. Simplify 2.5 + 2.5 ÷ 0.5 × 2 - 4 RMS 2023\n(a) 8\n(b) 8.5\n(c) 6\n(d) 10.5\n\n30. The exponent of 8 is RMS 2023\n(a) 0\n(b) 1\n(c) 8\n(d) None of these\n\n31. What approximate value should come in place of the question mark (?) in the following question?\n(you are not expected to calculate the exact value)\n(9320 + 5405 + 1000) ÷ (498 + 929 + 660) = ? RMS 2022\n(a) 13.5\n(b) 4.5\n(c) 16.5\n(d) 7.5\n\n32. The value of the function (p^0 + q^0) × r^0 is RMS 2022\n(a) 0\n(b) 1\n(c) 2\n(d) 3\n\n33. What will be the value of 'd'? RMS 2022\n17 × (2/3) = 17(a + a)\n(a) 1/3\n(b) 1/6\n(c) 2/3\n(d) 4/3\n\n34. Find the value of (700 ÷ 10) - {(12 × 8) ÷ (34 - 10)} is RMS 2021\n(a) 69\n(b) 68\n(c) 67\n(d) 66\n\n35. Find the value of 7789 × 48 + 7789 × 52 RMS 2021\n(a) 19846372\n(b) 407524\n(c) 778900\n(d) 778999\n\n36. Find the value of the expression 2.5 ÷ 0.5 × 0.1 - 0.05 RMS 2021\n(a) 0.45\n(b) 49.95\n(c) 0.25\n(d) 100\n\n37. Find the value of (0.1 × 0.01) - (0.01 × 0.001) RMS 2021\n(a) 0.00099\n(b) 0.00199\n(c) 0.00001\n(d) None of these\n\n38. 8 + 8 ÷ 2 + 2 RMS 2020\n(a) 8\n(b) 9\n(c) 14\n(d) 6\n\n39. The expenditure of a company was ₹ 8293875 in 2015. If the present expenditure is ₹ 12283210, find the increase in expenditure? RMS 2019\n(a) ₹ 3989332\n(b) ₹ 3989333\n(c) ₹ 3989334\n(d) ₹ 3989335\n\n40. Which of the following will not represent zero? RMS 2019\n(a) 1 + 0\n(b) 0 × 0\n(c) 0 / 2\n(d) (10 - 10) / 2\n\nRight Answers\n1 (a) 2 (d) 3 (a) 4 (d) 5 (b) 6 (a) 7 (c) 8 (c) 9 (c) 10 (b)\n11 (a) 12 (d) 13 (c) 14 (a) 15 (d) 16 (b) 17 (b) 18 (d) 19 (c) 20 (b)\n21 (c) 22 (b) 23 (c) 24 (c) 25 (a) 26 (a) 27 (d) 28 (d) 29 (b) 30 (b)\n31 (d) 32 (c) 33 (a) 34 (d) 35 (c) 36 (a) 37 (a) 38 (c) 39 (d) 40 (a)\n\nHints & Solutions\n1. (a) 5^3 × 5^4 × 5^2 = 5^(3+4+2) = 5^9\n2. (d) We have, (6^3 / 20) × (6^-2 / 50)\nAs we know, a^0 = 1\nSo, (6^3 / 1) × (6^-2 / 1) = 6^(3+(-2)) = [a^m × a^n = a^(m+n)] = 6^1 = 6\n3. (a) 8312 - 4352 - 3362 + 4529 = 12841 - 7714 = 5127\n4. (d) 222 × 22 × 2 = 222 × 44 = 9768\n5. (b) 52000 ÷ 60 × 30 = ? × 40\n⇒ (52000 / 60) × (30 / 40) = ?\n∴ ? = 650\n6. (a) 15 - 2 + 4 ÷ (1/2) × 8 = ?\n⇒ ? = 15 - 2 + 4 × 2 × 8\n⇒ ? = 15 - 2 + 64\n? = 77\n7. (c) 3 + (9 × 0.1) + (7 × 0.01) + 5 × (0.001)\n⇒ 3 + 0.9 + 0.07 + 0.005 ⇒ 3.975\n8. (c) 63 × (1/6) = 9 + (2x + x - x)\n⇒ 63/6 = 9 + (3x - x)\n⇒ 63/6 = 9 + 2x\n⇒ 63/6 - 9 = 2x\n9. (c) 35 - [23 - {19 - 15 + ?}]\n= 12 × 2 ÷ (2)\n⇒ 35 - [23 - 4 - x] = 48\n35 - 19 + x = 48\n16 + x = 48\nx = 32",
+  "math_latex": [
+    "12345 \\times 15 - 2469 \\times 25",
+    "2.5 + 2.5 \\div 0.5 \\times 2 - 4",
+    "8^1",
+    "(9320 + 5405 + 1000) \\div (498 + 929 + 660) = ?",
+    "(p^0 + q^0) \\times r^0",
+    "17 \\times \\left(\\frac{2}{3}\\right) = 17(a + a)",
+    "(700 \\div 10) - \\{(12 \\times 8) \\div (34 - 10)\\}",
+    "7789 \\times 48 + 7789 \\times 52",
+    "2.5 \\div 0.5 \\times 0.1 - 0.05",
+    "(0.1 \\times 0.01) - (0.01 \\times 0.001)",
+    "8 + 8 \\div 2 + 2",
+    "1 + 0",
+    "0 \\times 0",
+    "0 / 2",
+    "(10 - 10) / 2",
+    "5^3 \\times 5^4 \\times 5^2 = 5^{3+4+2} = 5^9",
+    "\\frac{6^3}{20} \\times \\frac{6^{-2}}{50}",
+    "a^0 = 1",
+    "\\frac{6^3}{1} \\times \\frac{6^{-2}}{1} = 6^{3+(-2)} = 6^1 = 6",
+    "a^m \\times a^n = a^{m+n}",
+    "8312 - 4352 - 3362 + 4529 = 12841 - 7714 = 5127",
+    "222 \\times 22 \\times 2 = 222 \\times 44 = 9768",
+    "52000 \\div 60 \\times 30 = ? \\times 40",
+    "\\frac{52000}{60} \\times \\frac{30}{40} = ?",
+    "? = 650",
+    "15 - 2 + 4 \\div \\frac{1}{2} \\times 8 = ?",
+    "? = 15 - 2 + 4 \\times 2 \\times 8",
+    "? = 15 - 2 + 64",
+    "? = 77",
+    "3 + (9 \\times 0.1) + (7 \\times 0.01) + 5 \\times (0.001)",
+    "3 + 0.9 + 0.07 + 0.005 \\Rightarrow 3.975",
+    "63 \\times \\frac{1}{6} = 9 + (2x + x - x)",
+    "\\frac{63}{6} = 9 + (3x - x)",
+    "\\frac{63}{6} = 9 + 2x",
+    "\\frac{63}{6} - 9 = 2x",
+    "35 - [23 - \\{19 - 15 + ?\\}] = 12 \\times 2 \\div 2",
+    "35 - [23 - 4 - x] = 48",
+    "35 - 19 + x = 48",
+    "16 + x = 48",
+    "x = 32"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans",
+        "Q.No.",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1",
+          "(a)",
+          "2",
+          "(d)",
+          "3",
+          "(a)",
+          "4",
+          "(d)",
+          "5",
+          "(b)",
+          "6",
+          "(a)",
+          "7",
+          "(c)",
+          "8",
+          "(c)",
+          "9",
+          "(c)",
+          "10",
+          "(b)"
+        ],
+        [
+          "11",
+          "(a)",
+          "12",
+          "(d)",
+          "13",
+          "(c)",
+          "14",
+          "(a)",
+          "15",
+          "(d)",
+          "16",
+          "(b)",
+          "17",
+          "(b)",
+          "18",
+          "(d)",
+          "19",
+          "(c)",
+          "20",
+          "(b)"
+        ],
+        [
+          "21",
+          "(c)",
+          "22",
+          "(b)",
+          "23",
+          "(c)",
+          "24",
+          "(c)",
+          "25",
+          "(a)",
+          "26",
+          "(a)",
+          "27",
+          "(d)",
+          "28",
+          "(d)",
+          "29",
+          "(b)",
+          "30",
+          "(b)"
+        ],
+        [
+          "31",
+          "(d)",
+          "32",
+          "(c)",
+          "33",
+          "(a)",
+          "34",
+          "(d)",
+          "35",
+          "(c)",
+          "36",
+          "(a)",
+          "37",
+          "(a)",
+          "38",
+          "(c)",
+          "39",
+          "(d)",
+          "40",
+          "(a)"
+        ]
+      ],
+      "markdown": "| Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans | Q.No. | Ans |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | (a) | 2 | (d) | 3 | (a) | 4 | (d) | 5 | (b) | 6 | (a) | 7 | (c) | 8 | (c) | 9 | (c) | 10 | (b) |\n| 11 | (a) | 12 | (d) | 13 | (c) | 14 | (a) | 15 | (d) | 16 | (b) | 17 | (b) | 18 | (d) | 19 | (c) | 20 | (b) |\n| 21 | (c) | 22 | (b) | 23 | (c) | 24 | (c) | 25 | (a) | 26 | (a) | 27 | (d) | 28 | (d) | 29 | (b) | 30 | (b) |\n| 31 | (d) | 32 | (c) | 33 | (a) | 34 | (d) | 35 | (c) | 36 | (a) | 37 | (a) | 38 | (c) | 39 | (d) | 40 | (a) |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "12345 × 15 - 2469 × 25 equal to",
+      "options": {
+        "a": "143350",
+        "b": "124460",
+        "c": "122420",
+        "d": "123450"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12345 \\times 15 - 2469 \\times 25"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify 2.5 + 2.5 ÷ 0.5 × 2 - 4",
+      "options": {
+        "a": "8",
+        "b": "8.5",
+        "c": "6",
+        "d": "10.5"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2.5 + 2.5 \\div 0.5 \\times 2 - 4"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "The exponent of 8 is",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "8",
+        "d": "None of these"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "What approximate value should come in place of the question mark (?) in the following question?\n(you are not expected to calculate the exact value)\n(9320 + 5405 + 1000) ÷ (498 + 929 + 660) = ?",
+      "options": {
+        "a": "13.5",
+        "b": "4.5",
+        "c": "16.5",
+        "d": "7.5"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(9320 + 5405 + 1000) \\div (498 + 929 + 660) = ?"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of the function (p^0 + q^0) × r^0 is",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "2",
+        "d": "3"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(p^0 + q^0) \\times r^0"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "What will be the value of 'd'?\n17 × (2/3) = 17(a + a)",
+      "options": {
+        "a": "1/3",
+        "b": "1/6",
+        "c": "2/3",
+        "d": "4/3"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "17 \\times \\left(\\frac{2}{3}\\right) = 17(a + a)"
+      ]
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of (700 ÷ 10) - {(12 × 8) ÷ (34 - 10)} is",
+      "options": {
+        "a": "69",
+        "b": "68",
+        "c": "67",
+        "d": "66"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(700 \\div 10) - \\{(12 \\times 8) \\div (34 - 10)\\}"
+      ]
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of 7789 × 48 + 7789 × 52",
+      "options": {
+        "a": "19846372",
+        "b": "407524",
+        "c": "778900",
+        "d": "778999"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7789 \\times 48 + 7789 \\times 52"
+      ]
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of the expression 2.5 ÷ 0.5 × 0.1 - 0.05",
+      "options": {
+        "a": "0.45",
+        "b": "49.95",
+        "c": "0.25",
+        "d": "100"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2.5 \\div 0.5 \\times 0.1 - 0.05"
+      ]
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of (0.1 × 0.01) - (0.01 × 0.001)",
+      "options": {
+        "a": "0.00099",
+        "b": "0.00199",
+        "c": "0.00001",
+        "d": "None of these"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(0.1 \\times 0.01) - (0.01 \\times 0.001)"
+      ]
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Mathematics",
+      "question_text": "8 + 8 ÷ 2 + 2",
+      "options": {
+        "a": "8",
+        "b": "9",
+        "c": "14",
+        "d": "6"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 + 8 \\div 2 + 2"
+      ]
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mathematics",
+      "question_text": "The expenditure of a company was ₹ 8293875 in 2015. If the present expenditure is ₹ 12283210, find the increase in expenditure?",
+      "options": {
+        "a": "₹ 3989332",
+        "b": "₹ 3989333",
+        "c": "₹ 3989334",
+        "d": "₹ 3989335"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following will not represent zero?",
+      "options": {
+        "a": "1 + 0",
+        "b": "0 × 0",
+        "c": "0 / 2",
+        "d": "(10 - 10) / 2"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 + 0",
+        "0 \\times 0",
+        "0 / 2",
+        "(10 - 10) / 2"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "Solution for Question 1",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) 5^3 × 5^4 × 5^2 = 5^(3+4+2) = 5^9",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5^3 \\times 5^4 \\times 5^2 = 5^{3+4+2} = 5^9"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "Solution for Question 2",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) We have, (6^3 / 20) × (6^-2 / 50)\nAs we know, a^0 = 1\nSo, (6^3 / 1) × (6^-2 / 1) = 6^(3+(-2)) = [a^m × a^n = a^(m+n)] = 6^1 = 6",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{6^3}{20} \\times \\frac{6^{-2}}{50}",
+        "a^0 = 1",
+        "\\frac{6^3}{1} \\times \\frac{6^{-2}}{1} = 6^{3+(-2)} = 6^1 = 6",
+        "a^m \\times a^n = a^{m+n}"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "Solution for Question 3",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) 8312 - 4352 - 3362 + 4529 = 12841 - 7714 = 5127",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8312 - 4352 - 3362 + 4529 = 12841 - 7714 = 5127"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "Solution for Question 4",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) 222 × 22 × 2 = 222 × 44 = 9768",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "222 \\times 22 \\times 2 = 222 \\times 44 = 9768"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "Solution for Question 5",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) 52000 ÷ 60 × 30 = ? × 40\n⇒ (52000 / 60) × (30 / 40) = ?\n∴ ? = 650",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "52000 \\div 60 \\times 30 = ? \\times 40",
+        "\\frac{52000}{60} \\times \\frac{30}{40} = ?",
+        "? = 650"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "Solution for Question 6",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) 15 - 2 + 4 ÷ (1/2) × 8 = ?\n⇒ ? = 15 - 2 + 4 × 2 × 8\n⇒ ? = 15 - 2 + 64\n? = 77",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 - 2 + 4 \\div \\frac{1}{2} \\times 8 = ?",
+        "? = 15 - 2 + 4 \\times 2 \\times 8",
+        "? = 15 - 2 + 64",
+        "? = 77"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "Solution for Question 7",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) 3 + (9 × 0.1) + (7 × 0.01) + 5 × (0.001)\n⇒ 3 + 0.9 + 0.07 + 0.005 ⇒ 3.975",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 + (9 \\times 0.1) + (7 \\times 0.01) + 5 \\times (0.001)",
+        "3 + 0.9 + 0.07 + 0.005 \\Rightarrow 3.975"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "Solution for Question 8",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) 63 × (1/6) = 9 + (2x + x - x)\n⇒ 63/6 = 9 + (3x - x)\n⇒ 63/6 = 9 + 2x\n⇒ 63/6 - 9 = 2x",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "63 \\times \\frac{1}{6} = 9 + (2x + x - x)",
+        "\\frac{63}{6} = 9 + (3x - x)",
+        "\\frac{63}{6} = 9 + 2x",
+        "\\frac{63}{6} - 9 = 2x"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "Solution for Question 9",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) 35 - [23 - {19 - 15 + ?}] = 12 × 2 ÷ 2\n⇒ 35 - [23 - 4 - x] = 48\n⇒ 35 - 19 + x = 48\n⇒ 16 + x = 48\n⇒ x = 32",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "35 - [23 - \\{19 - 15 + ?\\}] = 12 \\times 2 \\div 2",
+        "35 - [23 - 4 - x] = 48",
+        "35 - 19 + x = 48",
+        "16 + x = 48",
+        "x = 32"
+      ]
+    }
+  ]
+}

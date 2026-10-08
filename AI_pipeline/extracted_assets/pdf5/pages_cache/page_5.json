@@ -1,0 +1,252 @@
+{
+  "page_number": 5,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_5.png",
+  "page_type": "questions",
+  "raw_text": "Solved Paper | 2026 7\n\nPart - 9\n\nDirections (Q. Nos. 33-36) A question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which can be formed from the cut-out pieces given in the question figure. Darken the circle in the OMR answer sheet against the number corresponding to the question.\n\n33. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n35. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n34. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n36. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\nPart - 10\n\nDirections (Q. Nos. 37-40) A question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure in which the question figure is hidden/embedded. Darken the circle in the OMR answer sheet against the number corresponding to the question.\n\n37. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n39. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n38. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n40. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p5_d33",
+      "bounding_box_norm": [
+        180,
+        95,
+        260,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a square divided into four numbered cut-out pieces (1, 2, 3, 4). Four answer figures (a, b, c, d) show different combinations of triangular and geometric arrangements."
+    },
+    {
+      "diagram_id": "p5_d34",
+      "bounding_box_norm": [
+        265,
+        95,
+        345,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains four separate triangular cut-out pieces. Four answer options (a, b, c, d) depict different squares formed by geometric shapes."
+    },
+    {
+      "diagram_id": "p5_d35",
+      "bounding_box_norm": [
+        180,
+        560,
+        260,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a square divided into three numbered cut-out pieces (1, 2, 3). Four options (a, b, c, d) display distinct square compositions."
+    },
+    {
+      "diagram_id": "p5_d36",
+      "bounding_box_norm": [
+        265,
+        560,
+        345,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows four rectangular and geometric cut-out shapes. Options (a, b, c, d) present square layouts containing line segments and compartments."
+    },
+    {
+      "diagram_id": "p5_d37",
+      "bounding_box_norm": [
+        445,
+        95,
+        525,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a vertical line with diagonal legs forming a 'K' shape. Four answer options (a, b, c, d) show complex geometric line grids containing embedded figures."
+    },
+    {
+      "diagram_id": "p5_d38",
+      "bounding_box_norm": [
+        530,
+        95,
+        610,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays a V-shaped line crossed by a horizontal line. Four option figures (a, b, c, d) show various intersecting line designs."
+    },
+    {
+      "diagram_id": "p5_d39",
+      "bounding_box_norm": [
+        445,
+        560,
+        525,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays a bow-tie/hourglass shape. Four answer options (a, b, c, d) show crossed diagonals and geometric grids inside squares."
+    },
+    {
+      "diagram_id": "p5_d40",
+      "bounding_box_norm": [
+        530,
+        560,
+        610,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a right-angled triangular outline with an internal sloped segment. Four options (a, b, c, d) contain grid squares with various inner lines."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "33",
+      "section_or_subject": "Part - 9",
+      "question_text": "A question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which can be formed from the cut-out pieces given in the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p5_d33"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Part - 9",
+      "question_text": "A question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which can be formed from the cut-out pieces given in the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p5_d34"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Part - 9",
+      "question_text": "A question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which can be formed from the cut-out pieces given in the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p5_d35"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Part - 9",
+      "question_text": "A question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which can be formed from the cut-out pieces given in the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p5_d36"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Part - 10",
+      "question_text": "A question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p5_d37"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Part - 10",
+      "question_text": "A question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p5_d38"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Part - 10",
+      "question_text": "A question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p5_d39"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Part - 10",
+      "question_text": "A question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p5_d40"
+      ],
+      "math_latex": []
+    }
+  ]
+}

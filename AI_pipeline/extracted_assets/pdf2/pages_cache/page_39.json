@@ -1,0 +1,211 @@
+{
+  "page_number": 39,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_39.png",
+  "page_type": "solutions",
+  "raw_text": "Time, Speed and Distance / 69\n\n= (2 * 12 * 18) / (12 + 18)\n= 72 / 5 = 14 (2/5) km/h\n\n12. (a) We know that,\nSpeed = Distance / Time\n=> 18 = (Distance * 60) / 8\n[:. 8 min = 8/60 h]\n=> Distance = (18 * 8) / 60\n=> Distance = 12 / 5 km\n:. Speed to cover 12/5 km in 6 min\n= Distance / Speed = (12/5) / (1/10)\n[:. 6 min = 6/60 h = 1/10 h]\n= (12/5) * 10 = 24 km/h\n\n13. (c) We know that, the two speeds will be added, if the motions of two objects are in opposite directions.\n:. Required relative speed = 5 + 3 = 8 km/h\n\n14. (c) Given, man's speed = 4 km/h\n= 4 * (5/18) m/s\n:. Distance covered in 18 min\n= 4 * (5/18) * 18 * 60\n= 1200 m\n[:. 1 min = 60 sec]\n\n15. (d) Speed = 54 km/h\n= (54 * 5/18) m/s = 15 m/s\n\nLength of the train = 315 m\n:. Time = Distance / Speed = 315 / 15 = 21 sec\n\n16. (b) Speed = 42 km/h\n= (42 * 5/18) m/s = 35/3 m/s\nTime taken by train = 20 s\n:. Distance = Speed * Time\n= (35/3) * 20 = 233.33 m\n\n17. (c) Let train is x m long.\nAccording to the question,\n(800 + x) / 100 = (400 + x) / 60\n4800 + 6x = 4000 + 10x\n4x = 800\nx = 200 m\n\n18. (a) Let actual distance be x km.\nAccording to the question,\nx / 25 = (x + 30) / 40\n[Time = Distance / Speed]\n=> 40x = 25x + 750\n=> 15x = 750\n:. x = 50 km\n\n19. (b) Time taken by bus before 12:00 pm\n= 12:00 - 10:05 = 1 h 55 min\nTime taken by bus after 12:00 pm upto 3:40 pm\n= 3:40 - 12:00 = 3 h 40 min\nTotal time = 1 h 55 min + 3 h 40 min\n= 5 h 35 min = 5 : 35 h\n\n20. (d) We know that,\nSpeed = Distance / Time\n\n:. Distance = Speed * Time\n= 60 * 1(1/4)\n= 60 * 5/4 = 75 km\n\n21. (d) Let the total distance to be covered by car = x km\nAccording to the question,\nWhen the car covered one-fourth of the distance in 2 h.\nThen, Speed = Distance / Time\n=> 80 = (x * 1/4) / 2\n=> x * 1/4 = 80 * 2\n=> x = 80 * 2 * 4\n=> x = 640 km\n\n22. (b) Time taken by car = Distance / Speed\n= 1200 / 75 = 16 h\n\n23. (c) Given,\nSpeed = 33.333 m/s\n= (33333 / 1000) * (18 / 5) km/h\n= 119.99 km/h\n= 120 km/h\n\n24. (a) According to the question,\nThe speed of train = Length of (train + bridge) / Taken time\n= (1/2 + 1) / 2 = (3/2) / 2 km / (2 * 1/60) h\n= 3/2 * 1/2 * 60 km/h\n= 45 km/h",
+  "math_latex": [
+    "=\\frac{2 \\times 12 \\times 18}{12 + 18} = \\frac{72}{5} = 14\\frac{2}{5}\\text{ km/h}",
+    "\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}",
+    "18 = \\frac{\\text{Distance} \\times 60}{8}",
+    "8\\text{ min} = \\frac{8}{60}\\text{ h}",
+    "\\text{Distance} = \\frac{18 \\times 8}{60} = \\frac{12}{5}\\text{ km}",
+    "\\text{Speed} = \\frac{12/5}{1/10} = 24\\text{ km/h}",
+    "6\\text{ min} = \\frac{6}{60}\\text{ h} = \\frac{1}{10}\\text{ h}",
+    "\\text{Required relative speed} = 5 + 3 = 8\\text{ km/h}",
+    "4\\text{ km/h} = 4 \\times \\frac{5}{18}\\text{ m/s}",
+    "\\text{Distance} = 4 \\times \\frac{5}{18} \\times 18 \\times 60 = 1200\\text{ m}",
+    "54\\text{ km/h} = 54 \\times \\frac{5}{18}\\text{ m/s} = 15\\text{ m/s}",
+    "\\text{Length of the train} = 315\\text{ m}",
+    "\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{315}{15} = 21\\text{ sec}",
+    "42\\text{ km/h} = 42 \\times \\frac{5}{18}\\text{ m/s} = \\frac{35}{3}\\text{ m/s}",
+    "\\text{Distance} = \\text{Speed} \\times \\text{Time} = \\frac{35}{3} \\times 20 = 233.33\\text{ m}",
+    "\\frac{800 + x}{100} = \\frac{400 + x}{60}",
+    "4800 + 6x = 4000 + 10x \\Rightarrow 4x = 800 \\Rightarrow x = 200\\text{ m}",
+    "\\frac{x}{25} = \\frac{x + 30}{40}",
+    "40x = 25x + 750 \\Rightarrow 15x = 750 \\Rightarrow x = 50\\text{ km}",
+    "12:00 - 10:05 = 1\\text{ h } 55\\text{ min}",
+    "3:40 - 12:00 = 3\\text{ h } 40\\text{ min}",
+    "\\text{Total time} = 1\\text{ h } 55\\text{ min} + 3\\text{ h } 40\\text{ min} = 5\\text{ h } 35\\text{ min} = 5:35\\text{ h}",
+    "\\text{Distance} = \\text{Speed} \\times \\text{Time} = 60 \\times 1\\frac{1}{4} = 60 \\times \\frac{5}{4} = 75\\text{ km}",
+    "80 = \\frac{x \\times \\frac{1}{4}}{2}",
+    "x \\times \\frac{1}{4} = 80 \\times 2 \\Rightarrow x = 80 \\times 2 \\times 4 = 640\\text{ km}",
+    "\\text{Time taken by car} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{1200}{75} = 16\\text{ h}",
+    "33.333\\text{ m/s} = \\frac{33333}{1000} \\times \\frac{18}{5}\\text{ km/h} = 119.99\\text{ km/h} = 120\\text{ km/h}",
+    "\\text{Speed of train} = \\frac{\\text{Length of (train + bridge)}}{\\text{Taken time}} = \\frac{\\frac{1}{2} + 1}{2} \\div \\left(2 \\times \\frac{1}{60}\\right) = \\frac{3}{2 \\times 2} \\times 60 = 45\\text{ km/h}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "12",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "We know that,\n\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\n\\Rightarrow 18 = \\frac{\\text{Distance} \\times 60}{8} \\quad \\left[\\because 8\\text{ min} = \\frac{8}{60}\\text{ h}\\right]\n\\Rightarrow \\text{Distance} = \\frac{18 \\times 8}{60} = \\frac{12}{5}\\text{ km}\n\\therefore \\text{Speed to cover } \\frac{12}{5}\\text{ km in 6 min} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{12/5}{1/10} \\quad \\left[\\because 6\\text{ min} = \\frac{6}{60}\\text{ h} = \\frac{1}{10}\\text{ h}\\right]\n= \\frac{12}{5} \\times 10 = 24\\text{ km/h}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}",
+        "18 = \\frac{\\text{Distance} \\times 60}{8}",
+        "8\\text{ min} = \\frac{8}{60}\\text{ h}",
+        "\\text{Distance} = \\frac{18 \\times 8}{60} = \\frac{12}{5}\\text{ km}",
+        "\\text{Speed} = \\frac{12/5}{1/10} = 24\\text{ km/h}"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "We know that, the two speeds will be added, if the motions of two objects are in opposite directions.\n\\therefore \\text{Required relative speed} = 5 + 3 = 8\\text{ km/h}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required relative speed} = 5 + 3 = 8\\text{ km/h}"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Given, man's speed = 4\\text{ km/h} = 4 \\times \\frac{5}{18}\\text{ m/s}\n\\therefore \\text{Distance covered in 18 min} = 4 \\times \\frac{5}{18} \\times 18 \\times 60 = 1200\\text{ m} \\quad [\\because 1\\text{ min} = 60\\text{ sec}]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4\\text{ km/h} = 4 \\times \\frac{5}{18}\\text{ m/s}",
+        "\\text{Distance covered in 18 min} = 4 \\times \\frac{5}{18} \\times 18 \\times 60 = 1200\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Speed = 54\\text{ km/h} = \\left(54 \\times \\frac{5}{18}\\right)\\text{ m/s} = 15\\text{ m/s}\nLength of the train = 315\\text{ m}\n\\therefore \\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{315}{15} = 21\\text{ sec}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = 54\\text{ km/h} = \\left(54 \\times \\frac{5}{18}\\right)\\text{ m/s} = 15\\text{ m/s}",
+        "\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{315}{15} = 21\\text{ sec}"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Speed = 42\\text{ km/h} = \\left(42 \\times \\frac{5}{18}\\right)\\text{ m/s} = \\frac{35}{3}\\text{ m/s}\nTime taken by train = 20\\text{ s}\n\\therefore \\text{Distance} = \\text{Speed} \\times \\text{Time} = \\frac{35}{3} \\times 20 = 233.33\\text{ m}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = 42\\text{ km/h} = \\left(42 \\times \\frac{5}{18}\\right)\\text{ m/s} = \\frac{35}{3}\\text{ m/s}",
+        "\\text{Distance} = \\text{Speed} \\times \\text{Time} = \\frac{35}{3} \\times 20 = 233.33\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Let train is x\\text{ m long.}\nAccording to the question,\n\\frac{800 + x}{100} = \\frac{400 + x}{60}\n4800 + 6x = 4000 + 10x\n4x = 800\nx = 200\\text{ m}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{800 + x}{100} = \\frac{400 + x}{60}",
+        "4800 + 6x = 4000 + 10x",
+        "4x = 800 \\Rightarrow x = 200\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Let actual distance be x\\text{ km.}\nAccording to the question,\n\\frac{x}{25} = \\frac{x + 30}{40} \\quad \\left[\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}\\right]\n\\Rightarrow 40x = 25x + 750\n\\Rightarrow 15x = 750\n\\therefore x = 50\\text{ km}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{x}{25} = \\frac{x + 30}{40}",
+        "40x = 25x + 750",
+        "15x = 750 \\Rightarrow x = 50\\text{ km}"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Time taken by bus before 12:00 pm = 12:00 - 10:05 = 1\\text{ h } 55\\text{ min}\nTime taken by bus after 12:00 pm upto 3:40 pm = 3:40 - 12:00 = 3\\text{ h } 40\\text{ min}\nTotal time = 1\\text{ h } 55\\text{ min} + 3\\text{ h } 40\\text{ min} = 5\\text{ h } 35\\text{ min} = 5:35\\text{ h}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12:00 - 10:05 = 1\\text{ h } 55\\text{ min}",
+        "3:40 - 12:00 = 3\\text{ h } 40\\text{ min}",
+        "\\text{Total time} = 5\\text{ h } 35\\text{ min} = 5:35\\text{ h}"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "We know that, \\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\n\\therefore \\text{Distance} = \\text{Speed} \\times \\text{Time} = 60 \\times 1\\frac{1}{4} = 60 \\times \\frac{5}{4} = 75\\text{ km}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}",
+        "\\text{Distance} = \\text{Speed} \\times \\text{Time} = 60 \\times 1\\frac{1}{4} = 60 \\times \\frac{5}{4} = 75\\text{ km}"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Let the total distance to be covered by car = x\\text{ km}\nAccording to the question,\nWhen the car covered one-fourth of the distance in 2\\text{ h}.\nThen, \\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\n\\Rightarrow 80 = \\frac{x \\times \\frac{1}{4}}{2}\n\\Rightarrow x \\times \\frac{1}{4} = 80 \\times 2\n\\Rightarrow x = 80 \\times 2 \\times 4\n\\Rightarrow x = 640\\text{ km}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "80 = \\frac{x \\times \\frac{1}{4}}{2}",
+        "x \\times \\frac{1}{4} = 80 \\times 2 \\Rightarrow x = 640\\text{ km}"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Time taken by car = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{1200}{75} = 16\\text{ h}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Time taken by car} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{1200}{75} = 16\\text{ h}"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Given, Speed = 33.333\\text{ m/s} = \\frac{33333}{1000} \\times \\frac{18}{5}\\text{ km/h} = 119.99\\text{ km/h} = 120\\text{ km/h}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Speed} = 33.333\\text{ m/s} = \\frac{33333}{1000} \\times \\frac{18}{5}\\text{ km/h} = 119.99\\text{ km/h} = 120\\text{ km/h}"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Time, Speed and Distance",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question, The speed of train = \\frac{\\text{Length of (train + bridge)}}{\\text{Taken time}} = \\frac{\\frac{1}{2} + 1}{2} \\text{ km} \\Big/ \\left(2 \\times \\frac{1}{60}\\right)\\text{ h} = \\frac{3/2}{2} \\times \\frac{60}{2}\\text{ km/h} = \\frac{3}{2} \\times \\frac{1}{2} \\times 60 = 45\\text{ km/h}",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{The speed of train} = \\frac{\\text{Length of (train + bridge)}}{\\text{Taken time}} = \\frac{\\frac{1}{2} + 1}{2} \\div \\left(2 \\times \\frac{1}{60}\\right) = \\frac{3}{2} \\times \\frac{1}{2} \\times 60 = 45\\text{ km/h}"
+      ]
+    }
+  ]
+}

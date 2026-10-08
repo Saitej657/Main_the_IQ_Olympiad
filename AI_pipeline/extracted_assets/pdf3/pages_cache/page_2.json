@@ -1,0 +1,311 @@
+{
+  "page_number": 2,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_2.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 50\n\n9. In a class of 45 students, a boy is ranked 20th. When two boys joined, his rank was dropped by one. What is his new rank from the end?\n(a) 25th (b) 26th\n(c) 27th (d) 28th\n\n10. In a class of students, Sandeep is 25th from top and 32nd from bottom in a class, then total number of students in the class is\n(a) 56 (b) 50\n(c) 57 (d) 58\n\n11. Sohan ranks 7th from the top and 26th from the bottom in a class. How many students are there in the class?\n(a) 31 (b) 32\n(c) 33 (d) 34\n\n12. A class of girls stands in a single line. One girl is 19th in order from both the ends. How many girls are there in the class?\n(a) 27 (b) 37\n(c) 38 (d) 39\n\n13. Rank of Sameer is 14th from the top in a group of 25 students. Find his rank from top if 3 new students will be added to the bottom of the list.\n(a) 14 (b) 11\n(c) 12 (d) 13\n\n14. In a row of boys, Jeevan is 7th from the start and 11th from the end. In another row of boys, Vikas is 10th from the start and 12th from the end. How many boys are there in both the rows together?\n(a) 38 (b) 40\n(c) 32 (d) 42\n\n15. In a class of thirty students, Mahesh is 14th from the left and Ramesh is 20th from the right end. How many students are there between Ramesh and Mahesh?\n(a) 3 (b) 2\n(c) 4 (d) Data inadequate\n\n16. In a row of girls, Veena is 12th from the start and 19th from the end. In another row of girls, Sunita is 14th from the start and 20th from the end. How many girls are there in both the rows together?\n(a) 72 (b) 65\n(c) 63 (d) 61\n\n17. Aman is 16th from the left end in a row of boys and Vivek is 18th from the right end. Gagan is 11th place from Aman towards the right and 3rd from Vivek towards the right end.\nHow many boys are there in the row?\n(a) 40 (b) 42\n(c) 48 (d) 41\n\n18. Some boys are sitting in a row. P is sitting fifteenth from the left and Q is sixth from the right. If there are five boys between P and Q, how many boys are there in a row?\n(a) 30 (b) 26\n(c) 25 (d) 24\n\n19. In a class of 90 students, Vinay and Ajay rank 37 and 49, respectively from the top. What are their respective ranks from the bottom?\n(a) 43rd and 54th (b) 54th and 42nd\n(c) 42nd and 53rd (d) 53rd and 42nd\n\n20. Vinay is taller than Hansika, Hansika is taller than Abhay, Aalok is taller than Ashok and Ashok is taller than Vinay. Who is the shortest in the group?\n(a) Aalok (b) Ashok (c) Hansika (d) Abhay\n\n21. A, B, C, D and E each has different heights. D is only shorter than B. E is shorter than A and C. Who is the shortest of them?\n(a) E (b) A\n(c) C (d) Data inadequate\n\n22. There are five rivers – A, B, C, D and E. A is shorter than B but longer than E. C is the longest one. If D is shorter than A, but longer than E, then which is the 3rd river?\n(a) A (b) C\n(c) D (d) E\n\n23. Vishal is elder than Aakash but younger than Subhi, Yaksh is younger than Deepak but elder than Aakash. If Subhi is younger than Deepak, then who is the eldest?\n(a) Aakash (b) Vishal\n(c) Subhi (d) Deepak\n\n24. Sati is elder than Renu, Geeta is younger than Renu while Priya is elder than Sati. Who is the eldest?\n(a) Priya (b) Sati\n(c) Renu (d) Geeta\n\nRMS PYQs\n\n25. Vihaan ranked 9th from the top in a class of 45 students. What is his rank from the bottom in the class? RMS 2024\n(a) 26 (b) 36 (c) 37 (d) 38\n\n26. Nobita ranks 8th from the top and 39th from the bottom in his class. How many students are there in his class? RMS 2024\n(a) 45 (b) 46 (c) 47 (d) 48\n\nDirections (Q. Nos. 27 and 28) Read the following information carefully to answer the questions that follows.\nDevesh, Gautam, Aditya, Om, Chandra, Harish, Atul, and Janvi are eight friends who have a different height. Devesh is shorter than Aditya but taller than Gautam. Janvi is taller than Harish but shorter than Chandra. Om is shorter than Devesh but taller than Atul, Chandra is shorter than Gautam. Gautam is not as tall as Atul.\n\n27. Who is the shortest among them? RMS 2024\n(a) Aditya (b) Janvi (c) Harish (d) Atul\n\n28. Who is the second tallest among them? RMS 2024\n(a) Devesh (b) Aditya (c) Gautam (d) Chandra",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "In a class of 45 students, a boy is ranked 20th. When two boys joined, his rank was dropped by one. What is his new rank from the end?",
+      "options": {
+        "a": "25th",
+        "b": "26th",
+        "c": "27th",
+        "d": "28th"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "In a class of students, Sandeep is 25th from top and 32nd from bottom in a class, then total number of students in the class is",
+      "options": {
+        "a": "56",
+        "b": "50",
+        "c": "57",
+        "d": "58"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "Sohan ranks 7th from the top and 26th from the bottom in a class. How many students are there in the class?",
+      "options": {
+        "a": "31",
+        "b": "32",
+        "c": "33",
+        "d": "34"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "A class of girls stands in a single line. One girl is 19th in order from both the ends. How many girls are there in the class?",
+      "options": {
+        "a": "27",
+        "b": "37",
+        "c": "38",
+        "d": "39"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "Rank of Sameer is 14th from the top in a group of 25 students. Find his rank from top if 3 new students will be added to the bottom of the list.",
+      "options": {
+        "a": "14",
+        "b": "11",
+        "c": "12",
+        "d": "13"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "In a row of boys, Jeevan is 7th from the start and 11th from the end. In another row of boys, Vikas is 10th from the start and 12th from the end. How many boys are there in both the rows together?",
+      "options": {
+        "a": "38",
+        "b": "40",
+        "c": "32",
+        "d": "42"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "In a class of thirty students, Mahesh is 14th from the left and Ramesh is 20th from the right end. How many students are there between Ramesh and Mahesh?",
+      "options": {
+        "a": "3",
+        "b": "2",
+        "c": "4",
+        "d": "Data inadequate"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "In a row of girls, Veena is 12th from the start and 19th from the end. In another row of girls, Sunita is 14th from the start and 20th from the end. How many girls are there in both the rows together?",
+      "options": {
+        "a": "72",
+        "b": "65",
+        "c": "63",
+        "d": "61"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "Aman is 16th from the left end in a row of boys and Vivek is 18th from the right end. Gagan is 11th place from Aman towards the right and 3rd from Vivek towards the right end. How many boys are there in the row?",
+      "options": {
+        "a": "40",
+        "b": "42",
+        "c": "48",
+        "d": "41"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "Some boys are sitting in a row. P is sitting fifteenth from the left and Q is sixth from the right. If there are five boys between P and Q, how many boys are there in a row?",
+      "options": {
+        "a": "30",
+        "b": "26",
+        "c": "25",
+        "d": "24"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "In a class of 90 students, Vinay and Ajay rank 37 and 49, respectively from the top. What are their respective ranks from the bottom?",
+      "options": {
+        "a": "43rd and 54th",
+        "b": "54th and 42nd",
+        "c": "42nd and 53rd",
+        "d": "53rd and 42nd"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "Vinay is taller than Hansika, Hansika is taller than Abhay, Aalok is taller than Ashok and Ashok is taller than Vinay. Who is the shortest in the group?",
+      "options": {
+        "a": "Aalok",
+        "b": "Ashok",
+        "c": "Hansika",
+        "d": "Abhay"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "A, B, C, D and E each has different heights. D is only shorter than B. E is shorter than A and C. Who is the shortest of them?",
+      "options": {
+        "a": "E",
+        "b": "A",
+        "c": "C",
+        "d": "Data inadequate"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "There are five rivers – A, B, C, D and E. A is shorter than B but longer than E. C is the longest one. If D is shorter than A, but longer than E, then which is the 3rd river?",
+      "options": {
+        "a": "A",
+        "b": "C",
+        "c": "D",
+        "d": "E"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "Vishal is elder than Aakash but younger than Subhi, Yaksh is younger than Deepak but elder than Aakash. If Subhi is younger than Deepak, then who is the eldest?",
+      "options": {
+        "a": "Aakash",
+        "b": "Vishal",
+        "c": "Subhi",
+        "d": "Deepak"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": null,
+      "question_text": "Sati is elder than Renu, Geeta is younger than Renu while Priya is elder than Sati. Who is the eldest?",
+      "options": {
+        "a": "Priya",
+        "b": "Sati",
+        "c": "Renu",
+        "d": "Geeta"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Vihaan ranked 9th from the top in a class of 45 students. What is his rank from the bottom in the class?",
+      "options": {
+        "a": "26",
+        "b": "36",
+        "c": "37",
+        "d": "38"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Nobita ranks 8th from the top and 39th from the bottom in his class. How many students are there in his class?",
+      "options": {
+        "a": "45",
+        "b": "46",
+        "c": "47",
+        "d": "48"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Directions (Q. Nos. 27 and 28) Read the following information carefully to answer the questions that follows.\nDevesh, Gautam, Aditya, Om, Chandra, Harish, Atul, and Janvi are eight friends who have a different height. Devesh is shorter than Aditya but taller than Gautam. Janvi is taller than Harish but shorter than Chandra. Om is shorter than Devesh but taller than Atul, Chandra is shorter than Gautam. Gautam is not as tall as Atul.\n\nWho is the shortest among them?",
+      "options": {
+        "a": "Aditya",
+        "b": "Janvi",
+        "c": "Harish",
+        "d": "Atul"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Directions (Q. Nos. 27 and 28) Read the following information carefully to answer the questions that follows.\nDevesh, Gautam, Aditya, Om, Chandra, Harish, Atul, and Janvi are eight friends who have a different height. Devesh is shorter than Aditya but taller than Gautam. Janvi is taller than Harish but shorter than Chandra. Om is shorter than Devesh but taller than Atul, Chandra is shorter than Gautam. Gautam is not as tall as Atul.\n\nWho is the second tallest among them?",
+      "options": {
+        "a": "Devesh",
+        "b": "Aditya",
+        "c": "Gautam",
+        "d": "Chandra"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

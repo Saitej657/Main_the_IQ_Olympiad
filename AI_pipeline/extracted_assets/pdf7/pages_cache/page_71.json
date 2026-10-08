@@ -1,0 +1,268 @@
+{
+  "page_number": 71,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_71.png",
+  "page_type": "solutions",
+  "raw_text": "Number and Numeric System 13\n\n17. (d) The greatest 6-digit number = 999999\nThe greatest 5-digit number = 99999\n∴ Required difference (difference of both these number)\n= 999999 - 99999\n= 900000\n\n18. (d) Zero is neither odd nor even number.\n\n19. (d) Given, number = 584356\nPlace values of 5 in 584356\ni.e. 500000 and 50\nSum of place values of 5 = 500000 + 50 = 500050\n\n20. (c) Given digits = 0, 3, 6, 7, 9\nGreatest 5-digit number = 97630\nSmallest 5-digit number = 30679\n∴ The difference between the greatest and the smallest numbers = 97630 - 30679\n= 66951\n\n21. (b) 5-digit largest number with different digits = 98765\n5-digit smaller number with different digits = 10234\n∴ Required difference = 98765 - 10234 = 88531\n\n22. (b) The smallest number of four digits by using different digit in which 9 is in tens place = 1092\n\n23. (c) The 5-digit smallest number using digit 5, 1, 6 by using two digits twice = 11556\n\n24. (d) Between 90 and 100 only one prime number 97 exist.\n\n25. (b) The smallest number is 7130.\n\n26. (a) Smallest number of 6-digit = 100000\nLargest number of 4-digit = 9999\nThen, the required difference = 100000 - 9999 = 90001\n\n27. (c) 56 = 14 × 4 and 84 = 14 × 6\nIt is clear from the above factors, both numbers are multiple of 14.\n\n28. (c) Five digits greatest number to be formed with the help of 7, 2, 4, 8 and 0 digit = 87420\n\n29. (c) Both 11 and 21 are co-prime numbers.\n\n30. (c) Required greatest 5-digits odd number = 97503\n\n31. (b) In the given number 97 is the two digits greatest prime number.\n\n32. (c) Required largest five digits even number = 87530\n\n33. (c) Required largest five digits (any one digit repeated twice) number = 99630\n\n34. (a) ∵ Place values of two 7s in 27307 are = 7000 and 7\n∴ Difference = (7000 - 7) = 6993\n\n35. (b) 83 is a prime number.\n\n36. (b) Eighty thousand nine hundred and five represented in number form as 80905.\n\n37. (c) Sixteen lakh eight hundred and thirteen represented in number form as 1600813.\n\n38. (c) Place value of 5 in 214.56 = 5/10 = 5 × 0.1\n\n39. (c) Prime numbers = 2, 3, 5, 7, 11, 13, 17 etc.\n∴ Prime even number = 2",
+  "math_latex": [
+    "999999 - 99999 = 900000",
+    "500000 + 50 = 500050",
+    "97630 - 30679 = 66951",
+    "98765 - 10234 = 88531",
+    "100000 - 9999 = 90001",
+    "56 = 14 \\times 4",
+    "84 = 14 \\times 6",
+    "7000 - 7 = 6993",
+    "\\frac{5}{10} = 5 \\times 0.1"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The greatest 6-digit number = 999999\nThe greatest 5-digit number = 99999\n∴ Required difference (difference of both these number)\n= 999999 - 99999 = 900000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "999999 - 99999 = 900000"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Zero is neither odd nor even number.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Given, number = 584356\nPlace values of 5 in 584356 i.e. 500000 and 50\nSum of place values of 5 = 500000 + 50 = 500050",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "500000 + 50 = 500050"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Given digits = 0, 3, 6, 7, 9\nGreatest 5-digit number = 97630\nSmallest 5-digit number = 30679\n∴ The difference between the greatest and the smallest numbers = 97630 - 30679 = 66951",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "97630 - 30679 = 66951"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "5-digit largest number with different digits = 98765\n5-digit smaller number with different digits = 10234\n∴ Required difference = 98765 - 10234 = 88531",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "98765 - 10234 = 88531"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The smallest number of four digits by using different digit in which 9 is in tens place = 1092",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The 5-digit smallest number using digit 5, 1, 6 by using two digits twice = 11556",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "Between 90 and 100 only one prime number 97 exist.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The smallest number is 7130.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Smallest number of 6-digit = 100000\nLargest number of 4-digit = 9999\nThen, the required difference = 100000 - 9999 = 90001",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "100000 - 9999 = 90001"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "56 = 14 × 4 and 84 = 14 × 6\nIt is clear from the above factors, both numbers are multiple of 14.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "56 = 14 \\times 4",
+        "84 = 14 \\times 6"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Five digits greatest number to be formed with the help of 7, 2, 4, 8 and 0 digit = 87420",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Both 11 and 21 are co-prime numbers.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Required greatest 5-digits odd number = 97503",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "In the given number 97 is the two digits greatest prime number.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Required largest five digits even number = 87530",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Required largest five digits (any one digit repeated twice) number = 99630",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "∵ Place values of two 7s in 27307 are = 7000 and 7\n∴ Difference = (7000 - 7) = 6993",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7000 - 7 = 6993"
+      ]
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "83 is a prime number.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Eighty thousand nine hundred and five represented in number form as 80905.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Sixteen lakh eight hundred and thirteen represented in number form as 1600813.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Place value of 5 in 214.56 = \\frac{5}{10} = 5 \\times 0.1",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{5}{10} = 5 \\times 0.1"
+      ]
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Prime numbers = 2, 3, 5, 7, 11, 13, 17 etc.\n∴ Prime even number = 2",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "page_number": 7,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_7.png",
+  "page_type": "mixed",
+  "raw_text": "Mathematical Operations / 55\n\nRMS PYQs\n24. If '+' means '÷', '×' means '-', '÷' means '×' and '-' means '+', then 15 + 3 × 4 ÷ 2 - 3 = ? RMS 2024\n(a) 5 (b) 0 (c) 8 (d) -3\n\n25. If 'A' means '-', 'B' means '+', 'C' means '+' and 'D' means '×', then 18B3C24A12D2 = ? RMS 2024\n(a) 6 (b) 0 (c) 2 (d) None of these\n\n26. If '+' means '÷', '×' means '-', '-' means '×' and '÷' means '+', then 38 + 19 - 16 × 17 ÷ 3 = ? RMS 2023\n(a) 16 (b) 19 (c) 18 (d) 12\n\n27. If '+' means '÷', '÷' means '-', '-' means '×', and '×' means '+', then 12 + 6 ÷ 3 - 2 × 8 = ? RMS 2023\n(a) 2 (b) 4 (c) 6 (d) 8\n\n28. If '+' stands for '-', '-' stands for '×', '÷' stands for '×', '÷' and '+' stands for '+'. Then, what is the value of 56 × 7 ÷ 13 - 11 + 15 - 8 + 2 - 7? RMS 2022\n(a) 30 (b) 60 (c) 95 (d) 45\n\n29. If 'a' denotes '×', 'b' denotes '÷', 'c' denotes '+' and 'd' denotes '-', then 8a 3c 24b 12d 19 = ? RMS 2021\n(a) 17 (b) 7 (c) 14 (d) 8\n\n30. If 'P' denotes '+', 'Q' denotes '-', 'R' denotes '÷' and 'S' denotes '×', then 15S24R12Q5P8 = ? RMS 2021\n(a) 115 (b) 33 (c) 55 (d) 45\n\nRight Answers\n1 (b) 2 (b) 3 (c) 4 (d) 5 (b) 6 (b) 7 (a) 8 (a) 9 (b) 10 (a)\n11 (c) 12 (b) 13 (d) 14 (c) 15 (b) 16 (d) 17 (d) 18 (c) 19 (b) 20 (b)\n21 (a) 22 (d) 23 (d) 24 (b) 25 (a) 26 (c) 27 (d) 28 (d) 29 (b) 30 (b)\n\nHints & Solutions\n\n1. (b) Given expression,\n5 + 3 × 8 - 12 ÷ 4 = 3\nAfter interchanging - and +,\n5 + 3 × 8 ÷ 12 - 4 = 3\n⇒ 5 + 3 × 8/12 - 4 = 3\n∴ 3 = 3\n\n2. (b) According to the question,\n? = 12 + 6 ÷ 3 - 2 × 8\n↓ ↓ ↓ ↓\n+ - × +\n= 12 + 6 - 3 × 2 + 8\n(using VBODMAS rule)\n= 2 - 3 × 2 + 8 = 2 - 6 + 8\n= (2 + 8) - 6 = 4\n\n3. (c) According to the question,\n? = 7 - 10 × 5 + 6 + 4\n↓ ↓ ↓ ↓\n+ + × -\n= 7 + 10 + 5 × 6 - 4\n(using VBODMAS rule)\n= 7 + 2 × 6 - 4\n= (7 + 12) - 4\n= 15\n\n4. (d) Given, 24 ÷ 12 - 18 + 9\nUsing the proper symbols, we have\n= 24 × 12 + 18 ÷ 9 = 288 + 2 = 290\n\n5. (b) According to the question,\nRequired answer\n= (15 × 9) ÷ (12 × 4) × (4 + 4)\n↓ ↓ ↓ ↓ ↓ ↓\n- + - 4 - +\n= (15 - 9) + (12 - 4) - (4 + 4)\n(using VBODMAS rule)\n= 6 + 8 - 8 = 6\n\n6. (b) According to the question,\n+ → ÷   - → ×\n× → -   ÷ → +\n? = 35 + 7 - 5 + 5 × 6\n⇒ ? = 35 ÷ 7 × 5 + 5 - 6\n⇒ ? = 5 × 5 + 5 - 6\n⇒ ? = 25 + 5 - 6\n∴ ? = 30 - 6 = 24\n\n7. (a) According to the question,\n? = 18 C 14 A 6 B 16 D 4\n↓ ↓ ↓ ↓\n× + - ÷\n= 18 × 14 + 6 - 16 ÷ 4\n(using VBODMAS rule)\n= 18 × 14 + 6 - 4\n= 252 + 6 - 4 = 258 - 4 = 254\n\n8. (a) According to the question,\n+ → Divide (+)\n× → Subtract (-)\n÷ → Multiply (×)\n- → Add (+)\n? = 15 + 3 - 6 ÷ 5 × 4\n(using VBODMAS rule)\n= 15 ÷ 3 + 6 × 5 - 4\n= 5 + 30 - 4\n= 35 - 4 = 31\n\n9. (b) According to the question,\n? = 1 P 45 R 2 Q 2 S 4\n↓ ↓ ↓ ↓\n+ + × -\n= 1 + 45 ÷ 2 × 2 - 4\n(using VBODMAS rule)\n= 1 + 45 × (1/2) × 2 - 4\n= 1 + 45 - 4 = 42",
+  "math_latex": [
+    "15 + 3 \\times 4 \\div 2 - 3 = ?",
+    "18\\text{B}3\\text{C}24\\text{A}12\\text{D}2 = ?",
+    "38 + 19 - 16 \\times 17 \\div 3 = ?",
+    "12 + 6 \\div 3 - 2 \\times 8 = ?",
+    "56 \\times 7 \\div 13 - 11 + 15 - 8 + 2 - 7 = ?",
+    "8\\text{a} 3\\text{c} 24\\text{b} 12\\text{d} 19 = ?",
+    "15\\text{S}24\\text{R}12\\text{Q}5\\text{P}8 = ?",
+    "5 + 3 \\times 8 - 12 \\div 4 = 3",
+    "5 + 3 \\times 8 \\div 12 - 4 = 3",
+    "5 + 3 \\times \\frac{8}{12} - 4 = 3",
+    "3 = 3",
+    "? = 12 + 6 \\div 3 - 2 \\times 8",
+    "12 + 6 - 3 \\times 2 + 8",
+    "2 - 3 \\times 2 + 8 = 2 - 6 + 8",
+    "(2 + 8) - 6 = 4",
+    "? = 7 - 10 \\times 5 + 6 + 4",
+    "7 + 10 + 5 \\times 6 - 4",
+    "7 + 2 \\times 6 - 4",
+    "(7 + 12) - 4 = 15",
+    "24 \\div 12 - 18 + 9",
+    "24 \\times 12 + 18 \\div 9 = 288 + 2 = 290",
+    "(15 \\times 9) \\div (12 \\times 4) \\times (4 + 4)",
+    "(15 - 9) + (12 - 4) - (4 + 4)",
+    "6 + 8 - 8 = 6",
+    "? = 35 + 7 - 5 + 5 \\times 6",
+    "? = 35 \\div 7 \\times 5 + 5 - 6",
+    "? = 5 \\times 5 + 5 - 6",
+    "? = 25 + 5 - 6",
+    "? = 30 - 6 = 24",
+    "? = 18\\text{C}14\\text{A}6\\text{B}16\\text{D}4",
+    "18 \\times 14 + 6 - 16 \\div 4",
+    "18 \\times 14 + 6 - 4",
+    "252 + 6 - 4 = 258 - 4 = 254",
+    "? = 15 + 3 - 6 \\div 5 \\times 4",
+    "15 \\div 3 + 6 \\times 5 - 4",
+    "5 + 30 - 4",
+    "35 - 4 = 31",
+    "? = 1\\text{P}45\\text{R}2\\text{Q}2\\text{S}4",
+    "1 + 45 \\div 2 \\times 2 - 4",
+    "1 + 45 \\times \\frac{1}{2} \\times 2 - 4",
+    "1 + 45 - 4 = 42"
+  ],
+  "tables": [
+    {
+      "table_id": "right_answers",
+      "headers": [
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1",
+          "(b)",
+          "2",
+          "(b)",
+          "3",
+          "(c)",
+          "4",
+          "(d)",
+          "5",
+          "(b)",
+          "6",
+          "(b)",
+          "7",
+          "(a)",
+          "8",
+          "(a)",
+          "9",
+          "(b)",
+          "10",
+          "(a)"
+        ],
+        [
+          "11",
+          "(c)",
+          "12",
+          "(b)",
+          "13",
+          "(d)",
+          "14",
+          "(c)",
+          "15",
+          "(b)",
+          "16",
+          "(d)",
+          "17",
+          "(d)",
+          "18",
+          "(c)",
+          "19",
+          "(b)",
+          "20",
+          "(b)"
+        ],
+        [
+          "21",
+          "(a)",
+          "22",
+          "(d)",
+          "23",
+          "(d)",
+          "24",
+          "(b)",
+          "25",
+          "(a)",
+          "26",
+          "(c)",
+          "27",
+          "(d)",
+          "28",
+          "(d)",
+          "29",
+          "(b)",
+          "30",
+          "(b)"
+        ]
+      ],
+      "markdown": "| Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | (b) | 2 | (b) | 3 | (c) | 4 | (d) | 5 | (b) | 6 | (b) | 7 | (a) | 8 | (a) | 9 | (b) | 10 | (a) |\n| 11 | (c) | 12 | (b) | 13 | (d) | 14 | (c) | 15 | (b) | 16 | (d) | 17 | (d) | 18 | (c) | 19 | (b) | 20 | (b) |\n| 21 | (a) | 22 | (d) | 23 | (d) | 24 | (b) | 25 | (a) | 26 | (c) | 27 | (d) | 28 | (d) | 29 | (b) | 30 | (b) |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "If '+' means '÷', '×' means '-', '÷' means '×' and '-' means '+', then $15 + 3 \\times 4 \\div 2 - 3 = ?$",
+      "options": {
+        "a": "5",
+        "b": "0",
+        "c": "8",
+        "d": "-3"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 + 3 \\times 4 \\div 2 - 3 = ?"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "If 'A' means '-', 'B' means '+', 'C' means '+' and 'D' means '×', then $18\\text{B}3\\text{C}24\\text{A}12\\text{D}2 = ?$",
+      "options": {
+        "a": "6",
+        "b": "0",
+        "c": "2",
+        "d": "None of these"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "18\\text{B}3\\text{C}24\\text{A}12\\text{D}2 = ?"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "If '+' means '÷', '×' means '-', '-' means '×' and '÷' means '+', then $38 + 19 - 16 \\times 17 \\div 3 = ?$",
+      "options": {
+        "a": "16",
+        "b": "19",
+        "c": "18",
+        "d": "12"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "38 + 19 - 16 \\times 17 \\div 3 = ?"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "If '+' means '÷', '÷' means '-', '-' means '×', and '×' means '+', then $12 + 6 \\div 3 - 2 \\times 8 = ?$",
+      "options": {
+        "a": "2",
+        "b": "4",
+        "c": "6",
+        "d": "8"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 + 6 \\div 3 - 2 \\times 8 = ?"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "If '+' stands for '-', '-' stands for '×', '÷' stands for '×', '÷' and '+' stands for '+'. Then, what is the value of $56 \\times 7 \\div 13 - 11 + 15 - 8 + 2 - 7?$",
+      "options": {
+        "a": "30",
+        "b": "60",
+        "c": "95",
+        "d": "45"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "56 \\times 7 \\div 13 - 11 + 15 - 8 + 2 - 7"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "If 'a' denotes '×', 'b' denotes '÷', 'c' denotes '+' and 'd' denotes '-', then $8\\text{a} 3\\text{c} 24\\text{b} 12\\text{d} 19 = ?$",
+      "options": {
+        "a": "17",
+        "b": "7",
+        "c": "14",
+        "d": "8"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8\\text{a} 3\\text{c} 24\\text{b} 12\\text{d} 19 = ?"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "If 'P' denotes '+', 'Q' denotes '-', 'R' denotes '÷' and 'S' denotes '×', then $15\\text{S}24\\text{R}12\\text{Q}5\\text{P}8 = ?$",
+      "options": {
+        "a": "115",
+        "b": "33",
+        "c": "55",
+        "d": "45"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15\\text{S}24\\text{R}12\\text{Q}5\\text{P}8 = ?"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Given expression, $5 + 3 \\times 8 - 12 \\div 4 = 3$\nAfter interchanging - and +,\n$5 + 3 \\times 8 \\div 12 - 4 = 3$\n$\\Rightarrow 5 + 3 \\times \\frac{8}{12} - 4 = 3$\n$\\therefore 3 = 3$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 + 3 \\times 8 - 12 \\div 4 = 3",
+        "5 + 3 \\times 8 \\div 12 - 4 = 3",
+        "5 + 3 \\times \\frac{8}{12} - 4 = 3",
+        "3 = 3"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "According to the question,\n$? = 12 + 6 \\div 3 - 2 \\times 8$\nReplacing operators:\n$= 12 + 6 - 3 \\times 2 + 8$\n(using VBODMAS rule)\n$= 2 - 3 \\times 2 + 8 = 2 - 6 + 8$\n$= (2 + 8) - 6 = 4$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? = 12 + 6 \\div 3 - 2 \\times 8",
+        "12 + 6 - 3 \\times 2 + 8",
+        "2 - 3 \\times 2 + 8 = 2 - 6 + 8",
+        "(2 + 8) - 6 = 4"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "According to the question,\n$? = 7 - 10 \\times 5 + 6 + 4$\nReplacing operators:\n$= 7 + 10 + 5 \\times 6 - 4$\n(using VBODMAS rule)\n$= 7 + 2 \\times 6 - 4$\n$= (7 + 12) - 4 = 15$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? = 7 - 10 \\times 5 + 6 + 4",
+        "7 + 10 + 5 \\times 6 - 4",
+        "7 + 2 \\times 6 - 4",
+        "(7 + 12) - 4 = 15"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Given, $24 \\div 12 - 18 + 9$\nUsing the proper symbols, we have\n$= 24 \\times 12 + 18 \\div 9 = 288 + 2 = 290$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24 \\div 12 - 18 + 9",
+        "24 \\times 12 + 18 \\div 9 = 288 + 2 = 290"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "According to the question,\nRequired answer\n$= (15 \\times 9) \\div (12 \\times 4) \\times (4 + 4)$\nReplacing operators:\n$= (15 - 9) + (12 - 4) - (4 + 4)$\n(using VBODMAS rule)\n$= 6 + 8 - 8 = 6$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(15 \\times 9) \\div (12 \\times 4) \\times (4 + 4)",
+        "(15 - 9) + (12 - 4) - (4 + 4)",
+        "6 + 8 - 8 = 6"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "According to the question,\n$+ \\to \\div, - \\to \\times, \\times \\to -, \\div \\to +$\n$? = 35 + 7 - 5 + 5 \\times 6$\n$\\Rightarrow ? = 35 \\div 7 \\times 5 + 5 - 6$\n$\\Rightarrow ? = 5 \\times 5 + 5 - 6$\n$\\Rightarrow ? = 25 + 5 - 6$\n$\\therefore ? = 30 - 6 = 24$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? = 35 + 7 - 5 + 5 \\times 6",
+        "? = 35 \\div 7 \\times 5 + 5 - 6",
+        "? = 5 \\times 5 + 5 - 6",
+        "? = 25 + 5 - 6",
+        "? = 30 - 6 = 24"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "According to the question,\n$? = 18\\text{C}14\\text{A}6\\text{B}16\\text{D}4$\nReplacing letters:\n$= 18 \\times 14 + 6 - 16 \\div 4$\n(using VBODMAS rule)\n$= 18 \\times 14 + 6 - 4$\n$= 252 + 6 - 4 = 258 - 4 = 254$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? = 18\\text{C}14\\text{A}6\\text{B}16\\text{D}4",
+        "18 \\times 14 + 6 - 16 \\div 4",
+        "18 \\times 14 + 6 - 4",
+        "252 + 6 - 4 = 258 - 4 = 254"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "According to the question,\n$+ \\to \\text{Divide } (\\div)$\n$\\times \\to \\text{Subtract } (-)$\n$\\div \\to \\text{Multiply } (\\times)$\n$- \\to \\text{Add } (+)$\n$? = 15 + 3 - 6 \\div 5 \\times 4$\n(using VBODMAS rule)\n$= 15 \\div 3 + 6 \\times 5 - 4$\n$= 5 + 30 - 4$\n$= 35 - 4 = 31$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? = 15 + 3 - 6 \\div 5 \\times 4",
+        "15 \\div 3 + 6 \\times 5 - 4",
+        "5 + 30 - 4",
+        "35 - 4 = 31"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "According to the question,\n$? = 1\\text{P}45\\text{R}2\\text{Q}2\\text{S}4$\nReplacing letters:\n$= 1 + 45 \\div 2 \\times 2 - 4$\n(using VBODMAS rule)\n$= 1 + 45 \\times \\frac{1}{2} \\times 2 - 4$\n$= 1 + 45 - 4 = 42$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? = 1\\text{P}45\\text{R}2\\text{Q}2\\text{S}4",
+        "1 + 45 \\div 2 \\times 2 - 4",
+        "1 + 45 \\times \\frac{1}{2} \\times 2 - 4",
+        "1 + 45 - 4 = 42"
+      ]
+    }
+  ]
+}

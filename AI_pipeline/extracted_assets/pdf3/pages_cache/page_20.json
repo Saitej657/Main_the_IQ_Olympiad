@@ -1,0 +1,275 @@
+{
+  "page_number": 20,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_20.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 66\n\nEx. 6 Facing towards North, Ravi walks 30 m. Then, he turns left and walks 50 m. He again turns left and walks 30 m. How far is he from his original position and towards which direction?\n(a) 30 m, North\n(b) 20 m, East\n(c) 50 m, West\n(d) 20 m, South\nSol. (c) According to the question,\n30 m\nEnd 50 m Start\n30 m\nN\nW E\nS\nFrom the figure, it is clear that Ravi is 50 m towards the West direction from his original position. Hence, the correct answer is option (c).\n\nCheck Points\nAnswer the questions given below :\n1.\nMall\nGym Library\nSchool Riya Temple\nChurch Office\nHome\nHow many degrees does Riya has to turn while going from the Library to the office ?\n2. B •\n• A\nHow many times one has to face the West direction moving from A to B?\nAnswers 1. 90° 2. 4\n\nExam Style MCQs\n\n1. A policeman left his police post and proceeded 4 km South on hearing a loud sound from point A. On reaching the place, he heard another sound and proceeded 4 km to his left to the point B. From B, he proceeded left to reach another place C, 4 km away. In which direction, he has to go to reach his police post?\n(a) North\n(b) South\n(c) East\n(d) West\n\n2. A boy running towards South, turns to his right and runs. Then, he turns to his right and finally to his left. Towards which direction is he running now?\n(a) East\n(b) West\n(c) South\n(d) North\n\n3. If Kamla is 50 m South-West of Neeta and Rita is 50 m South-East of Neeta, then Rita is in which direction with respect to Kamla?\n(a) East\n(b) West\n(c) North-West\n(d) North-East\n\n4. One morning after sunrise, Suraj was standing facing a pole. The shadow of the pole fell exactly to his right. Which direction was Suraj facing?\n(a) West\n(b) South\n(c) East\n(d) Data inadequate\n\n5. One evening before sunset, two friends Raman and Arjun were talking to each other face to face. If Raman's shadow was exactly to his left side, which direction was Arjun facing?\n(a) West\n(b) East\n(c) North\n(d) South\n\n6. If South-West becomes North, then what will North be?\n(a) North\n(b) South-East\n(c) South\n(d) East\n\n7. A man is facing West. He turns 45° in the clockwise direction and then another 180° in the same direction and then 270° in the anti-clockwise direction. Which direction is he facing now?\n(a) South\n(b) North-West\n(c) West\n(d) South-West\n\n8. A girl is facing North. She turns 180° in the anti-clockwise direction and then 225° in the clockwise direction. Which direction is she facing now?\n(a) West\n(b) North-East\n(c) South-West\n(d) East\n\n9. A man is performing yoga with his head down and legs up. His face is towards the West. In which direction, will his left hand be?\n(a) North\n(b) South\n(c) East\n(d) West\n\n10. Mohan starts from point A and walks 1 km towards South, turns left and walks 1 km. Then, turns left again and walks 1 km. Now, what is the distance between point A and final point?\n(a) 24 m\n(b) 34 m\n(c) 1 km\n(d) 4 km",
+  "math_latex": [
+    "30\\text{ m}",
+    "50\\text{ m}",
+    "20\\text{ m}",
+    "90^\\circ",
+    "4\\text{ km}",
+    "45^\\circ",
+    "180^\\circ",
+    "270^\\circ",
+    "225^\\circ",
+    "1\\text{ km}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p20_d1",
+      "bounding_box_norm": [
+        207,
+        114,
+        276,
+        439
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 6",
+      "diagram_type": "illustration",
+      "visual_description": "A rectangular path diagram showing 'Start' going North 30 m, West 50 m, South 30 m to 'End'. Next to it is a compass showing N, S, E, W directions."
+    },
+    {
+      "diagram_id": "p20_d2",
+      "bounding_box_norm": [
+        115,
+        563,
+        185,
+        718
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Check Points 1",
+      "diagram_type": "illustration",
+      "visual_description": "Compass-like layout showing Riya at the center connected to Mall (N), Temple (E), Office (SE), Home (S), Church (SW), School (W), Gym (NW), Library (NE)."
+    },
+    {
+      "diagram_id": "p20_d3",
+      "bounding_box_norm": [
+        217,
+        561,
+        269,
+        799
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Check Points 2",
+      "diagram_type": "illustration",
+      "visual_description": "Path diagram from point A to point B consisting of vertical and horizontal line segments with leftward pointing arrows indicating movement towards West."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 6",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Facing towards North, Ravi walks $30\\text{ m}$. Then, he turns left and walks $50\\text{ m}$. He again turns left and walks $30\\text{ m}$. How far is he from his original position and towards which direction?",
+      "options": {
+        "(a)": "$30\\text{ m}$, North",
+        "(b)": "$20\\text{ m}$, East",
+        "(c)": "$50\\text{ m}$, West",
+        "(d)": "$20\\text{ m}$, South"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "According to the question,\nFrom the figure, it is clear that Ravi is $50\\text{ m}$ towards the West direction from his original position. Hence, the correct answer is option (c).",
+      "associated_diagram_ids": [
+        "p20_d1"
+      ],
+      "math_latex": [
+        "30\\text{ m}",
+        "50\\text{ m}",
+        "20\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "How many degrees does Riya has to turn while going from the Library to the office ?",
+      "options": null,
+      "correct_answer": "$90^\\circ$",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p20_d2"
+      ],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "How many times one has to face the West direction moving from A to B?",
+      "options": null,
+      "correct_answer": "4",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p20_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "A policeman left his police post and proceeded $4\\text{ km}$ South on hearing a loud sound from point A. On reaching the place, he heard another sound and proceeded $4\\text{ km}$ to his left to the point B. From B, he proceeded left to reach another place C, $4\\text{ km}$ away. In which direction, he has to go to reach his police post?",
+      "options": {
+        "(a)": "North",
+        "(b)": "South",
+        "(c)": "East",
+        "(d)": "West"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4\\text{ km}"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "A boy running towards South, turns to his right and runs. Then, he turns to his right and finally to his left. Towards which direction is he running now?",
+      "options": {
+        "(a)": "East",
+        "(b)": "West",
+        "(c)": "South",
+        "(d)": "North"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "If Kamla is $50\\text{ m}$ South-West of Neeta and Rita is $50\\text{ m}$ South-East of Neeta, then Rita is in which direction with respect to Kamla?",
+      "options": {
+        "(a)": "East",
+        "(b)": "West",
+        "(c)": "North-West",
+        "(d)": "North-East"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "One morning after sunrise, Suraj was standing facing a pole. The shadow of the pole fell exactly to his right. Which direction was Suraj facing?",
+      "options": {
+        "(a)": "West",
+        "(b)": "South",
+        "(c)": "East",
+        "(d)": "Data inadequate"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "One evening before sunset, two friends Raman and Arjun were talking to each other face to face. If Raman's shadow was exactly to his left side, which direction was Arjun facing?",
+      "options": {
+        "(a)": "West",
+        "(b)": "East",
+        "(c)": "North",
+        "(d)": "South"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "If South-West becomes North, then what will North be?",
+      "options": {
+        "(a)": "North",
+        "(b)": "South-East",
+        "(c)": "South",
+        "(d)": "East"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "A man is facing West. He turns $45^\\circ$ in the clockwise direction and then another $180^\\circ$ in the same direction and then $270^\\circ$ in the anti-clockwise direction. Which direction is he facing now?",
+      "options": {
+        "(a)": "South",
+        "(b)": "North-West",
+        "(c)": "West",
+        "(d)": "South-West"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45^\\circ",
+        "180^\\circ",
+        "270^\\circ"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "A girl is facing North. She turns $180^\\circ$ in the anti-clockwise direction and then $225^\\circ$ in the clockwise direction. Which direction is she facing now?",
+      "options": {
+        "(a)": "West",
+        "(b)": "North-East",
+        "(c)": "South-West",
+        "(d)": "East"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "180^\\circ",
+        "225^\\circ"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "A man is performing yoga with his head down and legs up. His face is towards the West. In which direction, will his left hand be?",
+      "options": {
+        "(a)": "North",
+        "(b)": "South",
+        "(c)": "East",
+        "(d)": "West"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Mohan starts from point A and walks $1\\text{ km}$ towards South, turns left and walks $1\\text{ km}$. Then, turns left again and walks $1\\text{ km}$. Now, what is the distance between point A and final point?",
+      "options": {
+        "(a)": "$24\\text{ m}$",
+        "(b)": "$34\\text{ m}$",
+        "(c)": "$1\\text{ km}$",
+        "(d)": "$4\\text{ km}$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ km}",
+        "24\\text{ m}",
+        "34\\text{ m}",
+        "4\\text{ km}"
+      ]
+    }
+  ]
+}

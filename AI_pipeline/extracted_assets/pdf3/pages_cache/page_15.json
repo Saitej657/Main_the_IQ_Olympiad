@@ -1,0 +1,337 @@
+{
+  "page_number": 15,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_15.png",
+  "page_type": "solutions",
+  "raw_text": "Hints & Solutions\n\n1. (b) According to the question,\n(+)\nSon\n^\n|\n(+)\nSon\n^\n|\n(+) --brother--> Veena (-)\nClearly, the boy is Veena's brother.\n\n2. (b) Let us draw the family diagram,\nWoman's mother [+ -> Male, - -> Female]\n|\nDaughter\nv\nMan (+) <--Married couple--> Woman (-)\nSo, it is clear that woman is the wife of that man.\n\n3. (d) According to the question,\n(+)\nFather\n^\n|\nRohan (+) --wife--> (-)\nDaughter | | Mother\nv v\nGirl (-)\nThus, Rohan's wife is the mother of this girl.\n\n4. (d) According to the question,\nOnly child (+)\nFather\n^\n|\nAnurag Spouse (-)\n|\nDaughter |\n(-) Mother\nSince, Rohan's father's only child is Rohan itself.\nHence, Rahon's wife is the mother of that girl.\n\n5. (d) According to the question,\nGovind (+) --------> Govind's father\n^\nFather | Only son\n|\nGopal -------------> Gopal's father\nSo, Gopal is the father of Govind.\n\n6. (c) Let us draw the family diagram,\nMihir's grandparent\n^\n| Parents\nMihir's Parent\n^\n| Parents\nMihir --Sister--> Girl (-)\nClearly, only child of Mihir's grand father is Mihir's father/mother and only daughter of Mihir's father/mother is Mihir's sister.\nHence, the girl is Mihir's sister.\n\n7. (c) According to the question,\n(+) X <--Brother-- Woman's mother (-)\n|\nSon\nv\n(+) Man ---------Cousin--------> Woman (-)\nSo, from above, the man is the cousin of the woman.\n\n8. (b) The only son of woman's grandfather will be woman's father who is the father of man's brother and therefore of man also. Thus, the woman is the sister of that man.\nGrandfather (+)\n^\n| Only Son\nFather (+)\n| \\\n| Daughter\nv v\nMan (+) --> Brother (+) Sister Woman (-)\n\n9. (c) According to the question,\nMarried Couple\n(+) <-------------> (-)\n|\nFather\nv\nAkash (+) <--Sister-- Daughter <--Brother-- Boy (+)\nThe daughter of Akash's father wife is the sister of Akash and brother of the daughter is the brother of Akash.\nHence, the boy in blue shirt is the brother of Akash.\n\n10. (a) According to the question,\n(+)\nFather\n^\n|\nSunil (+) --wife--> (-)\n|\nMother\nv\nMan (+)\nSince, Sunil has no brother and sister. So, Sunil's father's son is Sunil himself.\nThus, the mother of the man in photograph is the wife of Sunil.\nHence, the man in the photograph is Sunil's son.\n\n11. (d) According to the question,\nB (+)\n/ \\\n(+) C D (+)\n|\nSon\nv\nA (+)\nIt is clearly shown that, C and D are two sons of B. So, C and D are brother. Therefore, A is nephew of D.\n\n12. (a) According to the question,\nD (+) <--Spouse--> A (-)\n^\n| Father\nB (+) <--Spouse--> C (+/-)\n\\ Sister-in-law /\nSo, A is the wife of D.\n\n13. (b) According to the question,\nMyself (+) -> My wife (-) -> My wife's brother's\n| -> Sheela (-) wife (+)\nNiece | Daughter\nv v\nMoni (-)\nSo, Moni is the nice of my wife.",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p15_d1",
+      "bounding_box_norm": [
+        155,
+        143,
+        258,
+        351
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Family relationship flowchart for Q1 showing generational hierarchy from Son(+) up to Son(+) and a brother arrow to Veena(-)."
+    },
+    {
+      "diagram_id": "p15_d2",
+      "bounding_box_norm": [
+        295,
+        100,
+        362,
+        375
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Family diagram showing Woman's mother, Daughter arrow to Woman(-), and double arrow for married couple with Man(+)."
+    },
+    {
+      "diagram_id": "p15_d3",
+      "bounding_box_norm": [
+        408,
+        145,
+        508,
+        372
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Family diagram showing Father(+), Rohan(+), wife(-), and Daughter/Mother pointing to Girl(-)."
+    },
+    {
+      "diagram_id": "p15_d4",
+      "bounding_box_norm": [
+        561,
+        137,
+        674,
+        351
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Family relationship tree with Anurag, Spouse, Father, Daughter, Mother."
+    },
+    {
+      "diagram_id": "p15_d5",
+      "bounding_box_norm": [
+        758,
+        110,
+        848,
+        358
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Family diagram showing Govind(+), Govind's father, Gopal, Gopal's father and directional arrows indicating relationships."
+    },
+    {
+      "diagram_id": "p15_d6",
+      "bounding_box_norm": [
+        165,
+        436,
+        269,
+        646
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree showing Mihir's grandparent -> Mihir's Parent -> Mihir --Sister--> Girl(-)."
+    },
+    {
+      "diagram_id": "p15_d7",
+      "bounding_box_norm": [
+        363,
+        427,
+        463,
+        654
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Flowchart showing Woman's mother(-), Brother relationship to X(+), Son relationship to Man(+), and Cousin relationship to Woman(-)."
+    },
+    {
+      "diagram_id": "p15_d8",
+      "bounding_box_norm": [
+        595,
+        393,
+        725,
+        683
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree showing Grandfather(+), Father(+), Brother(+), Man(+), and Woman(-)."
+    },
+    {
+      "diagram_id": "p15_d9",
+      "bounding_box_norm": [
+        763,
+        411,
+        856,
+        655
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Diagram of Married Couple (+ and -), Father, Akash(+), Sister/Daughter, Brother/Boy(+)."
+    },
+    {
+      "diagram_id": "p15_d10",
+      "bounding_box_norm": [
+        240,
+        773,
+        334,
+        963
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Diagram showing Father(+), Sunil(+) married to wife(-), Mother, and Man(+)."
+    },
+    {
+      "diagram_id": "p15_d11",
+      "bounding_box_norm": [
+        461,
+        755,
+        545,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Tree showing B(+) with sons C(+) and D(+), and A(+) as son of C."
+    },
+    {
+      "diagram_id": "p15_d12",
+      "bounding_box_norm": [
+        632,
+        737,
+        715,
+        976
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Diagram showing spouses D(+) and A(-), B(+) and C(+/-), with father and sister-in-law relations."
+    },
+    {
+      "diagram_id": "p15_d13",
+      "bounding_box_norm": [
+        764,
+        711,
+        861,
+        989
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Flowchart showing Myself(+), My wife(-), Sheela(-), wife(+), Moni(-), and Niece relation."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "According to the question,\n[Family Diagram]\nClearly, the boy is Veena's brother.",
+      "associated_diagram_ids": [
+        "p15_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Let us draw the family diagram,\n[Family Diagram]\nSo, it is clear that woman is the wife of that man.",
+      "associated_diagram_ids": [
+        "p15_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question,\n[Family Diagram]\nThus, Rohan's wife is the mother of this girl.",
+      "associated_diagram_ids": [
+        "p15_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question,\n[Family Diagram]\nSince, Rohan's father's only child is Rohan itself.\nHence, Rahon's wife is the mother of that girl.",
+      "associated_diagram_ids": [
+        "p15_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question,\n[Family Diagram]\nSo, Gopal is the father of Govind.",
+      "associated_diagram_ids": [
+        "p15_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Let us draw the family diagram,\n[Family Diagram]\nClearly, only child of Mihir's grand father is Mihir's father/mother and only daughter of Mihir's father/mother is Mihir's sister.\nHence, the girl is Mihir's sister.",
+      "associated_diagram_ids": [
+        "p15_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\n[Family Diagram]\nSo, from above, the man is the cousin of the woman.",
+      "associated_diagram_ids": [
+        "p15_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The only son of woman's grandfather will be woman's father who is the father of man's brother and therefore of man also. Thus, the woman is the sister of that man.\n[Family Diagram]",
+      "associated_diagram_ids": [
+        "p15_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\n[Family Diagram]\nThe daughter of Akash's father wife is the sister of Akash and brother of the daughter is the brother of Akash.\nHence, the boy in blue shirt is the brother of Akash.",
+      "associated_diagram_ids": [
+        "p15_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question,\n[Family Diagram]\nSince, Sunil has no brother and sister. So, Sunil's father's son is Sunil himself.\nThus, the mother of the man in photograph is the wife of Sunil.\nHence, the man in the photograph is Sunil's son.",
+      "associated_diagram_ids": [
+        "p15_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "According to the question,\n[Family Diagram]\nIt is clearly shown that, C and D are two sons of B. So, C and D are brother. Therefore, A is nephew of D.",
+      "associated_diagram_ids": [
+        "p15_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question,\n[Family Diagram]\nSo, A is the wife of D.",
+      "associated_diagram_ids": [
+        "p15_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "According to the question,\n[Family Diagram]\nSo, Moni is the nice of my wife.",
+      "associated_diagram_ids": [
+        "p15_d13"
+      ],
+      "math_latex": []
+    }
+  ]
+}

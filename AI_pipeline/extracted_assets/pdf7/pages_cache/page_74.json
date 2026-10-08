@@ -1,0 +1,269 @@
+{
+  "page_number": 74,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_74.png",
+  "page_type": "mixed",
+  "raw_text": "16 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nUnit Digit\nExtreme right digit of a number is known as unit digit of that number.\n\nUnit Digit in the Multiplication of Numbers\nIf we want to the unit digit in the multiplication of some numbers, we can do so by multiplying only the unit digits of the given numbers.\ne.g. Unit digit in 786 × 498 × 189 × 592\n= Unit digit in 6 × 8 × 9 × 2\n= Unit digit in 864 = 4\n\nIndex Form\nLet the number be of the form a^b.\n\nCase 1 If the exponent b is completely divisible by 4 and\n• If a = 2, 4, 6, 8, then unit digit of a^b is 6.\n• If a = 3, 7, 9, then unit digit of a^b is 1.\n\nCase 2 If exponent b leaves a non-zero remainder r, when divided by 4, then the unit digit of a^b = Unit digit of a^r.\nIf a = 5, then unit digit of a^b is 5, where b is a positive integer.\n\nEx. 4 Find the unit's place digit in 18^72?\n(a) 1\n(b) 4\n(c) 6\n(d) 8\nSol. (c) ∵ 72 = 4 × 18 (or 72 is completely divisible by 4).\n∴ Unit's place digit in 18^72 = Unit's place digit in 8^72 = 6 [:· a = 8]\n\nPractice Exercise\n\n1. 6400 + 3296 + 2448 + 3248 is equal to\n(a) 15392 (b) 16408 (c) 17004 (d) 15362\n\n2. 847 + 306 + 453 is equal to\n(a) 1606 (b) 1506 (c) 1706 (d) 1805\n\n3. What is 16 × 6 + 16 × 4?\n(a) 160 (b) 100 (c) 140 (d) 180\n\n4. A shopkeeper sells a bucket of 7 mangoes in ₹ 42 and a single mango in ₹ 7. If Anjali wants to buy 108 mangoes, how much will she pay?\n(a) ₹ 650 (b) ₹ 651 (c) ₹ 640 (d) ₹ 330\n\n5. In an examination, Vikas got 5 marks more than Mohit and Abhishek got 20 marks less than Mohit. If all three of them got 405 marks together as a total, then Vikas's marks would be\n(a) 130 (b) 125 (c) 145 (d) 140\n\n6. According to which of the following law\n11 × (12 × 13) = (11 × 12) × 13 is true?\n(a) Commutative law of addition\n(b) Commutative law of multiplication\n(c) Associative law of multiplication\n(d) Closure law of multiplication\n\n7. According to which of the following law\n99 × 101 = 101 × 99 is true?\n(a) Associative law of multiplication\n(b) Closure law of multiplication\n(c) Commutative law of multiplication\n(d) Distributive law of multiplication\n\n8. A man's monthly salary is ₹ 25000. He spent ₹ 2500 on clothes, ₹ 4000 on food, ₹ 3000 on house rent and ₹ 3500 on education monthly. His monthly saving is\n(a) ₹ 1200\n(b) ₹ 1800\n(c) ₹ 12000\n(d) None of these\n\n9. If 10 * 4 divisible by 3, the number at * is\n(a) 5 (b) 1 (c) 2 (d) 3\n\n10. If the number 325 * 6 is exactly divisible by 3, the number which comes at the place of * is\n(a) 4 (b) 2 (c) 3 (d) 1\n\n11. If 34 * 24 is divisible by 9, then the number at * is\n(a) 5 (b) 9 (c) 2 (d) 3\n\n12. Which one of the following numbers is exactly divisible by 11?\n(a) 1552 (b) 1331 (c) 1882 (d) 1902\n\n13. If the number 9708*3 is divisible by 9 and 3, the number which comes at the place of * is\n(a) 0 (b) 1 (c) 3 (d) 6\n\n14. If 43p is divisible by 3, then what is the largest value p can take?\n(a) 8 (b) 2 (c) 5 (d) 0",
+  "math_latex": [
+    "786 \\times 498 \\times 189 \\times 592",
+    "6 \\times 8 \\times 9 \\times 2",
+    "864 = 4",
+    "a^b",
+    "a = 2, 4, 6, 8",
+    "a^b",
+    "a = 3, 7, 9",
+    "a^b",
+    "a^b = a^r",
+    "a = 5",
+    "a^b",
+    "18^{72}",
+    "72 = 4 \\times 18",
+    "18^{72}",
+    "8^{72} = 6",
+    "a = 8",
+    "6400 + 3296 + 2448 + 3248",
+    "847 + 306 + 453",
+    "16 \\times 6 + 16 \\times 4",
+    "11 \\times (12 \\times 13) = (11 \\times 12) \\times 13",
+    "99 \\times 101 = 101 \\times 99",
+    "10 * 4",
+    "325 * 6",
+    "34 * 24",
+    "9708*3",
+    "43p"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "6400 + 3296 + 2448 + 3248 is equal to",
+      "options": {
+        "A": "15392",
+        "B": "16408",
+        "C": "17004",
+        "D": "15362"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6400 + 3296 + 2448 + 3248"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "847 + 306 + 453 is equal to",
+      "options": {
+        "A": "1606",
+        "B": "1506",
+        "C": "1706",
+        "D": "1805"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "847 + 306 + 453"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is $16 \\times 6 + 16 \\times 4$?",
+      "options": {
+        "A": "160",
+        "B": "100",
+        "C": "140",
+        "D": "180"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "16 \\times 6 + 16 \\times 4"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "A shopkeeper sells a bucket of 7 mangoes in ₹ 42 and a single mango in ₹ 7. If Anjali wants to buy 108 mangoes, how much will she pay?",
+      "options": {
+        "A": "₹ 650",
+        "B": "₹ 651",
+        "C": "₹ 640",
+        "D": "₹ 330"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "In an examination, Vikas got 5 marks more than Mohit and Abhishek got 20 marks less than Mohit. If all three of them got 405 marks together as a total, then Vikas's marks would be",
+      "options": {
+        "A": "130",
+        "B": "125",
+        "C": "145",
+        "D": "140"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "According to which of the following law\n$11 \\times (12 \\times 13) = (11 \\times 12) \\times 13$ is true?",
+      "options": {
+        "A": "Commutative law of addition",
+        "B": "Commutative law of multiplication",
+        "C": "Associative law of multiplication",
+        "D": "Closure law of multiplication"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "11 \\times (12 \\times 13) = (11 \\times 12) \\times 13"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "According to which of the following law\n$99 \\times 101 = 101 \\times 99$ is true?",
+      "options": {
+        "A": "Associative law of multiplication",
+        "B": "Closure law of multiplication",
+        "C": "Commutative law of multiplication",
+        "D": "Distributive law of multiplication"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "99 \\times 101 = 101 \\times 99"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "A man's monthly salary is ₹ 25000. He spent ₹ 2500 on clothes, ₹ 4000 on food, ₹ 3000 on house rent and ₹ 3500 on education monthly. His monthly saving is",
+      "options": {
+        "A": "₹ 1200",
+        "B": "₹ 1800",
+        "C": "₹ 12000",
+        "D": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $10 * 4$ divisible by 3, the number at * is",
+      "options": {
+        "A": "5",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10 * 4"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "If the number $325 * 6$ is exactly divisible by 3, the number which comes at the place of * is",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "3",
+        "D": "1"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "325 * 6"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $34 * 24$ is divisible by 9, then the number at * is",
+      "options": {
+        "A": "5",
+        "B": "9",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "34 * 24"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which one of the following numbers is exactly divisible by 11?",
+      "options": {
+        "A": "1552",
+        "B": "1331",
+        "C": "1882",
+        "D": "1902"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "If the number $9708*3$ is divisible by 9 and 3, the number which comes at the place of * is",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "3",
+        "D": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9708*3"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $43p$ is divisible by 3, then what is the largest value $p$ can take?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "5",
+        "D": "0"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "43p",
+        "p"
+      ]
+    }
+  ]
+}

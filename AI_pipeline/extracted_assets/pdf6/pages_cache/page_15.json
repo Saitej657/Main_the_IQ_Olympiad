@@ -1,0 +1,642 @@
+{
+  "page_number": 15,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_15.png",
+  "page_type": "questions",
+  "raw_text": "Geometrical Figure Completion 41\n\n14. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2024 I\n\n15.\n(a) (b) (c) (d)\nJNV 2024 I\n\n16.\n(a) (b) (c) (d)\nJNV 2024 I\n\n17.\n(a) (b) (c) (d)\nJNV 2023\n\n18.\n(a) (b) (c) (d)\nJNV 2023\n\n19.\n(a) (b) (c) (d)\nJNV 2023\n\n20.\n(a) (b) (c) (d)\nJNV 2023\n\n21.\n(a) (b) (c) (d)\nJNV 2022\n\n22.\n(a) (b) (c) (d)\nJNV 2022\n\n23.\n(a) (b) (c) (d)\nJNV 2022\n\n24. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2022\n\n25.\n(a) (b) (c) (d)\nJNV 2021\n\n26.\n(a) (b) (c) (d)\nJNV 2021\n\n27.\n(a) (b) (c) (d)\nJNV 2021\n\n28.\n(a) (b) (c) (d)\nJNV 2021\n\n29.\n(a) (b) (c) (d)\nJNV 2020\n\n30.\n(a) (b) (c) (d)\nJNV 2020\n\n31.\n(a) (b) (c) (d)\nJNV 2020\n\n32.\n(a) (b) (c) (d)\nJNV 2020\n\n33.\n(a) (b) (c) (d)\nJNV 2019\n\n34.\n(a) (b) (c) (d)\nJNV 2019",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p15_d14",
+      "bounding_box_norm": [
+        101,
+        86,
+        143,
+        429
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "geometry",
+      "visual_description": "Geometrical figure completion problem with a square box missing its right side notch and four answer options (a), (b), (c), (d) containing corresponding shapes to fit into the figure."
+    },
+    {
+      "diagram_id": "p15_d15",
+      "bounding_box_norm": [
+        182,
+        86,
+        224,
+        429
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "geometry",
+      "visual_description": "Geometrical figure completion problem with an incomplete outer box and answer options (a), (b), (c), (d) depicting complementary pieces."
+    },
+    {
+      "diagram_id": "p15_d16",
+      "bounding_box_norm": [
+        253,
+        86,
+        295,
+        429
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "geometry",
+      "visual_description": "A square frame with an inner cutout and four candidate option shapes (a, b, c, d) to complete the square."
+    },
+    {
+      "diagram_id": "p15_d17",
+      "bounding_box_norm": [
+        324,
+        88,
+        368,
+        427
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "geometry",
+      "visual_description": "An L-shaped geometric outline missing a section, with four answer options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d18",
+      "bounding_box_norm": [
+        396,
+        88,
+        439,
+        427
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "geometry",
+      "visual_description": "A square with a curved wavy left cutout and four option shapes (a, b, c, d) with matching curved profiles."
+    },
+    {
+      "diagram_id": "p15_d19",
+      "bounding_box_norm": [
+        467,
+        94,
+        510,
+        427
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "geometry",
+      "visual_description": "A square figure with a zig-zag bottom cutout and four options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d20",
+      "bounding_box_norm": [
+        548,
+        93,
+        591,
+        427
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "geometry",
+      "visual_description": "An asymmetrical polygon incomplete figure and four candidate filling shapes (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d21",
+      "bounding_box_norm": [
+        628,
+        91,
+        672,
+        428
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "geometry",
+      "visual_description": "A stepped rectangular frame missing a corner piece, along with options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p15_d22",
+      "bounding_box_norm": [
+        706,
+        92,
+        749,
+        427
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "geometry",
+      "visual_description": "A square with diagonal cutouts and four triangular/trapezoidal option figures (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d23",
+      "bounding_box_norm": [
+        784,
+        89,
+        828,
+        428
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "geometry",
+      "visual_description": "A crescent-like shape missing a central section and four choice pieces (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d24",
+      "bounding_box_norm": [
+        101,
+        553,
+        143,
+        892
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "geometry",
+      "visual_description": "A square with a zig-zag cut on top right and four candidate complementary pieces (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d25",
+      "bounding_box_norm": [
+        172,
+        558,
+        214,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "geometry",
+      "visual_description": "A square with a heart-like curved inner indent and four matching option shapes (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d26",
+      "bounding_box_norm": [
+        243,
+        553,
+        285,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "geometry",
+      "visual_description": "A T-like recessed square and four T-shaped filler figures (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d27",
+      "bounding_box_norm": [
+        304,
+        555,
+        347,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "geometry",
+      "visual_description": "A square figure with letter 'A' shape cutout and four corresponding rounded options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d28",
+      "bounding_box_norm": [
+        370,
+        557,
+        412,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "geometry",
+      "visual_description": "An irregular polygon with cut corner and four matching option quadrilaterals (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d29",
+      "bounding_box_norm": [
+        435,
+        560,
+        478,
+        897
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "geometry",
+      "visual_description": "A square with a diagonal stepped pattern missing a portion, along with four answer choices (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d30",
+      "bounding_box_norm": [
+        501,
+        557,
+        543,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "geometry",
+      "visual_description": "A square with triangular cutouts on the right side and four options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d31",
+      "bounding_box_norm": [
+        567,
+        557,
+        610,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "geometry",
+      "visual_description": "A triangular figure with serrated edge and four answer options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d32",
+      "bounding_box_norm": [
+        639,
+        557,
+        683,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "geometry",
+      "visual_description": "A quarter-circle subdivided frame missing a sector and four corresponding sectors (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d33",
+      "bounding_box_norm": [
+        709,
+        559,
+        752,
+        899
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "geometry",
+      "visual_description": "A square containing a triangular shape missing an upper vertex piece and four small triangular options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p15_d34",
+      "bounding_box_norm": [
+        788,
+        559,
+        831,
+        899
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "geometry",
+      "visual_description": "A D-shaped outline missing a inner curve segment and four candidate curved segments (a, b, c, d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "14",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d21"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d22"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d23"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d24"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d25"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d26"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d27"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d28"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d29"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d30"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d32"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d33"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Geometrical Figure Completion",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) that completes the question figure to form a complete geometrical shape.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d34"
+      ],
+      "math_latex": []
+    }
+  ]
+}

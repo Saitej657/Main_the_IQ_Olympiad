@@ -1,0 +1,100 @@
+{
+  "page_number": 35,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_35.png",
+  "page_type": "text",
+  "raw_text": "Chapter 11\nTime, Speed and Distance\n\nTime\nThe duration in hours, minutes or seconds spent to cover a certain distance is called time.\n\nSpeed\nSpeed is defined as the distance covered in unit time. Hence, it is the rate at which the distance is covered. Units of speed are km/h and m/s etc.\n\nDistance\nThe length of path travelled by any object or a person between two places is known as distance.\n\nRelation Between Time, Speed and Distance\nSpeed = Distance / Time\nDistance = Speed x Time\nTime = Distance / Speed\n\nConversion of m/s to km/h and vice-versa\n■ To convert speed in m/s from km/h multiply it with 5/18.\n■ To convert speed in km/h from m/s multiply it with 18/5.\n\nEx. 1 Convert 36 km/h into m/s.\n(a) 10 m/s\n(b) 15 m/s\n(c) 20 m/s\n(d) 16 m/s\nSol. (a) 36 km/h = 36 x 1000 m / 60 x 60 sec = (36 x 1000) / (60 x 60) = 36 x (5 / 18) m/s = 10 m/s\n\nEx. 2 Find the distance covered by a man walking for 12 min at a speed of 3.5 km/h.\n(a) 500 m\n(b) 200 m\n(c) 800 m\n(d) 700 m\nSol. (d) Distance = Speed x Time\n= 3.5 x (12 / 60) km  [∵ 12 min = (12 / 60) h]\n= (7 / 10) km = 700 m  [∵ 1 km = 1000 m]\n\nAverage Speed\nWhen a body travels with different speeds for different durations, then average speed of that body for the complete journey is defined as the total distance covered by the body divided by the total time taken to cover the distance,\ni.e., Average speed = Total distance covered by a body / Total time taken by the body\n\nOR\n\nIf a person covers a certain distance with speed a and returns with speed b, then the average speed for the whole journey is\nAverage speed = 2ab / (a + b)\n\nEx. 3 A man covers half of his journey at 6 km/h and the remaining half at 3 km/h. His average speed is\n(a) 6 km/h\n(b) 4 km/h\n(c) 5 km/h\n(d) 7 km/h\nSol. (b) Let the total distance covered be 2D km.\nAverage speed = Total distance travelled / Total time taken\n= 2D / (D/6 + D/3) = 2D / ((D + 2D)/6) = (2D x 6) / 3D = 4 km/h  [∵ T = D / S]",
+  "math_latex": [
+    "\\text{Speed } (S) = \\frac{\\text{Distance } (D)}{\\text{Time } (T)}",
+    "\\text{Distance } (D) = \\text{Speed } (S) \\times \\text{Time } (T)",
+    "\\text{Time } (T) = \\frac{\\text{Distance } (D)}{\\text{Speed } (S)}",
+    "\\frac{5}{18}",
+    "\\frac{18}{5}",
+    "36 \\text{ km/h} = 36 \\times 1000 \\text{ m} / 60 \\times 60 \\text{ sec} = \\frac{36 \\times 1000}{60 \\times 60} = 36 \\times \\frac{5}{18} \\text{ m/s} = 10 \\text{ m/s}",
+    "\\text{Distance} = \\text{Speed} \\times \\text{Time} = 3.5 \\times \\frac{12}{60} \\text{ km} = \\frac{7}{10} \\text{ km} = 700 \\text{ m}",
+    "12 \\text{ min} = \\frac{12}{60} \\text{ h}",
+    "1 \\text{ km} = 1000 \\text{ m}",
+    "\\text{Average speed} = \\frac{\\text{Total distance covered by a body}}{\\text{Total time taken by the body}}",
+    "\\text{Average speed} = \\frac{2ab}{a + b}",
+    "\\text{Average speed} = \\frac{\\text{Total distance travelled}}{\\text{Total time taken}} = \\frac{2D}{\\frac{D}{6} + \\frac{D}{3}} = \\frac{2D}{\\frac{D + 2D}{6}} = \\frac{2D \\times 6}{3D} = 4 \\text{ km/h}",
+    "T = \\frac{D}{S}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p35_d1",
+      "bounding_box_norm": [
+        530,
+        120,
+        583,
+        435
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Three triangular diagrams illustrating the relationship between Distance (D), Speed (S), and Time (T). Each triangle has 'D' in the top vertex and 'S' and 'T' in the bottom two vertices, visually representing Speed = D/T, Distance = S x T, and Time = D/S."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Convert $36\\text{ km/h}$ into $\\text{m/s}$.",
+      "options": {
+        "a": "10 m/s",
+        "b": "15 m/s",
+        "c": "20 m/s",
+        "d": "16 m/s"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) $36\\text{ km/h} = 36 \\times 1000\\text{ m} / 60 \\times 60\\text{ sec} = \\frac{36 \\times 1000}{60 \\times 60} = 36 \\times \\frac{5}{18}\\text{ m/s} = 10\\text{ m/s}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "36\\text{ km/h}",
+        "\\text{m/s}",
+        "36\\text{ km/h} = 36 \\times 1000\\text{ m} / 60 \\times 60\\text{ sec} = \\frac{36 \\times 1000}{60 \\times 60} = 36 \\times \\frac{5}{18}\\text{ m/s} = 10\\text{ m/s}"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the distance covered by a man walking for $12\\text{ min}$ at a speed of $3.5\\text{ km/h}$.",
+      "options": {
+        "a": "500 m",
+        "b": "200 m",
+        "c": "800 m",
+        "d": "700 m"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) $\\text{Distance} = \\text{Speed} \\times \\text{Time} = 3.5 \\times \\frac{12}{60}\\text{ km} = \\frac{7}{10}\\text{ km} = 700\\text{ m}$ [$\\because 12\\text{ min} = \\frac{12}{60}\\text{ h}$] [$\\because 1\\text{ km} = 1000\\text{ m}$]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12\\text{ min}",
+        "3.5\\text{ km/h}",
+        "\\text{Distance} = \\text{Speed} \\times \\text{Time} = 3.5 \\times \\frac{12}{60}\\text{ km} = \\frac{7}{10}\\text{ km} = 700\\text{ m}",
+        "12\\text{ min} = \\frac{12}{60}\\text{ h}",
+        "1\\text{ km} = 1000\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Mathematics",
+      "question_text": "A man covers half of his journey at $6\\text{ km/h}$ and the remaining half at $3\\text{ km/h}$. His average speed is",
+      "options": {
+        "a": "6 km/h",
+        "b": "4 km/h",
+        "c": "5 km/h",
+        "d": "7 km/h"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) Let the total distance covered be $2D\\text{ km}$.\n$\\text{Average speed} = \\frac{\\text{Total distance travelled}}{\\text{Total time taken}} = \\frac{2D}{\\frac{D}{6} + \\frac{D}{3}} = \\frac{2D}{\\frac{D + 2D}{6}} = \\frac{2D \\times 6}{3D} = 4\\text{ km/h}$ [$\\because T = \\frac{D}{S}$]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6\\text{ km/h}",
+        "3\\text{ km/h}",
+        "2D\\text{ km}",
+        "\\text{Average speed} = \\frac{\\text{Total distance travelled}}{\\text{Total time taken}} = \\frac{2D}{\\frac{D}{6} + \\frac{D}{3}} = \\frac{2D}{\\frac{D + 2D}{6}} = \\frac{2D \\times 6}{3D} = 4\\text{ km/h}",
+        "T = \\frac{D}{S}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "page_number": 43,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_43.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 88\n\nEx. 3 If the given figure is folded to form a cube, which symbol will come opposite ◆?\n(a) Star\n(b) Square\n(c) Rounded rectangle\n(d) Circle\n\nSol. (c)\nClearly, [Rounded rectangle] will come opposite to ◆.\n\nEx. 4 A cube is made by folding the given sheet. In the cube so formed, what would be the letter on the opposite side of 'K'?\n(a) L\n(b) P\n(c) N\n(d) O\n\nSol. (c) After formation of cube, faces are opposite to each other are,\nP ⇔ O\nM ⇔ L\nand K ⇔ N\nClearly, N is on the opposite side of K.\n\nCheck Points\nRead the question below and fill the blank with suitable answer.\nSix faces of a block have been painted with green, blue, white, yellow, black and pink.\n\n1. If pink colour is at bottom, then ............ colour will be at top.\n2. ............ figure at the opposite to having figure ϕ.\n3. ............ will be look similar, when we open the dice.\n4. When we close the open dice it will look similar to ......... .\n\nAnswers\n1. White\n2. +\n3. (b)\n4. (d)",
+  "math_latex": [
+    "P \\Leftrightarrow O",
+    "M \\Leftrightarrow L",
+    "K \\Leftrightarrow N"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p43_d1",
+      "bounding_box_norm": [
+        108,
+        86,
+        217,
+        203
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 3",
+      "diagram_type": "grid",
+      "visual_description": "An unfolded cube net containing 6 faces arranged vertically and horizontally: top face with circle, second face with diamond, third face with square, fourth face with star, and to the right of the fourth face, a square face."
+    },
+    {
+      "diagram_id": "p43_d2",
+      "bounding_box_norm": [
+        328,
+        202,
+        442,
+        381
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 3",
+      "diagram_type": "illustration",
+      "visual_description": "Cube net showing opposite pairs with arrows: Circle is opposite to Square, Diamond is opposite to Star, and Square is opposite to Rounded Rectangle."
+    },
+    {
+      "diagram_id": "p43_d3",
+      "bounding_box_norm": [
+        522,
+        228,
+        617,
+        330
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 4",
+      "diagram_type": "grid",
+      "visual_description": "Unfolded cube net with letters P at top, then vertical column K, M, O, L, and N attached to the right of L."
+    },
+    {
+      "diagram_id": "p43_d4",
+      "bounding_box_norm": [
+        314,
+        560,
+        372,
+        814
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Two 3D cubes labeled I and II showing visible faces: Cube I shows Green on top, Blue on left, White on right. Cube II shows Yellow on top, White on left, Black on right."
+    },
+    {
+      "diagram_id": "p43_d5",
+      "bounding_box_norm": [
+        392,
+        563,
+        442,
+        786
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Two 3D cubes labeled I and II: Cube I displays a dot on top, star on left, phi symbol on right. Cube II displays a star on top, plus sign on left, dot on right."
+    },
+    {
+      "diagram_id": "p43_d6",
+      "bounding_box_norm": [
+        468,
+        558,
+        526,
+        893
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "An unfolded strip of faces showing star, triangle in square, diamond in square, star, followed by four 3D dice options labeled (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p43_d7",
+      "bounding_box_norm": [
+        554,
+        553,
+        607,
+        888
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "An open dice net with dots and 'x' marks, followed by four 3D cube options labeled (a), (b), (c), (d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "General Intelligence",
+      "question_text": "If the given figure is folded to form a cube, which symbol will come opposite ◆?",
+      "options": {
+        "a": "Star",
+        "b": "Square",
+        "c": "Rounded rectangle",
+        "d": "Circle"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Clearly, [Rounded rectangle] will come opposite to ◆.",
+      "associated_diagram_ids": [
+        "p43_d1",
+        "p43_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "General Intelligence",
+      "question_text": "A cube is made by folding the given sheet. In the cube so formed, what would be the letter on the opposite side of 'K'?",
+      "options": {
+        "a": "L",
+        "b": "P",
+        "c": "N",
+        "d": "O"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": "After formation of cube, faces opposite to each other are:\nP \\Leftrightarrow O\nM \\Leftrightarrow L\nand K \\Leftrightarrow N\nClearly, N is on the opposite side of K.",
+      "associated_diagram_ids": [
+        "p43_d3"
+      ],
+      "math_latex": [
+        "P \\Leftrightarrow O",
+        "M \\Leftrightarrow L",
+        "K \\Leftrightarrow N"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "Six faces of a block have been painted with green, blue, white, yellow, black and pink.\nIf pink colour is at bottom, then ............ colour will be at top.",
+      "options": null,
+      "correct_answer": "White",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "............ figure at the opposite to having figure ϕ.",
+      "options": null,
+      "correct_answer": "+",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Check Points",
+      "question_text": "............ will be look similar, when we open the dice.",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Check Points",
+      "question_text": "When we close the open dice it will look similar to ......... .",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d7"
+      ],
+      "math_latex": []
+    }
+  ]
+}

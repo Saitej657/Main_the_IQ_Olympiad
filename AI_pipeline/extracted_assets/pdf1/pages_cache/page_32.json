@@ -1,0 +1,101 @@
+{
+  "page_number": 32,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_32.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 30\n\nEx. 5 Simplify 4 + [4 + {4 - (4 - 4) of 4} ÷ 4]\n(a) 3 (b) 2 (c) 1 (d) 9\nSol. (d) 4 + [4 + {4 - (4 - 4) of 4} ÷ 4]\n= 4 + [4 + {4 - (0) of 4} ÷ 4]\n= 4 + [4 + {4 - 0} ÷ 4]\n= 4 + [4 + 4 ÷ 4]\n= 4 + [4 + 1]\n= 4 + 5 = 9\n\nEx. 6 8500 + (1600 ÷ ?) of 1/5 = 8501, find the value of question (?) mark.\n(a) 400 (b) 350\n(c) 420 (d) 320\nSol. (d) 8500 + (1600/?) × 1/5 = 8501\n⇒ (1600/?) × 1/5 = 8501 - 8500\n⇒ (1600/?) × 1/5 = 1\n⇒ ? = 1600 / 5\n⇒ ? = 320\n\nApproximation\nApproximation means finding the nearest value of a number or quantity.\nIt is the process of converting exact numbers into approximate ones by rounding them to the nearest tens, hundreds, or thousands as needed.\ne.g., A person aged 10 yr, 4 months and 20 days may say, \"I am about 10 yr old.\"\n\nRules for Approximation\nTo round a number, look at the digit to the right of the place you need to round off.\n• If the digit is less then 5, keep the number the same.\n• If the digit is 5 or more, add 1 to the required place (tens, hundreds, thousands, etc). and then change all digits on the right to zero.\n• For decimals, check the digit after the decimal.\ne.g., Approximation value of 3100 + 430 = 3530 ~ 3500\n\nEx. 7 What is the approximate value of the expression (498 ÷ 24) + (151 × 19)?\n(a) 3500 (b) 3000 (c) 3320 (d) 4000\nSol. (b) Here,\n498 ≈ 500, 24 ≈ 25, 151 ≈ 150, 19 ≈ 20\nApproximate value:\n500 ÷ 25 = 20\n150 × 20 = 3000\nTotal value = 20 + 3000 = 3020 ≈ 3000\n\nCheck Points\n1. Match the following expressions\n(a) 25 - 14 ÷ (5 - 3) (W) 21\n(b) 25 - 1/2 {5 + 4 - (3 + 2 - 1 + 3)} (X) 20\n(c) 40 ÷ [1 + (9 + 10)] (Y) 18\n(d) 36 - [18 - {14 - (15 - 4 ÷ 2 × 2)}] - 1 (Z) 2\n\nAnswers\n1. (a) - (Y) (b) - (W)\n(c) - (Z) (d) - (X)",
+  "math_latex": [
+    "4 + [4 + \\{4 - (4 - 4) \\text{ of } 4\\} \\div 4]",
+    "8500 + (1600 \\div ?) \\text{ of } \\frac{1}{5} = 8501",
+    "3100 + 430 = 3530 \\sim 3500",
+    "(498 \\div 24) + (151 \\times 19)",
+    "498 \\approx 500, 24 \\approx 25, 151 \\approx 150, 19 \\approx 20",
+    "25 - 14 \\div (5 - 3)",
+    "25 - \\frac{1}{2}\\{5 + 4 - (3 + 2 - \\overline{1 + 3})\\}",
+    "40 \\div [1 + (9 + 10)]",
+    "36 - [18 - \\{14 - (15 - 4 \\div 2 \\times 2)\\}] - 1"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $4 + [4 + \\{4 - (4 - 4) \\text{ of } 4\\} \\div 4]$",
+      "options": {
+        "a": "3",
+        "b": "2",
+        "c": "1",
+        "d": "9"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Sol. (d) $4 + [4 + \\{4 - (4 - 4) \\text{ of } 4\\} \\div 4]$\n$= 4 + [4 + \\{4 - (0) \\text{ of } 4\\} \\div 4]$\n$= 4 + [4 + \\{4 - 0\\} \\div 4]$\n$= 4 + [4 + 4 \\div 4]$\n$= 4 + [4 + 1]$\n$= 4 + 5 = 9$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 + [4 + \\{4 - (4 - 4) \\text{ of } 4\\} \\div 4]",
+        "4 + [4 + \\{4 - (0) \\text{ of } 4\\} \\div 4]",
+        "4 + [4 + \\{4 - 0\\} \\div 4]",
+        "4 + [4 + 4 \\div 4]",
+        "4 + [4 + 1]",
+        "4 + 5 = 9"
+      ]
+    },
+    {
+      "item_number": "Ex. 6",
+      "section_or_subject": "Mathematics",
+      "question_text": "$8500 + (1600 \\div ?) \\text{ of } \\frac{1}{5} = 8501$, find the value of question (?) mark.",
+      "options": {
+        "a": "400",
+        "b": "350",
+        "c": "420",
+        "d": "320"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Sol. (d) $8500 + \\frac{1600}{?} \\times \\frac{1}{5} = 8501$\n$\\Rightarrow \\frac{1600}{?} \\times \\frac{1}{5} = 8501 - 8500$\n$\\Rightarrow \\frac{1600}{?} \\times \\frac{1}{5} = 1$\n$\\Rightarrow ? = \\frac{1600}{5}$\n$\\Rightarrow ? = 320$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8500 + (1600 \\div ?) \\text{ of } \\frac{1}{5} = 8501",
+        "8500 + \\frac{1600}{?} \\times \\frac{1}{5} = 8501",
+        "\\Rightarrow \\frac{1600}{?} \\times \\frac{1}{5} = 8501 - 8500",
+        "\\Rightarrow \\frac{1600}{?} \\times \\frac{1}{5} = 1",
+        "\\Rightarrow ? = \\frac{1600}{5}",
+        "\\Rightarrow ? = 320"
+      ]
+    },
+    {
+      "item_number": "Ex. 7",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the approximate value of the expression $(498 \\div 24) + (151 \\times 19)$?",
+      "options": {
+        "a": "3500",
+        "b": "3000",
+        "c": "3320",
+        "d": "4000"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) Here,\n$498 \\approx 500, 24 \\approx 25, 151 \\approx 150, 19 \\approx 20$\nApproximate value:\n$500 \\div 25 = 20$\n$150 \\times 20 = 3000$\nTotal value $= 20 + 3000 = 3020 \\approx 3000$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(498 \\div 24) + (151 \\times 19)",
+        "498 \\approx 500, 24 \\approx 25, 151 \\approx 150, 19 \\approx 20",
+        "500 \\div 25 = 20",
+        "150 \\times 20 = 3000",
+        "20 + 3000 = 3020 \\approx 3000"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Match the following expressions:\n(a) $25 - 14 \\div (5 - 3)$ \t (W) 21\n(b) $25 - \\frac{1}{2}\\{5 + 4 - (3 + 2 - \\overline{1 + 3})\\}$ \t (X) 20\n(c) $40 \\div [1 + (9 + 10)]$ \t (Y) 18\n(d) $36 - [18 - \\{14 - (15 - 4 \\div 2 \\times 2)\\}] - 1$ \t (Z) 2",
+      "options": null,
+      "correct_answer": "(a) - (Y), (b) - (W), (c) - (Z), (d) - (X)",
+      "solution_or_explanation": "Answers:\n1. (a) - (Y), (b) - (W), (c) - (Z), (d) - (X)",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "25 - 14 \\div (5 - 3)",
+        "25 - \\frac{1}{2}\\{5 + 4 - (3 + 2 - \\overline{1 + 3})\\}",
+        "40 \\div [1 + (9 + 10)]",
+        "36 - [18 - \\{14 - (15 - 4 \\div 2 \\times 2)\\}] - 1"
+      ]
+    }
+  ]
+}

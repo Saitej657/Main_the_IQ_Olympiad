@@ -1,0 +1,466 @@
+{
+  "page_number": 50,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_50.png",
+  "page_type": "solutions",
+  "raw_text": "Geometry / 79\n\n11. (c) Let the angles be 2x, 3x and 5x.\nThen, 2x + 3x + 5x = 180°\n⇒ 10x = 180°\n⇒ x = 18°\n∴ The angles are 36°, 54°, 90°. Hence, it is a right-angled triangle.\n\n12. (c) Let the third angle = x\nAccording to the question,\n50° + 50° + x = 180°\n[∵ Sum of angles of a triangle is 180°]\n⇒ x = 180°–100°\n∴ x = 80°\n\n13. (a) Let the third angle be x and as the triangle is right angle, so the second will be of 90°.\nSo, 45° + 90° + x = 180°\n⇒ 135° + x = 180°\n⇒ x = 180° – 135°\n∴ x = 45°\n\n14. (d) Let the three angles of the triangle are 2x, 3x and 5x.\n2x + 3x + 5x = 180°\n⇒ 10x = 180°\n⇒ x = 180°/10\n∴ x = 18°\nSo, angles will be 2x = 2 × 18° = 36°\n3x = 3 × 18° = 54°\n5x = 5 × 18° = 90°\n\n15. (c) If ∠AOE and ∠PQR are supplementary angle.\nThen, ∠AOE + ∠PQR = 180°\n⇒ (a + 3y) + 4y = 180°\n⇒ 40° + 3y + 4y = 180° [∵ ∠a = 40°]\n⇒ 7y = 180° – 40°\n⇒ 7y = 140°\n⇒ y = 140°/7 ⇒ y = 20°\n∴ ∠y = 20°\n\n16. (b) ∠2 = 63° [Corresponding angles]\n\n17. (a) 60° + 60° + ∠CBE = 180° [Linear pair]\n⇒ 120° + ∠CBE = 180°\n⇒ ∠CBE = 180° – 120°\n∴ ∠CBE = 60°\n\n18. (d) We know that, a right angle is 90°.\n∴ ∠BOE = 45° + 45° + 45° = 135°\n∴ ∠BOA = 45°\n∴ ∠AOE = 45° + 45° + 45° + 45° = 180°\nand ∠BOD = 45° + 45° = 90°\n∴ ∠BOD is a right angle.\n\n19. (c) Given, ∠ABC = 60°\nHence, each angle = 60/5 = 12°\n\n20. (a) x + 15° + 45° + x + 30° = 180°\n[Sum of all angles on a straight line is 180°]\n⇒ 2x + 90° = 180°\n⇒ 2x = 180° – 90°\n⇒ 2x = 90°\n∴ x = 45°\n\n21. (a) A quadrilateral with all sides equal and all angles equal is called a square.\n\n22. (b) Sum of angles = 360°\n⇒ ∠D = 360° – (110° + 85° + 95°)\n⇒ ∠D = 360° – 290°\n∴ ∠D = 70°\n\n23. (d) Sum of angles of a quadrilateral = 360°\nAccording to the question,\nSmallest angle = 3 / (3 + 4 + 4 + 7) × 360°\n= (3/18) × 360° = 60°\n\n24. (b) A line segment joining any two points on a circle is called a chord.\n\n25. (c) The distance from the centre of a circle to any point on the circle is called the radius.\n\n26. (a) If a circle is divided into two equal parts, each part is called a semi-circle.\n\n27. (c) AB = BC means two sides are equal (isosceles). ∠B = 90° means it is right-angled. So, it is an isosceles right-angled triangle.\n\n28. (a) A region in the interior of a circle enclosed by an arc on one side and a pair of radii on the other side is called sector. A sector is the region between two radii and the joining arc.\n\n29. (a) The sum of all the angles of a quadrilateral = 360°\n\n30. (c) We know that, sum of all three angles of a triangle is 180°.\n∴ From option (a), 30° + 69° + 71° = 170°\nFrom option (b), 52° + 69° + 79° = 200°\nFrom option (c), 32° + 69° + 79° = 180°\nFrom option (d), 132° + 169° + 59° = 360°\n∴ 32°, 69° and 79° can be angles of a triangle.\n\n31. (a) Only 1 line can be drawn through two points.\n\n32. (b) As per the given information,\nThe perimeter of the isosceles triangle = x + x + x/2 = (5/2)x = 2 (1/2)x\n\n33. (a) The supplementary angle of 55° = 180° – 55° = 125°\n\n34. (a) The sum of two angles of a triangle = 130°\n∴ The third angle of the triangle = 180° – 130° = 50°\n\n35. (d) Triangle never has parallel sides.\n\n36. (c) The complementary angle of 60° = 90° – 60° = 30°\n\n37. (a) A triangle in which one angle is 90° and two sides are equal, is called isosceles right-angled triangle.\n\n38. (d) Complementary angle of 40° = 90° – 40° = 50°\n[∵ sum of two complementary angle be 90°]\n\n39. (b) Let the supplementary angle = x\n∴ Angle = 2x\nAccording to the question,\n2x + x = 180°\n⇒ 3x = 180°\n⇒ x = 180/3 = 60°\ni.e., the required angle = 2 × 60° = 120°",
+  "math_latex": [
+    "2x + 3x + 5x = 180^\\circ",
+    "10x = 180^\\circ",
+    "x = 18^\\circ",
+    "50^\\circ + 50^\\circ + x = 180^\\circ",
+    "x = 180^\\circ - 100^\\circ",
+    "x = 80^\\circ",
+    "45^\\circ + 90^\\circ + x = 180^\\circ",
+    "135^\\circ + x = 180^\\circ",
+    "x = 180^\\circ - 135^\\circ",
+    "x = 45^\\circ",
+    "x = \\frac{180^\\circ}{10}",
+    "2x = 2 \\times 18^\\circ = 36^\\circ",
+    "3x = 3 \\times 18^\\circ = 54^\\circ",
+    "5x = 5 \\times 18^\\circ = 90^\\circ",
+    "\\angle AOE + \\angle PQR = 180^\\circ",
+    "(a + 3y) + 4y = 180^\\circ",
+    "40^\\circ + 3y + 4y = 180^\\circ",
+    "7y = 180^\\circ - 40^\\circ",
+    "7y = 140^\\circ",
+    "y = \\frac{140^\\circ}{7} = 20^\\circ",
+    "\\angle y = 20^\\circ",
+    "\\angle 2 = 63^\\circ",
+    "60^\\circ + 60^\\circ + \\angle CBE = 180^\\circ",
+    "120^\\circ + \\angle CBE = 180^\\circ",
+    "\\angle CBE = 180^\\circ - 120^\\circ = 60^\\circ",
+    "\\angle BOE = 45^\\circ + 45^\\circ + 45^\\circ = 135^\\circ",
+    "\\angle BOA = 45^\\circ",
+    "\\angle AOE = 45^\\circ + 45^\\circ + 45^\\circ + 45^\\circ = 180^\\circ",
+    "\\angle BOD = 45^\\circ + 45^\\circ = 90^\\circ",
+    "\\angle ABC = 60^\\circ",
+    "\\frac{60}{5} = 12^\\circ",
+    "x + 15^\\circ + 45^\\circ + x + 30^\\circ = 180^\\circ",
+    "2x + 90^\\circ = 180^\\circ",
+    "2x = 180^\\circ - 90^\\circ",
+    "2x = 90^\\circ",
+    "x = 45^\\circ",
+    "\\angle D = 360^\\circ - (110^\\circ + 85^\\circ + 95^\\circ)",
+    "\\angle D = 360^\\circ - 290^\\circ = 70^\\circ",
+    "\\frac{3}{3 + 4 + 4 + 7} \\times 360^\\circ = \\frac{3}{18} \\times 360^\\circ = 60^\\circ",
+    "AB = BC",
+    "\\angle B = 90^\\circ",
+    "30^\\circ + 69^\\circ + 71^\\circ = 170^\\circ",
+    "52^\\circ + 69^\\circ + 79^\\circ = 200^\\circ",
+    "32^\\circ + 69^\\circ + 79^\\circ = 180^\\circ",
+    "132^\\circ + 169^\\circ + 59^\\circ = 360^\\circ",
+    "x + x + \\frac{x}{2} = \\frac{5}{2}x = 2\\frac{1}{2}x",
+    "180^\\circ - 55^\\circ = 125^\\circ",
+    "180^\\circ - 130^\\circ = 50^\\circ",
+    "90^\\circ - 60^\\circ = 30^\\circ",
+    "90^\\circ - 40^\\circ = 50^\\circ",
+    "2x + x = 180^\\circ",
+    "3x = 180^\\circ",
+    "x = \\frac{180}{3} = 60^\\circ",
+    "2 \\times 60^\\circ = 120^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p50_d1",
+      "bounding_box_norm": [
+        168,
+        462,
+        260,
+        608
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "geometry",
+      "visual_description": "An angle ABC measuring 60 degrees at vertex B."
+    },
+    {
+      "diagram_id": "p50_d2",
+      "bounding_box_norm": [
+        346,
+        768,
+        432,
+        882
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "geometry",
+      "visual_description": "An isosceles triangle ABC with side lengths AB = x, AC = x, and base BC = x/2."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "11",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 11",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Let the angles be $2x, 3x$ and $5x$.\nThen, $2x + 3x + 5x = 180^\\circ \\Rightarrow 10x = 180^\\circ \\Rightarrow x = 18^\\circ$.\n\\therefore The angles are $36^\\circ, 54^\\circ, 90^\\circ$. Hence, it is a right-angled triangle.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2x + 3x + 5x = 180^\\circ",
+        "10x = 180^\\circ",
+        "x = 18^\\circ"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 12",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Let the third angle $= x$.\nAccording to the question, $50^\\circ + 50^\\circ + x = 180^\\circ$ [Sum of angles of a triangle is $180^\\circ$]\n$\\Rightarrow x = 180^\\circ - 100^\\circ \\therefore x = 80^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50^\\circ + 50^\\circ + x = 180^\\circ",
+        "x = 180^\\circ - 100^\\circ",
+        "x = 80^\\circ"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 13",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Let the third angle be $x$ and as the triangle is right angle, so the second will be of $90^\\circ$.\nSo, $45^\\circ + 90^\\circ + x = 180^\\circ \\Rightarrow 135^\\circ + x = 180^\\circ \\Rightarrow x = 180^\\circ - 135^\\circ \\therefore x = 45^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45^\\circ + 90^\\circ + x = 180^\\circ",
+        "135^\\circ + x = 180^\\circ",
+        "x = 180^\\circ - 135^\\circ",
+        "x = 45^\\circ"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 14",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Let the three angles of the triangle are $2x, 3x$ and $5x$.\n$2x + 3x + 5x = 180^\\circ \\Rightarrow 10x = 180^\\circ \\Rightarrow x = \\frac{180^\\circ}{10} \\therefore x = 18^\\circ$\nSo, angles will be $2x = 2 \\times 18^\\circ = 36^\\circ$, $3x = 3 \\times 18^\\circ = 54^\\circ$, $5x = 5 \\times 18^\\circ = 90^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2x + 3x + 5x = 180^\\circ",
+        "10x = 180^\\circ",
+        "x = \\frac{180^\\circ}{10}",
+        "x = 18^\\circ",
+        "2x = 2 \\times 18^\\circ = 36^\\circ",
+        "3x = 3 \\times 18^\\circ = 54^\\circ",
+        "5x = 5 \\times 18^\\circ = 90^\\circ"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 15",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "If $\\angle AOE$ and $\\angle PQR$ are supplementary angle.\nThen, $\\angle AOE + \\angle PQR = 180^\\circ \\Rightarrow (a + 3y) + 4y = 180^\\circ \\Rightarrow 40^\\circ + 3y + 4y = 180^\\circ$ $[\\because \\angle a = 40^\\circ]$\n$\\Rightarrow 7y = 180^\\circ - 40^\\circ \\Rightarrow 7y = 140^\\circ \\Rightarrow y = \\frac{140^\\circ}{7} \\Rightarrow y = 20^\\circ \\therefore \\angle y = 20^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\angle AOE + \\angle PQR = 180^\\circ",
+        "(a + 3y) + 4y = 180^\\circ",
+        "40^\\circ + 3y + 4y = 180^\\circ",
+        "7y = 180^\\circ - 40^\\circ",
+        "7y = 140^\\circ",
+        "y = \\frac{140^\\circ}{7} \\Rightarrow y = 20^\\circ",
+        "\\angle y = 20^\\circ"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 16",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "$\\angle 2 = 63^\\circ$ [Corresponding angles]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\angle 2 = 63^\\circ"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 17",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "$60^\\circ + 60^\\circ + \\angle CBE = 180^\\circ$ [Linear pair]\n$\\Rightarrow 120^\\circ + \\angle CBE = 180^\\circ \\Rightarrow \\angle CBE = 180^\\circ - 120^\\circ \\therefore \\angle CBE = 60^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "60^\\circ + 60^\\circ + \\angle CBE = 180^\\circ",
+        "120^\\circ + \\angle CBE = 180^\\circ",
+        "\\angle CBE = 180^\\circ - 120^\\circ",
+        "\\angle CBE = 60^\\circ"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 18",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "We know that, a right angle is $90^\\circ$.\n\\therefore $\\angle BOE = 45^\\circ + 45^\\circ + 45^\\circ = 135^\\circ$, $\\angle BOA = 45^\\circ$\n\\therefore $\\angle AOE = 45^\\circ + 45^\\circ + 45^\\circ + 45^\\circ = 180^\\circ$\nand $\\angle BOD = 45^\\circ + 45^\\circ = 90^\\circ$.\n\\therefore $\\angle BOD$ is a right angle.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\angle BOE = 45^\\circ + 45^\\circ + 45^\\circ = 135^\\circ",
+        "\\angle BOA = 45^\\circ",
+        "\\angle AOE = 45^\\circ + 45^\\circ + 45^\\circ + 45^\\circ = 180^\\circ",
+        "\\angle BOD = 45^\\circ + 45^\\circ = 90^\\circ"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 19",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Given, $\\angle ABC = 60^\\circ$\nHence, each angle $= \\frac{60}{5} = 12^\\circ$",
+      "associated_diagram_ids": [
+        "p50_d1"
+      ],
+      "math_latex": [
+        "\\angle ABC = 60^\\circ",
+        "\\frac{60}{5} = 12^\\circ"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 20",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "$x + 15^\\circ + 45^\\circ + x + 30^\\circ = 180^\\circ$ [Sum of all angles on a straight line is $180^\\circ$]\n$\\Rightarrow 2x + 90^\\circ = 180^\\circ \\Rightarrow 2x = 180^\\circ - 90^\\circ \\Rightarrow 2x = 90^\\circ \\therefore x = 45^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x + 15^\\circ + 45^\\circ + x + 30^\\circ = 180^\\circ",
+        "2x + 90^\\circ = 180^\\circ",
+        "2x = 180^\\circ - 90^\\circ",
+        "2x = 90^\\circ",
+        "x = 45^\\circ"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 21",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "A quadrilateral with all sides equal and all angles equal is called a square.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 22",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Sum of angles $= 360^\\circ \\Rightarrow \\angle D = 360^\\circ - (110^\\circ + 85^\\circ + 95^\\circ) \\Rightarrow \\angle D = 360^\\circ - 290^\\circ \\therefore \\angle D = 70^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\angle D = 360^\\circ - (110^\\circ + 85^\\circ + 95^\\circ)",
+        "\\angle D = 360^\\circ - 290^\\circ",
+        "\\angle D = 70^\\circ"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 23",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Sum of angles of a quadrilateral $= 360^\\circ$\nAccording to the question, Smallest angle $= \\frac{3}{3 + 4 + 4 + 7} \\times 360^\\circ = \\frac{3}{18} \\times 360^\\circ = 60^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{3 + 4 + 4 + 7} \\times 360^\\circ = \\frac{3}{18} \\times 360^\\circ = 60^\\circ"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 24",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "A line segment joining any two points on a circle is called a chord.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 25",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "The distance from the centre of a circle to any point on the circle is called the radius.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 26",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "If a circle is divided into two equal parts, each part is called a semi-circle.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 27",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "$AB = BC$ means two sides are equal (isosceles). $\\angle B = 90^\\circ$ means it is right-angled. So, it is an isosceles right-angled triangle.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "AB = BC",
+        "\\angle B = 90^\\circ"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 28",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "A region in the interior of a circle enclosed by an arc on one side and a pair of radii on the other side is called sector. A sector is the region between two radii and the joining arc.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 29",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "The sum of all the angles of a quadrilateral $= 360^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 30",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "We know that, sum of all three angles of a triangle is $180^\\circ$.\n\\therefore From option (a), $30^\\circ + 69^\\circ + 71^\\circ = 170^\\circ$\nFrom option (b), $52^\\circ + 69^\\circ + 79^\\circ = 200^\\circ$\nFrom option (c), $32^\\circ + 69^\\circ + 79^\\circ = 180^\\circ$\nFrom option (d), $132^\\circ + 169^\\circ + 59^\\circ = 360^\\circ$\n\\therefore $32^\\circ, 69^\\circ$ and $79^\\circ$ can be angles of a triangle.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "30^\\circ + 69^\\circ + 71^\\circ = 170^\\circ",
+        "52^\\circ + 69^\\circ + 79^\\circ = 200^\\circ",
+        "32^\\circ + 69^\\circ + 79^\\circ = 180^\\circ",
+        "132^\\circ + 169^\\circ + 59^\\circ = 360^\\circ"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 31",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Only 1 line can be drawn through two points.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 32",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "As per the given information,\nThe perimeter of the isosceles triangle $= x + x + \\frac{x}{2} = \\frac{5}{2}x = 2\\frac{1}{2}x$",
+      "associated_diagram_ids": [
+        "p50_d2"
+      ],
+      "math_latex": [
+        "x + x + \\frac{x}{2} = \\frac{5}{2}x = 2\\frac{1}{2}x"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 33",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "The supplementary angle of $55^\\circ = 180^\\circ - 55^\\circ = 125^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "180^\\circ - 55^\\circ = 125^\\circ"
+      ]
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 34",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "The sum of two angles of a triangle $= 130^\\circ$\n\\therefore The third angle of the triangle $= 180^\\circ - 130^\\circ = 50^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "180^\\circ - 130^\\circ = 50^\\circ"
+      ]
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 35",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Triangle never has parallel sides.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 36",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "The complementary angle of $60^\\circ = 90^\\circ - 60^\\circ = 30^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ - 60^\\circ = 30^\\circ"
+      ]
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 37",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "A triangle in which one angle is $90^\\circ$ and two sides are equal, is called isosceles right-angled triangle.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 38",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Complementary angle of $40^\\circ = 90^\\circ - 40^\\circ = 50^\\circ$ [\\because sum of two complementary angle be $90^\\circ$]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ - 40^\\circ = 50^\\circ"
+      ]
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Geometry",
+      "question_text": "Solution 39",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Let the supplementary angle $= x$\n\\therefore Angle $= 2x$\nAccording to the question, $2x + x = 180^\\circ \\Rightarrow 3x = 180^\\circ \\Rightarrow x = \\frac{180}{3} = 60^\\circ$\ni.e., the required angle $= 2 \\times 60^\\circ = 120^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2x + x = 180^\\circ",
+        "3x = 180^\\circ",
+        "x = \\frac{180}{3} = 60^\\circ",
+        "2 \\times 60^\\circ = 120^\\circ"
+      ]
+    }
+  ]
+}

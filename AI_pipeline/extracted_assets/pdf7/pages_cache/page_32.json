@@ -1,0 +1,197 @@
+{
+  "page_number": 32,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_32.png",
+  "page_type": "questions",
+  "raw_text": "118\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nDirections (Q.Nos. 7 and 8) Study the graph carefully and answer the questions given below.\n\nJogging in a Day (in m)\n1200\n1000\n800\n600\n400\n200\n\nPersons: Rinku, Arun, Vishal, Adesh, Ankit, Gopal, Ayush\n\n7. How many kilometers does Ayush jog in 15 days?\n(a) 7\n(b) 8\n(c) 6.5\n(d) 7.5\n\n8. How many meters do Arun and Adesh jog less than that of Vishal and Rinku jog?\n(a) 700\n(b) 75\n(c) 820\n(d) 800\n\nDirections (Q.Nos. 9-11) Study the table carefully and answer the questions given below.\nThe table shows the number of mangoes sold by a fruit vendor over five days.\n\nDay | Mangoes Sold\nMonday | 48\nTuesday | 56\nWednesday | 40\nThursday | 64\nFriday | 72\n\n9. What is the total number of mangoes sold over all five days?\n(a) 260\n(b) 270\n(c) 280\n(d) 290\n\n10. On which day were the least number of mangoes sold, and how many were sold on that day?\n(a) Monday, 48\n(b) Wednesday, 40\n(c) Tuesday, 56\n(d) Thursday, 64\n\n11. What is the difference between the mangoes sold on Friday and Wednesday?\n(a) 22\n(b) 28\n(c) 32\n(d) 36\n\nDirections (Q.Nos. 12 and 13) Study the table below carefully and answer the questions that follow.\nThe table shows the number of books issued by a school library across five classes in a month.\n\nClass | Books Issued\nClass VI | 54\nClass VII | 48\nClass VIII | 62\nClass IX | 40\nClass X | 56\n\n12. Which class issued the maximum number of books, and how many more books did it issue than Class IX?\n(a) Class VIII, 20\n(b) Class X, 16\n(c) Class VIII, 22\n(d) Class VI, 14\n\n13. What is the average number of books issued per class?\n(a) 50\n(b) 52\n(c) 54\n(d) 56\n\nCorrect Options\n1. (a) 2. (b) 3. (c) 4. (d) 5. (b) 6. (d) 7. (d) 8. (d) 9. (c) 10. (b) 11. (c) 12. (c) 13. (b)",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Day",
+        "Mangoes Sold"
+      ],
+      "rows": [
+        [
+          "Monday",
+          "48"
+        ],
+        [
+          "Tuesday",
+          "56"
+        ],
+        [
+          "Wednesday",
+          "40"
+        ],
+        [
+          "Thursday",
+          "64"
+        ],
+        [
+          "Friday",
+          "72"
+        ]
+      ],
+      "markdown": "| Day | Mangoes Sold |\n|---|---|\n| Monday | 48 |\n| Tuesday | 56 |\n| Wednesday | 40 |\n| Thursday | 64 |\n| Friday | 72 |",
+      "caption": "The table shows the number of mangoes sold by a fruit vendor over five days."
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "Class",
+        "Books Issued"
+      ],
+      "rows": [
+        [
+          "Class VI",
+          "54"
+        ],
+        [
+          "Class VII",
+          "48"
+        ],
+        [
+          "Class VIII",
+          "62"
+        ],
+        [
+          "Class IX",
+          "40"
+        ],
+        [
+          "Class X",
+          "56"
+        ]
+      ],
+      "markdown": "| Class | Books Issued |\n|---|---|\n| Class VI | 54 |\n| Class VII | 48 |\n| Class VIII | 62 |\n| Class IX | 40 |\n| Class X | 56 |",
+      "caption": "The table shows the number of books issued by a school library across five classes in a month."
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p32_d1",
+      "bounding_box_norm": [
+        107,
+        103,
+        299,
+        462
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar graph with y-axis 'Jogging in a Day (in m)' ranging from 0 to 1200 with increments of 200, and x-axis 'Persons' listing Rinku (500), Arun (1000), Vishal (600), Adesh (800), Ankit (200), Gopal (400), and Ayush (500)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "How many kilometers does Ayush jog in 15 days?",
+      "options": {
+        "a": "7",
+        "b": "8",
+        "c": "6.5",
+        "d": "7.5"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "How many meters do Arun and Adesh jog less than that of Vishal and Rinku jog?",
+      "options": {
+        "a": "700",
+        "b": "75",
+        "c": "820",
+        "d": "800"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p32_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the total number of mangoes sold over all five days?",
+      "options": {
+        "a": "260",
+        "b": "270",
+        "c": "280",
+        "d": "290"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "On which day were the least number of mangoes sold, and how many were sold on that day?",
+      "options": {
+        "a": "Monday, 48",
+        "b": "Wednesday, 40",
+        "c": "Tuesday, 56",
+        "d": "Thursday, 64"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the difference between the mangoes sold on Friday and Wednesday?",
+      "options": {
+        "a": "22",
+        "b": "28",
+        "c": "32",
+        "d": "36"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which class issued the maximum number of books, and how many more books did it issue than Class IX?",
+      "options": {
+        "a": "Class VIII, 20",
+        "b": "Class X, 16",
+        "c": "Class VIII, 22",
+        "d": "Class VI, 14"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the average number of books issued per class?",
+      "options": {
+        "a": "50",
+        "b": "52",
+        "c": "54",
+        "d": "56"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

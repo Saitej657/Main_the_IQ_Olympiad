@@ -1,0 +1,273 @@
+{
+  "page_number": 21,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_21.png",
+  "page_type": "solutions",
+  "raw_text": "HCF and LCM / 19\n\nand ... 1) 25 (25\n25\n×\n∴ HCF (5, 25, 1) = 1\nHence, required LCM = 6 / 1 = 6\n\n16. (c) Largest 3-digits number = 999\nLCM of 2, 5, 9, 11 = 990\n∴ Required number = 990 + 1 = 991\n\n17. (c) Time after which they will ring together\n= LCM of (20, 24, 30) sec\nBy division method,\n2 | 20, 24, 30\n2 | 10, 12, 15\n3 | 5, 6, 15\n5 | 5, 2, 5\n2 | 1, 2, 1\n  | 1, 1, 1\n∴ LCM of (20, 24, 30)\n= 2 × 2 × 3 × 5 × 2 = 120 sec\nHence, required time\n= 11:25 am + 120 sec\n= 11:25 am + 2 min = 11:27 am\n\n18. (a) Required number of students =\nHCF of 1001 and 910\nBy division method,\n910) 1001 (1\n     910\n     ----\n      91) 910 (10\n          910\n          ----\n            ×\nHCF of (1001 and 910) = 91\nHence, number of students among whom same number of pens and pencils can be distributed = 91\n\n19. (b) LCM of (20, 30 and 40) min\nUsing division method,\n2 | 20, 30, 40\n2 | 10, 15, 20\n2 | 5, 15, 10\n3 | 5, 15, 5\n5 | 5, 5, 5\n  | 1, 1, 1\n∴ LCM of (20, 30, 40)\n= 2 × 2 × 2 × 3 × 5 = 120\nHence, they will ring together after 120 min i.e. 2 h at 1 pm.\n\n20. (b) LCM of 20, 48 and 45\nPrime factors of given numbers\n20 = 2^2 × 5\n48 = 2^4 × 3\n45 = 3^2 × 5\n∴ Required LCM\n= 2^4 × 3^2 × 5 = 16 · 9 · 5\n= 720.\n\n21. (c) Given, HCF = 45,\nLCM = 315\nand first number = 175\nLet second number = x\nby formula,\nHCF × LCM = First number × Second number\n⇒ 45 × 315 = 175 × x\n⇒ x = (45 × 315) / 175\n⇒ x = 81\n\n22. (a) Let the required number be N.\nNow, LCM of 12, 16, 24 and 36\n= 2 × 2 × 2 × 2 × 3 × 3 = 144\nSo, the least number (N)\n= 144 + 6 = 150\n\n23. (c) Maximum weight that measures both exactly (i.e., HCF).\n∴ HCF of (65, 169) = 13\n\n24. (a) The co-prime numbers are those numbers, which don't have any common factor, other than 1.\nThe numbers are relatively prime.\nAs we know,\nHCF × LCM = Product of numbers\nIf two numbers are co-prime, they have only 1 as their common factor, then the HCF of two numbers is 1.\nGiven, product of two numbers is 117.\nThen, their LCM is 117 / 1 = 117\n∴ Option (a) is correct answer.\n\n25. (b) Let HCF = x\nThen, LCM = 28x and other number = b\nThe sum of their LCM and HCF is\n28x + x = 29x\nAccording to the question,\nThe sum of their LCM and HCF is 1740\n29x = 1740\n\n⇒ x = 60\nHCF = 60\nLCM = 28 × 60\nOne of the number is 240.\nThe product of two numbers\n= LCM × HCF\n240 × b = 28 × 60 × 60\nb = (28 × 60 × 60) / 240 = 420\n\n26. (c) LCM of 24 and 36\n24 = 2 × 2 × 2 × 3\n36 = 2 × 2 × 3 × 3\nLCM = 2 × 2 × 2 × 3 × 3 = 72\nAdd remainder 8 to the LCM\n= 72 + 8 = 80\nThe least number which when divided by 24 and 36 leaves a remainder 8 in each case is 80.\n\n27. (a) Amit exercises every 12 days.\nIshan exercises every 8 days.\n12 = 2 × 2 × 3\n8 = 2 × 2 × 2\nLCM of 12 and 8 = 2 × 2 × 2 × 3 = 24\nIt will be 24 days untill they exercise together again.\n\n28. (d) Greatest number which will exactly divide 200 and 320 = HCF of (200, 320)\n= HCF (40 × 5, 40 × 8) = 40\n\n29. (a) HCF of 90, 96 and 10 is\nThe factors of 10 are 1, 2, 5, 10\nThe factors of 90 are 1, 2, 3, 5, 6, 9, 10, 15, 18, 30, 45, 90.\nThe factors of 96 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 96.\n∴ The highest common factor is 2.\n\n30. (a) LCM of two prime numbers x and y = xy\nxy = 161 = 23 × 7\nSo, x = 23 and y = 7 as x > y\nNow,\n(3y - x) = 3 × 7 - 23 = 21 - 23 = -2\n\n31. (b) Required smallest number =\nLCM of 5, 10, 15, 25\n5 | 5, 10, 15, 25\n  | 1, 2, 3, 5\n= 5 × 2 × 3 × 5 = 150\n\n32. (b) The bells of three churches ring together at an interval",
+  "math_latex": [
+    "\\text{HCF}(5, 25, 1) = 1",
+    "\\text{LCM} = \\frac{6}{1} = 6",
+    "\\text{LCM of 2, 5, 9, 11} = 990",
+    "\\text{Required number} = 990 + 1 = 991",
+    "\\text{LCM of (20, 24, 30)} = 2 \\times 2 \\times 3 \\times 5 \\times 2 = 120\\text{ sec}",
+    "11:25\\text{ am} + 120\\text{ sec} = 11:25\\text{ am} + 2\\text{ min} = 11:27\\text{ am}",
+    "\\text{HCF of (1001 and 910)} = 91",
+    "\\text{LCM of (20, 30, 40)} = 2 \\times 2 \\times 2 \\times 3 \\times 5 = 120",
+    "20 = 2^2 \\times 5",
+    "48 = 2^4 \\times 3",
+    "45 = 3^2 \\times 5",
+    "\\text{Required LCM} = 2^4 \\times 3^2 \\times 5 = 16 \\cdot 9 \\cdot 5 = 720",
+    "\\text{HCF} \\times \\text{LCM} = \\text{First number} \\times \\text{Second number}",
+    "45 \\times 315 = 175 \\times x",
+    "x = \\frac{45 \\times 315}{175}",
+    "x = 81",
+    "\\text{LCM of 12, 16, 24 and 36} = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3 = 144",
+    "N = 144 + 6 = 150",
+    "\\text{HCF of (65, 169)} = 13",
+    "\\text{HCF} \\times \\text{LCM} = \\text{Product of numbers}",
+    "\\text{LCM} = \\frac{117}{1} = 117",
+    "28x + x = 29x",
+    "29x = 1740",
+    "x = 60",
+    "\\text{HCF} = 60",
+    "\\text{LCM} = 28 \\times 60",
+    "240 \\times b = 28 \\times 60 \\times 60",
+    "b = \\frac{28 \\times 60 \\times 60}{240} = 420",
+    "24 = 2 \\times 2 \\times 2 \\times 3",
+    "36 = 2 \\times 2 \\times 3 \\times 3",
+    "\\text{LCM} = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72",
+    "72 + 8 = 80",
+    "12 = 2 \\times 2 \\times 3",
+    "8 = 2 \\times 2 \\times 2",
+    "\\text{LCM of 12 and 8} = 2 \\times 2 \\times 2 \\times 3 = 24",
+    "\\text{HCF}(40 \\times 5, 40 \\times 8) = 40",
+    "xy = 161 = 23 \\times 7",
+    "(3y - x) = 3 \\times 7 - 23 = 21 - 23 = -2",
+    "5 \\times 2 \\times 3 \\times 5 = 150"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) Largest 3-digits number = 999\nLCM of 2, 5, 9, 11 = 990\n∴ Required number = 990 + 1 = 991",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of 2, 5, 9, 11} = 990",
+        "\\text{Required number} = 990 + 1 = 991"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) Time after which they will ring together\n= LCM of (20, 24, 30) sec\nBy division method,\n2 | 20, 24, 30\n2 | 10, 12, 15\n3 | 5, 6, 15\n5 | 5, 2, 5\n2 | 1, 2, 1\n  | 1, 1, 1\n∴ LCM of (20, 24, 30)\n= 2 × 2 × 3 × 5 × 2 = 120 sec\nHence, required time\n= 11:25 am + 120 sec\n= 11:25 am + 2 min = 11:27 am",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of (20, 24, 30)} = 2 \\times 2 \\times 3 \\times 5 \\times 2 = 120\\text{ sec}",
+        "11:25\\text{ am} + 120\\text{ sec} = 11:25\\text{ am} + 2\\text{ min} = 11:27\\text{ am}"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) Required number of students = HCF of 1001 and 910\nBy division method,\n910) 1001 (1\n     910\n     ----\n      91) 910 (10\n          910\n          ----\n            ×\nHCF of (1001 and 910) = 91\nHence, number of students among whom same number of pens and pencils can be distributed = 91",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF of (1001 and 910)} = 91"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) LCM of (20, 30 and 40) min\nUsing division method,\n2 | 20, 30, 40\n2 | 10, 15, 20\n2 | 5, 15, 10\n3 | 5, 15, 5\n5 | 5, 5, 5\n  | 1, 1, 1\n∴ LCM of (20, 30, 40)\n= 2 × 2 × 2 × 3 × 5 = 120\nHence, they will ring together after 120 min i.e. 2 h at 1 pm.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of (20, 30, 40)} = 2 \\times 2 \\times 2 \\times 3 \\times 5 = 120"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) LCM of 20, 48 and 45\nPrime factors of given numbers\n20 = 2^2 × 5\n48 = 2^4 × 3\n45 = 3^2 × 5\n∴ Required LCM\n= 2^4 × 3^2 × 5 = 16 · 9 · 5\n= 720.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20 = 2^2 \\times 5",
+        "48 = 2^4 \\times 3",
+        "45 = 3^2 \\times 5",
+        "\\text{Required LCM} = 2^4 \\times 3^2 \\times 5 = 16 \\cdot 9 \\cdot 5 = 720"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) Given, HCF = 45, LCM = 315 and first number = 175\nLet second number = x\nby formula,\nHCF × LCM = First number × Second number\n⇒ 45 × 315 = 175 × x\n⇒ x = (45 × 315) / 175\n⇒ x = 81",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF} \\times \\text{LCM} = \\text{First number} \\times \\text{Second number}",
+        "45 \\times 315 = 175 \\times x",
+        "x = \\frac{45 \\times 315}{175}",
+        "x = 81"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) Let the required number be N.\nNow, LCM of 12, 16, 24 and 36\n= 2 × 2 × 2 × 2 × 3 × 3 = 144\nSo, the least number (N)\n= 144 + 6 = 150",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of 12, 16, 24 and 36} = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3 = 144",
+        "N = 144 + 6 = 150"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) Maximum weight that measures both exactly (i.e., HCF).\n∴ HCF of (65, 169) = 13",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF of (65, 169)} = 13"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) The co-prime numbers are those numbers, which don't have any common factor, other than 1.\nThe numbers are relatively prime.\nAs we know,\nHCF × LCM = Product of numbers\nIf two numbers are co-prime, they have only 1 as their common factor, then the HCF of two numbers is 1.\nGiven, product of two numbers is 117.\nThen, their LCM is 117 / 1 = 117\n∴ Option (a) is correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF} \\times \\text{LCM} = \\text{Product of numbers}",
+        "\\text{LCM} = \\frac{117}{1} = 117"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Let HCF = x\nThen, LCM = 28x and other number = b\nThe sum of their LCM and HCF is\n28x + x = 29x\nAccording to the question,\nThe sum of their LCM and HCF is 1740\n29x = 1740\n⇒ x = 60\nHCF = 60\nLCM = 28 × 60\nOne of the number is 240.\nThe product of two numbers = LCM × HCF\n240 × b = 28 × 60 × 60\nb = (28 × 60 × 60) / 240 = 420",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "28x + x = 29x",
+        "29x = 1740",
+        "x = 60",
+        "\\text{HCF} = 60",
+        "\\text{LCM} = 28 \\times 60",
+        "240 \\times b = 28 \\times 60 \\times 60",
+        "b = \\frac{28 \\times 60 \\times 60}{240} = 420"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) LCM of 24 and 36\n24 = 2 × 2 × 2 × 3\n36 = 2 × 2 × 3 × 3\nLCM = 2 × 2 × 2 × 3 × 3 = 72\nAdd remainder 8 to the LCM\n= 72 + 8 = 80\nThe least number which when divided by 24 and 36 leaves a remainder 8 in each case is 80.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24 = 2 \\times 2 \\times 2 \\times 3",
+        "36 = 2 \\times 2 \\times 3 \\times 3",
+        "\\text{LCM} = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72",
+        "72 + 8 = 80"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) Amit exercises every 12 days.\nIshan exercises every 8 days.\n12 = 2 × 2 × 3\n8 = 2 × 2 × 2\nLCM of 12 and 8 = 2 × 2 × 2 × 3 = 24\nIt will be 24 days untill they exercise together again.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 = 2 \\times 2 \\times 3",
+        "8 = 2 \\times 2 \\times 2",
+        "\\text{LCM of 12 and 8} = 2 \\times 2 \\times 2 \\times 3 = 24"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) Greatest number which will exactly divide 200 and 320 = HCF of (200, 320)\n= HCF (40 × 5, 40 × 8) = 40",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF}(40 \\times 5, 40 \\times 8) = 40"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) HCF of 90, 96 and 10 is\nThe factors of 10 are 1, 2, 5, 10\nThe factors of 90 are 1, 2, 3, 5, 6, 9, 10, 15, 18, 30, 45, 90.\nThe factors of 96 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 96.\n∴ The highest common factor is 2.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) LCM of two prime numbers x and y = xy\nxy = 161 = 23 × 7\nSo, x = 23 and y = 7 as x > y\nNow,\n(3y - x) = 3 × 7 - 23 = 21 - 23 = -2",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "xy = 161 = 23 \\times 7",
+        "(3y - x) = 3 \\times 7 - 23 = 21 - 23 = -2"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Required smallest number = LCM of 5, 10, 15, 25\n5 | 5, 10, 15, 25\n  | 1, 2, 3, 5\n= 5 × 2 × 3 × 5 = 150",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\times 2 \\times 3 \\times 5 = 150"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) The bells of three churches ring together at an interval",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "page_number": 27,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_27.png",
+  "page_type": "questions",
+  "raw_text": "Exam Style MCQs\n\n1. How many times in a day are the hands of a clock pointing opposite to each other?\n(a) 20\n(b) 4\n(c) 24\n(d) 22\n\n2. What is the angle traced by hour hand in 15 min ?\n(a) 7.5°\n(b) 8°\n(c) 6.5°\n(d) 5°\n\n3. How many times in a day, do the hands of a clock coincide with each other?\n(a) 12\n(b) 24\n(c) 22\n(d) 44\n\n4. At 12 : 30 O'clock in a clock, the hour needle is in the East direction and minute needle is in the West direction. In which direction will the minute needle be at 2:45?\n(a) North\n(b) South\n(c) East\n(d) West\n\n5. Manoj left home for the bus stop 15 min earlier than the usual time. It takes 10 min to reach the stop. He reached the stop at 8:40 am. What time does he usually leave home for the bus stop?\n(a) 8 : 30 am\n(b) 8 : 55 am\n(c) 8 : 45 am\n(d) Data inadequate\n\n6. Aseem leaves his house at 20 min to 7 in the morning, reaching Kaushal's house in 25 min, they finish their breakfast in another 15 min and leave for their office, which takes another 35 min. At what time do they leave Kaushal's house to reach their office?\n(a) 7 : 55 am\n(b) 8 : 15 am\n(c) 7 : 45 am\n(d) 7 : 20 am\n\n7. 2 days before yesterday was Friday, then what day of the week will be day after tomorrow?\n(a) Monday\n(b) Sunday\n(c) Saturday\n(d) Wednesday\n\n8. Today is Wednesday, what will be the day after 84 days?\n(a) Monday\n(b) Tuesday\n(c) Wednesday\n(d) Sunday\n\n9. Which of the following is a leap year?\n(a) 2800\n(b) 1800\n(c) 2600\n(d) All of these\n\n10. If it is Saturday on January 1,2000, then January 1, 2001 would have been\n(a) Monday\n(b) Tuesday\n(c) Friday\n(d) Saturday\n\n11. The last day of a century cannot be either\nI. Tuesday\nII. Thursday\nIII. Saturday\nIV. Sunday\n(a) I and II\n(b) I and IV\n(c) I, II and III\n(d) I, III and IV\n\n12. If a day before yesterday was Thursday, then when will Sunday fall?\n(a) Today\n(b) 2nd day after today\n(c) Tomorrow\n(d) A day after tomorrow\n\n13. Sudha went to watch movie 9 days ago. She goes to watch movies only on Thursday, What is the day of the week today?\n(a) Thursday\n(b) Saturday\n(c) Sunday\n(d) Monday\n\n14. If January 1 is a Friday, then what is the first day of the month of March in a leap year?\n(a) Tuesday\n(b) Wednesday\n(c) Thursday\n(d) Friday\n\n15. If 18th February, 1997 falls on Tuesday, then what will be the day on 18th February, 1999?\n(a) Monday\n(b) Tuesday\n(c) Thursday\n(d) Friday\n\n16. Today is Monday. After 61 days, it will be\n(a) Wednesday\n(b) Saturday\n(c) Tuesday\n(d) Thursday\n\n17. If Today is Thursday, then what will be the day on 363rd day?\n(a) Sunday\n(b) Saturday\n(c) Thursday\n(d) None of these\n\n18. Today is Thursday. The day after 59 days will be\n(a) Sunday\n(b) Monday\n(c) Tuesday\n(d) Wednesday\n\n19. If day before yesterday was Thursday, then when will be the Monday?\n(a) Day after tomorrow\n(b) Today\n(c) Tomorrow\n(d) Two days after days\n\n20. If Tuesday falls 3 days after today, then what day of the week was it on 4 days before yesterday?\n(a) Monday\n(b) Tuesday\n(c) Wednesday\n(d) Sunday\n\n21. In a month of 31 days, third Thursday falls on 16th. What will be the last day of the month?\n(a) 5th Friday\n(b) 4th Saturday\n(c) 5th Wednesday\n(d) 5th Thursday",
+  "math_latex": [
+    "7.5^{\\circ}",
+    "8^{\\circ}",
+    "6.5^{\\circ}",
+    "5^{\\circ}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "How many times in a day are the hands of a clock pointing opposite to each other?",
+      "options": {
+        "a": "20",
+        "b": "4",
+        "c": "24",
+        "d": "22"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "What is the angle traced by hour hand in 15 min ?",
+      "options": {
+        "a": "7.5°",
+        "b": "8°",
+        "c": "6.5°",
+        "d": "5°"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7.5^{\\circ}",
+        "8^{\\circ}",
+        "6.5^{\\circ}",
+        "5^{\\circ}"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "How many times in a day, do the hands of a clock coincide with each other?",
+      "options": {
+        "a": "12",
+        "b": "24",
+        "c": "22",
+        "d": "44"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "At 12 : 30 O'clock in a clock, the hour needle is in the East direction and minute needle is in the West direction. In which direction will the minute needle be at 2:45?",
+      "options": {
+        "a": "North",
+        "b": "South",
+        "c": "East",
+        "d": "West"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "Manoj left home for the bus stop 15 min earlier than the usual time. It takes 10 min to reach the stop. He reached the stop at 8:40 am. What time does he usually leave home for the bus stop?",
+      "options": {
+        "a": "8 : 30 am",
+        "b": "8 : 55 am",
+        "c": "8 : 45 am",
+        "d": "Data inadequate"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "Aseem leaves his house at 20 min to 7 in the morning, reaching Kaushal's house in 25 min, they finish their breakfast in another 15 min and leave for their office, which takes another 35 min. At what time do they leave Kaushal's house to reach their office?",
+      "options": {
+        "a": "7 : 55 am",
+        "b": "8 : 15 am",
+        "c": "7 : 45 am",
+        "d": "7 : 20 am"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "2 days before yesterday was Friday, then what day of the week will be day after tomorrow?",
+      "options": {
+        "a": "Monday",
+        "b": "Sunday",
+        "c": "Saturday",
+        "d": "Wednesday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "Today is Wednesday, what will be the day after 84 days?",
+      "options": {
+        "a": "Monday",
+        "b": "Tuesday",
+        "c": "Wednesday",
+        "d": "Sunday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "Which of the following is a leap year?",
+      "options": {
+        "a": "2800",
+        "b": "1800",
+        "c": "2600",
+        "d": "All of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "If it is Saturday on January 1,2000, then January 1, 2001 would have been",
+      "options": {
+        "a": "Monday",
+        "b": "Tuesday",
+        "c": "Friday",
+        "d": "Saturday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "The last day of a century cannot be either\nI. Tuesday\nII. Thursday\nIII. Saturday\nIV. Sunday",
+      "options": {
+        "a": "I and II",
+        "b": "I and IV",
+        "c": "I, II and III",
+        "d": "I, III and IV"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "If a day before yesterday was Thursday, then when will Sunday fall?",
+      "options": {
+        "a": "Today",
+        "b": "2nd day after today",
+        "c": "Tomorrow",
+        "d": "A day after tomorrow"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "Sudha went to watch movie 9 days ago. She goes to watch movies only on Thursday, What is the day of the week today?",
+      "options": {
+        "a": "Thursday",
+        "b": "Saturday",
+        "c": "Sunday",
+        "d": "Monday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "If January 1 is a Friday, then what is the first day of the month of March in a leap year?",
+      "options": {
+        "a": "Tuesday",
+        "b": "Wednesday",
+        "c": "Thursday",
+        "d": "Friday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "If 18th February, 1997 falls on Tuesday, then what will be the day on 18th February, 1999?",
+      "options": {
+        "a": "Monday",
+        "b": "Tuesday",
+        "c": "Thursday",
+        "d": "Friday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "Today is Monday. After 61 days, it will be",
+      "options": {
+        "a": "Wednesday",
+        "b": "Saturday",
+        "c": "Tuesday",
+        "d": "Thursday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "If Today is Thursday, then what will be the day on 363rd day?",
+      "options": {
+        "a": "Sunday",
+        "b": "Saturday",
+        "c": "Thursday",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "Today is Thursday. The day after 59 days will be",
+      "options": {
+        "a": "Sunday",
+        "b": "Monday",
+        "c": "Tuesday",
+        "d": "Wednesday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "If day before yesterday was Thursday, then when will be the Monday?",
+      "options": {
+        "a": "Day after tomorrow",
+        "b": "Today",
+        "c": "Tomorrow",
+        "d": "Two days after days"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "If Tuesday falls 3 days after today, then what day of the week was it on 4 days before yesterday?",
+      "options": {
+        "a": "Monday",
+        "b": "Tuesday",
+        "c": "Wednesday",
+        "d": "Sunday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "In a month of 31 days, third Thursday falls on 16th. What will be the last day of the month?",
+      "options": {
+        "a": "5th Friday",
+        "b": "4th Saturday",
+        "c": "5th Wednesday",
+        "d": "5th Thursday"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

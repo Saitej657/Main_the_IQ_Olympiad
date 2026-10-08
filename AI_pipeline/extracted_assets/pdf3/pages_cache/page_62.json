@@ -1,0 +1,327 @@
+{
+  "page_number": 62,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_62.png",
+  "page_type": "questions",
+  "raw_text": "Non-Verbal Reasoning / 107\n\n79. Identify the figure that completes the pattern.\nRMS 2020\nQuestion Figure Answer Figures\n(X)\n(a) (b) (c) (d)\n\n80. Choose the alternative figure.\nRMS 2020\nQuestion Figure Answer Figures\n(X)\n(a) (b) (c) (d)\n\n81. Which of the following series of different shapes follow the given rule ? (Rule : The sides of the shapes in a series increases by only forward towards the right side.)\nRMS 2020\n1.\n2.\n3.\n4.\n(a) 1\n(b) 2\n(c) 3\n(d) 4\n\nDirections (Q. Nos. 82 and 83) Select a figure from amongst the answer figure, which will continue the same series as established by the three problem figures. RMS 2019\n\n82. Problem Figures\n: :: : ?\nAnswer Figures\n(a) (b) (c) (d)\n\n83. Problem Figures\nRMS 2019\n: :: : ?\nAnswer Figures\n(a) (b) (c) (d)\n\nDirections (Q. Nos. 84-88) Select the mirror image of (A) out of the alternatives (a), (b), (c) and (d).\n\n84. Question Figure Answer Figures RMS 2019\nNM\nW\n(A) (a) (b) (c) (d)\n\n85. Question Figure Answer Figures RMS 2019\n(A) (a) (b) (c) (d)\n\n86. Question Figure Answer Figures RMS 2019\n(A) (a) (b) (c) (d)\n\n87. EFFECTIVE RMS 2019\n(1) ƎVIꓔƆƎꓵꓵƎ\n(2) EVITCEFFE\n(3) ƎꓵꓵƎƆꓔIVƎ\n(4) ƎVIꓔƆƎꓵꓵƎ\n(a) 1 (b) 2 (c) 3 (d) 4\n\n88. Question Figure Answer Figures RMS 2019\n(A) (a) (b) (c) (d)\n\nDirections (Q. Nos. 89 and 90) Fill in the question mark box with an appropriate option from the given figures.\n\n89. Problem Figures RMS 2019\n?\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p62_d79",
+      "bounding_box_norm": [
+        108,
+        107,
+        203,
+        499
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "79",
+      "diagram_type": "grid",
+      "visual_description": "A 2x2 grid in Question Figure (X) with top-left, top-right, bottom-left showing crossing lines forming curves, and bottom-right containing a question mark '?'. Four answer figures (a), (b), (c), (d) offer various arrangements of crossing curves."
+    },
+    {
+      "diagram_id": "p62_d80",
+      "bounding_box_norm": [
+        245,
+        110,
+        329,
+        501
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "80",
+      "diagram_type": "illustration",
+      "visual_description": "A figure (X) composed of squares and dots in quadrants, missing one quadrant marked '?'. Four options (a), (b), (c), (d) show different arrangements of dots inside square frames."
+    },
+    {
+      "diagram_id": "p62_d81",
+      "bounding_box_norm": [
+        403,
+        119,
+        482,
+        471
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "81",
+      "diagram_type": "illustration",
+      "visual_description": "Four series of 2D shapes labeled 1, 2, 3, 4, each containing a sequence of polygons (triangles, quadrilaterals, pentagons, hexagons, etc.)."
+    },
+    {
+      "diagram_id": "p62_d82",
+      "bounding_box_norm": [
+        583,
+        118,
+        690,
+        370
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "82",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy problem: Problem figures show a outer hexagon containing a smaller shape, a circle containing a smaller shape, and a rectangle containing a shape, followed by '?'. Answer figures (a), (b), (c), (d) show rectangular shapes divided differently."
+    },
+    {
+      "diagram_id": "p62_d83",
+      "bounding_box_norm": [
+        718,
+        121,
+        822,
+        373
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "83",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy problem: Problem figures show curved/angled symbols in ratio format, followed by '?'. Answer figures (a), (b), (c), (d) show various arc orientations."
+    },
+    {
+      "diagram_id": "p62_d84",
+      "bounding_box_norm": [
+        116,
+        574,
+        166,
+        966
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "84",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image test: Question figure (A) displays letters 'NM' on the top row and 'W' on the bottom row. Answer options (a), (b), (c), (d) show various mirrored and inverted variations of these letters."
+    },
+    {
+      "diagram_id": "p62_d85",
+      "bounding_box_norm": [
+        204,
+        578,
+        252,
+        968
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "85",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image test: Question figure (A) shows leaf-like shapes and a circle with hatching. Options (a), (b), (c), (d) show mirrored orientations of these elements."
+    },
+    {
+      "diagram_id": "p62_d86",
+      "bounding_box_norm": [
+        288,
+        582,
+        337,
+        968
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "86",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image test: Question figure (A) contains a 'Z' shape inside a square box. Options (a), (b), (c), (d) show reflected versions."
+    },
+    {
+      "diagram_id": "p62_d88",
+      "bounding_box_norm": [
+        447,
+        582,
+        501,
+        971
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "88",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image test: Question figure (A) shows a horizontal line on legs with a small circle above and T-like shapes. Options (a), (b), (c), (d) show horizontally flipped versions."
+    },
+    {
+      "diagram_id": "p62_d89",
+      "bounding_box_norm": [
+        599,
+        587,
+        794,
+        839
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "89",
+      "diagram_type": "grid",
+      "visual_description": "3x3 matrix puzzle: Row 1 has square with diagonals, square with cross, X-cross. Row 2 has circle with cross, circle with line, cross +. Row 3 has double triangle, triangle with circle inside, '?'. Answer figures (a), (b), (c), (d) present line, cross-in-square, X-in-square, circle."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "79",
+      "section_or_subject": null,
+      "question_text": "Identify the figure that completes the pattern.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p62_d79"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "80",
+      "section_or_subject": null,
+      "question_text": "Choose the alternative figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p62_d80"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "81",
+      "section_or_subject": null,
+      "question_text": "Which of the following series of different shapes follow the given rule ? (Rule : The sides of the shapes in a series increases by only forward towards the right side.)",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p62_d81"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "82",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 82 and 83) Select a figure from amongst the answer figure, which will continue the same series as established by the three problem figures.\n\nProblem Figures",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p62_d82"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "83",
+      "section_or_subject": null,
+      "question_text": "Problem Figures",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p62_d83"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "84",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 84-88) Select the mirror image of (A) out of the alternatives (a), (b), (c) and (d).\n\nQuestion Figure Answer Figures\nNM\nW\n(A)",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p62_d84"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "85",
+      "section_or_subject": null,
+      "question_text": "Question Figure Answer Figures\n(A)",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p62_d85"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "86",
+      "section_or_subject": null,
+      "question_text": "Question Figure Answer Figures\n(A)",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p62_d86"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "87",
+      "section_or_subject": null,
+      "question_text": "EFFECTIVE\n(1) ƎVIꓔƆƎꓵꓵƎ\n(2) EVITCEFFE\n(3) ƎꓵꓵƎƆꓔIVƎ\n(4) ƎVIꓔƆƎꓵꓵƎ",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "88",
+      "section_or_subject": null,
+      "question_text": "Question Figure Answer Figures\n(A)",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p62_d88"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "89",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 89 and 90) Fill in the question mark box with an appropriate option from the given figures.\n\nProblem Figures",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p62_d89"
+      ],
+      "math_latex": []
+    }
+  ]
+}

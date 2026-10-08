@@ -1,0 +1,219 @@
+{
+  "page_number": 7,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_7.png",
+  "page_type": "mixed",
+  "raw_text": "Solved Paper 2026\n9\n\n53. 25 mL of milk is expressed in litres as\n(a) 0.25 L\n(b) 0.025 L\n(c) 0.0025 L\n(d) 2.5 L\n\n54. Simplification of 100 - {(7 of 8 + 4) ÷ 5} gives\n(a) 78\n(b) 88\n(c) 92\n(d) 96\n\n55. Numbers having more than two factors are called\n(a) odd numbers\n(b) even numbers\n(c) prime numbers\n(d) composite numbers\n\n56. 22 yards expressed in metres is:\n(Given 1 yard = 0.914 m)\n(a) 20.108 m\n(b) 2.0108 m\n(c) 19.108 m\n(d) 19.10108 m\n\n57. The number of all 3-digit natural numbers is\n(a) 899\n(b) 900\n(c) 901\n(d) 999\n\n58. On simplifying 6 + 9/10 + 19/100 + 19/1000 we get\n(in decimal form)\n(a) 7.109\n(b) 6.490\n(c) 7.990\n(d) 8.109\n\n59. The difference between the greatest and the smallest 5-digit number using five different digits is\n(a) 97531\n(b) 89999\n(c) 88531\n(d) 86420\n\n60. On dividing the greatest 6-digit number by the greatest 3-digit number, we get\n(a) 1100\n(b) 1010\n(c) 1001\n(d) 1009\n\nSection 3\nLanguage Test (English)\n\nDirections (Passage Nos. 1-4) There are four passages in this section. Each passage is followed by five questions. Read each passage carefully and answer the questions that follow. For each question, four probable answers as (a), (b), (c) and (d) are given. Only one out of these is correct. Choose the correct answer and darken the circle in the OMR Answer Sheet against the number corresponding to the question.\n\nPassage - 1\nSuccess comes easily to Ma. When she was my age, she was already studying medicine and taking part in athletics and playing basketball. Anybody would name anything and it was done by her and done well. After she qualified, she married and practised medicine until Dad's floundering pharmaceutical company almost collapsed. Then she took over the company and has never looked back. Last November, she was named 'Business Woman' of the year and I know she did it all alone.\n\n61. Success comes ......... to Ma.\n(a) hardly\n(b) laboriously\n(c) effortlessly\n(d) with difficulty\n\n62. Everything was done by ........... and done ...........\n(a) them; fast\n(b) me; well\n(c) him; badly\n(d) her; well\n\n63. Once, Dad's company started ........ and almost collapsed.\n(a) gliding\n(b) sliding\n(c) breezing\n(d) struggling\n\n64. Which part of speech is the word 'practised'?\n(a) Noun\n(b) Verb\n(c) Adverb\n(d) Adjective\n\n65. Choose the opposite in meaning to the word 'Collapse'.\n(a) Rejuvenate\n(b) Fatigue\n(c) Exhaust\n(d) Tired",
+  "math_latex": [
+    "25\\text{ mL}",
+    "100 - \\{(7\\text{ of } 8 + 4) \\div 5\\}",
+    "1\\text{ yard} = 0.914\\text{ m}",
+    "6 + \\frac{9}{10} + \\frac{19}{100} + \\frac{19}{1000}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "53",
+      "section_or_subject": "Mathematics",
+      "question_text": "$25\\text{ mL}$ of milk is expressed in litres as",
+      "options": {
+        "a": "0.25 L",
+        "b": "0.025 L",
+        "c": "0.0025 L",
+        "d": "2.5 L"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "25\\text{ mL}"
+      ]
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplification of $100 - \\{(7\\text{ of } 8 + 4) \\div 5\\}$ gives",
+      "options": {
+        "a": "78",
+        "b": "88",
+        "c": "92",
+        "d": "96"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "100 - \\{(7\\text{ of } 8 + 4) \\div 5\\}"
+      ]
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": "Mathematics",
+      "question_text": "Numbers having more than two factors are called",
+      "options": {
+        "a": "odd numbers",
+        "b": "even numbers",
+        "c": "prime numbers",
+        "d": "composite numbers"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": "Mathematics",
+      "question_text": "22 yards expressed in metres is:\n(Given $1\\text{ yard} = 0.914\\text{ m}$)",
+      "options": {
+        "a": "20.108 m",
+        "b": "2.0108 m",
+        "c": "19.108 m",
+        "d": "19.10108 m"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ yard} = 0.914\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": "Mathematics",
+      "question_text": "The number of all 3-digit natural numbers is",
+      "options": {
+        "a": "899",
+        "b": "900",
+        "c": "901",
+        "d": "999"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": "Mathematics",
+      "question_text": "On simplifying $6 + \\frac{9}{10} + \\frac{19}{100} + \\frac{19}{1000}$ we get\n(in decimal form)",
+      "options": {
+        "a": "7.109",
+        "b": "6.490",
+        "c": "7.990",
+        "d": "8.109"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 + \\frac{9}{10} + \\frac{19}{100} + \\frac{19}{1000}"
+      ]
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": "Mathematics",
+      "question_text": "The difference between the greatest and the smallest 5-digit number using five different digits is",
+      "options": {
+        "a": "97531",
+        "b": "89999",
+        "c": "88531",
+        "d": "86420"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": "Mathematics",
+      "question_text": "On dividing the greatest 6-digit number by the greatest 3-digit number, we get",
+      "options": {
+        "a": "1100",
+        "b": "1010",
+        "c": "1001",
+        "d": "1009"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": "English",
+      "question_text": "Success comes ......... to Ma.",
+      "options": {
+        "a": "hardly",
+        "b": "laboriously",
+        "c": "effortlessly",
+        "d": "with difficulty"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": "English",
+      "question_text": "Everything was done by ........... and done ...........",
+      "options": {
+        "a": "them; fast",
+        "b": "me; well",
+        "c": "him; badly",
+        "d": "her; well"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": "English",
+      "question_text": "Once, Dad's company started ........ and almost collapsed.",
+      "options": {
+        "a": "gliding",
+        "b": "sliding",
+        "c": "breezing",
+        "d": "struggling"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": "English",
+      "question_text": "Which part of speech is the word 'practised'?",
+      "options": {
+        "a": "Noun",
+        "b": "Verb",
+        "c": "Adverb",
+        "d": "Adjective"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "65",
+      "section_or_subject": "English",
+      "question_text": "Choose the opposite in meaning to the word 'Collapse'.",
+      "options": {
+        "a": "Rejuvenate",
+        "b": "Fatigue",
+        "c": "Exhaust",
+        "d": "Tired"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

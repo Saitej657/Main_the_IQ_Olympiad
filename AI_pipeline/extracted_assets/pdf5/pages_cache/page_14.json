@@ -1,0 +1,272 @@
+{
+  "page_number": 14,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_14.png",
+  "page_type": "questions",
+  "raw_text": "Jawahar Navodaya Vidyalaya\nEntrance Exam\nClass 6\nSolved Paper | 2026\n\nPhase - 1 | Time | MM | Questions\n13 December 2025 | 2 Hours | 100 Marks | 80\n\nSection 1 | Reasoning Ability Test\nPart - 1\n\nDirections : In Question Nos. 1 to 4, four figures (a), (b), (c) and (d) have been given. In each question of these four figures, three figures are similar in some way and one figure is different. Select the figure which is different. Darken the circle for the answer in the OMR Answer sheet against the number corresponding to the question.\n\n1. (a) (b) (c) (d)\n2. (a) (b) (c) (d)\n3. (a) (b) (c) (d)\n4. (a) (b) (c) (d)\n\nPart - 2\n\nDirections : In Question Nos. 5 to 8, a question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which is exactly the same as the question figure and darken the circle in the OMR Answer sheet against the number corresponding to the question.\n\n5. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n6. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n7. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n8. Que Fig. Ans. Fig.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "header_info_table",
+      "headers": [
+        "Phase - 1",
+        "Time",
+        "MM",
+        "Questions"
+      ],
+      "rows": [
+        [
+          "13 December 2025",
+          "2 Hours",
+          "100 Marks",
+          "80"
+        ]
+      ],
+      "markdown": "| Phase - 1 | Time | MM | Questions |\n|---|---|---|---|\n| 13 December 2025 | 2 Hours | 100 Marks | 80 |",
+      "caption": null
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p14_d1",
+      "bounding_box_norm": [
+        438,
+        101,
+        509,
+        471
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Four circle diagrams labeled (a), (b), (c), (d), each containing a chord line and an arrow pointing in different directions."
+    },
+    {
+      "diagram_id": "p14_d2",
+      "bounding_box_norm": [
+        513,
+        100,
+        584,
+        471
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Four letter options labeled (a), (b), (c), (d) displaying (a) 'L', (b) mirrored 'R', (c) mirrored 'K', and (d) 'S'."
+    },
+    {
+      "diagram_id": "p14_d3",
+      "bounding_box_norm": [
+        438,
+        567,
+        508,
+        936
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Four geometric shapes labeled (a), (b), (c), (d): a circle divided horizontally, a triangle divided vertically, a square divided vertically, and a trapezoid divided horizontally."
+    },
+    {
+      "diagram_id": "p14_d4",
+      "bounding_box_norm": [
+        514,
+        568,
+        584,
+        935
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Four options labeled (a), (b), (c), (d) featuring a right-angle frame with a shaded geometric shape (triangle, square, diamond, parallelogram) attached to the horizontal segment."
+    },
+    {
+      "diagram_id": "p14_d5",
+      "bounding_box_norm": [
+        709,
+        98,
+        778,
+        473
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "grid",
+      "visual_description": "A 2x2 grid question figure on the left with black and white filled quadrants, and four answer figures (a), (b), (c), (d) with different shaded quadrant arrangements."
+    },
+    {
+      "diagram_id": "p14_d6",
+      "bounding_box_norm": [
+        801,
+        98,
+        868,
+        472
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "A star/asterisk-like figure with circles and arrow tips in the question figure on the left, paired with four candidate answer figures (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p14_d7",
+      "bounding_box_norm": [
+        708,
+        568,
+        775,
+        937
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "geometry",
+      "visual_description": "A angular geometric shape in the question figure and four similar orientation answer figures (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p14_d8",
+      "bounding_box_norm": [
+        793,
+        567,
+        862,
+        936
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "A rectangular box containing horizontal lines with directional tick ends as the question figure, alongside four answer options (a), (b), (c), (d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Reasoning Ability Test",
+      "question_text": "Directions : In Question Nos. 1 to 4, four figures (a), (b), (c) and (d) have been given. In each question of these four figures, three figures are similar in some way and one figure is different. Select the figure which is different.\n\nQuestion 1:",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p14_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Reasoning Ability Test",
+      "question_text": "Select the figure which is different.",
+      "options": {
+        "(a)": "L",
+        "(b)": "Mirrored R",
+        "(c)": "Mirrored K",
+        "(d)": "S"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p14_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Reasoning Ability Test",
+      "question_text": "Select the figure which is different.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p14_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Reasoning Ability Test",
+      "question_text": "Select the figure which is different.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p14_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Reasoning Ability Test",
+      "question_text": "Directions : In Question Nos. 5 to 8, a question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which is exactly the same as the question figure.\n\nQuestion 5:",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p14_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Reasoning Ability Test",
+      "question_text": "Select the answer figure which is exactly the same as the question figure.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p14_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Reasoning Ability Test",
+      "question_text": "Select the answer figure which is exactly the same as the question figure.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p14_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Reasoning Ability Test",
+      "question_text": "Select the answer figure which is exactly the same as the question figure.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p14_d8"
+      ],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Local MongoDB data (must not be committed; files are locked while mongod runs)
+.mongo-data/
+.mongo-logs/
+.mongo-restored/
+.mongo-backup/
+mongo_data/
+
+# Dependencies / envs
+node_modules/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Logs & OS
+*.log
+logs/
+.DS_Store
+Thumbs.db
+
+# Build / IDE
+.next/
+dist/
+build/
+out/
+.turbo/
+.vscode/
+.idea/
+coverage/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+qdrant_storage/
+uploads/

@@ -1,0 +1,144 @@
+{
+  "page_number": 20,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_20.png",
+  "page_type": "mixed",
+  "raw_text": "90\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n10 litres = 1 decalitre\n10 decalitres = 1 hectolitre\n10 hectolitres = 1 kilolitre\n\nEx. 4 Convert 5 L into decilitres.\n(a) 45 dL\n(b) 51 dL\n(c) 50 dL\n(d) 60 dL\nSol. (c) ∵ 1 L = 10 dL\n∴ 5 L = 5 × 10 = 50 dL\n\nMeasures of Area\n100 sq millimetres = 1 sq. centimetre\n100 sq centimetres = 1 sq. decimetre\n100 sq decimetres = 1 sq. metre\n100 sq metres = 1 sq. decametre\n100 sq decametres = 1 sq. hectometre\n100 sq hectometres = 1 sq. kilometre\n\nEx. 5 Convert 10 sq cm into square millimetres.\n(a) 900 sq. mm\n(b) 920 sq. mm\n(c) 100 sq. mm\n(d) 1000 sq. mm\nSol. (d) 1 sq cm = 100 sq. mm\n∴ 10 sq cm = 10 × 100 = 1000 sq. mm\n\nMeasures of Time\n60 seconds = 1 minute\n60 minutes = 1 hour\n24 hours = 1 day\n7 days = 1 week\n30 days = 1 month\n12 months = 1 year\n365 days = 1 year\n366 days = 1 leap year\n\nAnti Meridian (AM)\nThe time between 12 midnight and 12 noon is known as Anti Meridian (AM).\n\nPost Meridian (PM)\nThe time between 12 noon and 12 midnight is known as Post Meridian (PM).\n\nMeasurement of Days\nA year is a unit of time defined as 365 days. These 365 days are distributed in couple of months and a month is also distributed in 30 days. A group of 7 days refers to a week.\n\nMonths | Number of days | Month | Number of days\nJanuary | 31 days | July | 31 days\nFebruary | 28 days (29 days in leap year) | August | 31 days\nMarch | 31 days | September | 30 days\nApril | 30 days | October | 31 days\nMay | 31 days | November | 30 days\nJune | 30 days | December | 31 days\n\nEx. 6 How many days are there in 8 months, 3 weeks?\n(a) 165\n(b) 240\n(c) 261\n(d) 321\nSol. (c) 8 months = 8 × 30 = 240 days\n3 weeks = 3 × 7 = 21 days\n∴ Required days = 240 + 21 = 261 days\n\nEx. 7 A train started from Dehradun at 5 : 40 in the evening and reached Mumbai next day at 10 : 55. How much time was taken by the train in this journey?\n(a) 15 h 16 min\n(b) 6 h 10 min\n(c) 7 h 5 min\n(d) 17 h 15 min\nSol. (d) Time of departure from Dehradun = 5:40\nTime of arrival at Mumbai = 10:55 (next day)\nTime taken from 5:40 to 12:00 (midnight) = 6 h 20 min\nTime taken from 12 : 00 (midnight) to 10 : 55 = 10 h 55 min\n∴ Total time = 6 h 20 min + 10 h 55 min = 17 h 15 min\n\nMeasure of Money\nIndian currency uses Rupees (₹) and Paise.\n100 paise = ₹ 1\n1 paisa = ₹ 1/100",
+  "math_latex": [
+    "1\\text{ L} = 10\\text{ dL}",
+    "5\\text{ L} = 5 \\times 10 = 50\\text{ dL}",
+    "1\\text{ sq cm} = 100\\text{ sq. mm}",
+    "10\\text{ sq cm} = 10 \\times 100 = 1000\\text{ sq. mm}",
+    "8\\text{ months} = 8 \\times 30 = 240\\text{ days}",
+    "3\\text{ weeks} = 3 \\times 7 = 21\\text{ days}",
+    "240 + 21 = 261\\text{ days}",
+    "6\\text{ h } 20\\text{ min} + 10\\text{ h } 55\\text{ min} = 17\\text{ h } 15\\text{ min}",
+    "100\\text{ paise} = \\text{₹ } 1",
+    "1\\text{ paisa} = \\text{₹ } \\frac{1}{100}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Months",
+        "Number of days",
+        "Month",
+        "Number of days"
+      ],
+      "rows": [
+        [
+          "January",
+          "31 days",
+          "July",
+          "31 days"
+        ],
+        [
+          "February",
+          "28 days (29 days in leap year)",
+          "August",
+          "31 days"
+        ],
+        [
+          "March",
+          "31 days",
+          "September",
+          "30 days"
+        ],
+        [
+          "April",
+          "30 days",
+          "October",
+          "31 days"
+        ],
+        [
+          "May",
+          "31 days",
+          "November",
+          "30 days"
+        ],
+        [
+          "June",
+          "30 days",
+          "December",
+          "31 days"
+        ]
+      ],
+      "markdown": "| Months | Number of days | Month | Number of days |\n|---|---|---|---|\n| January | 31 days | July | 31 days |\n| February | 28 days (29 days in leap year) | August | 31 days |\n| March | 31 days | September | 30 days |\n| April | 30 days | October | 31 days |\n| May | 31 days | November | 30 days |\n| June | 30 days | December | 31 days |",
+      "caption": "Measurement of Days"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Convert 5 L into decilitres.",
+      "options": {
+        "a": "45 dL",
+        "b": "51 dL",
+        "c": "50 dL",
+        "d": "60 dL"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) ∵ 1 L = 10 dL\n∴ 5 L = 5 × 10 = 50 dL",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ L} = 10\\text{ dL}",
+        "5\\text{ L} = 5 \\times 10 = 50\\text{ dL}"
+      ]
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Convert 10 sq cm into square millimetres.",
+      "options": {
+        "a": "900 sq. mm",
+        "b": "920 sq. mm",
+        "c": "100 sq. mm",
+        "d": "1000 sq. mm"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) 1 sq cm = 100 sq. mm\n∴ 10 sq cm = 10 × 100 = 1000 sq. mm",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\text{ sq cm} = 100\\text{ sq. mm}",
+        "10\\text{ sq cm} = 10 \\times 100 = 1000\\text{ sq. mm}"
+      ]
+    },
+    {
+      "item_number": "Ex. 6",
+      "section_or_subject": "Mathematics",
+      "question_text": "How many days are there in 8 months, 3 weeks?",
+      "options": {
+        "a": "165",
+        "b": "240",
+        "c": "261",
+        "d": "321"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) 8 months = 8 × 30 = 240 days\n3 weeks = 3 × 7 = 21 days\n∴ Required days = 240 + 21 = 261 days",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8\\text{ months} = 8 \\times 30 = 240\\text{ days}",
+        "3\\text{ weeks} = 3 \\times 7 = 21\\text{ days}",
+        "240 + 21 = 261\\text{ days}"
+      ]
+    },
+    {
+      "item_number": "Ex. 7",
+      "section_or_subject": "Mathematics",
+      "question_text": "A train started from Dehradun at 5 : 40 in the evening and reached Mumbai next day at 10 : 55. How much time was taken by the train in this journey?",
+      "options": {
+        "a": "15 h 16 min",
+        "b": "6 h 10 min",
+        "c": "7 h 5 min",
+        "d": "17 h 15 min"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) Time of departure from Dehradun = 5:40\nTime of arrival at Mumbai = 10:55 (next day)\nTime taken from 5:40 to 12:00 (midnight) = 6 h 20 min\nTime taken from 12 : 00 (midnight) to 10 : 55 = 10 h 55 min\n∴ Total time = 6 h 20 min + 10 h 55 min = 17 h 15 min",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6\\text{ h } 20\\text{ min} + 10\\text{ h } 55\\text{ min} = 17\\text{ h } 15\\text{ min}"
+      ]
+    }
+  ]
+}

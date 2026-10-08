@@ -1,0 +1,552 @@
+{
+  "page_number": 27,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_27.png",
+  "page_type": "questions",
+  "raw_text": "10\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n47. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2016\n\n48.\n(a) (b) (c) (d)\nJNV 2016\n\n49.\n(a) (b) (c) (d)\nJNV 2016\n\n50.\n(a) (b) (c) (d)\nJNV 2015\n\n51. ?\n(a) (b) (c) (d)\nJNV 2015\n\n52.\n(a) (b) (c) (d)\nJNV 2015\n\n53. ?\n(a) (b) (c) (d)\nJNV 2014\n\n54. ?\n(a) (b) (c) (d)\nJNV 2014\n\n55. o +\n. +\n. ?\n+ + + +\n+ . + .\n(a) (b) (c) (d)\nJNV 2013\n\n56. Ques. Fig. Ans. Fig.\n? (a) (b) (c) (d)\nJNV 2013\n\n57. ?\n(a) (b) (c) (d)\nJNV 2012\n\n58. ?\n(a) (b) (c) (d)\nJNV 2012\n\n59. ?\n(a) (b) (c) (d)\nJNV 2011\n\n60. ?\n(a) (b) (c) (d)\nJNV 2011\n\n61. ?\n(a) (b) (c) (d)\nJNV 2011\n\n62. ?\n(a) (b) (c) (d)\nJNV 2009\n\n63. ?\n(a) (b) (c) (d)\nJNV 2009\n\n64. ?\n(a) (b) (c) (d)\nJNV 2008",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p27_d47",
+      "bounding_box_norm": [
+        103,
+        102,
+        149,
+        458
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "47",
+      "diagram_type": "grid",
+      "visual_description": "Pattern completion problem: Question figure is a 2x2 grid with geometric line patterns and dots, one quadrant empty/incomplete. Answer choices (a), (b), (c), (d) show different orientations of the missing pattern segment."
+    },
+    {
+      "diagram_id": "p27_d48",
+      "bounding_box_norm": [
+        183,
+        102,
+        226,
+        458
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "48",
+      "diagram_type": "grid",
+      "visual_description": "Visual completion problem showing a 2x2 grid with symbols (leaf, circle with bar) in three quadrants and options (a)-(d) to complete the matrix."
+    },
+    {
+      "diagram_id": "p27_d49",
+      "bounding_box_norm": [
+        261,
+        102,
+        305,
+        456
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "49",
+      "diagram_type": "grid",
+      "visual_description": "Square figure divided diagonally into four triangles with shaded/line patterns, missing one quadrant. Four answer choices (a)-(d) show options to complete the square."
+    },
+    {
+      "diagram_id": "p27_d50",
+      "bounding_box_norm": [
+        342,
+        102,
+        385,
+        453
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "50",
+      "diagram_type": "illustration",
+      "visual_description": "Figure completion question showing curved intersecting line segments inside a square frame. Answer options (a)-(d) offer candidate segments to complete the image."
+    },
+    {
+      "diagram_id": "p27_d51",
+      "bounding_box_norm": [
+        421,
+        103,
+        463,
+        458
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "51",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a square with a missing triangular region marked with '?'. Options (a)-(d) show candidate geometric shapes."
+    },
+    {
+      "diagram_id": "p27_d52",
+      "bounding_box_norm": [
+        501,
+        103,
+        545,
+        447
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "52",
+      "diagram_type": "grid",
+      "visual_description": "A 2x2 grid containing directional arrows and X symbols. One section is incomplete. Options (a)-(d) show different arrow/symbol positions."
+    },
+    {
+      "diagram_id": "p27_d53",
+      "bounding_box_norm": [
+        588,
+        103,
+        632,
+        447
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "53",
+      "diagram_type": "illustration",
+      "visual_description": "A figure containing a vase-like silhouette cut in half in a 2x2 grid. Missing lower-right portion marked with '?'. Options (a)-(d) show candidate silhouettes."
+    },
+    {
+      "diagram_id": "p27_d54",
+      "bounding_box_norm": [
+        679,
+        105,
+        725,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "54",
+      "diagram_type": "grid",
+      "visual_description": "A square divided into 4 quadrants with dots inside triangles. The bottom-left quadrant is missing and marked '?'. Options (a)-(d) present candidate quadrants."
+    },
+    {
+      "diagram_id": "p27_d55",
+      "bounding_box_norm": [
+        770,
+        105,
+        816,
+        458
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "55",
+      "diagram_type": "grid",
+      "visual_description": "Matrix pattern with symbols like circle, plus sign, and dot in a 2x2 layout, with one quadrant containing a '?'. Options (a)-(d) show combinations of plus signs and dots."
+    },
+    {
+      "diagram_id": "p27_d56",
+      "bounding_box_norm": [
+        105,
+        570,
+        149,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "56",
+      "diagram_type": "illustration",
+      "visual_description": "Maze-like overlapping lines pattern in a 2x2 square frame with '?' in the bottom right. Options (a)-(d) show corresponding line shapes."
+    },
+    {
+      "diagram_id": "p27_d57",
+      "bounding_box_norm": [
+        187,
+        569,
+        233,
+        932
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "57",
+      "diagram_type": "illustration",
+      "visual_description": "Radial line pattern emanating from center inside a square, missing top-right quarter '?'. Options (a)-(d) show candidate quarter segments."
+    },
+    {
+      "diagram_id": "p27_d58",
+      "bounding_box_norm": [
+        272,
+        571,
+        316,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "58",
+      "diagram_type": "illustration",
+      "visual_description": "Symmetrical figure with circular shapes and lines, missing top-right portion '?'. Options (a)-(d) show different circle shapes."
+    },
+    {
+      "diagram_id": "p27_d59",
+      "bounding_box_norm": [
+        355,
+        570,
+        401,
+        928
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "59",
+      "diagram_type": "grid",
+      "visual_description": "Square with diagonal cross lines forming triangles, bottom quarter missing '?'. Options (a)-(d) show various triangular line configurations."
+    },
+    {
+      "diagram_id": "p27_d60",
+      "bounding_box_norm": [
+        438,
+        571,
+        484,
+        932
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "60",
+      "diagram_type": "illustration",
+      "visual_description": "2x2 grid containing rotated arrow/pin symbols, missing bottom-right quadrant '?'. Options (a)-(d) show arrow pin symbols in different orientations."
+    },
+    {
+      "diagram_id": "p27_d61",
+      "bounding_box_norm": [
+        528,
+        569,
+        571,
+        929
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "61",
+      "diagram_type": "illustration",
+      "visual_description": "Pattern with horizontal and vertical hatched lines forming a circular design, missing top-right quadrant '?'. Options (a)-(d) show candidate hatched quadrants."
+    },
+    {
+      "diagram_id": "p27_d62",
+      "bounding_box_norm": [
+        609,
+        569,
+        653,
+        926
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "62",
+      "diagram_type": "grid",
+      "visual_description": "Star/diamond geometric line pattern inside a square, missing bottom-right section '?'. Options (a)-(d) show candidate line patterns."
+    },
+    {
+      "diagram_id": "p27_d63",
+      "bounding_box_norm": [
+        693,
+        570,
+        737,
+        923
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "63",
+      "diagram_type": "grid",
+      "visual_description": "Checkerboard pattern with black/white squares in a 2x2 grid, missing bottom-left quadrant '?'. Options (a)-(d) display candidate grid squares."
+    },
+    {
+      "diagram_id": "p27_d64",
+      "bounding_box_norm": [
+        773,
+        569,
+        818,
+        921
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "64",
+      "diagram_type": "grid",
+      "visual_description": "Square with inner square turned 45 degrees and diagonal line, missing bottom-right portion '?'. Options (a)-(d) show candidate square segments."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "47",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d47"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d48"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d49"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d50"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d51"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d52"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d53"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d54"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d55"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d56"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d57"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d58"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d59"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d60"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d61"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d62"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d63"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": "General Intelligence / Non-Verbal Reasoning",
+      "question_text": "Select the answer figure from (a), (b), (c), and (d) that completes the pattern in the Question Figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p27_d64"
+      ],
+      "math_latex": []
+    }
+  ]
+}

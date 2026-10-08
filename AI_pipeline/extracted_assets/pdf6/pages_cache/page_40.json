@@ -1,0 +1,162 @@
+{
+  "page_number": 40,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_40.png",
+  "page_type": "questions",
+  "raw_text": "Section Test 01\nMental Ability Test\nPart - 1\nDirections (Q. Nos. 1-4) There is a question figure, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) and find out the answer figure which without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure.\n\n1. Question Figure\n?\nAnswer Figures\n(a) (b) (c) (d)\n\n2. Question Figure\n?\nAnswer Figures\n(a) (b) (c) (d)\n\n3. Question Figure\n?\nAnswer Figures\n(a) (b) (c) (d)\n\n4. Question Figure\n?\nAnswer Figures\n(a) (b) (c) (d)\n\nPart - 2\nDirections (Q. Nos. 5-8) There are three question figures on the left hand side and the space for the fourth figure is left blank. The question figures are in a series. Find out one figure among the answer figures given on the right hand side, which occupies the blank space for the fourth figure on the left hand side and completes the series.\n\n5. Question Figures\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p40_d1",
+      "bounding_box_norm": [
+        287,
+        89,
+        452,
+        401
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "grid",
+      "visual_description": "Question 1 figures: A 2x2 grid missing the bottom-right quadrant (indicated with '?'). The top-left, top-right, and bottom-left quadrants each contain a 2x2 grid with one black shaded square at different positions. Four answer figures (a, b, c, d) show different single shaded squares in a 2x2 grid."
+    },
+    {
+      "diagram_id": "p40_d2",
+      "bounding_box_norm": [
+        465,
+        87,
+        630,
+        408
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "grid",
+      "visual_description": "Question 2 figures: A main square divided into 4 quadrants with diagonals and an inner diamond geometric pattern, with the bottom-right quadrant marked '?'. Four answer figures (a, b, c, d) show four possible corner quadrant fills."
+    },
+    {
+      "diagram_id": "p40_d3",
+      "bounding_box_norm": [
+        288,
+        552,
+        452,
+        876
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "grid",
+      "visual_description": "Question 3 figures: A main square divided into 4 quadrants with diagonal lines and Z/N-like symbols in corners, missing the bottom-right quadrant marked '?'. Four answer figures (a, b, c, d) show potential missing patterns."
+    },
+    {
+      "diagram_id": "p40_d4",
+      "bounding_box_norm": [
+        467,
+        551,
+        633,
+        873
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "grid",
+      "visual_description": "Question 4 figures: A square divided into 4 quadrants containing circular sector lines with black shaded triangular/wedge regions, with the bottom-right quadrant marked '?'. Four answer figures (a, b, c, d) offer options for the fourth quadrant."
+    },
+    {
+      "diagram_id": "p40_d5",
+      "bounding_box_norm": [
+        748,
+        86,
+        836,
+        858
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "grid",
+      "visual_description": "Question 5 figures: A series of 3 question boxes containing small open circles arranged in patterns, followed by a blank 4th box. To the right, four answer choices (a, b, c, d) present possible 4th boxes in the series."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mental Ability Test - Part 1",
+      "question_text": "There is a question figure, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) and find out the answer figure which without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mental Ability Test - Part 1",
+      "question_text": "There is a question figure, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) and find out the answer figure which without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mental Ability Test - Part 1",
+      "question_text": "There is a question figure, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) and find out the answer figure which without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mental Ability Test - Part 1",
+      "question_text": "There is a question figure, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) and find out the answer figure which without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mental Ability Test - Part 2",
+      "question_text": "There are three question figures on the left hand side and the space for the fourth figure is left blank. The question figures are in a series. Find out one figure among the answer figures given on the right hand side, which occupies the blank space for the fourth figure on the left hand side and completes the series.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d5"
+      ],
+      "math_latex": []
+    }
+  ]
+}

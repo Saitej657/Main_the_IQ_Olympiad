@@ -1,0 +1,111 @@
+{
+  "page_number": 30,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_30.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 12 Sitting Arrangement\n\nSitting arrangement is a process of arranging the persons or objects on the basis of some predefined conditions.\nIn this chapter, the candidates are required to arrange objects or persons, either in a row or in a circular order. Question based on sitting arrangement is generally based on following types.\n\nLinear Arrangement\nIn linear arrangement the persons/objects are arranged in a specific linear order based on their given conditions. It is basically divided into two types\n\n• One Row Arrangement In such arrangements, persons/objects are placed in a single row facing towards a particular direction.\n\nFacing North\nLeft A B C D Right\n\nFacing South\nRight A B C D Left\n\nFacing West\nRight A B C D\n\nFacing East\nLeft A B C D\n\n• Two Row Arrangement In such arrangement, objects/persons are arranged in two different rows facing each other.\n\nFacing South ↓ A B C D\nFacing North ↑ E F G H\nFacing each other\n\nEx. 1 5 friends are sitting on a bench. A is to the left of B but on the right to C. D is to the right of B but on the left of E. Who are at the extremes?\n(a) A, B (b) A, D (c) B, D (d) C, E\nSol. (d) Arrangement according to the question, the arrangement is as follows,\nLeft ↑ C ↑ A ↑ B ↑ D ↑ E Right\nClearly, C and E are at the extremes.\n\nEx. 2 Eight persons Ravina, Mitasha, Natasha, Nemi, Neelam, Ruhi, Abhishek and Akash are sitting in front of one another in two rows. Each row has 4 persons. Ravina is between Ruhi and Abhishek and facing North. Neelam, who is to immediate left of Mitasha is facing Akash. Natasha is between Nemi and Mitasha and Akash is to the immediate right of Abhishek. Who is to the immediate right of Natasha?\n(a) Mitasha (b) Ruhi (c) Mitasha or Nemi (d) Nemi\nSol. (d) Arrangement according to the question is as follows,\nRight Nemi Natasha Mitasha Neelam Left\nLeft Ruhi Ravina Abhishek Akash Right\nSo, Nemi is immediate right of Natasha.\n\nCircular Arrangement\nIn circular arrangement, objects/persons are placed around a circle either facing the centre or facing opposite to centre.\nFacing Towards Centre",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p30_d1",
+      "bounding_box_norm": [
+        520,
+        95,
+        735,
+        440
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Four diagrams representing positions and directions for One Row Arrangement: Facing North (A, B, C, D with Left/Right labels), Facing South (A, B, C, D inverted Left/Right), Facing West (vertical orientation), Facing East (vertical orientation), accompanied by a directional compass indicator."
+    },
+    {
+      "diagram_id": "p30_d2",
+      "bounding_box_norm": [
+        780,
+        95,
+        860,
+        440
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Two Row Arrangement diagram showing Row 1 (A, B, C, D) facing South with downward arrows, and Row 2 (E, F, G, H) facing North with upward arrows, positioned opposite each other."
+    },
+    {
+      "diagram_id": "p30_d3",
+      "bounding_box_norm": [
+        385,
+        665,
+        415,
+        830
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Linear sitting order showing Left, upward arrows pointing to C, A, B, D, E, and Right."
+    },
+    {
+      "diagram_id": "p30_d4",
+      "bounding_box_norm": [
+        595,
+        620,
+        672,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 2",
+      "diagram_type": "illustration",
+      "visual_description": "Two parallel rows of 4 people facing each other: Top row facing South shows Nemi, Natasha, Mitasha, Neelam; Bottom row facing North shows Ruhi, Ravina, Abhishek, Akash."
+    },
+    {
+      "diagram_id": "p30_d5",
+      "bounding_box_norm": [
+        775,
+        638,
+        860,
+        865
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Circular sitting arrangement with 8 people (A, B, C, D, E, F, G, H) positioned around a circle with arrows pointing inward towards the center, labeling Right and Left directions."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "General Intelligence",
+      "question_text": "5 friends are sitting on a bench. A is to the left of B but on the right to C. D is to the right of B but on the left of E. Who are at the extremes?",
+      "options": {
+        "a": "A, B",
+        "b": "A, D",
+        "c": "B, D",
+        "d": "C, E"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) Arrangement according to the question, the arrangement is as follows,\nLeft ↑ C ↑ A ↑ B ↑ D ↑ E Right\nClearly, C and E are at the extremes.",
+      "associated_diagram_ids": [
+        "p30_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Eight persons Ravina, Mitasha, Natasha, Nemi, Neelam, Ruhi, Abhishek and Akash are sitting in front of one another in two rows. Each row has 4 persons. Ravina is between Ruhi and Abhishek and facing North. Neelam, who is to immediate left of Mitasha is facing Akash. Natasha is between Nemi and Mitasha and Akash is to the immediate right of Abhishek. Who is to the immediate right of Natasha?",
+      "options": {
+        "a": "Mitasha",
+        "b": "Ruhi",
+        "c": "Mitasha or Nemi",
+        "d": "Nemi"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) Arrangement according to the question is as follows,\nNemi Natasha Mitasha Neelam\nRuhi Ravina Abhishek Akash\nSo, Nemi is immediate right of Natasha.",
+      "associated_diagram_ids": [
+        "p30_d4"
+      ],
+      "math_latex": []
+    }
+  ]
+}

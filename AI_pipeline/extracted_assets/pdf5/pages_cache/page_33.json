@@ -1,0 +1,282 @@
+{
+  "page_number": 33,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_33.png",
+  "page_type": "questions",
+  "raw_text": "16 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n13. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n14. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n15. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n16. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n17. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n18. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n19. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n20. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n21. Question Figures\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p33_d13",
+      "bounding_box_norm": [
+        98,
+        100,
+        160,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Question 13: Sequence of frames containing small circles increasing in quantity (1, 2, 3, ?). Answer options (a) 4 circles vertically on the left, (b) 2 circles, (c) 4 circles at top, (d) 3 circles."
+    },
+    {
+      "diagram_id": "p33_d14",
+      "bounding_box_norm": [
+        186,
+        100,
+        248,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Question 14: Sequence showing triangles inside square frames (unfilled, filled pointing right, unfilled inverted, ?). Answer options (a), (b), (c), (d) show different filled or unfilled triangles."
+    },
+    {
+      "diagram_id": "p33_d15",
+      "bounding_box_norm": [
+        268,
+        100,
+        328,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Question 15: Sequence of geometric shapes with inner elements and arrowheads, asking for the 4th figure in the pattern. Answer options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p33_d16",
+      "bounding_box_norm": [
+        352,
+        100,
+        412,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Question 16: Sequence showing the letter 'A' with an arrow next to it pointing up, right, down, and asking for the missing fourth figure. Options (a)-(d) show variations of arrow directions around 'A'."
+    },
+    {
+      "diagram_id": "p33_d17",
+      "bounding_box_norm": [
+        440,
+        100,
+        502,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Question 17: Sequence showing concentric square frames and inner line elements. Answer choices (a)-(d) show different configurations of square frames and symbols."
+    },
+    {
+      "diagram_id": "p33_d18",
+      "bounding_box_norm": [
+        528,
+        100,
+        588,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Question 18: Sequence of rotational positions for arrow and T-shaped pointers. Options (a), (b), (c), (d) display various combinations of arrows and T-shaped lines."
+    },
+    {
+      "diagram_id": "p33_d19",
+      "bounding_box_norm": [
+        616,
+        100,
+        676,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "Question 19: Sequence showing an upright open triangle, a downward solid triangle, a right-pointing open triangle, and a question mark. Options (a)-(d) show left-pointing, downward, upward, and right-pointing triangles."
+    },
+    {
+      "diagram_id": "p33_d20",
+      "bounding_box_norm": [
+        700,
+        100,
+        762,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "illustration",
+      "visual_description": "Question 20: Sequence showing positions of symbols ('=', 'o', 'x', '↑') moving inside the box. Options (a)-(d) show four different arrangements."
+    },
+    {
+      "diagram_id": "p33_d21",
+      "bounding_box_norm": [
+        788,
+        100,
+        850,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "illustration",
+      "visual_description": "Question 21: Sequence showing increasing numbers of the letter 'L' (1 'L', 3 'L's, 4 'L's, ?). Options (a)-(d) show different configurations and counts of 'L's."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "13",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the figure from amongst the Answer Figures which will continue the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the figure from amongst the Answer Figures which will continue the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the figure from amongst the Answer Figures which will continue the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the figure from amongst the Answer Figures which will continue the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the figure from amongst the Answer Figures which will continue the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the figure from amongst the Answer Figures which will continue the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the figure from amongst the Answer Figures which will continue the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the figure from amongst the Answer Figures which will continue the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Select the figure from amongst the Answer Figures which will continue the series given in the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p33_d21"
+      ],
+      "math_latex": []
+    }
+  ]
+}

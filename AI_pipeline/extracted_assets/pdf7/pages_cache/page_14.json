@@ -1,0 +1,317 @@
+{
+  "page_number": 14,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_14.png",
+  "page_type": "questions",
+  "raw_text": "Practice Exercise\n\n1. Calculate the gain (in ₹ ), if a watch bought for ₹ 450 was sold for ₹ 500.\n(a) ₹ 45\n(b) ₹ 50\n(c) ₹ 43\n(d) ₹ 15\n\n2. Find the profit (in ₹ ), if CP = ₹ 500, SP = ₹ 650.\n(a) ₹ 80\n(b) ₹ 90\n(c) ₹ 150\n(d) ₹ 110\n\n3. A merchant lost ₹ 51 by selling 17 bags of the rice for ₹ 1020. What was the cost price per bag?\n(a) ₹ 61\n(b) ₹ 62\n(c) ₹ 63\n(d) ₹ 64\n\n4. A person buys a book for ₹ 27 and sell it at a profit of ₹ 10 of SP. Find the SP.\n(a) ₹ 37\n(b) ₹ 30\n(c) ₹ 33\n(d) ₹ 39\n\n5. An article is bought for ₹ 180 and sold at a gain of ₹ 20. The selling price of the article is\n(a) ₹ 108\n(b) ₹ 110\n(c) ₹ 112\n(d) ₹ 200\n\n6. The selling price of a fountain pen costing ₹ 10 sold at a loss of ₹ 1 is\n(a) ₹ 7\n(b) ₹ 7.50\n(c) ₹ 8\n(d) ₹ 9\n\n7. A person buys 10 dozen pens at the rate of ₹ 24 per dozen and sells them at the rate of ₹ 36 a dozen. What is his profit or loss?\n(a) ₹ 100, profit\n(b) ₹ 100, loss\n(c) ₹ 120, loss\n(d) ₹ 120, profit\n\n8. A man purchased a machine for ₹ 7500 and later sold it at a profit of ₹ 750. How much additional profit he would got if he had sold the machine for ₹ 8500?\n(a) ₹ 250\n(b) ₹ 500\n(c) ₹ 750\n(d) ₹ 1000\n\n9. A basket of oranges was purchased for ₹ 250. At what price should it be sold to earn a profit of ₹ 25?\n(a) ₹ 225\n(b) ₹ 240\n(c) ₹ 260\n(d) ₹ 275\n\n10. A farmer buys a tractor for ₹ 65000 and sells it for ₹ 58500. Find his loss (in ₹ )\n(a) ₹ 6500\n(b) ₹ 600\n(c) ₹ 650\n(d) ₹ 6000\n\n11. A person buys a radio for ₹ 1030 and he spent ₹ 50 on its repairs. If he sold it for ₹ 1200, find the profit (in ₹ ).\n(a) ₹ 120\n(b) ₹ 120\n(c) ₹ 220\n(d) None of these\n\n12. A pen was purchased for ₹ 20. At what price should it be sold to get a profit of ₹ 4 ?\n(a) ₹ 16\n(b) ₹ 18\n(c) ₹ 24\n(d) ₹ 40\n\n13. A table was sold for ₹ 180 at a loss of ₹ 20. What was the cost price of that table?\n(a) ₹ 144\n(b) ₹ 160\n(c) ₹ 200\n(d) ₹ 216\n\n14. A person earns ₹ 3 profit on the sale of an article. If the sale price of that article is ₹ 23. Then, its cost price is\n(a) ₹ 8\n(b) ₹ 15\n(c) ₹ 20\n(d) ₹ 22\n\n15. A man purchases 2 dozen of oranges at the rate of ₹ 24 a dozen sells them at the rate of ₹ 3 per oranges what is profit or loss?\n(a) ₹ 12, profit\n(b) ₹ 12, loss\n(c) ₹ 24, profit\n(d) ₹ 24, loss\n\n16. A person sells 20 books for ₹ 1300 and gets a profit of ₹ 180. What is the cost price of all the books?\n(a) ₹ 56\n(b) ₹ 180\n(c) ₹ 1120\n(d) ₹ 1480\n\n17. A man earns ₹ 35 profit by selling an article. If the sale price of the article is ₹ 385, then its cost price will be\n(a) ₹ 350\n(b) ₹ 375\n(c) ₹ 395\n(d) ₹ 423.50\n\n18. A person purchases 60 oranges at the cost of ₹ 21 each dozen and sells them at the cost of ₹ 24 each dozen. He gets\n(a) ₹ 3, profit\n(b) ₹ 15, profit\n(c) ₹ 15, loss\n(d) ₹ 180, profit\n\n19. A watch maker purchased an old watch for ₹ 87. He spends ₹ 10 on its repairing and again he sold the watch for ₹ 105. The profit or loss is\n(a) ₹ 8, profit\n(b) ₹ 8, loss\n(c) ₹ 13, profit\n(d) ₹ 13, loss\n\n20. There is a loss on selling an item in ₹ 500. If this item was sold in ₹ 800, then the shopkeeper would get three times the profit from the loss earlier. What is the price of this item?\n(a) ₹ 650\n(b) ₹ 550\n(c) ₹ 750\n(d) ₹ 575",
+  "math_latex": [
+    "CP = ₹ 500",
+    "SP = ₹ 650"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "Calculate the gain (in ₹ ), if a watch bought for ₹ 450 was sold for ₹ 500.",
+      "options": {
+        "a": "₹ 45",
+        "b": "₹ 50",
+        "c": "₹ 43",
+        "d": "₹ 15"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "Find the profit (in ₹ ), if $\\text{CP} = ₹ 500$, $\\text{SP} = ₹ 650$.",
+      "options": {
+        "a": "₹ 80",
+        "b": "₹ 90",
+        "c": "₹ 150",
+        "d": "₹ 110"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "CP = ₹ 500",
+        "SP = ₹ 650"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "A merchant lost ₹ 51 by selling 17 bags of the rice for ₹ 1020. What was the cost price per bag?",
+      "options": {
+        "a": "₹ 61",
+        "b": "₹ 62",
+        "c": "₹ 63",
+        "d": "₹ 64"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "A person buys a book for ₹ 27 and sell it at a profit of ₹ 10 of SP. Find the SP.",
+      "options": {
+        "a": "₹ 37",
+        "b": "₹ 30",
+        "c": "₹ 33",
+        "d": "₹ 39"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "An article is bought for ₹ 180 and sold at a gain of ₹ 20. The selling price of the article is",
+      "options": {
+        "a": "₹ 108",
+        "b": "₹ 110",
+        "c": "₹ 112",
+        "d": "₹ 200"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "The selling price of a fountain pen costing ₹ 10 sold at a loss of ₹ 1 is",
+      "options": {
+        "a": "₹ 7",
+        "b": "₹ 7.50",
+        "c": "₹ 8",
+        "d": "₹ 9"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "A person buys 10 dozen pens at the rate of ₹ 24 per dozen and sells them at the rate of ₹ 36 a dozen. What is his profit or loss?",
+      "options": {
+        "a": "₹ 100, profit",
+        "b": "₹ 100, loss",
+        "c": "₹ 120, loss",
+        "d": "₹ 120, profit"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "A man purchased a machine for ₹ 7500 and later sold it at a profit of ₹ 750. How much additional profit he would got if he had sold the machine for ₹ 8500?",
+      "options": {
+        "a": "₹ 250",
+        "b": "₹ 500",
+        "c": "₹ 750",
+        "d": "₹ 1000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "A basket of oranges was purchased for ₹ 250. At what price should it be sold to earn a profit of ₹ 25?",
+      "options": {
+        "a": "₹ 225",
+        "b": "₹ 240",
+        "c": "₹ 260",
+        "d": "₹ 275"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "A farmer buys a tractor for ₹ 65000 and sells it for ₹ 58500. Find his loss (in ₹ )",
+      "options": {
+        "a": "₹ 6500",
+        "b": "₹ 600",
+        "c": "₹ 650",
+        "d": "₹ 6000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "A person buys a radio for ₹ 1030 and he spent ₹ 50 on its repairs. If he sold it for ₹ 1200, find the profit (in ₹ ).",
+      "options": {
+        "a": "₹ 120",
+        "b": "₹ 120",
+        "c": "₹ 220",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "A pen was purchased for ₹ 20. At what price should it be sold to get a profit of ₹ 4 ?",
+      "options": {
+        "a": "₹ 16",
+        "b": "₹ 18",
+        "c": "₹ 24",
+        "d": "₹ 40"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "A table was sold for ₹ 180 at a loss of ₹ 20. What was the cost price of that table?",
+      "options": {
+        "a": "₹ 144",
+        "b": "₹ 160",
+        "c": "₹ 200",
+        "d": "₹ 216"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "A person earns ₹ 3 profit on the sale of an article. If the sale price of that article is ₹ 23. Then, its cost price is",
+      "options": {
+        "a": "₹ 8",
+        "b": "₹ 15",
+        "c": "₹ 20",
+        "d": "₹ 22"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "A man purchases 2 dozen of oranges at the rate of ₹ 24 a dozen sells them at the rate of ₹ 3 per oranges what is profit or loss?",
+      "options": {
+        "a": "₹ 12, profit",
+        "b": "₹ 12, loss",
+        "c": "₹ 24, profit",
+        "d": "₹ 24, loss"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "A person sells 20 books for ₹ 1300 and gets a profit of ₹ 180. What is the cost price of all the books?",
+      "options": {
+        "a": "₹ 56",
+        "b": "₹ 180",
+        "c": "₹ 1120",
+        "d": "₹ 1480"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "A man earns ₹ 35 profit by selling an article. If the sale price of the article is ₹ 385, then its cost price will be",
+      "options": {
+        "a": "₹ 350",
+        "b": "₹ 375",
+        "c": "₹ 395",
+        "d": "₹ 423.50"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "A person purchases 60 oranges at the cost of ₹ 21 each dozen and sells them at the cost of ₹ 24 each dozen. He gets",
+      "options": {
+        "a": "₹ 3, profit",
+        "b": "₹ 15, profit",
+        "c": "₹ 15, loss",
+        "d": "₹ 180, profit"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "A watch maker purchased an old watch for ₹ 87. He spends ₹ 10 on its repairing and again he sold the watch for ₹ 105. The profit or loss is",
+      "options": {
+        "a": "₹ 8, profit",
+        "b": "₹ 8, loss",
+        "c": "₹ 13, profit",
+        "d": "₹ 13, loss"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "There is a loss on selling an item in ₹ 500. If this item was sold in ₹ 800, then the shopkeeper would get three times the profit from the loss earlier. What is the price of this item?",
+      "options": {
+        "a": "₹ 650",
+        "b": "₹ 550",
+        "c": "₹ 750",
+        "d": "₹ 575"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

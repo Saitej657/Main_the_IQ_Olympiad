@@ -1,0 +1,367 @@
+{
+  "page_number": 46,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_46.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 76\n\nCheck Points\n\n1. Observe the triangles carefully and answer the following.\n\nB\nA\nC\nD\nF\nE\n\n(i) Name the triangle which is acute-angled as well as isosceles.\n(ii) Name the triangle which is right-angled triangle as well as scalene.\n(iii) Name the triangle which is scalene as well as acute-angled.\n(iv) Name the triangle which is obtuse-angled as well as isosceles.\n(v) Name the triangle which is obtuse-angled as well as scalene.\n(vi) Name the triangle which is a equilateral.\n\nAnswers\n(i) D (ii) B (iii) F (iv) A (v) E (vi) C\n\nExam Style MCQs\n\n1. How many line can pass through 2 given points?\n(a) 0 (b) 1 (c) 2 (d) 3\n\n2. Find ∠ACB from the given figure.\nA\n45°\nB C\n(a) 25° (b) 45°\n(c) 30° (d) 75°\n\n3. In a Δ ABC. If ∠A + ∠B = 75° and ∠B + ∠C = 150°.\nFind ∠B.\n(a) 30° (b) 60°\n(c) 50° (d) 45°\n\n4. Find the angle which is equal to its supplementary angle.\n(a) 180° (b) 45°\n(c) 90° (d) 60°\n\n5. If the given pair of angles are complement to each other, then the value of ∠x is\n57°\nx\n(a) 37° (b) 53°\n(c) 33° (d) 48°\n\n6. Difference between two supplementary angles is 20°. Find one angle.\n(a) 60° (b) 90° (c) 80° (d) 40°\n\n7. Difference between two complementary angles is 10°. Calculate the values of both angles.\n(a) 45°, 40° (b) 40°, 60°\n(c) 50°, 40° (d) 100°, 70°\n\n8. At 6 O'Clock, the angle formed between the two hands of a clock is\n(a) right (b) straight\n(c) obtuse (d) acute\n\n9. An angle is 14° more than its complement. Then, its measure is\n(a) 166° (b) 86° (c) 76° (d) 52°\n\n10. If two angles are complement to each other, then choose the correct option below.\n(a) Both angles should be acute angle.\n(b) Both angles should be obtuse angle.\n(c) One angle should be acute and other should be obtuse angle.\n(d) None of the above\n\n11. If the angles of a triangle are in the ratio 2 : 3 : 5, then the triangle is\n(a) acute angled (b) obtuse angled\n(c) right angled (d) right angled isosceles\n\n12. Two angles of a triangle are 50°, 50°. Find the third angle of the triangle.\n(a) 90° (b) 45°\n(c) 80° (d) 60°\n\n13. An angle of a right angled triangle is 45°. Find the third angle.\n(a) 45° (b) 90°\n(c) 135° (d) 60°",
+  "math_latex": [
+    "\\angle ACB",
+    "45^\\circ",
+    "25^\\circ",
+    "45^\\circ",
+    "30^\\circ",
+    "75^\\circ",
+    "\\triangle ABC",
+    "\\angle A + \\angle B = 75^\\circ",
+    "\\angle B + \\angle C = 150^\\circ",
+    "\\angle B",
+    "30^\\circ",
+    "60^\\circ",
+    "50^\\circ",
+    "45^\\circ",
+    "180^\\circ",
+    "45^\\circ",
+    "90^\\circ",
+    "60^\\circ",
+    "\\angle x",
+    "57^\\circ",
+    "x",
+    "37^\\circ",
+    "53^\\circ",
+    "33^\\circ",
+    "48^\\circ",
+    "20^\\circ",
+    "60^\\circ",
+    "90^\\circ",
+    "80^\\circ",
+    "40^\\circ",
+    "10^\\circ",
+    "45^\\circ",
+    "40^\\circ",
+    "60^\\circ",
+    "50^\\circ",
+    "100^\\circ",
+    "70^\\circ",
+    "14^\\circ",
+    "166^\\circ",
+    "86^\\circ",
+    "76^\\circ",
+    "52^\\circ",
+    "2 : 3 : 5",
+    "50^\\circ",
+    "135^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p46_d1",
+      "bounding_box_norm": [
+        146,
+        107,
+        273,
+        483
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Check Points 1",
+      "diagram_type": "geometry",
+      "visual_description": "Six triangles labelled A, B, C, D, E, F showing various side-length markings and angle types (right, obtuse, acute, equilateral, isosceles, scalene)."
+    },
+    {
+      "diagram_id": "p46_d2",
+      "bounding_box_norm": [
+        412,
+        248,
+        485,
+        365
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "geometry",
+      "visual_description": "Right-angled triangle ABC with right angle at B and angle BAC marked as 45 degrees."
+    },
+    {
+      "diagram_id": "p46_d3",
+      "bounding_box_norm": [
+        695,
+        196,
+        765,
+        401
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "geometry",
+      "visual_description": "Two separate angles shown: one angle measuring 57 degrees and another angle labeled x."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Check Points 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Observe the triangles carefully and answer the following.\n(i) Name the triangle which is acute-angled as well as isosceles.\n(ii) Name the triangle which is right-angled triangle as well as scalene.\n(iii) Name the triangle which is scalene as well as acute-angled.\n(iv) Name the triangle which is obtuse-angled as well as isosceles.\n(v) Name the triangle which is obtuse-angled as well as scalene.\n(vi) Name the triangle which is a equilateral.",
+      "options": {},
+      "correct_answer": "(i) D, (ii) B, (iii) F, (iv) A, (v) E, (vi) C",
+      "solution_or_explanation": "Answers provided on the page:\n(i) D (ii) B (iii) F (iv) A (v) E (vi) C",
+      "associated_diagram_ids": [
+        "p46_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "How many line can pass through 2 given points?",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "2",
+        "d": "3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find $\\angle ACB$ from the given figure.",
+      "options": {
+        "a": "$25^\\circ$",
+        "b": "$45^\\circ$",
+        "c": "$30^\\circ$",
+        "d": "$75^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p46_d2"
+      ],
+      "math_latex": [
+        "\\angle ACB",
+        "45^\\circ",
+        "25^\\circ",
+        "30^\\circ",
+        "75^\\circ"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "In a $\\triangle ABC$. If $\\angle A + \\angle B = 75^\\circ$ and $\\angle B + \\angle C = 150^\\circ$. Find $\\angle B$.",
+      "options": {
+        "a": "$30^\\circ$",
+        "b": "$60^\\circ$",
+        "c": "$50^\\circ$",
+        "d": "$45^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\triangle ABC",
+        "\\angle A + \\angle B = 75^\\circ",
+        "\\angle B + \\angle C = 150^\\circ",
+        "\\angle B",
+        "30^\\circ",
+        "60^\\circ",
+        "50^\\circ",
+        "45^\\circ"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the angle which is equal to its supplementary angle.",
+      "options": {
+        "a": "$180^\\circ$",
+        "b": "$45^\\circ$",
+        "c": "$90^\\circ$",
+        "d": "$60^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "180^\\circ",
+        "45^\\circ",
+        "90^\\circ",
+        "60^\\circ"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "If the given pair of angles are complement to each other, then the value of $\\angle x$ is",
+      "options": {
+        "a": "$37^\\circ$",
+        "b": "$53^\\circ$",
+        "c": "$33^\\circ$",
+        "d": "$48^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p46_d3"
+      ],
+      "math_latex": [
+        "\\angle x",
+        "57^\\circ",
+        "x",
+        "37^\\circ",
+        "53^\\circ",
+        "33^\\circ",
+        "48^\\circ"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "Difference between two supplementary angles is $20^\\circ$. Find one angle.",
+      "options": {
+        "a": "$60^\\circ$",
+        "b": "$90^\\circ$",
+        "c": "$80^\\circ$",
+        "d": "$40^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20^\\circ",
+        "60^\\circ",
+        "90^\\circ",
+        "80^\\circ",
+        "40^\\circ"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Difference between two complementary angles is $10^\\circ$. Calculate the values of both angles.",
+      "options": {
+        "a": "$45^\\circ, 40^\\circ$",
+        "b": "$40^\\circ, 60^\\circ$",
+        "c": "$50^\\circ, 40^\\circ$",
+        "d": "$100^\\circ, 70^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10^\\circ",
+        "45^\\circ, 40^\\circ",
+        "40^\\circ, 60^\\circ",
+        "50^\\circ, 40^\\circ",
+        "100^\\circ, 70^\\circ"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "At 6 O'Clock, the angle formed between the two hands of a clock is",
+      "options": {
+        "a": "right",
+        "b": "straight",
+        "c": "obtuse",
+        "d": "acute"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "An angle is $14^\\circ$ more than its complement. Then, its measure is",
+      "options": {
+        "a": "$166^\\circ$",
+        "b": "$86^\\circ$",
+        "c": "$76^\\circ$",
+        "d": "$52^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "14^\\circ",
+        "166^\\circ",
+        "86^\\circ",
+        "76^\\circ",
+        "52^\\circ"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "If two angles are complement to each other, then choose the correct option below.",
+      "options": {
+        "a": "Both angles should be acute angle.",
+        "b": "Both angles should be obtuse angle.",
+        "c": "One angle should be acute and other should be obtuse angle.",
+        "d": "None of the above"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "If the angles of a triangle are in the ratio $2 : 3 : 5$, then the triangle is",
+      "options": {
+        "a": "acute angled",
+        "b": "obtuse angled",
+        "c": "right angled",
+        "d": "right angled isosceles"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 : 3 : 5"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "Two angles of a triangle are $50^\\circ, 50^\\circ$. Find the third angle of the triangle.",
+      "options": {
+        "a": "$90^\\circ$",
+        "b": "$45^\\circ$",
+        "c": "$80^\\circ$",
+        "d": "$60^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50^\\circ, 50^\\circ",
+        "90^\\circ",
+        "45^\\circ",
+        "80^\\circ",
+        "60^\\circ"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "An angle of a right angled triangle is $45^\\circ$. Find the third angle.",
+      "options": {
+        "a": "$45^\\circ$",
+        "b": "$90^\\circ$",
+        "c": "$135^\\circ$",
+        "d": "$60^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45^\\circ",
+        "90^\\circ",
+        "135^\\circ",
+        "60^\\circ"
+      ]
+    }
+  ]
+}

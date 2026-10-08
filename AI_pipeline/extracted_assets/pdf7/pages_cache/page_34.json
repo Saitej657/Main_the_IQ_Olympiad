@@ -1,0 +1,244 @@
+{
+  "page_number": 34,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_34.png",
+  "page_type": "questions",
+  "raw_text": "120 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n7. Pictograms shows the number of plants sold through a nursery from Monday to Friday\n\nDays | Sold Plants\nMonday | 🌿🌿\nTuesday | 🌿🌿🌿🌿\nWednesday | 🌿🌿🌿\nThursday | 🌿🌿🌿🌿🌿\nFriday | 🌿🌿🌿🌿🌿\n\n🌿 = 20 plants\n\nFind the number of plants sold from Monday to Friday. JNV 2018\n(a) 19 (b) 190\n(c) 250 (d) 380\n\n8. Read the given information carefully and answer the question.\n\nMonths | Sold Bananas\nMarch | ☒☒☒☒\nApril | ☒☒☒☒☒\nMay | ☒☒☒☒\nJune | ☒☒☒☒☒\nJuly | ☒☒☒☒☒\n\n[Here, ☒ = 5 dozen]\n\nWhat is the number of sold bananas during the given months? JNV 2017\n(a) 1180 (b) 1380 (c) 1250 (d) 1450\n\n9. Study the graph and answer the question.\n\n[Lecture in a Day vs Lecture]\nWhat is the difference between the lecture taken by Amit and Raghav to the Gopal and Pramod during a week? JNV 2017\n(a) 42 (b) 7\n(c) 35 (d) 0\n\n10. Study the bar chart given below which shows Shyam's marks in S_1 examination in different subjects out of 100 marks each.\n\n[Obtain marks in various subjects vs Subject]\nThe percentage of Shyam's marks in Science is JNV 2016\n(a) 50 (b) 80\n(c) 70 (d) 60\n\n11. Following graph represents the number of shoes sold by a shopkeeper in last 4 months.\n\nSeptember | 👞👞👞\nOctober | 👞👞👞👞👞\nNovember | 👞👞\nDecember | 👞\n\n👞 = 112 pair shoes\n\nWhat was the number of shoes sold by the shopkeeper in 4 months? JNV 2016\n(a) 1130\n(b) 1120\n(c) 1242\n(d) 1232\n\n12. Following bar chart represents the various sports play by students. Study the chart and give the answer.\n\n[Number of Students vs Sports]\nHow many students play table tennis? JNV 2015\n(a) 10 (b) 8\n(c) 18 (d) 20",
+  "math_latex": [
+    "S_1",
+    "19 \\times 20 = 380",
+    "23 \\times 5 \\times 12 = 1380",
+    "11 \\times 112 = 1232"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Days",
+        "Sold Plants"
+      ],
+      "rows": [
+        [
+          "Monday",
+          "2 plant symbols"
+        ],
+        [
+          "Tuesday",
+          "4 plant symbols"
+        ],
+        [
+          "Wednesday",
+          "3 plant symbols"
+        ],
+        [
+          "Thursday",
+          "5 plant symbols"
+        ],
+        [
+          "Friday",
+          "5 plant symbols"
+        ]
+      ],
+      "markdown": "| Days | Sold Plants |\n|---|---|\n| Monday | 🌿🌿 |\n| Tuesday | 🌿🌿🌿🌿 |\n| Wednesday | 🌿🌿🌿 |\n| Thursday | 🌿🌿🌿🌿🌿 |\n| Friday | 🌿🌿🌿🌿🌿 |",
+      "caption": "Pictogram of plants sold from Monday to Friday (1 symbol = 20 plants)"
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "Months",
+        "Sold Bananas"
+      ],
+      "rows": [
+        [
+          "March",
+          "4 box symbols"
+        ],
+        [
+          "April",
+          "5 box symbols"
+        ],
+        [
+          "May",
+          "4 box symbols"
+        ],
+        [
+          "June",
+          "5 box symbols"
+        ],
+        [
+          "July",
+          "5 box symbols"
+        ]
+      ],
+      "markdown": "| Months | Sold Bananas |\n|---|---|\n| March | ☒☒☒☒ |\n| April | ☒☒☒☒☒ |\n| May | ☒☒☒☒ |\n| June | ☒☒☒☒☒ |\n| July | ☒☒☒☒☒ |",
+      "caption": "Sold Bananas per month (1 symbol = 5 dozen)"
+    },
+    {
+      "table_id": "table_3",
+      "headers": [
+        "Month",
+        "Shoes Sold"
+      ],
+      "rows": [
+        [
+          "September",
+          "3 shoe symbols"
+        ],
+        [
+          "October",
+          "5 shoe symbols"
+        ],
+        [
+          "November",
+          "2 shoe symbols"
+        ],
+        [
+          "December",
+          "1 shoe symbol"
+        ]
+      ],
+      "markdown": "| Month | Shoes Sold |\n|---|---|\n| September | 👞👞👞 |\n| October | 👞👞👞👞👞 |\n| November | 👞👞 |\n| December | 👞 |",
+      "caption": "Shoes sold by a shopkeeper in last 4 months (1 symbol = 112 pair shoes)"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p34_d1",
+      "bounding_box_norm": [
+        573,
+        172,
+        708,
+        412
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "graph",
+      "visual_description": "A bar chart titled 'Lecture in a Day' vs 'Lecture' (teachers). Y-axis shows number of lectures from 0 to 6. X-axis shows teacher names: Amit (2), Gopal (4), Ram (3), Pramod (3), Vishal (6), Raghav (4)."
+    },
+    {
+      "diagram_id": "p34_d2",
+      "bounding_box_norm": [
+        85,
+        607,
+        263,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "graph",
+      "visual_description": "A bar chart showing Shyam's marks in various subjects out of 100. Y-axis shows 'Obtain marks in various subjects' (10, 20, 30, 40, 45, 50, 60, 70, 80). X-axis shows subjects: English (60), Math (80), Science (80), Social Science (40), Hindi (45)."
+    },
+    {
+      "diagram_id": "p34_d3",
+      "bounding_box_norm": [
+        648,
+        563,
+        781,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "graph",
+      "visual_description": "A bar chart showing 'Number of Students' vs 'Sports'. Y-axis shows numbers 5, 8, 10, 15, 20, 25. X-axis shows sports: Football (20), Cricket (10), Table Tennis (8), Badminton (15)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Pictograms shows the number of plants sold through a nursery from Monday to Friday\n[Table: Monday (2), Tuesday (4), Wednesday (3), Thursday (5), Friday (5); 1 plant symbol = 20 plants]\nFind the number of plants sold from Monday to Friday.",
+      "options": {
+        "a": "19",
+        "b": "190",
+        "c": "250",
+        "d": "380"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "Read the given information carefully and answer the question.\n[Table: March (4), April (5), May (4), June (5), July (5); Here, 1 box symbol = 5 dozen]\nWhat is the number of sold bananas during the given months?",
+      "options": {
+        "a": "1180",
+        "b": "1380",
+        "c": "1250",
+        "d": "1450"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "Study the graph and answer the question.\nWhat is the difference between the lecture taken by Amit and Raghav to the Gopal and Pramod during a week?",
+      "options": {
+        "a": "42",
+        "b": "7",
+        "c": "35",
+        "d": "0"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p34_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "Study the bar chart given below which shows Shyam's marks in $S_1$ examination in different subjects out of 100 marks each.\nThe percentage of Shyam's marks in Science is",
+      "options": {
+        "a": "50",
+        "b": "80",
+        "c": "70",
+        "d": "60"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p34_d2"
+      ],
+      "math_latex": [
+        "S_1"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "Following graph represents the number of shoes sold by a shopkeeper in last 4 months.\n[Table: September (3), October (5), November (2), December (1); 1 shoe symbol = 112 pair shoes]\nWhat was the number of shoes sold by the shopkeeper in 4 months?",
+      "options": {
+        "a": "1130",
+        "b": "1120",
+        "c": "1242",
+        "d": "1232"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "Following bar chart represents the various sports play by students. Study the chart and give the answer.\nHow many students play table tennis?",
+      "options": {
+        "a": "10",
+        "b": "8",
+        "c": "18",
+        "d": "20"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p34_d3"
+      ],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "page_number": 51,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_51.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 16 Non-Verbal Reasoning\n\nNon-verbal intelligence involves the ability to understand and analyse visual information and solve problems using visual reasoning. e.g. Identifying relationships, differences and similarities between shapes, recognising visual sequence etc.\n\nAnalogy\nAnalogy means similarity, when two figures looks alike or have some common features, they are called analogies.\nIn these type of questions, the relation between the two figures in the first part is identified and the same relation is used to find the missing figure in the second part.\n\nEx. 1 Complete the second pair by selecting the appropriate alterative.\nQuestion Figures\n[Triangle] : [Triangle containing square] :: [Square containing circle] : ?\nAnswer Figures\n(a) [Triangle containing circle] (b) [Square containing triangle] (c) [Square containing triangle] (d) [Square containing circle]\n\nSol. (d) Clearly, figure I to figure II, the outer figure comes inside, the inner figure comes outside.\n\nClassification\nIn this type, we deal with questions which have a set of four figures, out of which all except one are alike or have some common nature/characteristics.\n\nEx. 2 From amongst the following four figures. Select the one, which is different from others.\nT L V W\n(a) (b) (c) (d)\n\nSol. (d) Except W, all other letters are made up of only two straight lines, while letter 'W' is made up of four straight lines.\nNote Alphabets can also be classified on the basis of vowels or consonants.\n\nSeries\nA figure series is a sequence of figures arranged in a specific pattern or rule.\nIn these type of questions, four figures are shown and you have to find the missing figure or the next figure that correctly continues the pattern.\n\nRotational Direction\nThere are basically following two types of rotational directions.\nClockwise Movement\n360° or 0°, 45°, 90° Clockwise, 135°, 180°, 225°, 270°, 315°",
+  "math_latex": [
+    "360^\\circ",
+    "0^\\circ",
+    "45^\\circ",
+    "90^\\circ",
+    "135^\\circ",
+    "180^\\circ",
+    "225^\\circ",
+    "270^\\circ",
+    "315^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p51_d1",
+      "bounding_box_norm": [
+        586,
+        91,
+        637,
+        406
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures for Ex. 1 showing a sequence: a triangle, a triangle containing a square inside, a square containing a circle inside, followed by a question mark '?'."
+    },
+    {
+      "diagram_id": "p51_d2",
+      "bounding_box_norm": [
+        664,
+        93,
+        723,
+        408
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Answer Figures for Ex. 1 labeled (a), (b), (c), (d): (a) Triangle containing a circle inside; (b) Square containing a triangle inside; (c) Square containing a triangle inside; (d) Square containing a circle inside."
+    },
+    {
+      "diagram_id": "p51_d3",
+      "bounding_box_norm": [
+        782,
+        271,
+        836,
+        347
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Diagram in the solution of Ex. 1 showing a square containing a circle inside."
+    },
+    {
+      "diagram_id": "p51_d4",
+      "bounding_box_norm": [
+        405,
+        547,
+        458,
+        863
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 2",
+      "diagram_type": "illustration",
+      "visual_description": "Four English alphabet letters enclosed in boxes, labeled (a) T, (b) L, (c) V, (d) W."
+    },
+    {
+      "diagram_id": "p51_d5",
+      "bounding_box_norm": [
+        735,
+        655,
+        840,
+        804
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Clockwise Movement circular diagram displaying angles divided at 45-degree intervals: 0/360°, 45°, 90° Clockwise, 135°, 180°, 225°, 270°, and 315°."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "Complete the second pair by selecting the appropriate alterative.",
+      "options": {
+        "(a)": "Triangle containing circle inside",
+        "(b)": "Square containing triangle inside",
+        "(c)": "Square containing triangle inside",
+        "(d)": "Square containing circle inside"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Clearly, figure I to figure II, the outer figure comes inside, the inner figure comes outside.",
+      "associated_diagram_ids": [
+        "p51_d1",
+        "p51_d2",
+        "p51_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Non-Verbal Reasoning",
+      "question_text": "From amongst the following four figures. Select the one, which is different from others.",
+      "options": {
+        "(a)": "T",
+        "(b)": "L",
+        "(c)": "V",
+        "(d)": "W"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Except W, all other letters are made up of only two straight lines, while letter 'W' is made up of four straight lines.",
+      "associated_diagram_ids": [
+        "p51_d4"
+      ],
+      "math_latex": []
+    }
+  ]
+}

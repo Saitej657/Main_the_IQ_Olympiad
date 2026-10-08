@@ -1,0 +1,433 @@
+{
+  "page_number": 47,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_47.png",
+  "page_type": "questions",
+  "raw_text": "Geometry /77\n\n14. The angles of a triangle are in the ratio of 2 : 3 : 5. Find the angles.\n(a) 45°, 90°, 45°\n(b) 90°, 45°, 45°\n(c) 30°, 96°, 54°\n(d) 36°, 54°, 90°\n\n15. In the given figure, if ∠AOE and ∠PQR, are supplementary angles and ∠a = 40°, then the value of ∠y is\n(a) 60°\n(b) 40°\n(c) 20°\n(d) 80°\n\n16. Find the ∠2 from the figure.\n(a) 75°\n(b) 63°\n(c) 53°\n(d) 43°\n\n17. From the figure, find ∠CBE.\n(a) 60°\n(b) 45°\n(c) 20°\n(d) 30°\n\n18. The given diagram is in the shape of a semi-circle. Which of the following options shows a right angle?\n(a) ∠BOE\n(b) ∠BOA\n(c) ∠AOE\n(d) ∠BOD\n\n19. Given ∠ABC = 60°. If we divide it into five equal angles, then measure of each angle would be\n(a) 20°\n(b) 15°\n(c) 12°\n(d) 7.5°\n\n20. Find x from the figure.\n(a) 45°\n(b) 60°\n(c) 30°\n(d) 90°\n\n21. A quadrilateral with all sides equal and all angles equal is called a\n(a) square\n(b) rhombus\n(c) rectangle\n(d) trapezium\n\n22. In quadrilateral ABCD, three angles are ∠A = 110°, ∠B = 85° and ∠C = 95°. Find the angle ∠D.\n(a) 60°\n(b) 70°\n(c) 80°\n(d) 90°\n\n23. Angles of a quadrilateral are in the ratio 3 : 4 : 4 : 7. Find the smallest angle.\n(a) 80°\n(b) 140°\n(c) 20°\n(d) 60°\n\n24. A line segment joining any two points on a circle is called a\n(a) radius\n(b) chord\n(c) sector\n(d) segment\n\n25. The distance from the centre of a circle to any point on the circle is called the\n(a) diameter\n(b) chord\n(c) radius\n(d) arc\n\nRMS PYQs\n\n26. Each equal part of a circle is called RMS 2024\n(a) semi-circle\n(b) diameter\n(c) chord\n(d) major segment\n\n27. The type of the triangle ABC with AB = BC and angle B = 90° is a/an RMS 2024\n(a) isosceles triangle\n(b) right-angled triangle\n(c) isosceles right-angled triangle\n(d) obtuse angled triangle\n\n28. A region in the interior of a circle is enclosed by an arc on one side and pair of radii on the other side is called RMS 2024\n(a) sector\n(b) segment\n(c) chord\n(d) diameter\n\n29. The sum of all the angles of a quadrilateral is. RMS 2023\n(a) 360°\n(b) 180°\n(c) 90°\n(d) 120°\n\n30. Which of the following measures of three angles can be those of a triangle? RMS 2021\n(a) 30°, 69°, 71°\n(b) 52°, 69°, 79°\n(c) 32°, 69°, 79°\n(d) 132°, 169°, 59°\n\n31. How many lines can be drawn through two points? RMS 2021\n(a) 1\n(b) 2\n(c) 3\n(d) Not possible",
+  "math_latex": [
+    "2 : 3 : 5",
+    "45^\\circ, 90^\\circ, 45^\\circ",
+    "90^\\circ, 45^\\circ, 45^\\circ",
+    "30^\\circ, 96^\\circ, 54^\\circ",
+    "36^\\circ, 54^\\circ, 90^\\circ",
+    "\\angle AOE",
+    "\\angle PQR",
+    "\\angle a = 40^\\circ",
+    "\\angle y",
+    "\\angle 2",
+    "63^\\circ",
+    "\\angle CBE",
+    "\\angle BOE",
+    "\\angle BOA",
+    "\\angle AOE",
+    "\\angle BOD",
+    "\\angle ABC = 60^\\circ",
+    "x",
+    "\\angle A = 110^\\circ",
+    "\\angle B = 85^\\circ",
+    "\\angle C = 95^\\circ",
+    "\\angle D",
+    "3 : 4 : 4 : 7",
+    "AB = BC",
+    "B = 90^\\circ",
+    "360^\\circ",
+    "180^\\circ",
+    "90^\\circ",
+    "120^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p47_d1",
+      "bounding_box_norm": [
+        200,
+        170,
+        275,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "geometry",
+      "visual_description": "Two angle diagrams: On the left, point O on a line segment AC with rays OF and OE forming angles ∠a (between AO and OF) and 3y (between OF and OE). On the right, an angle ∠PQR with rays QP and QR showing angle measure 4y."
+    },
+    {
+      "diagram_id": "p47_d2",
+      "bounding_box_norm": [
+        315,
+        240,
+        400,
+        390
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "geometry",
+      "visual_description": "Two horizontal parallel lines intersected by a transversal line. An upper exterior angle is labeled 63°, and an interior angle on the left of the transversal is labeled ∠2."
+    },
+    {
+      "diagram_id": "p47_d3",
+      "bounding_box_norm": [
+        440,
+        210,
+        510,
+        400
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "geometry",
+      "visual_description": "A straight line ABC with rays BD and BE extending from B. Angle ∠ABD is labeled 60°, and angle ∠DBE is labeled 60°."
+    },
+    {
+      "diagram_id": "p47_d4",
+      "bounding_box_norm": [
+        570,
+        180,
+        675,
+        420
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "geometry",
+      "visual_description": "A semi-circle with diameter AE and center O. Points B, C, D are on the arc dividing the semi-circle into four equal sectors with central angles ∠AOB = 45°, ∠BOC = 45°, ∠COD = 45°, and ∠DOE = 45°."
+    },
+    {
+      "diagram_id": "p47_d5",
+      "bounding_box_norm": [
+        770,
+        220,
+        840,
+        385
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "geometry",
+      "visual_description": "A straight horizontal line with three adjacent angles meeting at a single vertex: left angle is (x + 15)°, middle angle is 45°, and right angle is (x + 30)°."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "14",
+      "section_or_subject": "Geometry",
+      "question_text": "The angles of a triangle are in the ratio of $2 : 3 : 5$. Find the angles.",
+      "options": {
+        "a": "(a) $45^\\circ, 90^\\circ, 45^\\circ$",
+        "b": "(b) $90^\\circ, 45^\\circ, 45^\\circ$",
+        "c": "(c) $30^\\circ, 96^\\circ, 54^\\circ$",
+        "d": "(d) $36^\\circ, 54^\\circ, 90^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 : 3 : 5",
+        "45^\\circ, 90^\\circ, 45^\\circ",
+        "90^\\circ, 45^\\circ, 45^\\circ",
+        "30^\\circ, 96^\\circ, 54^\\circ",
+        "36^\\circ, 54^\\circ, 90^\\circ"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Geometry",
+      "question_text": "In the given figure, if $\\angle AOE$ and $\\angle PQR$, are supplementary angles and $\\angle a = 40^\\circ$, then the value of $\\angle y$ is",
+      "options": {
+        "a": "(a) $60^\\circ$",
+        "b": "(b) $40^\\circ$",
+        "c": "(c) $20^\\circ$",
+        "d": "(d) $80^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p47_d1"
+      ],
+      "math_latex": [
+        "\\angle AOE",
+        "\\angle PQR",
+        "\\angle a = 40^\\circ",
+        "\\angle y"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Geometry",
+      "question_text": "Find the $\\angle 2$ from the figure.",
+      "options": {
+        "a": "(a) $75^\\circ$",
+        "b": "(b) $63^\\circ$",
+        "c": "(c) $53^\\circ$",
+        "d": "(d) $43^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p47_d2"
+      ],
+      "math_latex": [
+        "\\angle 2"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Geometry",
+      "question_text": "From the figure, find $\\angle CBE$.",
+      "options": {
+        "a": "(a) $60^\\circ$",
+        "b": "(b) $45^\\circ$",
+        "c": "(c) $20^\\circ$",
+        "d": "(d) $30^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p47_d3"
+      ],
+      "math_latex": [
+        "\\angle CBE"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Geometry",
+      "question_text": "The given diagram is in the shape of a semi-circle. Which of the following options shows a right angle?",
+      "options": {
+        "a": "(a) $\\angle BOE$",
+        "b": "(b) $\\angle BOA$",
+        "c": "(c) $\\angle AOE$",
+        "d": "(d) $\\angle BOD$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p47_d4"
+      ],
+      "math_latex": [
+        "\\angle BOE",
+        "\\angle BOA",
+        "\\angle AOE",
+        "\\angle BOD"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Geometry",
+      "question_text": "Given $\\angle ABC = 60^\\circ$. If we divide it into five equal angles, then measure of each angle would be",
+      "options": {
+        "a": "(a) $20^\\circ$",
+        "b": "(b) $15^\\circ$",
+        "c": "(c) $12^\\circ$",
+        "d": "(d) $7.5^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\angle ABC = 60^\\circ"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Geometry",
+      "question_text": "Find $x$ from the figure.",
+      "options": {
+        "a": "(a) $45^\\circ$",
+        "b": "(b) $60^\\circ$",
+        "c": "(c) $30^\\circ$",
+        "d": "(d) $90^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p47_d5"
+      ],
+      "math_latex": [
+        "x"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Geometry",
+      "question_text": "A quadrilateral with all sides equal and all angles equal is called a",
+      "options": {
+        "a": "(a) square",
+        "b": "(b) rhombus",
+        "c": "(c) rectangle",
+        "d": "(d) trapezium"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Geometry",
+      "question_text": "In quadrilateral $ABCD$, three angles are $\\angle A = 110^\\circ$, $\\angle B = 85^\\circ$ and $\\angle C = 95^\\circ$. Find the angle $\\angle D$.",
+      "options": {
+        "a": "(a) $60^\\circ$",
+        "b": "(b) $70^\\circ$",
+        "c": "(c) $80^\\circ$",
+        "d": "(d) $90^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "ABCD",
+        "\\angle A = 110^\\circ",
+        "\\angle B = 85^\\circ",
+        "\\angle C = 95^\\circ",
+        "\\angle D"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Geometry",
+      "question_text": "Angles of a quadrilateral are in the ratio $3 : 4 : 4 : 7$. Find the smallest angle.",
+      "options": {
+        "a": "(a) $80^\\circ$",
+        "b": "(b) $140^\\circ$",
+        "c": "(c) $20^\\circ$",
+        "d": "(d) $60^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 4 : 4 : 7"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Geometry",
+      "question_text": "A line segment joining any two points on a circle is called a",
+      "options": {
+        "a": "(a) radius",
+        "b": "(b) chord",
+        "c": "(c) sector",
+        "d": "(d) segment"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Geometry",
+      "question_text": "The distance from the centre of a circle to any point on the circle is called the",
+      "options": {
+        "a": "(a) diameter",
+        "b": "(b) chord",
+        "c": "(c) radius",
+        "d": "(d) arc"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Each equal part of a circle is called",
+      "options": {
+        "a": "(a) semi-circle",
+        "b": "(b) diameter",
+        "c": "(c) chord",
+        "d": "(d) major segment"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "The type of the triangle $ABC$ with $AB = BC$ and angle $B = 90^\\circ$ is a/an",
+      "options": {
+        "a": "(a) isosceles triangle",
+        "b": "(b) right-angled triangle",
+        "c": "(c) isosceles right-angled triangle",
+        "d": "(d) obtuse angled triangle"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "ABC",
+        "AB = BC",
+        "B = 90^\\circ"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "A region in the interior of a circle is enclosed by an arc on one side and pair of radii on the other side is called",
+      "options": {
+        "a": "(a) sector",
+        "b": "(b) segment",
+        "c": "(c) chord",
+        "d": "(d) diameter"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "The sum of all the angles of a quadrilateral is.",
+      "options": {
+        "a": "(a) $360^\\circ$",
+        "b": "(b) $180^\\circ$",
+        "c": "(c) $90^\\circ$",
+        "d": "(d) $120^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "360^\\circ",
+        "180^\\circ",
+        "90^\\circ",
+        "120^\\circ"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Which of the following measures of three angles can be those of a triangle?",
+      "options": {
+        "a": "(a) $30^\\circ, 69^\\circ, 71^\\circ$",
+        "b": "(b) $52^\\circ, 69^\\circ, 79^\\circ$",
+        "c": "(c) $32^\\circ, 69^\\circ, 79^\\circ$",
+        "d": "(d) $132^\\circ, 169^\\circ, 59^\\circ$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "30^\\circ, 69^\\circ, 71^\\circ",
+        "52^\\circ, 69^\\circ, 79^\\circ",
+        "32^\\circ, 69^\\circ, 79^\\circ",
+        "132^\\circ, 169^\\circ, 59^\\circ"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "How many lines can be drawn through two points?",
+      "options": {
+        "a": "(a) 1",
+        "b": "(b) 2",
+        "c": "(c) 3",
+        "d": "(d) Not possible"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

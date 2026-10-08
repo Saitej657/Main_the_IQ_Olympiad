@@ -1,0 +1,205 @@
+{
+  "page_number": 54,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_54.png",
+  "page_type": "mixed",
+  "raw_text": "Non-Verbal Reasoning / 99\n\nPaper Folding and Cutting\n\nPaper folding and paper cutting problems are based on a piece of paper, which is folded along a dotted line or folded and cut (or punched) in a particular manner.\n\nEx. 11 Select the option that depicts now the given transparent sheet of paper would appear, if it is folded at the dotted line.\nQuestion Figures Answer Figures\nX Y (a) (b) (c) (d)\n\nSol. (d) After unfolding the last fold, the transparent sheet will look like the figure given in option (d).\n\nEx. 12 From the given option figures, select the pattern that will be the result, when a paper is folded and cut in the way shown below.\nQuestion Figures\nW X Y Z\nAnswer Figures\n(a) (b) (c) (d)\n\nSol. (d) After unfolding the last fold, the transparent sheet will look like the figure given in option (d).\n\nFigure Matrix\n\nRepresentation of figures/elements following a certain rule or pattern, either row-wise or clock-wise in matrix from is known as figure matrix.\nQuestion based on figure matrix generally have either a 2 × 2 or a 3 × 3 matrix. Each cell of this matrix contains a figure and there is a common pattern across each of the rows or columns.\n\nEx. 13 Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\nSol. (d) In each row moving from left to right, the second figure is obtained by removing the outer most element of the first figure and the third figure is obtained by removing the outer most element of the second figure.\n\nCounting of Figures\n\nCounting of figures is simply the identification of different geometrical figures from a complex one. In these problems, a candidate has to count the geometrical figures in a given complex figure. For this, the shapes of all geometrical figures like triangles, squares, circles etc., must be clear in mind.\n\nEx. 14 How many circles are there in the figure given below?\n(a) 4 (b) 8 (c) 9 (d) 10\n\nSol. (b) Counting the figure,\n1 2 3 4\n5 6\n7\n8\n\nClearly, total number of circles = 8",
+  "math_latex": [
+    "2 \\times 2",
+    "3 \\times 3"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p54_d1",
+      "bounding_box_norm": [
+        240,
+        78,
+        298,
+        480
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 11",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures X and Y showing a circle with dots and a curved arrow indicating folding along the vertical axis, followed by Answer Figures (a), (b), (c), (d) showing various arrangements of dots in circles."
+    },
+    {
+      "diagram_id": "p54_d2",
+      "bounding_box_norm": [
+        330,
+        230,
+        380,
+        360
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 11",
+      "diagram_type": "illustration",
+      "visual_description": "Solution illustration showing the step-by-step unfolding of the circular paper back into the full layout with 4 dots."
+    },
+    {
+      "diagram_id": "p54_d3",
+      "bounding_box_norm": [
+        450,
+        78,
+        510,
+        390
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 12",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures W, X, Y, Z depicting paper folding steps and punching a hole in a quadrant."
+    },
+    {
+      "diagram_id": "p54_d4",
+      "bounding_box_norm": [
+        535,
+        78,
+        595,
+        410
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 12",
+      "diagram_type": "illustration",
+      "visual_description": "Answer Figures (a), (b), (c), (d) showing four circular layouts with different punched circle positions."
+    },
+    {
+      "diagram_id": "p54_d5",
+      "bounding_box_norm": [
+        635,
+        175,
+        685,
+        410
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 12",
+      "diagram_type": "illustration",
+      "visual_description": "Solution illustration displaying step-by-step unfolding of the square with four punched dots in the grid."
+    },
+    {
+      "diagram_id": "p54_d6",
+      "bounding_box_norm": [
+        95,
+        548,
+        235,
+        735
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 13",
+      "diagram_type": "grid",
+      "visual_description": "A 3x3 matrix grid:\nRow 1: Square with diagonals inside square with outer frame -> Square with diagonals -> Cross\nRow 2: Circle inside square with cross -> Circle with cross -> Cross\nRow 3: Triangle inside square -> Triangle -> ?"
+    },
+    {
+      "diagram_id": "p54_d7",
+      "bounding_box_norm": [
+        260,
+        550,
+        310,
+        790
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 13",
+      "diagram_type": "illustration",
+      "visual_description": "Answer Figures (a) horizontal line, (b) cross, (c) asterisk-like cross with vertical line, (d) empty circle."
+    },
+    {
+      "diagram_id": "p54_d8",
+      "bounding_box_norm": [
+        550,
+        690,
+        655,
+        825
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 14",
+      "diagram_type": "geometry",
+      "visual_description": "A pyramid-like structure of overlapping circles: 4 in top row, 2 in second row, 1 in third row, 1 at the bottom."
+    },
+    {
+      "diagram_id": "p54_d9",
+      "bounding_box_norm": [
+        695,
+        680,
+        825,
+        820
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 14",
+      "diagram_type": "geometry",
+      "visual_description": "Solution figure with circles labeled 1, 2, 3, 4 in top row, 5, 6 in second row, 7 in third row, and 8 in the bottom row."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 11",
+      "section_or_subject": "Paper Folding and Cutting",
+      "question_text": "Select the option that depicts now the given transparent sheet of paper would appear, if it is folded at the dotted line.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) After unfolding the last fold, the transparent sheet will look like the figure given in option (d).",
+      "associated_diagram_ids": [
+        "p54_d1",
+        "p54_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 12",
+      "section_or_subject": "Paper Folding and Cutting",
+      "question_text": "From the given option figures, select the pattern that will be the result, when a paper is folded and cut in the way shown below.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) After unfolding the last fold, the transparent sheet will look like the figure given in option (d).",
+      "associated_diagram_ids": [
+        "p54_d3",
+        "p54_d4",
+        "p54_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 13",
+      "section_or_subject": "Figure Matrix",
+      "question_text": "Complete the missing figure in the 3x3 matrix marked with '?'",
+      "options": {
+        "(a)": "Horizontal line (-)",
+        "(b)": "Cross (X)",
+        "(c)": "Cross with vertical line",
+        "(d)": "Circle (O)"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) In each row moving from left to right, the second figure is obtained by removing the outer most element of the first figure and the third figure is obtained by removing the outer most element of the second figure.",
+      "associated_diagram_ids": [
+        "p54_d6",
+        "p54_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 14",
+      "section_or_subject": "Counting of Figures",
+      "question_text": "How many circles are there in the figure given below?",
+      "options": {
+        "(a)": "4",
+        "(b)": "8",
+        "(c)": "9",
+        "(d)": "10"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Counting the figure, total number of circles = 8",
+      "associated_diagram_ids": [
+        "p54_d8",
+        "p54_d9"
+      ],
+      "math_latex": []
+    }
+  ]
+}

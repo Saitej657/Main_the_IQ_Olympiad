@@ -1,0 +1,578 @@
+{
+  "page_number": 28,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_28.png",
+  "page_type": "questions",
+  "raw_text": "Pattern Completion 11\n\n65. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2008\n\n66. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2007\n\n67. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2007\n\n68. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2005\n\n69. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2004\n\n70. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2004\n\n71. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2003\n\n72. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2003\n\n73. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2002\n\n74. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2001\n\n75. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2001\n\n76. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2000\n\nCorrect Options\n1. (d) 2. (d) 3. (a) 4. (b) 5. (d) 6. (b) 7. (d) 8. (d) 9. (b) 10. (c)\n11. (d) 12. (a) 13. (d) 14. (a) 15. (a) 16. (c) 17. (a) 18. (b) 19. (b) 20. (c)\n21. (a) 22. (a) 23. (d) 24. (b) 25. (d) 26. (b) 27. (b) 28. (c) 29. (a) 30. (b)\n31. (d) 32. (d) 33. (a) 34. (d) 35. (c) 36. (d) 37. (c) 38. (a) 39. (d) 40. (d)\n41. (d) 42. (d) 43. (b) 44. (c) 45. (d) 46. (a) 47. (c) 48. (c) 49. (a) 50. (b)\n51. (a) 52. (b) 53. (d) 54. (c) 55. (d) 56. (d) 57. (b) 58. (d) 59. (a) 60. (a)\n61. (c) 62. (b) 63. (a) 64. (d) 65. (a) 66. (a) 67. (a) 68. (a) 69. (a) 70. (b)\n71. (b) 72. (b) 73. (c) 74. (b) 75. (b) 76. (a)",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans.",
+        "Q.No.",
+        "Ans."
+      ],
+      "rows": [
+        [
+          "1.",
+          "(d)",
+          "2.",
+          "(d)",
+          "3.",
+          "(a)",
+          "4.",
+          "(b)",
+          "5.",
+          "(d)",
+          "6.",
+          "(b)",
+          "7.",
+          "(d)",
+          "8.",
+          "(d)",
+          "9.",
+          "(b)",
+          "10.",
+          "(c)"
+        ],
+        [
+          "11.",
+          "(d)",
+          "12.",
+          "(a)",
+          "13.",
+          "(d)",
+          "14.",
+          "(a)",
+          "15.",
+          "(a)",
+          "16.",
+          "(c)",
+          "17.",
+          "(a)",
+          "18.",
+          "(b)",
+          "19.",
+          "(b)",
+          "20.",
+          "(c)"
+        ],
+        [
+          "21.",
+          "(a)",
+          "22.",
+          "(a)",
+          "23.",
+          "(d)",
+          "24.",
+          "(b)",
+          "25.",
+          "(d)",
+          "26.",
+          "(b)",
+          "27.",
+          "(b)",
+          "28.",
+          "(c)",
+          "29.",
+          "(a)",
+          "30.",
+          "(b)"
+        ],
+        [
+          "31.",
+          "(d)",
+          "32.",
+          "(d)",
+          "33.",
+          "(a)",
+          "34.",
+          "(d)",
+          "35.",
+          "(c)",
+          "36.",
+          "(d)",
+          "37.",
+          "(c)",
+          "38.",
+          "(a)",
+          "39.",
+          "(d)",
+          "40.",
+          "(d)"
+        ],
+        [
+          "41.",
+          "(d)",
+          "42.",
+          "(d)",
+          "43.",
+          "(b)",
+          "44.",
+          "(c)",
+          "45.",
+          "(d)",
+          "46.",
+          "(a)",
+          "47.",
+          "(c)",
+          "48.",
+          "(c)",
+          "49.",
+          "(a)",
+          "50.",
+          "(b)"
+        ],
+        [
+          "51.",
+          "(a)",
+          "52.",
+          "(b)",
+          "53.",
+          "(d)",
+          "54.",
+          "(c)",
+          "55.",
+          "(d)",
+          "56.",
+          "(d)",
+          "57.",
+          "(b)",
+          "58.",
+          "(d)",
+          "59.",
+          "(a)",
+          "60.",
+          "(a)"
+        ],
+        [
+          "61.",
+          "(c)",
+          "62.",
+          "(b)",
+          "63.",
+          "(a)",
+          "64.",
+          "(d)",
+          "65.",
+          "(a)",
+          "66.",
+          "(a)",
+          "67.",
+          "(a)",
+          "68.",
+          "(a)",
+          "69.",
+          "(a)",
+          "70.",
+          "(b)"
+        ],
+        [
+          "71.",
+          "(b)",
+          "72.",
+          "(b)",
+          "73.",
+          "(c)",
+          "74.",
+          "(b)",
+          "75.",
+          "(b)",
+          "76.",
+          "(a)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 1. | (d) | 2. | (d) | 3. | (a) | 4. | (b) | 5. | (d) | 6. | (b) | 7. | (d) | 8. | (d) | 9. | (b) | 10. | (c) |\n| 11. | (d) | 12. | (a) | 13. | (d) | 14. | (a) | 15. | (a) | 16. | (c) | 17. | (a) | 18. | (b) | 19. | (b) | 20. | (c) |\n| 21. | (a) | 22. | (a) | 23. | (d) | 24. | (b) | 25. | (d) | 26. | (b) | 27. | (b) | 28. | (c) | 29. | (a) | 30. | (b) |\n| 31. | (d) | 32. | (d) | 33. | (a) | 34. | (d) | 35. | (c) | 36. | (d) | 37. | (c) | 38. | (a) | 39. | (d) | 40. | (d) |\n| 41. | (d) | 42. | (d) | 43. | (b) | 44. | (c) | 45. | (d) | 46. | (a) | 47. | (c) | 48. | (c) | 49. | (a) | 50. | (b) |\n| 51. | (a) | 52. | (b) | 53. | (d) | 54. | (c) | 55. | (d) | 56. | (d) | 57. | (b) | 58. | (d) | 59. | (a) | 60. | (a) |\n| 61. | (c) | 62. | (b) | 63. | (a) | 64. | (d) | 65. | (a) | 66. | (a) | 67. | (a) | 68. | (a) | 69. | (a) | 70. | (b) |\n| 71. | (b) | 72. | (b) | 73. | (c) | 74. | (b) | 75. | (b) | 76. | (a) | | | | | | | | | | |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p28_d65",
+      "bounding_box_norm": [
+        101,
+        108,
+        161,
+        462
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "65",
+      "diagram_type": "grid",
+      "visual_description": "Pattern completion problem with 2x2 grid containing symbols (dots, crosses, question mark) and four answer options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p28_d66",
+      "bounding_box_norm": [
+        187,
+        108,
+        246,
+        458
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "66",
+      "diagram_type": "grid",
+      "visual_description": "Pattern completion visual grid with geometric curves/lines and four options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p28_d67",
+      "bounding_box_norm": [
+        270,
+        106,
+        329,
+        457
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "67",
+      "diagram_type": "grid",
+      "visual_description": "Square grid with diagonal lines and missing quadrant marked with '?' along with 4 answer options."
+    },
+    {
+      "diagram_id": "p28_d68",
+      "bounding_box_norm": [
+        352,
+        107,
+        416,
+        455
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "68",
+      "diagram_type": "grid",
+      "visual_description": "Square containing triangular segments with '?' in missing bottom-right section, and options (a)-(d)."
+    },
+    {
+      "diagram_id": "p28_d69",
+      "bounding_box_norm": [
+        441,
+        106,
+        501,
+        451
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "69",
+      "diagram_type": "grid",
+      "visual_description": "Pattern matrix showing diagonal line segments with arrows/dots and four multiple-choice options."
+    },
+    {
+      "diagram_id": "p28_d70",
+      "bounding_box_norm": [
+        521,
+        104,
+        584,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "70",
+      "diagram_type": "grid",
+      "visual_description": "Pattern puzzle with curved hooks/lines in quadrants and missing section '?' with options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p28_d71",
+      "bounding_box_norm": [
+        101,
+        577,
+        160,
+        922
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "71",
+      "diagram_type": "grid",
+      "visual_description": "Square pattern completion puzzle with concentric squares and diagonals, missing '?' in bottom-right corner, along with options (a)-(d)."
+    },
+    {
+      "diagram_id": "p28_d72",
+      "bounding_box_norm": [
+        187,
+        576,
+        245,
+        917
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "72",
+      "diagram_type": "grid",
+      "visual_description": "3x3 symbol matrix with circle with cross, square with X, circle, triangle, and '?' in bottom right corner; options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p28_d73",
+      "bounding_box_norm": [
+        267,
+        576,
+        328,
+        924
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "73",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid containing symbols (+, x) with '?' in missing spot, and four options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p28_d74",
+      "bounding_box_norm": [
+        351,
+        575,
+        414,
+        923
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "74",
+      "diagram_type": "grid",
+      "visual_description": "Pattern matrix with intersecting diagonals and missing section '?' with four options."
+    },
+    {
+      "diagram_id": "p28_d75",
+      "bounding_box_norm": [
+        435,
+        573,
+        498,
+        921
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "75",
+      "diagram_type": "grid",
+      "visual_description": "Pattern puzzle with W-shaped diagonal lines and options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p28_d76",
+      "bounding_box_norm": [
+        522,
+        571,
+        582,
+        922
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "76",
+      "diagram_type": "grid",
+      "visual_description": "Circular dot pattern in square box with missing '?' quarter, and four answer options (a), (b), (c), (d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "65",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d65"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "66",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d66"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "67",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d67"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "68",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d68"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "69",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d69"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "70",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d70"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "71",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d71"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "72",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d72"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "73",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d73"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "74",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d74"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "75",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d75"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "76",
+      "section_or_subject": "Pattern Completion",
+      "question_text": "Select the correct figure from the answer figures that completes the pattern in the question figure.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p28_d76"
+      ],
+      "math_latex": []
+    }
+  ]
+}

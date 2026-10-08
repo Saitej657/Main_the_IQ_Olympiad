@@ -1,0 +1,426 @@
+{
+  "page_number": 6,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_6.png",
+  "page_type": "questions",
+  "raw_text": "Exam Style MCQs\n\n1. Which one of the following interchange of signs would make the given equation correct?\n5 + 3 × 8 - 12 ÷ 4 = 3\n(a) + and - (b) - and ÷ (c) + and × (d) + and ÷\n\n2. If '+' means '÷', '÷' means '-', '-' means '×' and '×' means '+', then 12 + 6 ÷ 3 - 2 × 8 = ?\n(a) -2 (b) 4 (c) 2 (d) 8\n\n3. If '-' denotes addition, '+' denotes subtraction, '×' denotes division and '÷' denotes multiplication, then 7 - 10 × 5 ÷ 6 + 4 = ?\n(a) 3 (b) 12 (c) 15 (d) 9\n\n4. If '+' means '÷', '-' means '+', '×' means '-' and '÷' means '×', then what is the value of 24 ÷ 12 - 18 + 9 = ?\n(a) -25 (b) 0.72 (c) 15.30 (d) 290\n\n5. If '÷' means addition and '×' means subtraction, then (15 × 9) ÷ (12 × 4) × (4 + 4) is equal to\n(a) 96 (b) 6 (c) 3/128 (d) 143/8\n\n6. If '+' denotes '÷', '-' denotes '×', '×' denotes '-' and '÷' denotes '+', then 35 + 7 - 5 ÷ 5 × 6 = ?\n(a) 36 (b) 24 (c) 20 (d) 14\n\n7. If A means '+', B means '-', C means '×' and D means '÷', then 18 C 14 A 6 B 16 D 4 = ?\n(a) 254 (b) 238 (c) 188 (d) 258\n\n8. If '+' means 'divide', '×' means 'subtract', '÷' means 'multiply' and '-' means 'plus', then find the value of the following expressions.\n15 + 3 - 6 ÷ 5 × 4 = ?\n(a) 31 (b) 38 (c) 37 (d) 35\n\n9. If S means '-', Q means '×', R means '÷' and P means '+', then 1 P 45 R 2 Q 2 S 4 = ?\n(a) 40 (b) 42 (c) 36 (d) 46\n\n10. If '×' stands for '+', '÷' stands for '-', '-' stands for '×' and '+' stands for '÷', then find the value of following equation.\n54 ÷ 16 - 3 × 6 + 2 = ?\n(a) 9 (b) 12 (c) 8 (d) 15\n\n11. If '×' means '-', '÷' means '+', '+' means '×' and '-' means '÷', then 275 - 5 × 10 + 6 ÷ 14 is equal to\n(a) 13 (b) 14 (c) 9 (d) 17\n\n12. If A = '+', B = '-', C = '×' and D = '÷', then 5 C 5 D 5 A 5 B 5 = ?\n(a) 0 (b) 5 (c) 10 (d) 15\n\n13. If '÷' means '-', '-' means '×', '×' means '+' and '+' means '÷', then 20 × 60 ÷ 40 - 20 + 10 = ?\n(a) 80 (b) 60 (c) 40 (d) 0\n\n14. If '+' means '÷', '÷' means '-', '-' means '×' and '×' means '+', then value of 12 + 3 ÷ 1 - 5 × 2 is\n(a) 5 (b) -3 (c) 1 (d) -1\n\n15. If 'Q' means add, 'J' means 'multiply', T means 'subtract' and K means 'divide', then 45 K 5 Q 18 J 4 T 7 = ?\n(a) 78 (b) 74 (c) 67 (d) 53\n\n16. If A means '-', B means '+', C means '×' and D means '÷', then 32 D 4 B 7 C 2 A 6 = ?\n(a) 18 (b) 24 (c) 36 (d) 16\n\n17. If '×' means subtraction, '+' means multiplication and '-' means addition, then find the value of following equation.\n12 + (3 × 1) + 4 - 1 = ?\n(a) 98 (b) 75 (c) 85 (d) 97\n\n18. If 'P' means '+', 'Q' means '×', 'R' means '÷' and 'S' means '-', then\n44 Q 9 R 12 S 6 Q 4 P 16 = ?\n(a) 36 (b) 124 (c) 25 (d) 112\n\n19. If '#' means '+', '@' means '×', '&' means '÷' and '$' means '-', the 400 & 5 @ 3 $ 20 # 5 = ?\n(a) 278 (b) 225 (c) 372 (d) 218\n\n20. If A means '-', B means '÷', C means '+' and D means '×', then 15 B 3 C 24 A 12 D 2 = ?\n(a) 3 (b) 5 (c) 7 (d) 9\n\n21. Which of the following interchanges of sings and numbers will make the equation correct?\n4 + 5 × 2 = 13\n(a) × and +, 5 and 2 (b) + and ×, 4 and 2\n(c) + and ×, 4 and 5 (d) None of these\n\nDirections (Q. Nos. 22 and 23) Study the following information carefully and answer the given questions.\nIf '+' is coded as 'π', '×' is coded as '≠', '÷' is coded as '$' and '-' is coded as 'Δ', then what is the value of the following?\n\n22. 2 ≠ 7 Δ 4\n(a) 9 (b) 3 (c) 13 (d) 10\n\n23. 72 π 27 Δ 99\n(a) 65 (b) 52 (c) 47 (d) 0",
+  "math_latex": [
+    "5 + 3 \\times 8 - 12 \\div 4 = 3",
+    "12 + 6 \\div 3 - 2 \\times 8 = ?",
+    "7 - 10 \\times 5 \\div 6 + 4 = ?",
+    "24 \\div 12 - 18 + 9 = ?",
+    "(15 \\times 9) \\div (12 \\times 4) \\times (4 + 4)",
+    "35 + 7 - 5 \\div 5 \\times 6 = ?",
+    "18 \\text{ C } 14 \\text{ A } 6 \\text{ B } 16 \\text{ D } 4 = ?",
+    "15 + 3 - 6 \\div 5 \\times 4 = ?",
+    "1 \\text{ P } 45 \\text{ R } 2 \\text{ Q } 2 \\text{ S } 4 = ?",
+    "54 \\div 16 - 3 \\times 6 + 2 = ?",
+    "275 - 5 \\times 10 + 6 \\div 14",
+    "5 \\text{ C } 5 \\text{ D } 5 \\text{ A } 5 \\text{ B } 5 = ?",
+    "20 \\times 60 \\div 40 - 20 + 10 = ?",
+    "12 + 3 \\div 1 - 5 \\times 2",
+    "45 \\text{ K } 5 \\text{ Q } 18 \\text{ J } 4 \\text{ T } 7 = ?",
+    "32 \\text{ D } 4 \\text{ B } 7 \\text{ C } 2 \\text{ A } 6 = ?",
+    "12 + (3 \\times 1) + 4 - 1 = ?",
+    "44 \\text{ Q } 9 \\text{ R } 12 \\text{ S } 6 \\text{ Q } 4 \\text{ P } 16 = ?",
+    "400 \\ \\& \\ 5 \\ @ \\ 3 \\ \\$ \\ 20 \\ \\# \\ 5 = ?",
+    "15 \\text{ B } 3 \\text{ C } 24 \\text{ A } 12 \\text{ D } 2 = ?",
+    "4 + 5 \\times 2 = 13",
+    "2 \\neq 7 \\Delta 4",
+    "72 \\pi 27 \\Delta 99"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "Which one of the following interchange of signs would make the given equation correct?\n$$5 + 3 \\times 8 - 12 \\div 4 = 3$$",
+      "options": {
+        "a": "+ and -",
+        "b": "- and ÷",
+        "c": "+ and ×",
+        "d": "+ and ÷"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 + 3 \\times 8 - 12 \\div 4 = 3"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "If '+' means '÷', '÷' means '-', '-' means '×' and '×' means '+', then $$12 + 6 \\div 3 - 2 \\times 8 = ?$$",
+      "options": {
+        "a": "-2",
+        "b": "4",
+        "c": "2",
+        "d": "8"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 + 6 \\div 3 - 2 \\times 8 = ?"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "If '-' denotes addition, '+' denotes subtraction, '×' denotes division and '÷' denotes multiplication, then $$7 - 10 \\times 5 \\div 6 + 4 = ?$$",
+      "options": {
+        "a": "3",
+        "b": "12",
+        "c": "15",
+        "d": "9"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "7 - 10 \\times 5 \\div 6 + 4 = ?"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "If '+' means '÷', '-' means '+', '×' means '-' and '÷' means '×', then what is the value of $$24 \\div 12 - 18 + 9 = ?$$",
+      "options": {
+        "a": "-25",
+        "b": "0.72",
+        "c": "15.30",
+        "d": "290"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24 \\div 12 - 18 + 9 = ?"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "If '÷' means addition and '×' means subtraction, then $$(15 \\times 9) \\div (12 \\times 4) \\times (4 + 4)$$ is equal to",
+      "options": {
+        "a": "96",
+        "b": "6",
+        "c": "3/128",
+        "d": "143/8"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(15 \\times 9) \\div (12 \\times 4) \\times (4 + 4)"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "If '+' denotes '÷', '-' denotes '×', '×' denotes '-' and '÷' denotes '+', then $$35 + 7 - 5 \\div 5 \\times 6 = ?$$",
+      "options": {
+        "a": "36",
+        "b": "24",
+        "c": "20",
+        "d": "14"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "35 + 7 - 5 \\div 5 \\times 6 = ?"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "If A means '+', B means '-', C means '×' and D means '÷', then $$18 \\text{ C } 14 \\text{ A } 6 \\text{ B } 16 \\text{ D } 4 = ?$$",
+      "options": {
+        "a": "254",
+        "b": "238",
+        "c": "188",
+        "d": "258"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "18 \\text{ C } 14 \\text{ A } 6 \\text{ B } 16 \\text{ D } 4 = ?"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "If '+' means 'divide', '×' means 'subtract', '÷' means 'multiply' and '-' means 'plus', then find the value of the following expressions.\n$$15 + 3 - 6 \\div 5 \\times 4 = ?$$",
+      "options": {
+        "a": "31",
+        "b": "38",
+        "c": "37",
+        "d": "35"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 + 3 - 6 \\div 5 \\times 4 = ?"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "If S means '-', Q means '×', R means '÷' and P means '+', then $$1 \\text{ P } 45 \\text{ R } 2 \\text{ Q } 2 \\text{ S } 4 = ?$$",
+      "options": {
+        "a": "40",
+        "b": "42",
+        "c": "36",
+        "d": "46"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 \\text{ P } 45 \\text{ R } 2 \\text{ Q } 2 \\text{ S } 4 = ?"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "If '×' stands for '+', '÷' stands for '-', '-' stands for '×' and '+' stands for '÷', then find the value of following equation.\n$$54 \\div 16 - 3 \\times 6 + 2 = ?$$",
+      "options": {
+        "a": "9",
+        "b": "12",
+        "c": "8",
+        "d": "15"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "54 \\div 16 - 3 \\times 6 + 2 = ?"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "If '×' means '-', '÷' means '+', '+' means '×' and '-' means '÷', then $$275 - 5 \\times 10 + 6 \\div 14$$ is equal to",
+      "options": {
+        "a": "13",
+        "b": "14",
+        "c": "9",
+        "d": "17"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "275 - 5 \\times 10 + 6 \\div 14"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "If A = '+', B = '-', C = '×' and D = '÷', then $$5 \\text{ C } 5 \\text{ D } 5 \\text{ A } 5 \\text{ B } 5 = ?$$",
+      "options": {
+        "a": "0",
+        "b": "5",
+        "c": "10",
+        "d": "15"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\text{ C } 5 \\text{ D } 5 \\text{ A } 5 \\text{ B } 5 = ?"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "If '÷' means '-', '-' means '×', '×' means '+' and '+' means '÷', then $$20 \\times 60 \\div 40 - 20 + 10 = ?$$",
+      "options": {
+        "a": "80",
+        "b": "60",
+        "c": "40",
+        "d": "0"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20 \\times 60 \\div 40 - 20 + 10 = ?"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "If '+' means '÷', '÷' means '-', '-' means '×' and '×' means '+', then value of $$12 + 3 \\div 1 - 5 \\times 2$$ is",
+      "options": {
+        "a": "5",
+        "b": "-3",
+        "c": "1",
+        "d": "-1"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 + 3 \\div 1 - 5 \\times 2"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "If 'Q' means add, 'J' means 'multiply', T means 'subtract' and K means 'divide', then $$45 \\text{ K } 5 \\text{ Q } 18 \\text{ J } 4 \\text{ T } 7 = ?$$",
+      "options": {
+        "a": "78",
+        "b": "74",
+        "c": "67",
+        "d": "53"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45 \\text{ K } 5 \\text{ Q } 18 \\text{ J } 4 \\text{ T } 7 = ?"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "If A means '-', B means '+', C means '×' and D means '÷', then $$32 \\text{ D } 4 \\text{ B } 7 \\text{ C } 2 \\text{ A } 6 = ?$$",
+      "options": {
+        "a": "18",
+        "b": "24",
+        "c": "36",
+        "d": "16"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "32 \\text{ D } 4 \\text{ B } 7 \\text{ C } 2 \\text{ A } 6 = ?"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "If '×' means subtraction, '+' means multiplication and '-' means addition, then find the value of following equation.\n$$12 + (3 \\times 1) + 4 - 1 = ?$$",
+      "options": {
+        "a": "98",
+        "b": "75",
+        "c": "85",
+        "d": "97"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 + (3 \\times 1) + 4 - 1 = ?"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "If 'P' means '+', 'Q' means '×', 'R' means '÷' and 'S' means '-', then\n$$44 \\text{ Q } 9 \\text{ R } 12 \\text{ S } 6 \\text{ Q } 4 \\text{ P } 16 = ?$$",
+      "options": {
+        "a": "36",
+        "b": "124",
+        "c": "25",
+        "d": "112"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "44 \\text{ Q } 9 \\text{ R } 12 \\text{ S } 6 \\text{ Q } 4 \\text{ P } 16 = ?"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "If '#' means '+', '@' means '×', '&' means '÷' and '$' means '-', the $$400 \\ \\& \\ 5 \\ @ \\ 3 \\ \\$ \\ 20 \\ \\# \\ 5 = ?$$",
+      "options": {
+        "a": "278",
+        "b": "225",
+        "c": "372",
+        "d": "218"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "400 \\ \\& \\ 5 \\ @ \\ 3 \\ \\$ \\ 20 \\ \\# \\ 5 = ?"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "If A means '-', B means '÷', C means '+' and D means '×', then $$15 \\text{ B } 3 \\text{ C } 24 \\text{ A } 12 \\text{ D } 2 = ?$$",
+      "options": {
+        "a": "3",
+        "b": "5",
+        "c": "7",
+        "d": "9"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 \\text{ B } 3 \\text{ C } 24 \\text{ A } 12 \\text{ D } 2 = ?"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "Which of the following interchanges of sings and numbers will make the equation correct?\n$$4 + 5 \\times 2 = 13$$",
+      "options": {
+        "a": "× and +, 5 and 2",
+        "b": "+ and ×, 4 and 2",
+        "c": "+ and ×, 4 and 5",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 + 5 \\times 2 = 13"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 22 and 23) Study the following information carefully and answer the given questions.\nIf '+' is coded as 'π', '×' is coded as '≠', '÷' is coded as '$' and '-' is coded as 'Δ', then what is the value of the following?\n\n$$2 \\neq 7 \\Delta 4$$",
+      "options": {
+        "a": "9",
+        "b": "3",
+        "c": "13",
+        "d": "10"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\neq 7 \\Delta 4"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 22 and 23) Study the following information carefully and answer the given questions.\nIf '+' is coded as 'π', '×' is coded as '≠', '÷' is coded as '$' and '-' is coded as 'Δ', then what is the value of the following?\n\n$$72 \\pi 27 \\Delta 99$$",
+      "options": {
+        "a": "65",
+        "b": "52",
+        "c": "47",
+        "d": "0"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "72 \\pi 27 \\Delta 99"
+      ]
+    }
+  ]
+}

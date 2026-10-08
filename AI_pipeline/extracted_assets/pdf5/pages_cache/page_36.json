@@ -1,0 +1,282 @@
+{
+  "page_number": 36,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_36.png",
+  "page_type": "questions",
+  "raw_text": "Figure Series Completion\n19\n\n40. Question Figures\n[Square completion series]\nAnswer Figures\n(a) (b) (c) (d)\n\n41. Question Figures\n[X with S, o, = symbols series]\nAnswer Figures\n(a) (b) (c) (d)\n\n42. Question Figures\n[Vertical lines series]\nAnswer Figures\n(a) (b) (c) (d)\n\n43. Question Figures\n[Diagonal arrows series]\nAnswer Figures\n(a) (b) (c) (d)\n\n44. Question Figures\n[Dots pattern series]\nAnswer Figures\n(a) (b) (c) (d)\n\n45. Question Figures\n[Petal loops series]\nAnswer Figures\n(a) (b) (c) (d)\n\n46. Question Figures\n[Antenna/tree branch series]\nAnswer Figures\n(a) (b) (c) (d)\n\n47. Question Figures\n[Grid pattern filling series]\nAnswer Figures\n(a) (b) (c) (d)\n\n48. Question Figures\n[Circle and stem series]\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p36_d40",
+      "bounding_box_norm": [
+        80,
+        110,
+        150,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "illustration",
+      "visual_description": "Question figures show sequential addition/modification of lines and arrows forming a square frame with a top arrow changing directions. Answer figures (a), (b), (c), (d) show potential completed square forms."
+    },
+    {
+      "diagram_id": "p36_d41",
+      "bounding_box_norm": [
+        160,
+        110,
+        230,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "41",
+      "diagram_type": "illustration",
+      "visual_description": "Question figures show an 'X' symbol inside a box with characters ('S', 'o', '=') rotating through the four triangular sectors of the 'X'. Answer figures show options (a), (b), (c), (d) with different symbol placements."
+    },
+    {
+      "diagram_id": "p36_d42",
+      "bounding_box_norm": [
+        240,
+        110,
+        320,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "42",
+      "diagram_type": "illustration",
+      "visual_description": "Question figures show an increasing number of vertical lines added inside the square frame. Answer figures (a), (b), (c), (d) show varying counts and spacing of vertical lines."
+    },
+    {
+      "diagram_id": "p36_d43",
+      "bounding_box_norm": [
+        330,
+        110,
+        400,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "43",
+      "diagram_type": "illustration",
+      "visual_description": "Question figures show squares with diagonal line segments with arrowheads pointing along diagonals or shifting direction/orientation. Answer figures (a), (b), (c), (d) present different arrow positions."
+    },
+    {
+      "diagram_id": "p36_d44",
+      "bounding_box_norm": [
+        415,
+        110,
+        485,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "44",
+      "diagram_type": "illustration",
+      "visual_description": "Question figures display a sequence of dots (1 center, 2 vertical, 2 horizontal, ?). Answer figures (a), (b), (c), (d) show different arrangements and counts of dots."
+    },
+    {
+      "diagram_id": "p36_d45",
+      "bounding_box_norm": [
+        500,
+        110,
+        570,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "45",
+      "diagram_type": "illustration",
+      "visual_description": "Question figures show flower-like loops/petals added sequentially (1 loop, 2 loops, 3 loops, ?). Answer figures (a), (b), (c), (d) show 4 loops in various rotations/configurations."
+    },
+    {
+      "diagram_id": "p36_d46",
+      "bounding_box_norm": [
+        580,
+        110,
+        650,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "46",
+      "diagram_type": "illustration",
+      "visual_description": "Question figures show a vertical stem with downward angled branches at the top, increasing in number (1, 2, 3 branch pairs). Answer figures (a), (b), (c), (d) show options with varying numbers of branch pairs."
+    },
+    {
+      "diagram_id": "p36_d47",
+      "bounding_box_norm": [
+        660,
+        110,
+        735,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "47",
+      "diagram_type": "illustration",
+      "visual_description": "Question figures show a 2x2 grid where patterns (diagonal hatching, dotted grids) incrementally fill the four quadrants. Answer figures (a), (b), (c), (d) show candidate filled grid patterns."
+    },
+    {
+      "diagram_id": "p36_d48",
+      "bounding_box_norm": [
+        745,
+        110,
+        825,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "48",
+      "diagram_type": "illustration",
+      "visual_description": "Question figures show a central circle with radiating lines ending in small circles, added sequentially at cardinal directions (bottom, left, top, etc.). Answer figures (a), (b), (c), (d) display four-way configurations."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "40",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d40"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d41"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d42"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d43"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d44"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d45"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d46"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d47"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p36_d48"
+      ],
+      "math_latex": []
+    }
+  ]
+}

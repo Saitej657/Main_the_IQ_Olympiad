@@ -1,0 +1,137 @@
+{
+  "page_number": 13,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_13.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 07 Ratio and Proportion (Unitary Method)\n\nRatio\nThe relation between two quantities which shows how much times one quantity is to another i.e., It is a tool to compare two or more quantities of the same nature. The ratio between a and b is represented as a : b.\na : b = a/b -> antecedent -> consequent\ne.g., ratio of 5 h to 8 h = 5 : 8\n\nEquivalent Ratio\nA ratio that expresses the same relationship between two quantities as another ratio, even though the numbers used are different.\ne.g., The ratios 2 : 3 and 4 : 6 are equivalent because both give the same result when simplified.\n\nContinued Ratio\nIf A : B = a : b and B : C = m : n, then\nA : B : C = am : bm : nb.\ne.g., If A : B = 5 : 7 and B : C = 6 : 1, then A : B : C is\nA : B = 5 : 7 and B : C = 6 : 1\nA : B : C = 5 × 6 : 7 × 6 : 1 × 7 = 30 : 42 : 7\n\nEx. 1 Find the ratio in between 20 paise and ₹ 3.\n(a) 2 : 3\n(b) 15 : 1\n(c) 1 : 15\n(d) 3 : 2\nSol. (c) ₹ 3 = 300 paise\n∴ Ratio = 20 / 300 = 1 / 15 ⇒ Ratio = 1 : 15\n\nEx. 2 The ratio between two numbers is 3 : 4. If the consequent is 64, the antecedent is\n(a) 36\n(b) 48\n(c) 36 / 5\n(d) 48 / 7\nSol. (b) Given, the ratio between two numbers is 3 : 4 and the consequent is 64 then, the antecedent = 64 / 4 × 3 = 48\n(∵ In the ratio a : b, a is antecedent and b is consequent.)\n\nEx. 3 If A : B = 3 : 4, B : C = 5 : 6 and C : D = 11 : 9, then find the ratio of A : D is\n(a) 55 : 72\n(b) 73 : 55\n(c) 11 : 9\n(d) 55 : 73\nSol. (a) A / D = (A / B) × (B / C) × (C / D) = (3 / 4) × (5 / 6) × (11 / 9) = 55 / 72\n⇒ A : D = 55 : 72\n\nDivision of Quantity in a Certain Ratio\nIf a quantity x is divided in a : b, then\nFirst part = x × a / (a + b)\nSecond part = x × b / (a + b)\n\nEx. 4 If ₹ 800 is divided among P : Q in the ratio 3 : 5, then find the share of Q.\n(a) 440\n(b) 500\n(c) 600\n(d) 800\nSol. (b) Here, x = 800, a = 3, b = 5,\n∴ Q's share = bx / (a + b) = 5 / (3 + 5) × 800 = 500\n\nProportion\nWhen two ratios are equal or equivalent to each other, then all quantities of both ratios are in proportion. Proportion is represented by the symbol (::).\n\nProportion\na : b :: c : d\nb, c -> Means\na, d -> Extremes",
+  "math_latex": [
+    "a : b",
+    "a : b = \\frac{a}{b}",
+    "5 : 8",
+    "2 : 3",
+    "4 : 6",
+    "A : B = a : b",
+    "B : C = m : n",
+    "A : B : C = am : bm : nb",
+    "A : B = 5 : 7",
+    "B : C = 6 : 1",
+    "A : B : C = 5 \\times 6 : 7 \\times 6 : 1 \\times 7 = 30 : 42 : 7",
+    "\\text{Ratio} = \\frac{20}{300} = \\frac{1}{15}",
+    "\\text{Ratio} = 1 : 15",
+    "3 : 4",
+    "\\frac{64}{4} \\times 3 = 48",
+    "a : b",
+    "A : B = 3 : 4",
+    "B : C = 5 : 6",
+    "C : D = 11 : 9",
+    "A : D",
+    "\\frac{A}{D} = \\left(\\frac{A}{B}\\right) \\times \\left(\\frac{B}{C}\\right) \\times \\left(\\frac{C}{D}\\right) = \\left(\\frac{3}{4}\\right) \\times \\left(\\frac{5}{6}\\right) \\times \\left(\\frac{11}{9}\\right) = \\frac{55}{72}",
+    "A : D = 55 : 72",
+    "a : b",
+    "\\text{First part} = x \\times \\frac{a}{a+b}",
+    "\\text{Second part} = x \\times \\frac{b}{a+b}",
+    "3 : 5",
+    "x = 800",
+    "a = 3",
+    "b = 5",
+    "\\text{Q's share} = \\frac{bx}{a+b} = \\frac{5}{3+5} \\times 800 = 500",
+    "a : b :: c : d"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p13_d1",
+      "bounding_box_norm": [
+        784,
+        679,
+        856,
+        807
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Proportion diagram displaying the four terms 'a : b :: c : d'. Bracket lines connect 'b' and 'c' labeled 'Means', and outer bracket lines connect 'a' and 'd' labeled 'Extremes'."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the ratio in between 20 paise and ₹ 3.",
+      "options": {
+        "a": "2 : 3",
+        "b": "15 : 1",
+        "c": "1 : 15",
+        "d": "3 : 2"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "₹ 3 = 300 paise\n∴ Ratio = 20 / 300 = 1 / 15 ⇒ Ratio = 1 : 15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Ratio} = \\frac{20}{300} = \\frac{1}{15}",
+        "1 : 15"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "The ratio between two numbers is 3 : 4. If the consequent is 64, the antecedent is",
+      "options": {
+        "a": "36",
+        "b": "48",
+        "c": "\\frac{36}{5}",
+        "d": "\\frac{48}{7}"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Given, the ratio between two numbers is 3 : 4 and the consequent is 64 then, the antecedent = \\frac{64}{4} \\times 3 = 48\n(∵ In the ratio a : b, a is antecedent and b is consequent.)",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 4",
+        "\\frac{64}{4} \\times 3 = 48",
+        "a : b"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "If A : B = 3 : 4, B : C = 5 : 6 and C : D = 11 : 9, then find the ratio of A : D is",
+      "options": {
+        "a": "55 : 72",
+        "b": "73 : 55",
+        "c": "11 : 9",
+        "d": "55 : 73"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "\\frac{A}{D} = \\left(\\frac{A}{B}\\right) \\times \\left(\\frac{B}{C}\\right) \\times \\left(\\frac{C}{D}\\right) = \\left(\\frac{3}{4}\\right) \\times \\left(\\frac{5}{6}\\right) \\times \\left(\\frac{11}{9}\\right) = \\frac{55}{72}\n⇒ A : D = 55 : 72",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "A : B = 3 : 4",
+        "B : C = 5 : 6",
+        "C : D = 11 : 9",
+        "A : D",
+        "\\frac{A}{D} = \\left(\\frac{A}{B}\\right) \\times \\left(\\frac{B}{C}\\right) \\times \\left(\\frac{C}{D}\\right) = \\left(\\frac{3}{4}\\right) \\times \\left(\\frac{5}{6}\\right) \\times \\left(\\frac{11}{9}\\right) = \\frac{55}{72}",
+        "A : D = 55 : 72"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "If ₹ 800 is divided among P : Q in the ratio 3 : 5, then find the share of Q.",
+      "options": {
+        "a": "440",
+        "b": "500",
+        "c": "600",
+        "d": "800"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Here, x = 800, a = 3, b = 5,\n∴ Q's share = \\frac{bx}{a+b} = \\frac{5}{3+5} \\times 800 = 500",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 5",
+        "x = 800",
+        "a = 3",
+        "b = 5",
+        "\\text{Q's share} = \\frac{bx}{a+b} = \\frac{5}{3+5} \\times 800 = 500"
+      ]
+    }
+  ]
+}

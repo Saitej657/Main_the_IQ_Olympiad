@@ -1,0 +1,293 @@
+{
+  "page_number": 45,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_45.png",
+  "page_type": "solutions",
+  "raw_text": "LCM and HCF of Numbers 55\n\n5. (b)\n2 | 18, 24, 60\n2 | 9, 12, 30\n3 | 9, 6, 15\n  | 3, 2, 5\n∴ LCM = 2 × 2 × 3 × 3 × 2 × 5 = 360\n\n6. (b)\n2 | 20, 40, 60\n2 | 10, 20, 30\n5 | 5, 10, 15\n  | 1, 2, 3\n∴ LCM = 2 × 2 × 5 × 2 × 3 = 120\n\n7. (c) By division method,\n84) 105 (1\n    84\n    21) 84 (4\n        84\n        X\n∴ HCF = 21\n\n8. (b) 15 = 3 × 5\n30 = 2 × 3 × 5\n45 = 3 × 3 × 5\n∴ Required HCF = 5 × 3 = 15\n\n9. (c) HCF of 5 × 7 × 9 × 11 × 13\nand 9 × 11 × 13 × 17.\nThe common factors = 9 × 11 × 13\n\n10. (b) The other number = (HCF × LCM) / First number\n= (96 × 8) / 32 = 24\n\n11. (a) Other number = (LCM × HCF) / First number\n= (180 × 3) / 45 = 12\n\n12. (d) LCM = Product of two numbers / HCF = 216 / 3 = 72\n\n13. (a) Other number = (LCM × HCF) / First number\n= (20 × 120) / 60 = 40\n\n14. (c) Let the numbers be 3x and 4x, respectively.\nThen, their HCF = x and their LCM = 3 × 4 × x = 12x\n∴ 12x × x = 10800 ⇒ x² = 900\n⇒ x = 30\nSo, the numbers are 90 and 120.\nThe sum of the numbers = 90 + 120 = 210\n\n15. (c) One of the numbers is 130.\n∴ Other number = (LCM × HCF) / First number\n= (1820 × 26) / 130 = 364\n\n16. (d) Required time to meet again = LCM of 24, 6 and 14\nNow, 24 = 2 × 2 × 2 × 3\n6 = 2 × 3; 14 = 2 × 7\n∴ LCM = 2 × 2 × 2 × 3 × 7 = 168 s = 2 min 48 s\nClearly, they will meet again after 2 min 48 s.\n\n17. (d) Required time to meet again = LCM of 27, 9 and 36\nNow, 27 = 3 × 3 × 3, 9 = 3 × 3 and 36 = 2 × 2 × 3 × 3\n∴ LCM = 3 × 3 × 3 × 2 × 2 = 108 s = 1 min 48 s\nClearly, they will meet again in 1 min 48 s.\n\n18. (a) Required time to ring again = LCM of 15, 21 and 16\nNow, 15 = 3 × 5; 21 = 3 × 7\nand 16 = 2 × 2 × 2 × 2\n∴ LCM = 3 × 5 × 7 × 2 × 2 × 2 × 2\n= 1680 s = 1680/60 min = 28 min\nClearly, all the bell will ring at 28 min past 12.\n\n19. (c) Required time to ring again = LCM of 12, 9 and 24\nNow, 12 = 2 × 2 × 3, 9 = 3 × 3\nand 24 = 2 × 2 × 2 × 3\n∴ LCM = 2 × 2 × 2 × 3 × 3 = 72 s = 1 min 12 s\nClearly, all the bell will ring after 1 min 12 s.\n\n20. (b) Required time to meet again = LCM of 24, 18 and 10\nNow, 24 = 2 × 2 × 2 × 3, 18 = 2 × 3 × 3\nand 10 = 2 × 5\n∴ LCM = 2 × 2 × 2 × 3 × 3 × 5 = 360 s = 360/60 min = 6 min\nClearly, they will meet again after 6 min.\n\n21. (a)\n2 | 2, 4, 6, 8, 10, 12\n2 | 1, 2, 3, 4, 5, 6\n3 | 1, 1, 3, 2, 5, 3\n  | 1, 1, 1, 2, 5, 1\n∴ Required time = 2 × 2 × 3 × 2 × 5 = 120 s = 2 min\n\n22. (c) Required greatest length = HCF of 24, 32 and 44\nBy division method,\n24) 32 (1\n    24\n    8) 24 (3\n       24\n       X\n8) 44 (5\n   40\n   4) 8 (2\n      8\n      X\nHence, the greatest measure is 4 m.",
+  "math_latex": [
+    "\\text{LCM} = 2 \\times 2 \\times 3 \\times 3 \\times 2 \\times 5 = 360",
+    "\\text{LCM} = 2 \\times 2 \\times 5 \\times 2 \\times 3 = 120",
+    "\\text{HCF} = 21",
+    "15 = 3 \\times 5",
+    "30 = 2 \\times 3 \\times 5",
+    "45 = 3 \\times 3 \\times 5",
+    "\\text{Required HCF} = 5 \\times 3 = 15",
+    "5 \\times 7 \\times 9 \\times 11 \\times 13",
+    "9 \\times 11 \\times 13 \\times 17",
+    "9 \\times 11 \\times 13",
+    "\\text{The other number} = \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{96 \\times 8}{32} = 24",
+    "\\text{Other number} = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{First number}} = \\frac{180 \\times 3}{45} = 12",
+    "\\text{LCM} = \\frac{\\text{Product of two numbers}}{\\text{HCF}} = \\frac{216}{3} = 72",
+    "\\text{Other number} = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{First number}} = \\frac{20 \\times 120}{60} = 40",
+    "3x",
+    "4x",
+    "\\text{HCF} = x",
+    "\\text{LCM} = 3 \\times 4 \\times x = 12x",
+    "12x \\times x = 10800 \\Rightarrow x^2 = 900 \\Rightarrow x = 30",
+    "90 + 120 = 210",
+    "\\text{Other number} = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{First number}} = \\frac{1820 \\times 26}{130} = 364",
+    "24 = 2 \\times 2 \\times 2 \\times 3",
+    "6 = 2 \\times 3",
+    "14 = 2 \\times 7",
+    "\\text{LCM} = 2 \\times 2 \\times 2 \\times 3 \\times 7 = 168\\text{ s} = 2\\text{ min } 48\\text{ s}",
+    "27 = 3 \\times 3 \\times 3",
+    "9 = 3 \\times 3",
+    "36 = 2 \\times 2 \\times 3 \\times 3",
+    "\\text{LCM} = 3 \\times 3 \\times 3 \\times 2 \\times 2 = 108\\text{ s} = 1\\text{ min } 48\\text{ s}",
+    "15 = 3 \\times 5",
+    "21 = 3 \\times 7",
+    "16 = 2 \\times 2 \\times 2 \\times 2",
+    "\\text{LCM} = 3 \\times 5 \\times 7 \\times 2 \\times 2 \\times 2 \\times 2 = 1680\\text{ s} = \\frac{1680}{60}\\text{ min} = 28\\text{ min}",
+    "12 = 2 \\times 2 \\times 3",
+    "9 = 3 \\times 3",
+    "24 = 2 \\times 2 \\times 2 \\times 3",
+    "\\text{LCM} = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72\\text{ s} = 1\\text{ min } 12\\text{ s}",
+    "24 = 2 \\times 2 \\times 2 \\times 3",
+    "18 = 2 \\times 3 \\times 3",
+    "10 = 2 \\times 5",
+    "\\text{LCM} = 2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5 = 360\\text{ s} = \\frac{360}{60}\\text{ min} = 6\\text{ min}",
+    "\\text{Required time} = 2 \\times 2 \\times 3 \\times 2 \\times 5 = 120\\text{ s} = 2\\text{ min}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Division method:\n2 | 18, 24, 60\n2 | 9, 12, 30\n3 | 9, 6, 15\n  | 3, 2, 5\n∴ LCM = 2 × 2 × 3 × 3 × 2 × 5 = 360",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = 2 \\times 2 \\times 3 \\times 3 \\times 2 \\times 5 = 360"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Division method:\n2 | 20, 40, 60\n2 | 10, 20, 30\n5 | 5, 10, 15\n  | 1, 2, 3\n∴ LCM = 2 × 2 × 5 × 2 × 3 = 120",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = 2 \\times 2 \\times 5 \\times 2 \\times 3 = 120"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "By division method,\n84) 105 (1\n    84\n    21) 84 (4\n        84\n        X\n∴ HCF = 21",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{HCF} = 21"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "15 = 3 × 5\n30 = 2 × 3 × 5\n45 = 3 × 3 × 5\n∴ Required HCF = 5 × 3 = 15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 = 3 \\times 5",
+        "30 = 2 \\times 3 \\times 5",
+        "45 = 3 \\times 3 \\times 5",
+        "\\text{Required HCF} = 5 \\times 3 = 15"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "HCF of 5 × 7 × 9 × 11 × 13 and 9 × 11 × 13 × 17.\nThe common factors = 9 × 11 × 13",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 \\times 7 \\times 9 \\times 11 \\times 13",
+        "9 \\times 11 \\times 13 \\times 17",
+        "9 \\times 11 \\times 13"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The other number = \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{96 \\times 8}{32} = 24",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{The other number} = \\frac{\\text{HCF} \\times \\text{LCM}}{\\text{First number}} = \\frac{96 \\times 8}{32} = 24"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Other number = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{First number}} = \\frac{180 \\times 3}{45} = 12",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Other number} = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{First number}} = \\frac{180 \\times 3}{45} = 12"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "LCM = \\frac{\\text{Product of two numbers}}{\\text{HCF}} = \\frac{216}{3} = 72",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = \\frac{\\text{Product of two numbers}}{\\text{HCF}} = \\frac{216}{3} = 72"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Other number = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{First number}} = \\frac{20 \\times 120}{60} = 40",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Other number} = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{First number}} = \\frac{20 \\times 120}{60} = 40"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Let the numbers be 3x and 4x, respectively.\nThen, their HCF = x and their LCM = 3 × 4 × x = 12x\n∴ 12x × x = 10800 ⇒ x² = 900 ⇒ x = 30\nSo, the numbers are 90 and 120.\nThe sum of the numbers = 90 + 120 = 210",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3x",
+        "4x",
+        "\\text{HCF} = x",
+        "\\text{LCM} = 3 \\times 4 \\times x = 12x",
+        "12x \\times x = 10800 \\Rightarrow x^2 = 900 \\Rightarrow x = 30",
+        "90 + 120 = 210"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "One of the numbers is 130.\n∴ Other number = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{First number}} = \\frac{1820 \\times 26}{130} = 364",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Other number} = \\frac{\\text{LCM} \\times \\text{HCF}}{\\text{First number}} = \\frac{1820 \\times 26}{130} = 364"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Required time to meet again = LCM of 24, 6 and 14\nNow, 24 = 2 × 2 × 2 × 3\n6 = 2 × 3; 14 = 2 × 7\n∴ LCM = 2 × 2 × 2 × 3 × 7 = 168 s = 2 min 48 s\nClearly, they will meet again after 2 min 48 s.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24 = 2 \\times 2 \\times 2 \\times 3",
+        "6 = 2 \\times 3",
+        "14 = 2 \\times 7",
+        "\\text{LCM} = 2 \\times 2 \\times 2 \\times 3 \\times 7 = 168\\text{ s} = 2\\text{ min } 48\\text{ s}"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Required time to meet again = LCM of 27, 9 and 36\nNow, 27 = 3 × 3 × 3, 9 = 3 × 3 and 36 = 2 × 2 × 3 × 3\n∴ LCM = 3 × 3 × 3 × 2 × 2 = 108 s = 1 min 48 s\nClearly, they will meet again in 1 min 48 s.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "27 = 3 \\times 3 \\times 3",
+        "9 = 3 \\times 3",
+        "36 = 2 \\times 2 \\times 3 \\times 3",
+        "\\text{LCM} = 3 \\times 3 \\times 3 \\times 2 \\times 2 = 108\\text{ s} = 1\\text{ min } 48\\text{ s}"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Required time to ring again = LCM of 15, 21 and 16\nNow, 15 = 3 × 5; 21 = 3 × 7 and 16 = 2 × 2 × 2 × 2\n∴ LCM = 3 × 5 × 7 × 2 × 2 × 2 × 2 = 1680 s = \\frac{1680}{60} min = 28 min\nClearly, all the bell will ring at 28 min past 12.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 = 3 \\times 5",
+        "21 = 3 \\times 7",
+        "16 = 2 \\times 2 \\times 2 \\times 2",
+        "\\text{LCM} = 3 \\times 5 \\times 7 \\times 2 \\times 2 \\times 2 \\times 2 = 1680\\text{ s} = \\frac{1680}{60}\\text{ min} = 28\\text{ min}"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Required time to ring again = LCM of 12, 9 and 24\nNow, 12 = 2 × 2 × 3, 9 = 3 × 3 and 24 = 2 × 2 × 2 × 3\n∴ LCM = 2 × 2 × 2 × 3 × 3 = 72 s = 1 min 12 s\nClearly, all the bell will ring after 1 min 12 s.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 = 2 \\times 2 \\times 3",
+        "9 = 3 \\times 3",
+        "24 = 2 \\times 2 \\times 2 \\times 3",
+        "\\text{LCM} = 2 \\times 2 \\times 2 \\times 3 \\times 3 = 72\\text{ s} = 1\\text{ min } 12\\text{ s}"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Required time to meet again = LCM of 24, 18 and 10\nNow, 24 = 2 × 2 × 2 × 3, 18 = 2 × 3 × 3 and 10 = 2 × 5\n∴ LCM = 2 × 2 × 2 × 3 × 3 × 5 = 360 s = \\frac{360}{60} min = 6 min\nClearly, they will meet again after 6 min.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24 = 2 \\times 2 \\times 2 \\times 3",
+        "18 = 2 \\times 3 \\times 3",
+        "10 = 2 \\times 5",
+        "\\text{LCM} = 2 \\times 2 \\times 2 \\times 3 \\times 3 \\times 5 = 360\\text{ s} = \\frac{360}{60}\\text{ min} = 6\\text{ min}"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "2 | 2, 4, 6, 8, 10, 12\n2 | 1, 2, 3, 4, 5, 6\n3 | 1, 1, 3, 2, 5, 3\n  | 1, 1, 1, 2, 5, 1\n∴ Required time = 2 × 2 × 3 × 2 × 5 = 120 s = 2 min",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required time} = 2 \\times 2 \\times 3 \\times 2 \\times 5 = 120\\text{ s} = 2\\text{ min}"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Required greatest length = HCF of 24, 32 and 44\nBy division method,\n24) 32 (1\n    24\n    8) 24 (3\n       24\n       X\n8) 44 (5\n   40\n   4) 8 (2\n      8\n      X\nHence, the greatest measure is 4 m.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "page_number": 31,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_31.png",
+  "page_type": "questions",
+  "raw_text": "Practice Exercise\n\n1. A shopkeeper represents the data of his sales during the given months.\nMonths | Sales\nJanuary | ❚❚❚\nFebruary | ❚❚❚\nMarch | ❚❚❚❚❚\nApril | ❚❚❚\nMay | ❚❚❚❚\n[Here, ❚ = 3 dozen]\nIf cost of one dozen articles is ₹ 150, then compute the total sale (in ₹) for the months of February and April.\n(a) 2700\n(b) 2800\n(c) 2750\n(d) 2650\n\n2. A typist types pages according to given graph. Study the graph carefully and answer the question.\nDays | Pages\nMonday | ◯ ◯ ◯\nTuesday | ◯ ◯ ◯ ◯\nWednesday | ◯ ◯\nThursday | ◯ ◯ ◯ ◯ ◯\nFriday | ◯ ◯ ◯\nSaturday | ◯ ◯ ◯ ◯ ◯\nSunday | ◯\n[Here, ◯ = 10 pages]\nWhat is the average number of pages typed by the typist during the day Monday, Thursday and Sunday?\n(a) 35 pages\n(b) 30 pages\n(c) 40 pages\n(d) 25 pages\n\nDirections (Q. Nos. 3 and 4) Study the graph carefully and answer the questions given below.\nSpeed of Car (in km/h) vs Place:\nAgra: 50\nDelhi: 120\nMeerut: 90\nPune: 140\nGoa: 160\n\n3. What is the difference between the speed of car at places Delhi and Goa?\n(a) 30 km/h\n(b) 35 km/h\n(c) 40 km/h\n(d) 38 km/h\n\n4. The sum of speed of car at places Agra and Meerut is equal to the speed at which city?\n(a) Delhi\n(b) Pune\n(c) Meerut\n(d) Goa\n\n5. Study the graph carefully and answer the question given below.\nProduction of Tea (in Tonne) vs Years:\n2001: 20\n2002: 30\n2003: 50\n2004: 60\n2005: 40\n2006: 30\nIn which year the production of tea was equal to the production of year 2001 and 2002?\n(a) 2004\n(b) 2003\n(c) 2005\n(d) 2006\n\n6. Study the graph carefully and answer the question given below.\nItem Sold Per Day vs Items:\nFan: 30\nTV: 25\nCD: 18\nDVD: 10\nIron: 70\nRamdas sold the item during a day according to above graph compute the sale of July month on the basis of given informations.\n(a) 6925\n(b) 6780\n(c) 6980\n(d) 6975",
+  "math_latex": [
+    "\\text{1 dozen} = ₹ 150",
+    "\\text{[Here, ❚ = 3 dozen]}",
+    "\\text{[Here, ◯ = 10 pages]}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Months",
+        "Sales"
+      ],
+      "rows": [
+        [
+          "January",
+          "❚ ❚ ❚"
+        ],
+        [
+          "February",
+          "❚ ❚ ❚"
+        ],
+        [
+          "March",
+          "❚ ❚ ❚ ❚ ❚"
+        ],
+        [
+          "April",
+          "❚ ❚ ❚"
+        ],
+        [
+          "May",
+          "❚ ❚ ❚ ❚"
+        ]
+      ],
+      "markdown": "| Months | Sales |\n| --- | --- |\n| January | ❚ ❚ ❚ |\n| February | ❚ ❚ ❚ |\n| March | ❚ ❚ ❚ ❚ ❚ |\n| April | ❚ ❚ ❚ |\n| May | ❚ ❚ ❚ ❚ |",
+      "caption": null
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "Days",
+        "Pages"
+      ],
+      "rows": [
+        [
+          "Monday",
+          "◯ ◯ ◯"
+        ],
+        [
+          "Tuesday",
+          "◯ ◯ ◯ ◯"
+        ],
+        [
+          "Wednesday",
+          "◯ ◯"
+        ],
+        [
+          "Thursday",
+          "◯ ◯ ◯ ◯ ◯"
+        ],
+        [
+          "Friday",
+          "◯ ◯ ◯"
+        ],
+        [
+          "Saturday",
+          "◯ ◯ ◯ ◯ ◯"
+        ],
+        [
+          "Sunday",
+          "◯"
+        ]
+      ],
+      "markdown": "| Days | Pages |\n| --- | --- |\n| Monday | ◯ ◯ ◯ |\n| Tuesday | ◯ ◯ ◯ ◯ |\n| Wednesday | ◯ ◯ |\n| Thursday | ◯ ◯ ◯ ◯ ◯ |\n| Friday | ◯ ◯ ◯ |\n| Saturday | ◯ ◯ ◯ ◯ ◯ |\n| Sunday | ◯ |",
+      "caption": null
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p31_d1",
+      "bounding_box_norm": [
+        721,
+        173,
+        846,
+        416
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "chart",
+      "visual_description": "A bar graph showing 'Speed of Car (in km/h)' on the y-axis (from 0 to 200 with increments of 40) versus 'Place' on the x-axis: Agra (50), Delhi (120), Meerut (90), Pune (140), Goa (160)."
+    },
+    {
+      "diagram_id": "p31_d2",
+      "bounding_box_norm": [
+        322,
+        606,
+        456,
+        868
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "chart",
+      "visual_description": "A bar graph depicting 'Production of Tea (in Tonne)' on the y-axis (from 0 to 60 with increments of 10) versus 'Years' on the x-axis: 2001 (20), 2002 (30), 2003 (50), 2004 (60), 2005 (40), 2006 (30)."
+    },
+    {
+      "diagram_id": "p31_d3",
+      "bounding_box_norm": [
+        588,
+        591,
+        730,
+        905
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "chart",
+      "visual_description": "A bar graph showing 'Item Sold Per Day' on the y-axis (values 15, 30, 45, 60, 75) for different 'Items' on the x-axis: Fan (30), TV (25), CD (18), DVD (10), Iron (70)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "A shopkeeper represents the data of his sales during the given months.\n\n[Here, ❚ = 3 dozen]\nIf cost of one dozen articles is ₹ 150, then compute the total sale (in ₹) for the months of February and April.",
+      "options": {
+        "a": "2700",
+        "b": "2800",
+        "c": "2750",
+        "d": "2650"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{1 dozen} = ₹ 150"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "A typist types pages according to given graph. Study the graph carefully and answer the question.\n\n[Here, ◯ = 10 pages]\nWhat is the average number of pages typed by the typist during the day Monday, Thursday and Sunday?",
+      "options": {
+        "a": "35 pages",
+        "b": "30 pages",
+        "c": "40 pages",
+        "d": "25 pages"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{[Here, ◯ = 10 pages]}"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 3 and 4) Study the graph carefully and answer the questions given below.\n\nWhat is the difference between the speed of car at places Delhi and Goa?",
+      "options": {
+        "a": "30 km/h",
+        "b": "35 km/h",
+        "c": "40 km/h",
+        "d": "38 km/h"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p31_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "The sum of speed of car at places Agra and Meerut is equal to the speed at which city?",
+      "options": {
+        "a": "Delhi",
+        "b": "Pune",
+        "c": "Meerut",
+        "d": "Goa"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p31_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "Study the graph carefully and answer the question given below.\n\nIn which year the production of tea was equal to the production of year 2001 and 2002?",
+      "options": {
+        "a": "2004",
+        "b": "2003",
+        "c": "2005",
+        "d": "2006"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p31_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "Study the graph carefully and answer the question given below.\n\nRamdas sold the item during a day according to above graph compute the sale of July month on the basis of given informations.",
+      "options": {
+        "a": "6925",
+        "b": "6780",
+        "c": "6980",
+        "d": "6975"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p31_d3"
+      ],
+      "math_latex": []
+    }
+  ]
+}

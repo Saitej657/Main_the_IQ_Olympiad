@@ -1,0 +1,92 @@
+{
+  "page_number": 5,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_5.png",
+  "page_type": "mixed",
+  "raw_text": "Number System / 03\n\n• Divisible by 8 A number is divisible by 8, if the number formed by the last three digits of a number is divisible by 8.\ne.g., 2256 is divisible by 8, because 256/8 (formed by last three digits) = 32.\n\n• Divisible by 9 A number is divisible by 9, if the sum of its digits is divisible by 9. e.g., 981 is divisible by 9, beacuse (9 + 8 + 1 = 18 is divisible by 9)\n\n• Divisible by 10 If the last digit of a number is 0, the number is always divisible by 10.\ne.g., 540, 1860, 2370 etc.\n\n➡ Ex. 5 Which of the following numbers is divisible by 3?\n(a) 241 (b) 245 (c) 246 (d) 248\nSol. (c) Sum of digits = 2 + 4 + 6 = 12\n12 is divisible by 3.\n∴ 246 is divisible by 3.\n\nDivision Algorithm\nWhen a number (dividend) is divided, it equals the divisor multiplied by the quotient plus the remainder.\nDividend = (Divisor × Quotient) + Remainder\n\n➡ Ex. 6 On dividing 18270 by a certain number, the quotient is 186 and the remainder is 42. find the divisor.\n(a) 99 (b) 91 (c) 98 (d) 100\nSol. (c) We know,\nDividend = (Divisor × Quotient) + Remainder\n18270 = (Divisor × 186) + 42\n18270 - 42 = Divisor × 186\nDivisor = (18270 - 42) / 186 = 18228 / 186 = 98\n\nGreatest and Smallest -Digit Numbers\nFor the Greatest Number of -digits\nTo write the greatest n-digit number, you should use the digit 9 repeated n times. This is because the digit 9 is the highest single-digit number and repeating it the n number of times will give the largest possible number with n digits.\ne.g., (i) The greatest 1-digit number is 9.\n(ii) The greatest 2-digits number is 99.\nIn general, the greatest n-digit number can be represented as, 10ⁿ - 1\nSo, if you want to find the greatest n-digit number, you can either\n1. Write the digit 9, n times.\n2. Use the formula 10ⁿ - 1.\n\nFor the Smallest Number of -digits\nTo write the smallest n-digit number, you need to place the digit 1 followed by (n-1) zeros.\nThis is because the smallest number with n-digits is the first number that has n-places.\ne.g.,\n(i) The smallest 1-digit number is 1.\n(ii) The smallest 2-digits number is 10.\n(iii) The smallest 3-digits number is 100.\nIn general, the smallest n-digit number can be represented as 10ⁿ⁻¹.\nSo, if you want to find the smallest n-digit number, you can simply place a 1 followed by n-1 zeroes.\n\n➡ Ex. 7 Which of the following is the greatest three digits number?\n(a) 900 (b) 1000 (c) 999 (d) 990\nSol. (c) The greatest three digit number is 999.\n\nNumber Formation\nTo Form the Largest Number\nWrite down all the given digits.\n• Arrange the digits in descending order (from largest to smallest).\n• Write the digits together to get the largest number.\n\nTo Form the Smallest Number\nWrite down all the given digits.\n• Arrange the digits in ascending order (from smallest to largest).\n• If there is no zero, write the digits together to get the smallest number.\n• If there is a zero, then\n  - Find the smallest digit other than zero.\n  - Write that smallest non-zero digit first.\n  - Write zero (s) immediately after it.\n  - Then, write the remaining digits in ascending order.\n\n➡ Ex. 8 Find the difference between the largest 7-digit number and the smallest 6-digit number. RMS 2024\n(a) 98999 (b) 989999 (c) 9899999 (d) 989785\nSol. (c) Largest 7-digit number = 9999999\nSmallest 6-digit number = 100000\nDifference = 9999999 - 100000 = 9899999\n\nComparison of Numbers\n• A number with more digits is always greater.\ne.g., 7-digit > 6-digit > 5-digit > 4-digit",
+  "math_latex": [
+    "\\frac{256}{8} = 32",
+    "9 + 8 + 1 = 18",
+    "2 + 4 + 6 = 12",
+    "\\text{Dividend} = (\\text{Divisor} \\times \\text{Quotient}) + \\text{Remainder}",
+    "18270 = (\\text{Divisor} \\times 186) + 42",
+    "18270 - 42 = \\text{Divisor} \\times 186",
+    "\\text{Divisor} = \\frac{18270 - 42}{186} = \\frac{18228}{186} = 98",
+    "10^n - 1",
+    "10^{n-1}",
+    "9999999 - 100000 = 9899999",
+    "\\text{7-digit} > \\text{6-digit} > \\text{5-digit} > \\text{4-digit}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following numbers is divisible by 3?",
+      "options": {
+        "a": "241",
+        "b": "245",
+        "c": "246",
+        "d": "248"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Sum of digits = 2 + 4 + 6 = 12\n12 is divisible by 3.\n∴ 246 is divisible by 3.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 + 4 + 6 = 12"
+      ]
+    },
+    {
+      "item_number": "Ex. 6",
+      "section_or_subject": "Mathematics",
+      "question_text": "On dividing 18270 by a certain number, the quotient is 186 and the remainder is 42. find the divisor.",
+      "options": {
+        "a": "99",
+        "b": "91",
+        "c": "98",
+        "d": "100"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "We know,\nDividend = (Divisor × Quotient) + Remainder\n18270 = (Divisor × 186) + 42\n18270 - 42 = Divisor × 186\nDivisor = \\frac{18270 - 42}{186} = \\frac{18228}{186} = 98",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Dividend} = (\\text{Divisor} \\times \\text{Quotient}) + \\text{Remainder}",
+        "18270 = (\\text{Divisor} \\times 186) + 42",
+        "18270 - 42 = \\text{Divisor} \\times 186",
+        "\\text{Divisor} = \\frac{18270 - 42}{186} = \\frac{18228}{186} = 98"
+      ]
+    },
+    {
+      "item_number": "Ex. 7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following is the greatest three digits number?",
+      "options": {
+        "a": "900",
+        "b": "1000",
+        "c": "999",
+        "d": "990"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "The greatest three digit number is 999.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 8",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the difference between the largest 7-digit number and the smallest 6-digit number.",
+      "options": {
+        "a": "98999",
+        "b": "989999",
+        "c": "9899999",
+        "d": "989785"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Largest 7-digit number = 9999999\nSmallest 6-digit number = 100000\nDifference = 9999999 - 100000 = 9899999",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9999999 - 100000 = 9899999"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "page_number": 30,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_30.png",
+  "page_type": "mixed",
+  "raw_text": "Figure Series Completion\n13\n\nMovement of Designs Through Distance\nThe movement of designs through distance in clockwise and anti-clockwise directions is given below.\n\nClockwise Movement\nA → B = 1/2 arm/step\nA → C = 1 arm/step\nA → D = 1 1/2 arm/step\nA → E = 2 arm/step\nA → F = 2 1/2 arm/step\nA → G = 3 arm/step\nA → H = 3 1/2 arm/step\nA → A = 4 arm/step\n\nAnti-clockwise Movement\nA → H = 1/2 arm/step; A → G = 1 arm/step\nA → F = 1 1/2 arm/step; A → E = 2 arm/step\nA → D = 2 1/2 arm/step; A → C = 3 arm/step\nA → B = 3 1/2 arm/step; A → A = 4 arm/step\n\nIn this chapter the changes between figures can be based on following\n\nBased on Number of Designs\nIn this type, the changes occur according to the number of designs. The designs becomes more or less than its previous number of designs.\n\nEx. 1 Which of the following answer figure will continue the series made by question figures?\nQuestion Figures\nAnswer Figures\n(a) (b) (c) (d)\nSol. (d) In each successive figure, one more design is added. Small circle and triangle increases in alternate order. Hence, four triangles will come in the place of question mark.\n\nBased on Number of Sides of Designs\nIn this type, the number of sides of design increases or decreases.\n\nEx. 2 Which of the following answer figure will continue the series made by question figures?\nQuestion Figures\nAnswer Figures\n(a) (b) (c) (d)\nSol. (b) In each successive figure, one side is increasing. Hence, pentagon will come in the place of question mark.",
+  "math_latex": [
+    "A \\rightarrow B = \\frac{1}{2} \\text{ arm/step}",
+    "A \\rightarrow C = 1 \\text{ arm/step}",
+    "A \\rightarrow D = 1\\frac{1}{2} \\text{ arm/step}",
+    "A \\rightarrow E = 2 \\text{ arm/step}",
+    "A \\rightarrow F = 2\\frac{1}{2} \\text{ arm/step}",
+    "A \\rightarrow G = 3 \\text{ arm/step}",
+    "A \\rightarrow H = 3\\frac{1}{2} \\text{ arm/step}",
+    "A \\rightarrow A = 4 \\text{ arm/step}",
+    "A \\rightarrow H = \\frac{1}{2} \\text{ arm/step}",
+    "A \\rightarrow G = 1 \\text{ arm/step}",
+    "A \\rightarrow F = 1\\frac{1}{2} \\text{ arm/step}",
+    "A \\rightarrow E = 2 \\text{ arm/step}",
+    "A \\rightarrow D = 2\\frac{1}{2} \\text{ arm/step}",
+    "A \\rightarrow C = 3 \\text{ arm/step}",
+    "A \\rightarrow B = 3\\frac{1}{2} \\text{ arm/step}",
+    "A \\rightarrow A = 4 \\text{ arm/step}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p30_d1",
+      "bounding_box_norm": [
+        162,
+        201,
+        287,
+        393
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "A square split into 8 octants with points labelled A, B, C along top edge, C, D, E along right edge, E, F, G along bottom edge, G, H, A along left edge. Clockwise directional arrows indicate movement along arms and diagonals with step value 1/2 on each segment."
+    },
+    {
+      "diagram_id": "p30_d2",
+      "bounding_box_norm": [
+        538,
+        203,
+        663,
+        393
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "A square split into 8 octants with labels A, B, C, D, E, F, G, H around the perimeter and interior diagonal lines. Arrows indicate anti-clockwise movement with step value 1/2 on each segment."
+    },
+    {
+      "diagram_id": "p30_d3",
+      "bounding_box_norm": [
+        221,
+        597,
+        287,
+        966
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures series: Frame 1 has 1 circle; Frame 2 has 2 triangles; Frame 3 has 3 circles; Frame 4 has a question mark."
+    },
+    {
+      "diagram_id": "p30_d4",
+      "bounding_box_norm": [
+        316,
+        595,
+        383,
+        966
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Answer Figures options: (a) two filled black circles; (b) four empty circles; (c) two triangles; (d) four triangles."
+    },
+    {
+      "diagram_id": "p30_d5",
+      "bounding_box_norm": [
+        592,
+        595,
+        658,
+        964
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures series: Frame 1 has an open angle (2 line segments); Frame 2 has a triangle (3 sides); Frame 3 has a square (4 sides); Frame 4 has a question mark."
+    },
+    {
+      "diagram_id": "p30_d6",
+      "bounding_box_norm": [
+        688,
+        595,
+        755,
+        964
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Answer Figures options: (a) circle; (b) pentagon (5 sides); (c) rectangle (4 sides); (d) hexagon (6 sides)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Based on Number of Designs",
+      "question_text": "Which of the following answer figure will continue the series made by question figures?",
+      "options": {
+        "a": "Two filled circles",
+        "b": "Four circles",
+        "c": "Two triangles",
+        "d": "Four triangles"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) In each successive figure, one more design is added. Small circle and triangle increases in alternate order. Hence, four triangles will come in the place of question mark.",
+      "associated_diagram_ids": [
+        "p30_d3",
+        "p30_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Based on Number of Sides of Designs",
+      "question_text": "Which of the following answer figure will continue the series made by question figures?",
+      "options": {
+        "a": "Circle",
+        "b": "Pentagon",
+        "c": "Rectangle",
+        "d": "Hexagon"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) In each successive figure, one side is increasing. Hence, pentagon will come in the place of question mark.",
+      "associated_diagram_ids": [
+        "p30_d5",
+        "p30_d6"
+      ],
+      "math_latex": []
+    }
+  ]
+}

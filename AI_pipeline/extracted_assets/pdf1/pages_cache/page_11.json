@@ -1,0 +1,466 @@
+{
+  "page_number": 11,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_11.png",
+  "page_type": "solutions",
+  "raw_text": "Number System / 09\n\n.. Required difference = Biggest number - Smallest number\n= 9652 - 2569 = 7083\n\n11. (b) We know that, when a counting number is only divisible by 1 and itself, it is called a prime number. So, 7 is a prime number here.\n\n12. (c) There are 25 prime numbers between 0 and 100. They are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89 and 97.\n\n13. (c) Let the required number be x.\nAccording to the question,\nx - 31 = 75 - x => 2x = 106 => x = 106/2 = 53\n\n14. (a) Largest number of four digits = 9999\nLeast number of three digits = 100\n.. Difference = 9999 - 100 = 9899\n\n15. (a) Largest number = 8765\n\n16. (d) 568976\n6 x 1 = 6\n6 x 10000 = 60000\n.. Required difference = 60000 - 6 = 59994\n\n17. (a) 8 ) 583 ( 72\n56\n23\n16\n[7] Remainder\nOn dividing 583 by 8 the remainder is 7. So, the number to be subtracted is 7.\n\n18. (c) Least number of 4 digits = 1000\n89 ) 1000 ( 11\n89\n110\n89\n21\n.. Required number = 89 - 21 = 68\n\n19. (a) For a number to be divisible by 3, its sum of digits must be divisible by 3.\nHere, 687 => (6+8+7)/3 = 21/3 = 7\n.. 687 is divisible by 3.\n\n20. (c) Number will be = 4318/17 = 254\n\n21. (c) .. Sum of digits = 1 + 5 + 7 + x + 2 + 3 + 4 = 22 + x\nThis addition is divisible by 3, if 2 is at the place of x.\ni.e., 22 + x = 22 + 2 = 24, divisible by 3.\nSo, x = 2\n\n22. (d) .. We have to check\nDivisible by 11, 91476 = Sum of odd places digits - Sum of even places digits = (9 + 4 + 6) - (1 + 7) = 19 - 8 = 11, which is divisible by 11.\nDivisible by 7 = 19476 = 194 - 2(76) = 194 - 152 = 42 which is divisible by 7.\nDivisible by 2, Given number is even number hence, it is divisible by 2.\nDivisible by 8, 91476 -> 476 is not divisible by 8.\nHence, 91476 is not divisible by 8.\n\n23. (b) We know that, if any number divisible by 90, i.e. divisible by 9 and 10.\nSo, to make number 573xy divisible by 10, we have to put y = 0 to make unit digits 0, (i.e. 0 unit digits number divisible by 10), i.e. y = 0.\nNow, to also make 573x0 divisible by 9.\n5 + 7 + 3 + x + 0 = 15 + x = 15 + 3 = 18\ni.e., divisible by 9.\nSo, x = 3\n.. x + y = 3 + 0 = 3\n\n24. (a) By option (a),\nWe have 585, it is divisible by 5, because unit digits is 5 and sum of digits = 5 + 8 + 5 = 18 = 1 + 8 = 9\nWhich is also divisible by 9.\n\n25. (b) We know that, if any number divisible by 2 and 3, it is also divisible by 6.\n.. By option (b), 385 is not divisible by 2.\nHence, it is not also divisible by 6.\n\n26. (a) 25 ) 1365 ( 54\n125\n115\n100\n15\n.. Required number is 15.\n\n27. (c) Given,\nLXXIX = 50 + 10 + 10 + 9 = 79\nand XXXIX = 10 + 10 + 10 + 9 = 39\n.. LXXIX - XXXIX = 40 = XL\n\n28. (a) According to the question,\n446 = 400 + 40 + 6 = CD + XL + VI\n=> 446 = CDXLVI\nHence, the roman numeral of 446 is CDXLVI.\n\n29. (d) Here 12 and 24 are not co-prime.\nThey have 2 as a factor other than 1.\n\n30. (c) Greatest 3 digit number = 972\nSmallest 3 digit number = 278\n.. Required sum = 972 + 278 = 1150\n\n31. (a) Greatest number of five digits using 3, 8, 9 = 99398 (3 at the hundredth place)\n\n32. (a) Number to be divisible by 3\n= 3 + 6 + 7 + * + 3 + 8 + 1 = 28 + *\n= 28 + 2 = 30 is divisible by 3.\nSo, smallest value of * = 2\n\n33. (a) Required difference = 6 - 6 = 0\n\n34. (c) Required difference = 0 - 1 = -1\n\n35. (b) Required number = 2586921 - 11000 = 2575921\n\n36. (a) Successor of 999 = 1000\nPredecessor of 999 = 998\nRequired product = 998 x 1000 = 998000\n\n37. (b) Let whole number = n\nAfter adding to 100 = 100 + n\nSubtracted from 100, Y = 100 - n\nNow, X + Y = (100 + n) + (100 - n) = 100 + 100 + n - n = 200\n\n38. (b) Greatest four digit number = 8840\n\n39. (a) Here, CDXCVIII = 498, XCVIII = 98\nSo, CDXCVIII - XCVIII = 498 - 98 = 400\n\n40. (b) Greatest two digits number = 99\nLeast two digits number = 10\nDifference between greatest two digits and least two digits number = 99 - 10 = 89\nHence, option (b) is correct.",
+  "math_latex": [
+    "9652 - 2569 = 7083",
+    "x - 31 = 75 - x \\Rightarrow 2x = 106 \\Rightarrow x = \\frac{106}{2} = 53",
+    "9999 - 100 = 9899",
+    "6 \\times 1 = 6",
+    "6 \\times 10000 = 60000",
+    "60000 - 6 = 59994",
+    "89 - 21 = 68",
+    "687 \\Rightarrow \\frac{6+8+7}{3} = \\frac{21}{3} = 7",
+    "\\frac{4318}{17} = 254",
+    "1 + 5 + 7 + x + 2 + 3 + 4 = 22 + x",
+    "22 + x = 22 + 2 = 24",
+    "x = 2",
+    "(9 + 4 + 6) - (1 + 7) = 19 - 8 = 11",
+    "194 - 2(76) = 194 - 152 = 42",
+    "573xy",
+    "y = 0",
+    "5 + 7 + 3 + x + 0 = 15 + x = 15 + 3 = 18",
+    "x = 3",
+    "x + y = 3 + 0 = 3",
+    "5 + 8 + 5 = 18 = 1 + 8 = 9",
+    "\\text{LXXIX} = 50 + 10 + 10 + 9 = 79",
+    "\\text{XXXIX} = 10 + 10 + 10 + 9 = 39",
+    "\\text{LXXIX} - \\text{XXXIX} = 40 = \\text{XL}",
+    "446 = 400 + 40 + 6 = \\text{CD} + \\text{XL} + \\text{VI}",
+    "446 = \\text{CDXLVI}",
+    "972 + 278 = 1150",
+    "3 + 6 + 7 + * + 3 + 8 + 1 = 28 + *",
+    "28 + 2 = 30",
+    "6 - 6 = 0",
+    "0 - 1 = -1",
+    "2586921 - 11000 = 2575921",
+    "998 \\times 1000 = 998000",
+    "X + Y = (100 + n) + (100 - n) = 100 + 100 + n - n = 200",
+    "\\text{CDXCVIII} = 498",
+    "\\text{XCVIII} = 98",
+    "\\text{CDXCVIII} - \\text{XCVIII} = 498 - 98 = 400",
+    "99 - 10 = 89"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "b": "We know that, when a counting number is only divisible by 1 and itself, it is called a prime number. So, 7 is a prime number here."
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "We know that, when a counting number is only divisible by 1 and itself, it is called a prime number. So, 7 is a prime number here.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "c": "There are 25 prime numbers between 0 and 100."
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "There are 25 prime numbers between 0 and 100. They are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89 and 97.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "c": "53"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Let the required number be $x$.\nAccording to the question,\n$x - 31 = 75 - x \\Rightarrow 2x = 106 \\Rightarrow x = \\frac{106}{2} = 53$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x - 31 = 75 - x \\Rightarrow 2x = 106 \\Rightarrow x = \\frac{106}{2} = 53"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "9899"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Largest number of four digits = 9999\nLeast number of three digits = 100\n\\therefore Difference = 9999 - 100 = 9899",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9999 - 100 = 9899"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "8765"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Largest number = 8765",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "d": "59994"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "568976\n$6 \\times 1 = 6$\n$6 \\times 10000 = 60000$\n\\therefore Required difference = 60000 - 6 = 59994",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 \\times 1 = 6",
+        "6 \\times 10000 = 60000",
+        "60000 - 6 = 59994"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "7"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Division: $583 \\div 8$ gives quotient 72 and remainder 7.\nOn dividing 583 by 8 the remainder is 7. So, the number to be subtracted is 7.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "c": "68"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Least number of 4 digits = 1000\n$1000 \\div 89$ gives quotient 11 and remainder 21.\n\\therefore Required number = 89 - 21 = 68",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "89 - 21 = 68"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "687"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "For a number to be divisible by 3, its sum of digits must be divisible by 3.\nHere, $687 \\Rightarrow \\frac{6+8+7}{3} = \\frac{21}{3} = 7$\n\\therefore 687 is divisible by 3.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "687 \\Rightarrow \\frac{6+8+7}{3} = \\frac{21}{3} = 7"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "c": "254"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Number will be = $\\frac{4318}{17} = 254$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{4318}{17} = 254"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "c": "2"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "\\because Sum of digits = $1 + 5 + 7 + x + 2 + 3 + 4 = 22 + x$\nThis addition is divisible by 3, if 2 is at the place of $x$.\ni.e., $22 + x = 22 + 2 = 24$, divisible by 3.\nSo, $x = 2$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 + 5 + 7 + x + 2 + 3 + 4 = 22 + x",
+        "22 + x = 22 + 2 = 24",
+        "x = 2"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "d": "8"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "\\because We have to check\nDivisible by 11, $91476 = (9 + 4 + 6) - (1 + 7) = 19 - 8 = 11$, which is divisible by 11.\nDivisible by 7 = $19476 = 194 - 2(76) = 194 - 152 = 42$ which is divisible by 7.\nDivisible by 2, Given number is even number hence, it is divisible by 2.\nDivisible by 8, $91476 \\rightarrow 476$ is not divisible by 8.\nHence, 91476 is not divisible by 8.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(9 + 4 + 6) - (1 + 7) = 19 - 8 = 11",
+        "194 - 2(76) = 194 - 152 = 42"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "b": "3"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "We know that, if any number divisible by 90, i.e. divisible by 9 and 10.\nSo, to make number $573xy$ divisible by 10, we have to put $y = 0$ to make unit digits 0, (i.e. 0 unit digits number divisible by 10), i.e. $y = 0$.\nNow, to also make $573x0$ divisible by 9.\n$5 + 7 + 3 + x + 0 = 15 + x = 15 + 3 = 18$\ni.e., divisible by 9.\nSo, $x = 3$\n\\therefore $x + y = 3 + 0 = 3$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "573xy",
+        "y = 0",
+        "5 + 7 + 3 + x + 0 = 15 + x = 15 + 3 = 18",
+        "x = 3",
+        "x + y = 3 + 0 = 3"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "585"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "By option (a),\nWe have 585, it is divisible by 5, because unit digits is 5 and sum of digits $= 5 + 8 + 5 = 18 = 1 + 8 = 9$\nWhich is also divisible by 9.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 + 8 + 5 = 18 = 1 + 8 = 9"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "b": "385"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "We know that, if any number divisible by 2 and 3, it is also divisible by 6.\n\\therefore By option (b), 385 is not divisible by 2.\nHence, it is not also divisible by 6.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "15"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "$1365 \\div 25$ gives quotient 54 and remainder 15.\n\\therefore Required number is 15.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "c": "XL"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Given,\n$\\text{LXXIX} = 50 + 10 + 10 + 9 = 79$\nand $\\text{XXXIX} = 10 + 10 + 10 + 9 = 39$\n\\therefore $\\text{LXXIX} - \\text{XXXIX} = 40 = \\text{XL}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LXXIX} = 50 + 10 + 10 + 9 = 79",
+        "\\text{XXXIX} = 10 + 10 + 10 + 9 = 39",
+        "\\text{LXXIX} - \\text{XXXIX} = 40 = \\text{XL}"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "CDXLVI"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question,\n$446 = 400 + 40 + 6 = \\text{CD} + \\text{XL} + \\text{VI}$\n\\Rightarrow $446 = \\text{CDXLVI}$\nHence, the roman numeral of 446 is CDXLVI.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "446 = 400 + 40 + 6 = \\text{CD} + \\text{XL} + \\text{VI}",
+        "446 = \\text{CDXLVI}"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "d": "12 and 24 are not co-prime."
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Here 12 and 24 are not co-prime.\nThey have 2 as a factor other than 1.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "c": "1150"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Greatest 3 digit number = 972\nSmallest 3 digit number = 278\n\\therefore Required sum = 972 + 278 = 1150",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "972 + 278 = 1150"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "99398"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Greatest number of five digits using 3, 8, 9 = 99398 (3 at the hundredth place)",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "2"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Number to be divisible by 3\n$= 3 + 6 + 7 + * + 3 + 8 + 1 = 28 + *$\n$= 28 + 2 = 30$ is divisible by 3.\nSo, smallest value of $* = 2$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 + 6 + 7 + * + 3 + 8 + 1 = 28 + *",
+        "28 + 2 = 30"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "0"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Required difference = 6 - 6 = 0",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 - 6 = 0"
+      ]
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "c": "-1"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Required difference = 0 - 1 = -1",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0 - 1 = -1"
+      ]
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "b": "2575921"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Required number = 2586921 - 11000 = 2575921",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2586921 - 11000 = 2575921"
+      ]
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "998000"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Successor of 999 = 1000\nPredecessor of 999 = 998\nRequired product = 998 \\times 1000 = 998000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "998 \\times 1000 = 998000"
+      ]
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "b": "200"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Let whole number = $n$\nAfter adding to 100 $= 100 + n$\nSubtracted from 100, $Y = 100 - n$\nNow, $X + Y = (100 + n) + (100 - n) = 100 + 100 + n - n = 200$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "X + Y = (100 + n) + (100 - n) = 100 + 100 + n - n = 200"
+      ]
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "b": "8840"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Greatest four digit number = 8840",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "a": "400"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Here, $\\text{CDXCVIII} = 498$, $\\text{XCVIII} = 98$\nSo, $\\text{CDXCVIII} - \\text{XCVIII} = 498 - 98 = 400$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{CDXCVIII} = 498",
+        "\\text{XCVIII} = 98",
+        "\\text{CDXCVIII} - \\text{XCVIII} = 498 - 98 = 400"
+      ]
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {
+        "b": "89"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Greatest two digits number = 99\nLeast two digits number = 10\nDifference between greatest two digits and least two digits number = 99 - 10 = 89\nHence, option (b) is correct.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "99 - 10 = 89"
+      ]
+    }
+  ]
+}

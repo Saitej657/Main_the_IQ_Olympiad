@@ -1,0 +1,83 @@
+{
+  "page_number": 30,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_30.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 10 Profit and Loss\n\nProfit and loss are the terms related to transactions in trade and business, whenever a purchased item/goods/article is sold, then either profit is earned or loss is occured.\n\nTerms Related to Profit and Loss\n\nCost Price\nThe price at which the article is bought, is called its cost price. It is denoted by 'CP'.\n\nSelling Price\nThe price at which the shopkeeper/manufacturer sells the goods is called its selling price. It is denoted by 'SP'.\n\nProfit or Gain\nIf the selling price of an article is greater than the cost price, the difference between the selling price and cost price is called Profit or Gain.\nIf SP > CP, then Profit or Gain = SP - CP\n\nLoss\nIf the selling price of an article is less than cost price, the difference between the selling price and cost price is called loss.\nIf CP > SP, then Loss = CP - SP\n\nMarked Price\nThe price on the label of an article/product is called the marked price or list price. It is denoted by MP.\n\nImportant Formulae\n• Profit % = (Profit / CP) * 100%\n• Loss % = (Loss / CP) * 100%\n• SP = ((100 + Profit %) / 100) * CP\n• SP = ((100 - Loss %) / 100) * CP\n• CP = (100 / (100 + Profit %)) * SP\n• CP = (100 / (100 - Loss %)) * SP\n• Per cent gain due to false weight = ((T - F) / F) * 100%, where, Here, T = True weight; F = False weight\n\nEx. 1 An article was bought for ₹ 2000 and sold for ₹ 2200. Find the gain.\n(a) ₹ 200\n(b) ₹ 400\n(c) ₹ 300\n(d) Cannot be determined\nSol. (a) We have, CP of the article = ₹ 2000\nSP of the article = ₹ 2200\n∴ Gain = SP - CP = ₹ (2200 - 2000) = ₹ 200\n\nEx. 2 Books were bought for ₹ 2000 and sold for ₹ 2500. Find the gain per cent.\n(a) 20\n(b) 25\n(c) 30\n(d) 15\nSol. (b) We have,\nCP of the books = ₹ 2000\nSP of the books = ₹ 2500\n∴ Gain = SP - CP = ₹ (2500 - 2000) = ₹ 500\nNow, gain per cent = (Gain / CP * 100) = (500 / 2000 * 100) = 25%\n\nEx. 3 A man buys toffees at 10 for ₹ 3 and sells them at 8 for ₹ 3, find his gain per cent.\n(a) 25%\n(b) 15%\n(c) 30%\n(d) 50%\nSol. (a) The cost price of 10 toffees = ₹ 3\nThe cost price of 1 toffee = ₹ 3/10\nThe selling price of 8 toffees = ₹ 3\nThe selling price of 1 toffee = ₹ 3/8",
+  "math_latex": [
+    "\\text{Profit \\%} = \\frac{\\text{Profit}}{\\text{CP}} \\times 100\\%",
+    "\\text{Loss \\%} = \\frac{\\text{Loss}}{\\text{CP}} \\times 100\\%",
+    "\\text{SP} = \\left( \\frac{100 + \\text{Profit \\%}}{100} \\right) \\times \\text{CP}",
+    "\\text{SP} = \\left( \\frac{100 - \\text{Loss \\%}}{100} \\right) \\times \\text{CP}",
+    "\\text{CP} = \\left( \\frac{100}{100 + \\text{Profit \\%}} \\right) \\times \\text{SP}",
+    "\\text{CP} = \\left( \\frac{100}{100 - \\text{Loss \\%}} \\right) \\times \\text{SP}",
+    "\\text{Per cent gain due to false weight} = \\frac{T - F}{F} \\times 100\\%",
+    "\\text{Profit or Gain} = \\text{SP} - \\text{CP}",
+    "\\text{Loss} = \\text{CP} - \\text{SP}",
+    "\\text{Gain} = \\text{SP} - \\text{CP} = ₹ (2200 - 2000) = ₹ 200",
+    "\\text{Gain} = \\text{SP} - \\text{CP} = ₹ (2500 - 2000) = ₹ 500",
+    "\\text{Gain per cent} = \\left( \\frac{\\text{Gain}}{\\text{CP}} \\times 100 \\right) = = \\left( \\frac{500}{2000} \\times 100 \\right) = 25\\%",
+    "\\text{The cost price of 1 toffee} = ₹ \\frac{3}{10}",
+    "\\text{The selling price of 1 toffee} = ₹ \\frac{3}{8}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Ex. 1 An article was bought for ₹ 2000 and sold for ₹ 2200. Find the gain.",
+      "options": {
+        "a": "₹ 200",
+        "b": "₹ 400",
+        "c": "₹ 300",
+        "d": "Cannot be determined"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "We have, CP of the article = ₹ 2000\nSP of the article = ₹ 2200\n∴ Gain = SP - CP = ₹ (2200 - 2000) = ₹ 200",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{CP} = ₹ 2000",
+        "\\text{SP} = ₹ 2200",
+        "\\text{Gain} = \\text{SP} - \\text{CP} = ₹ (2200 - 2000) = ₹ 200"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Ex. 2 Books were bought for ₹ 2000 and sold for ₹ 2500. Find the gain per cent.",
+      "options": {
+        "a": "20",
+        "b": "25",
+        "c": "30",
+        "d": "15"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "We have,\nCP of the books = ₹ 2000\nSP of the books = ₹ 2500\n∴ Gain = SP - CP = ₹ (2500 - 2000) = ₹ 500\nNow, gain per cent = (Gain / CP * 100) = (500 / 2000 * 100) = 25%",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{CP} = ₹ 2000",
+        "\\text{SP} = ₹ 2500",
+        "\\text{Gain} = \\text{SP} - \\text{CP} = ₹ (2500 - 2000) = ₹ 500",
+        "\\text{Gain per cent} = \\left( \\frac{\\text{Gain}}{\\text{CP}} \\times 100 \\right) = \\left( \\frac{500}{2000} \\times 100 \\right) = 25\\%"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Ex. 3 A man buys toffees at 10 for ₹ 3 and sells them at 8 for ₹ 3, find his gain per cent.",
+      "options": {
+        "a": "25%",
+        "b": "15%",
+        "c": "30%",
+        "d": "50%"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "The cost price of 10 toffees = ₹ 3\nThe cost price of 1 toffee = ₹ 3/10\nThe selling price of 8 toffees = ₹ 3\nThe selling price of 1 toffee = ₹ 3/8",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Cost price of 1 toffee} = ₹ \\frac{3}{10}",
+        "\\text{Selling price of 1 toffee} = ₹ \\frac{3}{8}"
+      ]
+    }
+  ]
+}

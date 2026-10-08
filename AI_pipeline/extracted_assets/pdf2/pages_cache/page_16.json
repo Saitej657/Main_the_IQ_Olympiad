@@ -1,0 +1,358 @@
+{
+  "page_number": 16,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_16.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 46\n\n15. A number 351 is divided into two parts in the ratio 2 : 7. Find the product of the number.\n(a) 213094\n(b) 21296\n(c) 21294\n(d) 21300\n\n16. The ratio of number of boys and girls in a school is 4 : 3. If there are 480 boys in the school, find the number of girls in the school.\n(a) 360\n(b) 336\n(c) 300\n(d) 367\n\n17. The ratio of Zinc and Copper in a brass piece is 4 : 3. How much Zinc will be there in 63 kg of such a piece?\n(a) 27 kg\n(b) 36 kg\n(c) 40 kg\n(d) 42 kg\n\n18. The ratio of boys and girls in a school is 6 : 7. If the total number of students in the school is 3289, then what is the number of girls in the school?\n(a) 1771\n(b) 1876\n(c) 1984\n(d) 1569\n\n19. 15 m of cloth costs ₹ 195. How many metres of cloth we have for ₹ 585?\n(a) 50\n(b) 100\n(c) 45\n(d) 48\n\n20. The cost of 5 tables is the same as the cost of 7 chairs. If the cost of one table is ₹ 210. Find the cost of chair.\n(a) ₹ 165\n(b) ₹ 185\n(c) ₹ 160\n(d) ₹ 150\n\n21. If 12 men could complete a work in 16 days, then in how many days, 3 men will complete the same work?\n(a) 60\n(b) 64\n(c) 75\n(d) 50\n\n22. If 18 men can cut a field in 35 days, then in how many days can 21 men cut the same field?\n(a) 30 days\n(b) 40 days\n(c) 33 days\n(d) 38 days\n\n23. 36 men together can build a wall 140 m long in 21 days, the number of men working at the same rate required to build the same wall in 14 days is\n(a) 54\n(b) 48\n(c) 36\n(d) 18\n\n24. An engine pumps out 475 L of water in 1 min. How much time will be taken by it to jump out 1396500 L of water?\n(a) 50 h\n(b) 54 h\n(c) 49 h\n(d) 47 h\n\n25. A can do a piece of work in 6 days and B can do the same work in 12 days. How long will they together take to do the work?\n(a) 9 days\n(b) 18 days\n(c) 6 days\n(d) 4 days\n\n26. If 60 bags of wheat can be loaded in a truck. In how many trucks will 4380 bags of wheat be loaded?\n(a) 73\n(b) 85\n(c) 76\n(d) 63\n\n27. The cost of 10 chairs is the same as the cost of 6 tables. If the cost of a table is ₹ 400. Find the total cost of 10 chairs and 3 tables.\n(a) ₹ 2500\n(b) ₹ 3600\n(c) ₹ 4500\n(d) ₹ 5000\n\n28. A bus needs 27 L of diesel for running 324 km distance. How many kilometres will it go in 20 L?\n(a) 245\n(b) 300\n(c) 250\n(d) 240\n\n29. 12 monkeys can eat 12 bananas in 12 min. In how many minutes can 4 monkeys eat 4 bananas?\n(a) 10 min\n(b) 4 min\n(c) 8 min\n(d) 12 min\n\nRMS PYQs\n\n30. Find the missing number in the box in the following proportion _ : 5 :: 12 : 60 RMS 2023\n(a) 1\n(b) 4\n(c) 6\n(d) 2\n\n31. Two number whose sum is 84 cannot be in the ratio RMS 2023\n(a) 5 : 7\n(b) 13 : 8\n(c) 1 : 3\n(d) 3 : 2\n\n32. 36 boys can do a piece of work in 49 days. How many extra boys should be engaged ............ finished in 21 days? RMS 2023\n(a) 40\n(b) 42\n(c) 45\n(d) 48\n\n33. Bamesh packed 1350 apples equally into bags of 5 apples. How many bags did he into need? RMS 2023\n(a) 265\n(b) 270\n(c) 280\n(d) 285\n\n34. 10 men can do a piece of work in 4 days, how many men will be required to get the ........ work done in 5 days? RMS 2023\n(a) 8\n(b) 10\n(c) 6\n(d) 12",
+  "math_latex": [
+    "2 : 7",
+    "4 : 3",
+    "6 : 7",
+    "15\\text{ m}",
+    "140\\text{ m}",
+    "475\\text{ L}",
+    "1\\text{ min}",
+    "1396500\\text{ L}",
+    "27\\text{ L}",
+    "324\\text{ km}",
+    "20\\text{ L}",
+    "12\\text{ min}",
+    "\\text{\\_} : 5 :: 12 : 60",
+    "5 : 7",
+    "13 : 8",
+    "1 : 3",
+    "3 : 2"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "A number 351 is divided into two parts in the ratio $2 : 7$. Find the product of the number.",
+      "options": {
+        "a": "213094",
+        "b": "21296",
+        "c": "21294",
+        "d": "21300"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 : 7"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "The ratio of number of boys and girls in a school is $4 : 3$. If there are 480 boys in the school, find the number of girls in the school.",
+      "options": {
+        "a": "360",
+        "b": "336",
+        "c": "300",
+        "d": "367"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 : 3"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "The ratio of Zinc and Copper in a brass piece is $4 : 3$. How much Zinc will be there in $63\\text{ kg}$ of such a piece?",
+      "options": {
+        "a": "27 kg",
+        "b": "36 kg",
+        "c": "40 kg",
+        "d": "42 kg"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 : 3"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "The ratio of boys and girls in a school is $6 : 7$. If the total number of students in the school is 3289, then what is the number of girls in the school?",
+      "options": {
+        "a": "1771",
+        "b": "1876",
+        "c": "1984",
+        "d": "1569"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 : 7"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "$15\\text{ m}$ of cloth costs ₹ 195. How many metres of cloth we have for ₹ 585?",
+      "options": {
+        "a": "50",
+        "b": "100",
+        "c": "45",
+        "d": "48"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "The cost of 5 tables is the same as the cost of 7 chairs. If the cost of one table is ₹ 210. Find the cost of chair.",
+      "options": {
+        "a": "₹ 165",
+        "b": "₹ 185",
+        "c": "₹ 160",
+        "d": "₹ 150"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "If 12 men could complete a work in 16 days, then in how many days, 3 men will complete the same work?",
+      "options": {
+        "a": "60",
+        "b": "64",
+        "c": "75",
+        "d": "50"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "If 18 men can cut a field in 35 days, then in how many days can 21 men cut the same field?",
+      "options": {
+        "a": "30 days",
+        "b": "40 days",
+        "c": "33 days",
+        "d": "38 days"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "36 men together can build a wall $140\\text{ m}$ long in 21 days, the number of men working at the same rate required to build the same wall in 14 days is",
+      "options": {
+        "a": "54",
+        "b": "48",
+        "c": "36",
+        "d": "18"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "140\\text{ m}"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "An engine pumps out $475\\text{ L}$ of water in $1\\text{ min}$. How much time will be taken by it to jump out $1396500\\text{ L}$ of water?",
+      "options": {
+        "a": "50 h",
+        "b": "54 h",
+        "c": "49 h",
+        "d": "47 h"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "475\\text{ L}",
+        "1\\text{ min}",
+        "1396500\\text{ L}"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "A can do a piece of work in 6 days and B can do the same work in 12 days. How long will they together take to do the work?",
+      "options": {
+        "a": "9 days",
+        "b": "18 days",
+        "c": "6 days",
+        "d": "4 days"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "If 60 bags of wheat can be loaded in a truck. In how many trucks will 4380 bags of wheat be loaded?",
+      "options": {
+        "a": "73",
+        "b": "85",
+        "c": "76",
+        "d": "63"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "The cost of 10 chairs is the same as the cost of 6 tables. If the cost of a table is ₹ 400. Find the total cost of 10 chairs and 3 tables.",
+      "options": {
+        "a": "₹ 2500",
+        "b": "₹ 3600",
+        "c": "₹ 4500",
+        "d": "₹ 5000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "A bus needs $27\\text{ L}$ of diesel for running $324\\text{ km}$ distance. How many kilometres will it go in $20\\text{ L}$?",
+      "options": {
+        "a": "245",
+        "b": "300",
+        "c": "250",
+        "d": "240"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "27\\text{ L}",
+        "324\\text{ km}",
+        "20\\text{ L}"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "12 monkeys can eat 12 bananas in 12 min. In how many minutes can 4 monkeys eat 4 bananas?",
+      "options": {
+        "a": "10 min",
+        "b": "4 min",
+        "c": "8 min",
+        "d": "12 min"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12\\text{ min}"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Find the missing number in the box in the following proportion $\\text{\\_} : 5 :: 12 : 60$",
+      "options": {
+        "a": "1",
+        "b": "4",
+        "c": "6",
+        "d": "2"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{\\_} : 5 :: 12 : 60"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Two number whose sum is 84 cannot be in the ratio",
+      "options": {
+        "a": "5 : 7",
+        "b": "13 : 8",
+        "c": "1 : 3",
+        "d": "3 : 2"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5 : 7",
+        "13 : 8",
+        "1 : 3",
+        "3 : 2"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "36 boys can do a piece of work in 49 days. How many extra boys should be engaged ............ finished in 21 days?",
+      "options": {
+        "a": "40",
+        "b": "42",
+        "c": "45",
+        "d": "48"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Bamesh packed 1350 apples equally into bags of 5 apples. How many bags did he into need?",
+      "options": {
+        "a": "265",
+        "b": "270",
+        "c": "280",
+        "d": "285"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "10 men can do a piece of work in 4 days, how many men will be required to get the ........ work done in 5 days?",
+      "options": {
+        "a": "8",
+        "b": "10",
+        "c": "6",
+        "d": "12"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

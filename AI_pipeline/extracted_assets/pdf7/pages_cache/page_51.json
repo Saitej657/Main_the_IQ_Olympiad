@@ -1,0 +1,212 @@
+{
+  "page_number": 51,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_51.png",
+  "page_type": "mixed",
+  "raw_text": "Simplification of Numerical Expressions 61\n\nApproximation\nAn approximation means the most nearest value of a term. The term can be applied to various properties (e.g. value, quantity, image, description) that are nearly, but not exactly same.\ne.g., if we ask age of someone, he does not say 10 yr, 4 months, 20 days. He simply says, I am approximately 10 yr old.\nThus, conversion of exact numbers into approximate numbers is called approximation or rounding off. The numbers are rounded to the nearest tens, hundreds, thousands etc., depending upon the requirement.\n\nRules for Approximation\nTo round or approximate a number to a required place, we look at the digit just right to the required place. If the digit is less than 5, we leave it and if it is 5 or more than 5 we add 1 to the digit at the required place. In each case we put zeros in place of all digits to the right of the required place.\nIn case of decimal we check the digit after decimal.\ne.g., Rounded off to the nearest hundred.\n(i) 1878 (ii) 31238 (iii) 16.73\nSol.\n(i) In 1878, the digit at the hundreds place is 8 and the digit to the right of it is 7 which is more than 5. So we add 1 at hundreds place and remaining ten and unit digit consider as 0.\n∴ 1878 rounded to the nearest hundred = 1900\n(ii) In 31238, the digit at the hundreds place is 2 and the digit to the right of it is 3.\nWhich is less than 5. So, we keep the face value of hundred will remain same and the remaining ten and unit digit consider as 0.\n∴ 31238 rounded to the nearest hundred = 31200\ne.g., In 16.73, the digit after decimal is 7. So, we add 1 to the digit before the decimal and leave out the digit after decimal place.\n∴ 16.73 rounded to the whole number = 17\n\nEx. 4 Find the sum of 425, 998, 789, 869 and 954 to its nearest thousand.\n(a) 4030 (b) 4035 (c) 4000 (d) 4040\nSol. (c) The sum = (425 + 998 + 789 + 869 + 954) = 4035\nIn 4035, the digit at the thousand place is 4 and the digit just right to it is 0 (less than 5) leave it.\nSo, 4035 rounded to the nearest thousand = 4000\n\nEx. 5 Round 83.486 to the nearest hundredth.\n(a) 83.490 (b) 83490 (c) 84 (d) 83.480\nSol. (a) The digit at hundredths place is 6. So, the digit at tenth place, i.e. 8 will change to 9 and 6 will change to zero. Hence, the number will be 83.490.\n\nPractice Exercise\n\n1. 16 ÷ 4 of 2 - 2 [2 - {2 - 2(2 - 2 - 2)}] is equal to\n(a) 5 (b) 10 (c) 6 (d) 8\n\n2. 55 ÷ 5.5 + 0.5 is equal to\n(a) 20 (b) 10 (c) 8.5 (d) 10.5\n\n3. Simplify 8059 - 7263 = ? × 40.\n(a) 19.9 (b) 18.7 (c) 15.9 (d) 17.7\n\n4. Simplify 5437 - 3153 + 2284 = ? × 50.\n(a) 96.66 (b) 91.36 (c) 96.13 (d) 93.16\n\n5. Simplify 3 + [(8 - 5) ÷ {(4 - 2) ÷ (2 + 8/13)}].\n(a) 13/17 (b) 17/13 (c) 68/13 (d) 13/68\n\n6. Shown here are expressions given to Sangita, Anandi, Abha and Tulsi with their answers.\nSangita 4 × 1 + 8 ÷ 2 = 8\nAnandi 6 + 4 ÷ 2 - 1 = 4\nAbha 9 + 3 × 2 - 4 ÷ 2 = 10\nTulsi 27 ÷ 3 - 2 × 3 = 21\nWho has got the correct answer?\n(a) Abha (b) Tulsi (c) Sangita (d) Anandi\n\n7. If A = 3/4 ÷ 5/6, B = 3 ÷ [(4 ÷ 5) ÷ 6], C = [3 ÷ (4 ÷ 5)] ÷ 6 and D = 3 ÷ 4 of (5 ÷ 6), then\n(a) A and D are equal (b) A and C are equal\n(c) A and B are equal (d) All are equal\n\n8. The value of the expression 6 - [5/6 + {3 7/8 - 2 1/3 + 1 7/9}] is\n(a) 135/72 (b) 1 61/72 (c) 1 (d) 0",
+  "math_latex": [
+    "1878 = 1900",
+    "31238 = 31200",
+    "16.73 = 17",
+    "425 + 998 + 789 + 869 + 954 = 4035",
+    "4035 = 4000",
+    "83.490",
+    "16 \\div 4 \\text{ of } 2 - 2 [2 - \\{2 - 2(2 - 2 - 2)\\}]",
+    "55 \\div 5.5 + 0.5",
+    "8059 - 7263 = ? \\times 40",
+    "5437 - 3153 + 2284 = ? \\times 50",
+    "3 + \\left[ (8 - 5) \\div \\left\\{ (4 - 2) \\div \\left(2 + \\frac{8}{13}\\right) \\right\\} \\right]",
+    "4 \\times 1 + 8 \\div 2 = 8",
+    "6 + 4 \\div 2 - 1 = 4",
+    "9 + 3 \\times 2 - 4 \\div 2 = 10",
+    "27 \\div 3 - 2 \\times 3 = 21",
+    "A = \\frac{3}{4} \\div \\frac{5}{6}",
+    "B = 3 \\div [(4 \\div 5) \\div 6]",
+    "C = [3 \\div (4 \\div 5)] \\div 6",
+    "D = 3 \\div 4 \\text{ of } (5 \\div 6)",
+    "6 - \\left[ \\frac{5}{6} + \\left\\{ 3\\frac{7}{8} - 2\\frac{1}{3} + 1\\frac{7}{9} \\right\\} \\right]"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the sum of 425, 998, 789, 869 and 954 to its nearest thousand.",
+      "options": {
+        "a": "4030",
+        "b": "4035",
+        "c": "4000",
+        "d": "4040"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "The sum = (425 + 998 + 789 + 869 + 954) = 4035. In 4035, the digit at the thousand place is 4 and the digit just right to it is 0 (less than 5) leave it. So, 4035 rounded to the nearest thousand = 4000.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "425 + 998 + 789 + 869 + 954 = 4035"
+      ]
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Round 83.486 to the nearest hundredth.",
+      "options": {
+        "a": "83.490",
+        "b": "83490",
+        "c": "84",
+        "d": "83.480"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "The digit at hundredths place is 6. So, the digit at tenth place, i.e. 8 will change to 9 and 6 will change to zero. Hence, the number will be 83.490.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "$16 \\div 4 \\text{ of } 2 - 2 [2 - \\{2 - 2(2 - 2 - 2)\\}]$ is equal to",
+      "options": {
+        "a": "5",
+        "b": "10",
+        "c": "6",
+        "d": "8"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "16 \\div 4 \\text{ of } 2 - 2 [2 - \\{2 - 2(2 - 2 - 2)\\}]"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "$55 \\div 5.5 + 0.5$ is equal to",
+      "options": {
+        "a": "20",
+        "b": "10",
+        "c": "8.5",
+        "d": "10.5"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "55 \\div 5.5 + 0.5"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $8059 - 7263 = ? \\times 40$.",
+      "options": {
+        "a": "19.9",
+        "b": "18.7",
+        "c": "15.9",
+        "d": "17.7"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8059 - 7263 = ? \\times 40"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $5437 - 3153 + 2284 = ? \\times 50$.",
+      "options": {
+        "a": "96.66",
+        "b": "91.36",
+        "c": "96.13",
+        "d": "93.16"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5437 - 3153 + 2284 = ? \\times 50"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $3 + \\left[ (8 - 5) \\div \\left\\{ (4 - 2) \\div \\left(2 + \\frac{8}{13}\\right) \\right\\} \\right]$.",
+      "options": {
+        "a": "\\frac{13}{17}",
+        "b": "\\frac{17}{13}",
+        "c": "\\frac{68}{13}",
+        "d": "\\frac{13}{68}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 + \\left[ (8 - 5) \\div \\left\\{ (4 - 2) \\div \\left(2 + \\frac{8}{13}\\right) \\right\\} \\right]",
+        "\\frac{13}{17}",
+        "\\frac{17}{13}",
+        "\\frac{68}{13}",
+        "\\frac{13}{68}"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "Shown here are expressions given to Sangita, Anandi, Abha and Tulsi with their answers.\nSangita: $4 \\times 1 + 8 \\div 2 = 8$\nAnandi: $6 + 4 \\div 2 - 1 = 4$\nAbha: $9 + 3 \\times 2 - 4 \\div 2 = 10$\nTulsi: $27 \\div 3 - 2 \\times 3 = 21$\nWho has got the correct answer?",
+      "options": {
+        "a": "Abha",
+        "b": "Tulsi",
+        "c": "Sangita",
+        "d": "Anandi"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 \\times 1 + 8 \\div 2 = 8",
+        "6 + 4 \\div 2 - 1 = 4",
+        "9 + 3 \\times 2 - 4 \\div 2 = 10",
+        "27 \\div 3 - 2 \\times 3 = 21"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $A = \\frac{3}{4} \\div \\frac{5}{6}$, $B = 3 \\div [(4 \\div 5) \\div 6]$, $C = [3 \\div (4 \\div 5)] \\div 6$ and $D = 3 \\div 4 \\text{ of } (5 \\div 6)$, then",
+      "options": {
+        "a": "A and D are equal",
+        "b": "A and C are equal",
+        "c": "A and B are equal",
+        "d": "All are equal"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "A = \\frac{3}{4} \\div \\frac{5}{6}",
+        "B = 3 \\div [(4 \\div 5) \\div 6]",
+        "C = [3 \\div (4 \\div 5)] \\div 6",
+        "D = 3 \\div 4 \\text{ of } (5 \\div 6)"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of the expression $6 - \\left[ \\frac{5}{6} + \\left\\{ 3\\frac{7}{8} - 2\\frac{1}{3} + 1\\frac{7}{9} \\right\\} \\right]$ is",
+      "options": {
+        "a": "\\frac{135}{72}",
+        "b": "1\\frac{61}{72}",
+        "c": "1",
+        "d": "0"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 - \\left[ \\frac{5}{6} + \\left\\{ 3\\frac{7}{8} - 2\\frac{1}{3} + 1\\frac{7}{9} \\right\\} \\right]",
+        "\\frac{135}{72}",
+        "1\\frac{61}{72}"
+      ]
+    }
+  ]
+}

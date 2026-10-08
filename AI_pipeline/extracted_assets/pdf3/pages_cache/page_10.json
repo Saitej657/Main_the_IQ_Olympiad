@@ -1,0 +1,188 @@
+{
+  "page_number": 10,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_10.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 / 58\n\nEx. 3 Q is the brother of L. L is the sister of N. N is the father of R. R is married to P. P is the brother of T. T is the mother of X. Y is the daughter of R. How is Y related to T?\n(a) Daughter's daughter\n(b) Brother's daughter\n(c) Daughter\n(d) Sister's daughter\nSol. (b) According to the given information,\n[Q+ <-Brother- L- -Sister-> N+\n  | Father\n  R- <-Couple-> P+ <-Brother- T-\n  | Daughter   | Brother's daughter | Mother\n  Y-           X]\nHence, Y is brother's daughter of T.\n\nToppers Tips\nGenerally, it is seen that, the candiate take the word 'people' as male but 'people' can mean either male or female.\n\nCheck Points\nMatch the given problems with their respective relations.\n1. Sister of Husband's Wife's Son (a) Mother\n2. Find Relation n (b) Uncle\n3. Father of Father's Only Son (c) Nephew\n4. Find Relation ? (d) Daughter\n5. Mother of the only Daughter of my Father. (e) Father\n\nAnswers\n1. (d) 2. (c) 3. (e) 4. (b) 5. (a)\n\nExam Style MCQs\n\n1. Pointing towards a boy, Veena said, \"He is the son of my grandfather's only son.\" How is that boy related to Veena?\n(a) Uncle\n(b) Brother\n(c) Cousin\n(d) Nephew\n\n2. Introducing a man, a woman said, \"His wife is the only daughter of my mother.\" How is the woman related with the man?\n(a) Sister-in-law\n(b) Wife\n(c) Aunt\n(d) Mother-in-law\n\n3. Pointing to a girl Rohan says, \"This girl is the daughter of the only child of my father\". What is the relation of Rohan's wife with the girl?\n(a) Sister\n(b) Aunt\n(c) Daughter\n(d) Mother\n\n4. Pointing towards a girl, Anurag says, \"This girl is the daughter of the only child of my father\". What is the relation of Anurag's wife with the girl?\n(a) Sister\n(b) Aunt\n(c) Daughter\n(d) Mother\n\n5. Gopal said, pointing to Govind, \"His father is my father's only son\". How is Gopal related to Govind?\n(a) Grandfather\n(b) Grandson\n(c) Son\n(d) Father\n\n6. Pointing towards a girl, Mihir said, \"She is the only daughter of only child of my grandfather\". How is the girl related to Mihir?\n(a) Daughter\n(b) Niece\n(c) Sister\n(d) Father\n\n7. A woman introduces a man as the son of the brother of her mother. How is the man related to the woman?\n(a) Nephew\n(b) Son\n(c) Cousin\n(d) Uncle\n\n8. Introducing a man to her husband, a woman said, \"His brother's father is the only son of my grand-father\". How is the woman related to the man?\n(a) Mother-in-law\n(b) Sister\n(c) Daughter\n(d) Sister-in-law",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p10_d1",
+      "bounding_box_norm": [
+        224,
+        114,
+        332,
+        439
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 3",
+      "diagram_type": "illustration",
+      "visual_description": "Family tree diagram showing relations between Q (+), L (-), N (+), R (-), P (+), T (-), Y (-), and X."
+    },
+    {
+      "diagram_id": "p10_d2",
+      "bounding_box_norm": [
+        152,
+        574,
+        226,
+        755
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Family relation flowchart for Check Points 1 and 2, showing C-, A+, B-, Daughter, and D+, E- with 'Find Relation n'."
+    },
+    {
+      "diagram_id": "p10_d3",
+      "bounding_box_norm": [
+        270,
+        584,
+        335,
+        706
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Family relation flowchart for Check Point 4, showing M+, T+, Father, R, and 'Find Relation ?'."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": null,
+      "question_text": "Q is the brother of L. L is the sister of N. N is the father of R. R is married to P. P is the brother of T. T is the mother of X. Y is the daughter of R. How is Y related to T?",
+      "options": {
+        "A": "Daughter's daughter",
+        "B": "Brother's daughter",
+        "C": "Daughter",
+        "D": "Sister's daughter"
+      },
+      "correct_answer": "B",
+      "solution_or_explanation": "According to the given information, Y is brother's daughter of T.",
+      "associated_diagram_ids": [
+        "p10_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Pointing towards a boy, Veena said, \"He is the son of my grandfather's only son.\" How is that boy related to Veena?",
+      "options": {
+        "A": "Uncle",
+        "B": "Brother",
+        "C": "Cousin",
+        "D": "Nephew"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Introducing a man, a woman said, \"His wife is the only daughter of my mother.\" How is the woman related with the man?",
+      "options": {
+        "A": "Sister-in-law",
+        "B": "Wife",
+        "C": "Aunt",
+        "D": "Mother-in-law"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Pointing to a girl Rohan says, \"This girl is the daughter of the only child of my father\". What is the relation of Rohan's wife with the girl?",
+      "options": {
+        "A": "Sister",
+        "B": "Aunt",
+        "C": "Daughter",
+        "D": "Mother"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Pointing towards a girl, Anurag says, \"This girl is the daughter of the only child of my father\". What is the relation of Anurag's wife with the girl?",
+      "options": {
+        "A": "Sister",
+        "B": "Aunt",
+        "C": "Daughter",
+        "D": "Mother"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Gopal said, pointing to Govind, \"His father is my father's only son\". How is Gopal related to Govind?",
+      "options": {
+        "A": "Grandfather",
+        "B": "Grandson",
+        "C": "Son",
+        "D": "Father"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Pointing towards a girl, Mihir said, \"She is the only daughter of only child of my grandfather\". How is the girl related to Mihir?",
+      "options": {
+        "A": "Daughter",
+        "B": "Niece",
+        "C": "Sister",
+        "D": "Father"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "A woman introduces a man as the son of the brother of her mother. How is the man related to the woman?",
+      "options": {
+        "A": "Nephew",
+        "B": "Son",
+        "C": "Cousin",
+        "D": "Uncle"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Introducing a man to her husband, a woman said, \"His brother's father is the only son of my grand-father\". How is the woman related to the man?",
+      "options": {
+        "A": "Mother-in-law",
+        "B": "Sister",
+        "C": "Daughter",
+        "D": "Sister-in-law"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

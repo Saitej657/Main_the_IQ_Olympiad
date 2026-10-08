@@ -1,0 +1,138 @@
+{
+  "page_number": 3,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_3.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 01 Number System Mathematics\n\nA system in which we deal with different types of numbers is termed as Number System.\n• Digits The symbols 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 are known as digits in Hindu-Arabic system.\n• Number A number is a symbol used to show quantity, value or position e.g., 3, 15, 0, -8\n• Numeral A numeral is the way a number is written or expressed.\ne.g., The number 'three' can be written as 3 (Hindu-Arabic numeral) or III (Roman numeral)\n\nNumeration Systems\nNumeration means expressing a number in words. We express numbers in two ways. These two systems of numeration are\n1. Indian system\n2. International system\n\nIndian/Hindu-Arabic System\nThe Indian System of Numbers is used to express large numbers using terms like ones, tens, hundreds, thousands, lakhs and crores.\nIt follows a specific grouping pattern of 3-2-2 digits from the right,\n\ne.g., 562523736 = 500000000 + 60000000 + 2000000 + 500000 + 20000 + 3000 + 700 + 30 + 6\nThe above numeral is written as 562523736. It is read as Fifty six crore, twenty-five lakh, twenty-three thousand, seven hundred thirty six.\n\nEx. 1 Write in figures: Four lakh seventy thousand three hundred sixty four.\n(a) 470364 (b) 473064 (c) 473046 (d) 470346\nSol. (a) It is written as 470364.\n\nInternational System\nThe International System of Numbers is the most widely used system globally and expresses large numbers using ones, tens hundred thousands, millions and billions.\nIt groups digits in sets of three from the right, for example - 562523736.\n\ne.g., 562523736 = 500000000 + 60000000 + 2000000 + 500000 + 20000 + 3000 + 700 + 30 + 6\nIt is read as Five hundred sixty-two million, five hundred twenty-three thousand, seven hundred thirty six.\n\nEx. 2 Write in figures: Nine million sixty three thousand seven hundred eighty five.\n(a) 963786 (b) 963758 (c) 963785 (d) 906385\nSol. (c) It is written as 963785.",
+  "math_latex": [
+    "562523736 = 500000000 + 60000000 + 2000000 + 500000 + 20000 + 3000 + 700 + 30 + 6"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Number",
+        "Indian System"
+      ],
+      "rows": [
+        [
+          "1",
+          "Ones"
+        ],
+        [
+          "10",
+          "Tens"
+        ],
+        [
+          "100",
+          "One hundred"
+        ],
+        [
+          "1000",
+          "One thousand"
+        ],
+        [
+          "10000",
+          "Ten thousand"
+        ],
+        [
+          "100000",
+          "One lakh or lac"
+        ],
+        [
+          "1000000",
+          "Ten lakh or lac"
+        ],
+        [
+          "10000000",
+          "One crore"
+        ],
+        [
+          "100000000",
+          "Ten crore"
+        ]
+      ],
+      "markdown": "| Number | Indian System |\n|---|---|\n| 1 | Ones |\n| 10 | Tens |\n| 100 | One hundred |\n| 1000 | One thousand |\n| 10000 | Ten thousand |\n| 100000 | One lakh or lac |\n| 1000000 | Ten lakh or lac |\n| 10000000 | One crore |\n| 100000000 | Ten crore |",
+      "caption": null
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "Number",
+        "International System"
+      ],
+      "rows": [
+        [
+          "1",
+          "Ones"
+        ],
+        [
+          "10",
+          "Tens"
+        ],
+        [
+          "100",
+          "One Hundred"
+        ],
+        [
+          "1000",
+          "One Thousand"
+        ],
+        [
+          "10000",
+          "Ten Thousand"
+        ],
+        [
+          "100000",
+          "Hundred Thousand"
+        ],
+        [
+          "1000000",
+          "One Million"
+        ],
+        [
+          "10000000",
+          "Ten Million"
+        ],
+        [
+          "100000000",
+          "Hundred Million"
+        ]
+      ],
+      "markdown": "| Number | International System |\n|---|---|\n| 1 | Ones |\n| 10 | Tens |\n| 100 | One Hundred |\n| 1000 | One Thousand |\n| 10000 | Ten Thousand |\n| 100000 | Hundred Thousand |\n| 1000000 | One Million |\n| 10000000 | Ten Million |\n| 100000000 | Hundred Million |",
+      "caption": null
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write in figures: Four lakh seventy thousand three hundred sixty four.",
+      "options": {
+        "a": "470364",
+        "b": "473064",
+        "c": "473046",
+        "d": "470346"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) It is written as 470364.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write in figures: Nine million sixty three thousand seven hundred eighty five.",
+      "options": {
+        "a": "963786",
+        "b": "963758",
+        "c": "963785",
+        "d": "906385"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) It is written as 963785.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

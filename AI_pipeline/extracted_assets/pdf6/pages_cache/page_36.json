@@ -1,0 +1,462 @@
+{
+  "page_number": 36,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_36.png",
+  "page_type": "solutions",
+  "raw_text": "62\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n51. (b) The question figure is embedded in answer figure (b).\n52. (d) The question figure is embedded in answer figure (d).\n53. (d) The question figure is embedded in answer figure (d).\n54. (d) The question figure is embedded in answer figure (d).\n55. (a) The question figure is embedded in answer figure (a).\n56. (b) The question figure is embedded in answer figure (b).\n57. (b) The question figure is embedded in answer figure (b).\n58. (d) The question figure is embedded in answer figure (d).\n59. (d) The question figure is embedded in answer figure (d).\n\n60. (d) The given figure is embedded in answer figure (d).\n61. (b) The given figure is embedded in the answer figure (b).\n62. (c) From given figure we can see that, in option (c) the given figure is embedded.\n63. (c) The given question figure is embedded in the answer figure (c)\n\nJNV PYQs Section\n1. (b) The question figure is embedded in option figure (b).\n2. (a) The question figure is embedded in option figure (a).\n3. (b) The question figure is embedded in option figure (b).\n4. (b) The question figure is embedded in option figure (b).\n5. (c) The problem figure is embedded in the option figure (c).",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p36_d51",
+      "bounding_box_norm": [
+        109,
+        256,
+        163,
+        333
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "51",
+      "diagram_type": "illustration",
+      "visual_description": "Square with dashed grid pattern containing a highlighted semicircle and curved lines inside."
+    },
+    {
+      "diagram_id": "p36_d52",
+      "bounding_box_norm": [
+        201,
+        255,
+        255,
+        330
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "52",
+      "diagram_type": "illustration",
+      "visual_description": "Square with diagonal lines highlighting an inverted V-shape structure inside."
+    },
+    {
+      "diagram_id": "p36_d53",
+      "bounding_box_norm": [
+        294,
+        255,
+        348,
+        329
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "53",
+      "diagram_type": "illustration",
+      "visual_description": "Square divided into a 2x2 grid with diagonals, highlighting an inner polygon."
+    },
+    {
+      "diagram_id": "p36_d54",
+      "bounding_box_norm": [
+        382,
+        255,
+        431,
+        328
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "54",
+      "diagram_type": "illustration",
+      "visual_description": "Square grid with diagonal lines showing an embedded geometric figure."
+    },
+    {
+      "diagram_id": "p36_d55",
+      "bounding_box_norm": [
+        467,
+        255,
+        513,
+        321
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "55",
+      "diagram_type": "illustration",
+      "visual_description": "Square divided into four quadrants with dashed diagonals highlighting a triangular figure."
+    },
+    {
+      "diagram_id": "p36_d56",
+      "bounding_box_norm": [
+        552,
+        253,
+        598,
+        319
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "56",
+      "diagram_type": "illustration",
+      "visual_description": "Square frame containing an embedded upward-pointing arrow/house shape."
+    },
+    {
+      "diagram_id": "p36_d57",
+      "bounding_box_norm": [
+        632,
+        251,
+        679,
+        317
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "57",
+      "diagram_type": "illustration",
+      "visual_description": "Square frame containing a stick-figure runner shape inside."
+    },
+    {
+      "diagram_id": "p36_d58",
+      "bounding_box_norm": [
+        710,
+        251,
+        757,
+        316
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "58",
+      "diagram_type": "illustration",
+      "visual_description": "Square frame showing an embedded T-like or chair-like line structure."
+    },
+    {
+      "diagram_id": "p36_d59",
+      "bounding_box_norm": [
+        789,
+        248,
+        836,
+        314
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "59",
+      "diagram_type": "illustration",
+      "visual_description": "Square frame showing an embedded hourglass shape formed by intersecting diagonal lines."
+    },
+    {
+      "diagram_id": "p36_d60",
+      "bounding_box_norm": [
+        98,
+        729,
+        140,
+        789
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "60",
+      "diagram_type": "illustration",
+      "visual_description": "Square with an embedded 'X' and vertical bisector line."
+    },
+    {
+      "diagram_id": "p36_d61",
+      "bounding_box_norm": [
+        175,
+        728,
+        213,
+        788
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "61",
+      "diagram_type": "illustration",
+      "visual_description": "Square box containing a trapezoid and inverted triangular/diamond shape."
+    },
+    {
+      "diagram_id": "p36_d62",
+      "bounding_box_norm": [
+        252,
+        727,
+        289,
+        788
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "62",
+      "diagram_type": "illustration",
+      "visual_description": "Square containing a house-like pentagonal shape with internal vertical dividing line."
+    },
+    {
+      "diagram_id": "p36_d63",
+      "bounding_box_norm": [
+        325,
+        725,
+        360,
+        786
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "63",
+      "diagram_type": "illustration",
+      "visual_description": "Square box containing a line art figure with loops/circles at its terminal points."
+    },
+    {
+      "diagram_id": "p36_d_pyq1",
+      "bounding_box_norm": [
+        425,
+        712,
+        477,
+        796
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Composite geometric shape with triangles and a trapezoid base in a square frame."
+    },
+    {
+      "diagram_id": "p36_d_pyq2",
+      "bounding_box_norm": [
+        521,
+        712,
+        568,
+        793
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "3D-like triangular prism representation inside a square frame."
+    },
+    {
+      "diagram_id": "p36_d_pyq3",
+      "bounding_box_norm": [
+        607,
+        709,
+        655,
+        792
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Six-pointed star (hexagram) formed by two overlapping triangles inside a square frame."
+    },
+    {
+      "diagram_id": "p36_d_pyq4",
+      "bounding_box_norm": [
+        688,
+        707,
+        735,
+        790
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Circle split by a horizontal chord, containing an inscribed triangle."
+    },
+    {
+      "diagram_id": "p36_d_pyq5",
+      "bounding_box_norm": [
+        776,
+        705,
+        822,
+        787
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Trapezoid divided by diagonals into internal triangles inside a square frame."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "51",
+      "section_or_subject": null,
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p36_d51"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": null,
+      "question_text": "The question figure is embedded in answer figure (d).",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) The question figure is embedded in answer figure (d).",
+      "associated_diagram_ids": [
+        "p36_d52"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": null,
+      "question_text": "The question figure is embedded in answer figure (d).",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) The question figure is embedded in answer figure (d).",
+      "associated_diagram_ids": [
+        "p36_d53"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": null,
+      "question_text": "The question figure is embedded in answer figure (d).",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) The question figure is embedded in answer figure (d).",
+      "associated_diagram_ids": [
+        "p36_d54"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": null,
+      "question_text": "The question figure is embedded in answer figure (a).",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) The question figure is embedded in answer figure (a).",
+      "associated_diagram_ids": [
+        "p36_d55"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": null,
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p36_d56"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": null,
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p36_d57"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "58",
+      "section_or_subject": null,
+      "question_text": "The question figure is embedded in answer figure (d).",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) The question figure is embedded in answer figure (d).",
+      "associated_diagram_ids": [
+        "p36_d58"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": null,
+      "question_text": "The question figure is embedded in answer figure (d).",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) The question figure is embedded in answer figure (d).",
+      "associated_diagram_ids": [
+        "p36_d59"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": null,
+      "question_text": "The given figure is embedded in answer figure (d).",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) The given figure is embedded in answer figure (d).",
+      "associated_diagram_ids": [
+        "p36_d60"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": null,
+      "question_text": "The given figure is embedded in the answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) The given figure is embedded in the answer figure (b).",
+      "associated_diagram_ids": [
+        "p36_d61"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": null,
+      "question_text": "From given figure we can see that, in option (c) the given figure is embedded.",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) From given figure we can see that, in option (c) the given figure is embedded.",
+      "associated_diagram_ids": [
+        "p36_d62"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": null,
+      "question_text": "The given question figure is embedded in the answer figure (c)",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) The given question figure is embedded in the answer figure (c)",
+      "associated_diagram_ids": [
+        "p36_d63"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "The question figure is embedded in option figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) The question figure is embedded in option figure (b).",
+      "associated_diagram_ids": [
+        "p36_d_pyq1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "The question figure is embedded in option figure (a).",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) The question figure is embedded in option figure (a).",
+      "associated_diagram_ids": [
+        "p36_d_pyq2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "The question figure is embedded in option figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) The question figure is embedded in option figure (b).",
+      "associated_diagram_ids": [
+        "p36_d_pyq3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "The question figure is embedded in option figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) The question figure is embedded in option figure (b).",
+      "associated_diagram_ids": [
+        "p36_d_pyq4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "The problem figure is embedded in the option figure (c).",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) The problem figure is embedded in the option figure (c).",
+      "associated_diagram_ids": [
+        "p36_d_pyq5"
+      ],
+      "math_latex": []
+    }
+  ]
+}

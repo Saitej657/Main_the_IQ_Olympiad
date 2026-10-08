@@ -1,0 +1,221 @@
+{
+  "page_number": 48,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_48.png",
+  "page_type": "mixed",
+  "raw_text": "Inserting the Missing Characters / 93\n\nSol. (a) The number around the big circle is the square root of total of four numbers written in small circles.\nAs, 10 + 20 + 9 + 10 = 49\n\\sqrt{49} = 7\n8 + 25 + 27 + 21 = 81\n\\sqrt{81} = 9\nSimilarly, 36 + 27 + 35 + 23 = 121\n\\sqrt{121} = 11\n\nHence, option (a) is correct answer.\n\nEx. 5\n| B | J | Q | E | ? |\n|---|---|---|---|---|\n| 2 | 10 | 17 | ? | 8 |\n\n(a) H and 5\n(b) F and 6\n(c) H and 6\n(d) 5 and H\n\nSol. (d) In each box, letters of English alphabet and their corresponding positions are given. As, positions of B in English alphabetical series is 2, position of J in English alphabetical series is 10, position of Q in English alphabetical series is 17. Similarly, position of E in English alphabetical series is 5 and letter H is present at 8th position in alphabetical series.\n\\therefore Number = 5 (second row)\nLetter = H (first row)\n\\therefore Option (d) is the correct answer.\n\nCheck Points\nFind the missing term from alternatives given below :\n1.\n2. As, O -> (C, L); Similarly, ? -> (K, O)\n3. 2, 5 -> 3, 6 -> ?, ?\n4. A, E -> O -> ?\n5. As, 25 -> 30 -> 35 -> 16 -> ? -> 24\n\nAnswers\n1. 36\n2. Z\n3. 4, 9\n4. I\n5. 20\n\nExam Style MCQs\n\nDirections (Q. Nos. 1-13) In each of the following questions, a set of figures carrying certain characters is given. Assuming that the characters in each set follow a similar pattern, find the missing character in each case.\n\n1.\n(a) 729\n(b) 343\n(c) 305\n(d) 4\n\n2.\n(a) 8\n(b) 4\n(c) 32\n(d) 16\n\n3.\n(a) 16\n(b) 18\n(c) 20\n(d) 25\n\n4.\n(a) 90\n(b) 81\n(c) 99\n(d) 29\n\n5.\n(a) 18\n(b) 12\n(c) 17\n(d) 16",
+  "math_latex": [
+    "10 + 20 + 9 + 10 = 49",
+    "\\sqrt{49} = 7",
+    "8 + 25 + 27 + 21 = 81",
+    "\\sqrt{81} = 9",
+    "36 + 27 + 35 + 23 = 121",
+    "\\sqrt{121} = 11",
+    "\\therefore \\text{Number} = 5",
+    "\\therefore \\text{Option (d) is the correct answer.}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "B",
+        "J",
+        "Q",
+        "E",
+        "?"
+      ],
+      "rows": [
+        [
+          "2",
+          "10",
+          "17",
+          "?",
+          "8"
+        ]
+      ],
+      "markdown": "| B | J | Q | E | ? |\n|---|---|---|---|---|\n| 2 | 10 | 17 | ? | 8 |",
+      "caption": "Ex. 5 Letter-Number Grid"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p48_d1",
+      "bounding_box_norm": [
+        115,
+        525,
+        410,
+        935
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Five visual puzzle items in Check Points showing node graphs, letter connections, letter patterns, and number sequences in diamond containers."
+    },
+    {
+      "diagram_id": "p48_d2",
+      "bounding_box_norm": [
+        610,
+        243,
+        695,
+        355
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "A circle divided into 6 sectors containing numbers 8, 27, 64, 125, 216, and ?"
+    },
+    {
+      "diagram_id": "p48_d3",
+      "bounding_box_norm": [
+        726,
+        238,
+        804,
+        355
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "A circle divided into 4 sectors containing numbers 2, ?, 16, 256."
+    },
+    {
+      "diagram_id": "p48_d4",
+      "bounding_box_norm": [
+        542,
+        608,
+        615,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "geometry",
+      "visual_description": "Three triangles (I), (II), and (III). Triangle (I) has top vertex 2, left vertex 1, right vertex 1, center 8. Triangle (II) has top vertex 3, left vertex 2, right vertex 3, center 14. Triangle (III) has top vertex 4, left vertex 3, right vertex 3, center ?"
+    },
+    {
+      "diagram_id": "p48_d5",
+      "bounding_box_norm": [
+        639,
+        689,
+        715,
+        835
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "An X-shaped cross graph with a central question mark '?' and branch endpoints containing numbers 25, 1, 9, 5."
+    },
+    {
+      "diagram_id": "p48_d6",
+      "bounding_box_norm": [
+        735,
+        663,
+        804,
+        862
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Two figure-eight/hourglass shape diagrams. First shape: top row (14, 12), middle (36), bottom row (7, 3). Second shape: top row (9, 11), middle (54), bottom row (16, ?)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the missing characters in the given box:\n\n| B | J | Q | E | ? |\n| 2 | 10 | 17 | ? | 8 |",
+      "options": {
+        "a": "H and 5",
+        "b": "F and 6",
+        "c": "H and 6",
+        "d": "5 and H"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": "In each box, letters of English alphabet and their corresponding positions are given. As, positions of B in English alphabetical series is 2, position of J in English alphabetical series is 10, position of Q in English alphabetical series is 17. Similarly, position of E in English alphabetical series is 5 and letter H is present at 8th position in alphabetical series.\nTherefore Number = 5 (second row)\nLetter = H (first row)\nTherefore Option (d) is the correct answer.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the missing character in the given circular figure.",
+      "options": {
+        "a": "729",
+        "b": "343",
+        "c": "305",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p48_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the missing character in the given circular diagram.",
+      "options": {
+        "a": "8",
+        "b": "4",
+        "c": "32",
+        "d": "16"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p48_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the missing character in the third triangle.",
+      "options": {
+        "a": "16",
+        "b": "18",
+        "c": "20",
+        "d": "25"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p48_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the missing character at the center of the cross figure.",
+      "options": {
+        "a": "90",
+        "b": "81",
+        "c": "99",
+        "d": "29"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p48_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the missing character '?' in the second figure.",
+      "options": {
+        "a": "18",
+        "b": "12",
+        "c": "17",
+        "d": "16"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p48_d6"
+      ],
+      "math_latex": []
+    }
+  ]
+}

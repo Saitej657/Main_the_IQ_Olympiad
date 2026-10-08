@@ -1,0 +1,305 @@
+{
+  "page_number": 10,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_10.png",
+  "page_type": "solutions",
+  "raw_text": "Correct Solutions\nSolved Paper 2026\n\n1. (c) In figure (c), there are six triangular shapes, whereas in rest of the figures. There are five triangular shapes. Hence figure (c) is different.\n2. (d) In figure (d), the inner two figures are of different nature. Whereas in rest of the figures the inner two figures and outer two figures are of similar nature. Hence figure (d) is different.\n3. (d) In figure (d) the circle is in the middle of square and rectangle, whereas in rest of the figures, the triangle is between the circle and rectangle. Hence figure (d) is different.\n4. (c) In figure (c) the orientation of semicircles outside the main figure is in different direction as compared to the rest of the figures. Moreover the central element in figures (c) is also different. Hence figure (c) is different.\n5. (b) Figure given in option (b) is same as the question figure.\n6. (a) Figure given in option (a) is same as the question figure.\n7. (c) Figure given in option (c) is same as the question figure.\n8. (b) Figure given in option (b) is same as the question figure.\n9. (a) Figure given in option figure (a) will complete the given question figure.\n10. (a) Figure given in option figure (a) will complete the given question figure.\n11. (d) Figure given in option (d) will complete the given question figure.\n12. (a) Figure given in option (a) will complete the given question figure.\n13. (b) In the given figure series the entire figure is getting vertically inverted and the vertical lines are increasing by one with each step. Hence figure given in option (b) will complete the series.\n14. (b) In the given figure series the number of horizontal lines in upper half triangular and number of cross in lower half triangular is increasing by one with each step. Hence option figure (b) will complete the series.\n15. (c) In the given figure series, the number of 'V' figure is increasing by one in an anti-clockwise direction and getting fitted into the empty space around the central cross (X) sign with each step. Hence figure given in option (c) will complete the series.\n16. (b) In the given figure series, the elements are adding symmetrically and alternatively with each step to complete the pattern. Hence, figure given in option (b) will complete the series.\n17. (a) As, from first figure to second figure, the inner figure and the outer figure interchange their places and the inner figure is filled with slant lines. Similarly, figure option (a) will come at the place of '?'\n18. (a) As, first figure is rotated 180° to obtain the second figure. Similarly, third figure is rotated 180° to obtain option figure (a). Hence, option figure (a) will come at the place of '?'\n19. (b) As, first figure is rotated 180° to obtain the second figure. Similarly, third figure is rotated 180° to obtain option figure (b). Hence option figure (b) will come at the place of '?'\n20. (d) As, first figure is rotated 180° to obtain the second figure. Similarly, on rotating third figure 180°. we get option figure (d). Hence, figure (d) will come at the place of '?'\n21. (b) Option figure (b) will complete the given question figure.",
+  "math_latex": [
+    "180^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p10_d9",
+      "bounding_box_norm": [
+        520,
+        227,
+        603,
+        338
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "grid",
+      "visual_description": "Square matrix figure with crossed diagonal lines, circles at corners, and solid dots completing the pattern for option (a)."
+    },
+    {
+      "diagram_id": "p10_d10",
+      "bounding_box_norm": [
+        635,
+        230,
+        715,
+        340
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "grid",
+      "visual_description": "Square figure divided into triangular sections with an arc line, representing option (a) to complete the matrix."
+    },
+    {
+      "diagram_id": "p10_d11",
+      "bounding_box_norm": [
+        748,
+        233,
+        828,
+        344
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "grid",
+      "visual_description": "Square divided into triangles containing small circles and horizontal parallel lines, representing option (d)."
+    },
+    {
+      "diagram_id": "p10_d12",
+      "bounding_box_norm": [
+        200,
+        640,
+        281,
+        750
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "grid",
+      "visual_description": "Square with an inscribed circle divided into quadrants containing vertical and horizontal line patterns, representing option (a)."
+    },
+    {
+      "diagram_id": "p10_d21",
+      "bounding_box_norm": [
+        768,
+        720,
+        818,
+        773
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "illustration",
+      "visual_description": "Composite geometric shape consisting of a trapezoid placed above a small square/rectangle, representing option figure (b)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "In figure (c), there are six triangular shapes, whereas in rest of the figures. There are five triangular shapes. Hence figure (c) is different.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "In figure (d), the inner two figures are of different nature. Whereas in rest of the figures the inner two figures and outer two figures are of similar nature. Hence figure (d) is different.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "In figure (d) the circle is in the middle of square and rectangle, whereas in rest of the figures, the triangle is between the circle and rectangle. Hence figure (d) is different.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "In figure (c) the orientation of semicircles outside the main figure is in different direction as compared to the rest of the figures. Moreover the central element in figures (c) is also different. Hence figure (c) is different.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Figure given in option (b) is same as the question figure.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Figure given in option (a) is same as the question figure.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Figure given in option (c) is same as the question figure.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Figure given in option (b) is same as the question figure.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Figure given in option figure (a) will complete the given question figure.",
+      "associated_diagram_ids": [
+        "p10_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Figure given in option figure (a) will complete the given question figure.",
+      "associated_diagram_ids": [
+        "p10_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Figure given in option (d) will complete the given question figure.",
+      "associated_diagram_ids": [
+        "p10_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Figure given in option (a) will complete the given question figure.",
+      "associated_diagram_ids": [
+        "p10_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "In the given figure series the entire figure is getting vertically inverted and the vertical lines are increasing by one with each step. Hence figure given in option (b) will complete the series.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "In the given figure series the number of horizontal lines in upper half triangular and number of cross in lower half triangular is increasing by one with each step. Hence option figure (b) will complete the series.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "In the given figure series, the number of 'V' figure is increasing by one in an anti-clockwise direction and getting fitted into the empty space around the central cross (X) sign with each step. Hence figure given in option (c) will complete the series.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "In the given figure series, the elements are adding symmetrically and alternatively with each step to complete the pattern. Hence, figure given in option (b) will complete the series.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "As, from first figure to second figure, the inner figure and the outer figure interchange their places and the inner figure is filled with slant lines. Similarly, figure option (a) will come at the place of '?'",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "As, first figure is rotated 180° to obtain the second figure. Similarly, third figure is rotated 180° to obtain option figure (a). Hence, option figure (a) will come at the place of '?'",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "180^\\circ"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "As, first figure is rotated 180° to obtain the second figure. Similarly, third figure is rotated 180° to obtain option figure (b). Hence option figure (b) will come at the place of '?'",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "180^\\circ"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "As, first figure is rotated 180° to obtain the second figure. Similarly, on rotating third figure 180°. we get option figure (d). Hence, figure (d) will come at the place of '?'",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "180^\\circ"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Option figure (b) will complete the given question figure.",
+      "associated_diagram_ids": [
+        "p10_d21"
+      ],
+      "math_latex": []
+    }
+  ]
+}

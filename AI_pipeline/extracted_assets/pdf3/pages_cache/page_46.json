@@ -1,0 +1,331 @@
+{
+  "page_number": 46,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_46.png",
+  "page_type": "solutions",
+  "raw_text": "Hints & Solutions\n\n1. (d) Here, 1 is common and it is on the same face in both the positions. So, 4 and 2 are opposite, 6 and 3 are opposite. Hence, 3 will be at the top, if 6 is at the bottom.\n\n2. (a) From the given positions we can clearly see that t is on top position.\nThen, write all letters in clockwise direction.\n(i) t Common s Opposite q r Opposite u\n(ii) t\nClearly, s is opposite to q.\n\n3. (c) From the two positions, faces adjacent to 4 are 1, 3, 5 and 6.\n\\therefore Remaining number 2 lies opposite to 4.\n\n4. (c) From the first position of the dice, D is not opposite to A and C.\nFrom the second position of the dice, D is not opposite to B and F.\n\\therefore D is opposite to the remaining letter E.\n\n5. (d) Since, the two faces i.e., 2 and 4 dot faces are common in the two positions.\n\\therefore 6 dot face lies opposite to face 3 dot face.\n\n6. (d) From the second and third position of a dice, A is common in both positions, so write all the letters in clockwise direction starting with A.\n(ii) A Common D Opposite B F Opposite E\n(iii) A\nClearly, D is opposite to B. F is opposite to E.\nSo, remaining letter C is opposite to A.\n\n7. (c) We know that, dice is paired as,\nFrom dice, we can see that, & is opposite to '#'.\n\n8. (b) After folding the unfolded box, opposite faces are,\nClearly, \\bigcirc is opposite to \\blacktriangle.\n\n9. (c) After folding the given sheet, a cube is formed. Opposite sides of the cube are,\n% \\Leftrightarrow @\n& \\Leftrightarrow *\n# \\Leftrightarrow $\nHence, # will be opposite side of $.\n\n10. (c) When the given sheet is folded to form cube. Opposite faces of the cube, and Hence, 6 dots lie opposite to the face having 4 dots.\n\n11. (a)\nClearly, '&' will be opposite to '+'.\n\n12. (a) After folding the sheet the opposite faces of cube are\nHere, E is opposite to A.\nF is opposite to D.\nC is opposite to B.\nHence, option (a) is correct.\n\n13. (a) After folding the unfolded box opposite faces are,\nT \\Leftrightarrow U; K \\Leftrightarrow M; L \\Leftrightarrow O\nOnly cube given in option (a) can be made.\n\n14. (d) From both the figures, 1, 4, 5 and 2 are adjacent to 3. Hence, 6 is opposite to 3.\n\n15. (c) The pairs of opposite faces are\nHere, the cubes gives in options (a), (b) and (d) cannot be formed because in these, the faces respectively are given on adjacent faces. So, only the cube given in option (c) can be formed.\n\n16. (d) From figure (ii) and (iii), 1 is common to both the figures, then moving in a clockwise direction.\nFigure (II) 1 2 4\nFigure (III) 1 6 3\n\\therefore The remaining number 5 is opposite 1.",
+  "math_latex": [
+    "\\therefore",
+    "% \\Leftrightarrow @",
+    "& \\Leftrightarrow *",
+    "# \\Leftrightarrow $",
+    "T \\Leftrightarrow U",
+    "K \\Leftrightarrow M",
+    "L \\Leftrightarrow O"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p46_d1",
+      "bounding_box_norm": [
+        280,
+        83,
+        335,
+        340
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Clockwise correspondence diagram showing (i) and (ii) with 't' labelled 'Common', 's' opposite 'q', and 'r' opposite 'u' with two-headed arrows."
+    },
+    {
+      "diagram_id": "p46_d2",
+      "bounding_box_norm": [
+        650,
+        93,
+        705,
+        338
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Clockwise correspondence diagram showing (ii) and (iii) with 'A' labelled 'Common', 'D' opposite 'B', and 'F' opposite 'E' with two-headed arrows."
+    },
+    {
+      "diagram_id": "p46_d3",
+      "bounding_box_norm": [
+        152,
+        413,
+        237,
+        638
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "grid",
+      "visual_description": "Unfolded net of a cube containing symbols &, @, %, #, $, + with arrows linking opposite pairs across faces."
+    },
+    {
+      "diagram_id": "p46_d4",
+      "bounding_box_norm": [
+        295,
+        452,
+        350,
+        560
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Pairs of opposite faces represented by symbols: filled square with star, circle with cross inside with circle, and filled triangle with circle."
+    },
+    {
+      "diagram_id": "p46_d5",
+      "bounding_box_norm": [
+        421,
+        477,
+        484,
+        576
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Opposite face relations shown with double arrows: % <-> @, & <-> *, # <-> $."
+    },
+    {
+      "diagram_id": "p46_d6",
+      "bounding_box_norm": [
+        570,
+        461,
+        638,
+        558
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "grid",
+      "visual_description": "Opposite face pairs for dot faces: 1 dot <-> 3 dots, 2 dots <-> 5 dots, 4 dots <-> 6 dots."
+    },
+    {
+      "diagram_id": "p46_d7",
+      "bounding_box_norm": [
+        652,
+        432,
+        739,
+        622
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "grid",
+      "visual_description": "Unfolded net of a cube containing symbols %, *, #, &, $, + with arrows showing opposite pairs."
+    },
+    {
+      "diagram_id": "p46_d8",
+      "bounding_box_norm": [
+        160,
+        750,
+        240,
+        883
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "grid",
+      "visual_description": "Unfolded net of a cube containing letters E, F, A, C, D, B with arrows pointing between opposite faces."
+    },
+    {
+      "diagram_id": "p46_d9",
+      "bounding_box_norm": [
+        461,
+        740,
+        550,
+        938
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "geometry",
+      "visual_description": "Unfolded sheet pattern with geometric shapes (+, diamond, dots) and arrows indicating opposite face relationships."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "Here, 1 is common and it is on the same face in both the positions. So, 4 and 2 are opposite, 6 and 3 are opposite. Hence, 3 will be at the top, if 6 is at the bottom.",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Here, 1 is common and it is on the same face in both the positions. So, 4 and 2 are opposite, 6 and 3 are opposite. Hence, 3 will be at the top, if 6 is at the bottom.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "From the given positions we can clearly see that t is on top position.\nThen, write all letters in clockwise direction.\n(i) t Common s Opposite q r Opposite u\n(ii) t\nClearly, s is opposite to q.",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "From the given positions we can clearly see that t is on top position. Then, write all letters in clockwise direction. Clearly, s is opposite to q.",
+      "associated_diagram_ids": [
+        "p46_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "From the two positions, faces adjacent to 4 are 1, 3, 5 and 6.\n\\therefore Remaining number 2 lies opposite to 4.",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "From the two positions, faces adjacent to 4 are 1, 3, 5 and 6. Therefore, remaining number 2 lies opposite to 4.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\therefore"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "From the first position of the dice, D is not opposite to A and C.\nFrom the second position of the dice, D is not opposite to B and F.\n\\therefore D is opposite to the remaining letter E.",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "From the first position of the dice, D is not opposite to A and C. From the second position of the dice, D is not opposite to B and F. Therefore, D is opposite to the remaining letter E.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\therefore"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "Since, the two faces i.e., 2 and 4 dot faces are common in the two positions.\n\\therefore 6 dot face lies opposite to face 3 dot face.",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Since, the two faces i.e., 2 and 4 dot faces are common in the two positions. Therefore, 6 dot face lies opposite to face 3 dot face.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\therefore"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "From the second and third position of a dice, A is common in both positions, so write all the letters in clockwise direction starting with A.\n(ii) A Common D Opposite B F Opposite E\n(iii) A\nClearly, D is opposite to B. F is opposite to E.\nSo, remaining letter C is opposite to A.",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "From the second and third position of a dice, A is common in both positions, so write all the letters in clockwise direction starting with A. Clearly, D is opposite to B. F is opposite to E. So, remaining letter C is opposite to A.",
+      "associated_diagram_ids": [
+        "p46_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "We know that, dice is paired as,\nFrom dice, we can see that, & is opposite to '#'.",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "We know that, dice is paired as shown in the figure. From dice, we can see that, & is opposite to '#'.",
+      "associated_diagram_ids": [
+        "p46_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "After folding the unfolded box, opposite faces are,\nClearly, \\bigcirc is opposite to \\blacktriangle.",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "After folding the unfolded box, opposite faces are as shown. Clearly, empty circle is opposite to filled triangle.",
+      "associated_diagram_ids": [
+        "p46_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "After folding the given sheet, a cube is formed. Opposite sides of the cube are,\n% \\Leftrightarrow @\n& \\Leftrightarrow *\n# \\Leftrightarrow $\nHence, # will be opposite side of $.",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "After folding the given sheet, a cube is formed. Opposite sides of the cube are: % \\Leftrightarrow @, & \\Leftrightarrow *, # \\Leftrightarrow $. Hence, # will be opposite side of $.",
+      "associated_diagram_ids": [
+        "p46_d5"
+      ],
+      "math_latex": [
+        "% \\Leftrightarrow @",
+        "& \\Leftrightarrow *",
+        "# \\Leftrightarrow $"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "When the given sheet is folded to form cube. Opposite faces of the cube, and Hence, 6 dots lie opposite to the face having 4 dots.",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "When the given sheet is folded to form cube. Opposite faces of the cube are shown, and hence 6 dots lie opposite to the face having 4 dots.",
+      "associated_diagram_ids": [
+        "p46_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "Clearly, '&' will be opposite to '+'.",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "From the unfolded cube diagram, '&' will be opposite to '+'.",
+      "associated_diagram_ids": [
+        "p46_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "After folding the sheet the opposite faces of cube are\nHere, E is opposite to A.\nF is opposite to D.\nC is opposite to B.\nHence, option (a) is correct.",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "After folding the sheet the opposite faces of cube are: E is opposite to A, F is opposite to D, C is opposite to B. Hence, option (a) is correct.",
+      "associated_diagram_ids": [
+        "p46_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "After folding the unfolded box opposite faces are,\nT \\Leftrightarrow U; K \\Leftrightarrow M; L \\Leftrightarrow O\nOnly cube given in option (a) can be made.",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "After folding the unfolded box opposite faces are T \\Leftrightarrow U; K \\Leftrightarrow M; L \\Leftrightarrow O. Only cube given in option (a) can be made.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "T \\Leftrightarrow U",
+        "K \\Leftrightarrow M",
+        "L \\Leftrightarrow O"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "From both the figures, 1, 4, 5 and 2 are adjacent to 3. Hence, 6 is opposite to 3.",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "From both the figures, 1, 4, 5 and 2 are adjacent to 3. Hence, 6 is opposite to 3.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "The pairs of opposite faces are\nHere, the cubes gives in options (a), (b) and (d) cannot be formed because in these, the faces respectively are given on adjacent faces. So, only the cube given in option (c) can be formed.",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "The pairs of opposite faces are shown in the net diagram. Cubes in options (a), (b) and (d) cannot be formed because faces are given on adjacent faces. So, only option (c) can be formed.",
+      "associated_diagram_ids": [
+        "p46_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "From figure (ii) and (iii), 1 is common to both the figures, then moving in a clockwise direction.\nFigure (II) 1 2 4\nFigure (III) 1 6 3\n\\therefore The remaining number 5 is opposite 1.",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "From figure (ii) and (iii), 1 is common to both the figures, then moving in a clockwise direction:\nFigure (II) 1 2 4\nFigure (III) 1 6 3\nTherefore, the remaining number 5 is opposite 1.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\therefore"
+      ]
+    }
+  ]
+}

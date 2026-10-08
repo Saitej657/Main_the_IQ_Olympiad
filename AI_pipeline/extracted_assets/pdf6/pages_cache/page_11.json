@@ -1,0 +1,672 @@
+{
+  "page_number": 11,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_11.png",
+  "page_type": "questions",
+  "raw_text": "Geometrical Figure Completion 37 |\n\n19. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n20.\n(a) (b) (c) (d)\n\n21.\n(a) (b) (c) (d)\n\n22.\n(a) (b) (c) (d)\n\n23.\n(a) (b) (c) (d)\n\n24.\n(a) (b) (c) (d)\n\n25.\n(a) (b) (c) (d)\n\n26.\n(a) (b) (c) (d)\n\n27.\n(a) (b) (c) (d)\n\n28.\n(a) (b) (c) (d)\n\n29.\n(a) (b) (c) (d)\n\n30. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n31.\n(a) (b) (c) (d)\n\n32.\n(a) (b) (c) (d)\n\n33.\n(a) (b) (c) (d)\n\n34.\n(a) (b) (c) (d)\n\n35.\n(a) (b) (c) (d)\n\n36.\n(a) (b) (c) (d)\n\n37.\n(a) (b) (c) (d)\n\n38.\n(a) (b) (c) (d)\n\n39.\n(a) (b) (c) (d)\n\n40.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p11_d19",
+      "bounding_box_norm": [
+        96,
+        78,
+        150,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows an incomplete square with a diagonal cut and triangular cutout. Answer figures (a), (b), (c), (d) show different triangular pieces to complete the square."
+    },
+    {
+      "diagram_id": "p11_d20",
+      "bounding_box_norm": [
+        163,
+        78,
+        218,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square missing a top section with a inverted T-like shape cut out. Answer figures show candidate shapes (a), (b), (c), (d) to fit into the top."
+    },
+    {
+      "diagram_id": "p11_d21",
+      "bounding_box_norm": [
+        231,
+        78,
+        286,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows an incomplete square missing a piece on the right side. Answer options (a), (b), (c), (d) provide different filling pieces."
+    },
+    {
+      "diagram_id": "p11_d22",
+      "bounding_box_norm": [
+        300,
+        78,
+        355,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square missing a wedge-shaped piece on the right. Answer options show four triangular/polygonal shapes (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p11_d23",
+      "bounding_box_norm": [
+        368,
+        78,
+        423,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with the bottom right portion removed in a polygonal cutout. Options (a), (b), (c), (d) show matching pieces."
+    },
+    {
+      "diagram_id": "p11_d24",
+      "bounding_box_norm": [
+        437,
+        78,
+        492,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with an angular notch cut from the right side. Options (a), (b), (c), (d) show diamond and polygonal shapes."
+    },
+    {
+      "diagram_id": "p11_d25",
+      "bounding_box_norm": [
+        510,
+        78,
+        565,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with a central triangular notch on the right border. Options (a), (b), (c), (d) present different notch fillers."
+    },
+    {
+      "diagram_id": "p11_d26",
+      "bounding_box_norm": [
+        580,
+        78,
+        635,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with a stepped zig-zag cutout on the right edge. Options (a), (b), (c), (d) present matching stepped filling shapes."
+    },
+    {
+      "diagram_id": "p11_d27",
+      "bounding_box_norm": [
+        653,
+        78,
+        708,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with a small notch cutout on the right boundary. Options (a), (b), (c), (d) present different small geometric filler pieces."
+    },
+    {
+      "diagram_id": "p11_d28",
+      "bounding_box_norm": [
+        722,
+        78,
+        777,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square missing its top horizontal middle block (T-shaped void). Options (a), (b), (c), (d) show T-shaped and block shapes."
+    },
+    {
+      "diagram_id": "p11_d29",
+      "bounding_box_norm": [
+        792,
+        78,
+        847,
+        442
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with a triangular indentation on the right side. Options (a), (b), (c), (d) present triangular/ribbon-like pieces."
+    },
+    {
+      "diagram_id": "p11_d30",
+      "bounding_box_norm": [
+        93,
+        548,
+        148,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with a irregular notch on the right boundary. Options (a), (b), (c), (d) show keyhole-like shapes."
+    },
+    {
+      "diagram_id": "p11_d31",
+      "bounding_box_norm": [
+        162,
+        548,
+        217,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square missing a circular arc on the right. Options (a), (b), (c), (d) present circle and oval filling pieces."
+    },
+    {
+      "diagram_id": "p11_d32",
+      "bounding_box_norm": [
+        230,
+        548,
+        285,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows an L-like corner missing from a square frame. Options (a), (b), (c), (d) show L-shapes and corner pieces."
+    },
+    {
+      "diagram_id": "p11_d33",
+      "bounding_box_norm": [
+        300,
+        548,
+        355,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows an outer square missing a section on the right side with an L-shaped inner contour. Options (a), (b), (c), (d) show small quadrilaterals."
+    },
+    {
+      "diagram_id": "p11_d34",
+      "bounding_box_norm": [
+        370,
+        548,
+        425,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with a triangular cut on the lower right side. Options (a), (b), (c), (d) show triangular and arrowhead shapes."
+    },
+    {
+      "diagram_id": "p11_d35",
+      "bounding_box_norm": [
+        445,
+        548,
+        500,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with a triangular notch cut into the right edge. Options (a), (b), (c), (d) show triangular shapes."
+    },
+    {
+      "diagram_id": "p11_d36",
+      "bounding_box_norm": [
+        520,
+        548,
+        575,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square missing its right half in a stepped/angled pattern. Options (a), (b), (c), (d) show candidate right-side sections."
+    },
+    {
+      "diagram_id": "p11_d37",
+      "bounding_box_norm": [
+        590,
+        548,
+        645,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows an incomplete square with a rectangular notch on the right side. Options (a), (b), (c), (d) show complementary L-shaped and rectangular pieces."
+    },
+    {
+      "diagram_id": "p11_d38",
+      "bounding_box_norm": [
+        660,
+        548,
+        715,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square missing a triangular section on the right side. Options (a), (b), (c), (d) show triangular pieces."
+    },
+    {
+      "diagram_id": "p11_d39",
+      "bounding_box_norm": [
+        725,
+        548,
+        780,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square missing a triangular piece at the bottom center. Options (a), (b), (c), (d) show triangular and arch-like pieces."
+    },
+    {
+      "diagram_id": "p11_d40",
+      "bounding_box_norm": [
+        792,
+        548,
+        847,
+        902
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with a jagged profile on the right edge. Options (a), (b), (c), (d) show serrated/M-shaped pieces."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "19",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d21"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d22"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d23"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d24"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d25"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d26"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d27"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d28"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d29"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d30"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d32"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d33"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d34"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d35"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d36"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d37"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d38"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d39"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the figure from the answer figures (a), (b), (c), (d) that completes the geometrical question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p11_d40"
+      ],
+      "math_latex": []
+    }
+  ]
+}

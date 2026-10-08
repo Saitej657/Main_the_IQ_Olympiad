@@ -1,0 +1,552 @@
+{
+  "page_number": 26,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_26.png",
+  "page_type": "questions",
+  "raw_text": "Practice Exercise\nDirections (Q. Nos. 1-63) In each of the following question(s), find the answer figure in which question figure is embedded.\n\n1. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n2.\n(a) (b) (c) (d)\n\n3.\n(a) (b) (c) (d)\n\n4.\n(a) (b) (c) (d)\n\n5.\n(a) (b) (c) (d)\n\n6.\n(a) (b) (c) (d)\n\n7.\n(a) (b) (c) (d)\n\n8.\n(a) (b) (c) (d)\n\n9.\n(a) (b) (c) (d)\n\n10. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n11.\n(a) (b) (c) (d)\n\n12.\n(a) (b) (c) (d)\n\n13.\n(a) (b) (c) (d)\n\n14.\n(a) (b) (c) (d)\n\n15.\n(a) (b) (c) (d)\n\n16.\n(a) (b) (c) (d)\n\n17.\n(a) (b) (c) (d)\n\n18.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p26_d1",
+      "bounding_box_norm": [
+        172,
+        118,
+        230,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Embedded figure puzzle showing a face inside a square as question figure, followed by four answer figure options (a, b, c, d) with faces of various features."
+    },
+    {
+      "diagram_id": "p26_d2",
+      "bounding_box_norm": [
+        243,
+        118,
+        307,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure is a square split horizontally with an inverted V in the lower half. Options (a, b, c, d) show grid boxes with diagonal line patterns."
+    },
+    {
+      "diagram_id": "p26_d3",
+      "bounding_box_norm": [
+        318,
+        118,
+        382,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure is a square with diagonal line segments. Options (a, b, c, d) display square grid variations."
+    },
+    {
+      "diagram_id": "p26_d4",
+      "bounding_box_norm": [
+        395,
+        118,
+        458,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure features a triangle with a vertical centerline inside a square. Options (a, b, c, d) show geometrical shapes containing triangles."
+    },
+    {
+      "diagram_id": "p26_d5",
+      "bounding_box_norm": [
+        471,
+        118,
+        534,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square with a V-shape in top half and a vertical line in bottom half. Options (a, b, c, d) are square grids with internal lines."
+    },
+    {
+      "diagram_id": "p26_d6",
+      "bounding_box_norm": [
+        546,
+        118,
+        610,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a trapezoid-like geometric shape inside a square. Options (a, b, c, d) show squares with various internal polygon figures."
+    },
+    {
+      "diagram_id": "p26_d7",
+      "bounding_box_norm": [
+        620,
+        118,
+        686,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square divided into sections with diagonal lines. Options (a, b, c, d) show multiple grid units with diagonal patterns."
+    },
+    {
+      "diagram_id": "p26_d8",
+      "bounding_box_norm": [
+        696,
+        118,
+        762,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a house-like pentagon contour. Options (a, b, c, d) present ribbon-like abstract geometric patterns containing shapes."
+    },
+    {
+      "diagram_id": "p26_d9",
+      "bounding_box_norm": [
+        770,
+        118,
+        836,
+        485
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a square split with a central vertical line and cross diagonals. Options (a, b, c, d) show square grids."
+    },
+    {
+      "diagram_id": "p26_d10",
+      "bounding_box_norm": [
+        172,
+        582,
+        235,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows an hourglass/bow-tie horizontal polygon shape inside a square. Options (a, b, c, d) show diamond-shaped figures with line segments."
+    },
+    {
+      "diagram_id": "p26_d11",
+      "bounding_box_norm": [
+        248,
+        582,
+        312,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a trapezoid between parallel lines in a square. Options (a, b, c, d) show circular, oval, and triangular shapes with horizontal lines."
+    },
+    {
+      "diagram_id": "p26_d12",
+      "bounding_box_norm": [
+        323,
+        582,
+        387,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a V-shaped angle within a square. Options (a, b, c, d) are 3D block projections and line figures."
+    },
+    {
+      "diagram_id": "p26_d13",
+      "bounding_box_norm": [
+        393,
+        582,
+        455,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows a sideways triangle pointing left inside a square. Options (a, b, c, d) present grid squares with intersecting line patterns."
+    },
+    {
+      "diagram_id": "p26_d14",
+      "bounding_box_norm": [
+        467,
+        582,
+        530,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure is a square with an N-like diagonal path. Options (a, b, c, d) are squares containing diagonal line configurations."
+    },
+    {
+      "diagram_id": "p26_d15",
+      "bounding_box_norm": [
+        541,
+        582,
+        605,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure shows an indented rectangle shape with two dots inside. Options (a, b, c, d) show geometrical figures containing dots."
+    },
+    {
+      "diagram_id": "p26_d16",
+      "bounding_box_norm": [
+        617,
+        582,
+        683,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure is a small slanted parallelogram inside a square. Options (a, b, c, d) display geometric polygons (arrow, hexagon, parallelogram, square)."
+    },
+    {
+      "diagram_id": "p26_d17",
+      "bounding_box_norm": [
+        693,
+        582,
+        762,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure features an angular hook shape. Options (a, b, c, d) display abstract curved line figures."
+    },
+    {
+      "diagram_id": "p26_d18",
+      "bounding_box_norm": [
+        770,
+        582,
+        838,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "geometry",
+      "visual_description": "Question figure is a square containing a bottom triangle and diagonals. Options (a, b, c, d) show square grids with intersecting diagonal patterns."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the answer figure in which the question figure is embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p26_d18"
+      ],
+      "math_latex": []
+    }
+  ]
+}

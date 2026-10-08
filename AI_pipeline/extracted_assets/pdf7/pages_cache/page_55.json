@@ -1,0 +1,492 @@
+{
+  "page_number": 55,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_55.png",
+  "page_type": "questions",
+  "raw_text": "Simplification of Numerical Expressions 65\n\n15. Simplification of the following gives JNV 2019\n15 1/2 - [12/5 * 5/8 + (7 ÷ 1 3/4)] * 2\n(a) 2/9 (b) 7/2 (c) 9/2 (d) 11/2\n\n16. Simplify (7/3 * 2/3 ÷ 3/5) / (2 + 1 2/3) JNV 2017\n(a) 99/70 (b) 70/99 (c) 33/30 (d) 70/27\n\n17. What is the product of 9680 * 10 * 14 * 0 * 8? JNV 2016\n(a) 561260 (b) 642976 (c) 912040 (d) 0\n\n18. The simplification of 641664 ÷ 16 will be JNV 2015\n(a) 4104 (b) 40104 (c) 41404 (d) 41004\n\n19. The simplification of 24 + [6 - {5 - 2(4 - 3)}] gives the result JNV 2015\n(a) 22 (b) 23 (c) 24 (d) 27\n\n20. Karan obtains 10 more marks than Bhavana. Isha obtain 5 less marks than Bhavana. What is the marks of Karan if all three obtain total 140 marks? JNV 2013\n(a) 40 (b) 45 (c) 50 (d) 55\n\n21. Solve 12 * 10 + 120 / 240 = ? * 120. JNV 2012\n(a) 12 (b) 10 (c) 2 (d) 240\n\n22. Simplify 10 1/5 * 8 2/5 ÷ 4 2/5. JNV 2011\n(a) 20 4/5 (b) 5/104 (c) 64 (d) 21\n\n23. [{(6 ÷ 2) * 3} * 2] is equal to JNV 2011\n(a) 11 (b) 18 (c) 13 (d) 27\n\n24. 1 1/24 - 1 + 7/36 is equal to JNV 2010\n(a) 17/72 (b) 1 17/72 (c) 7/60 (d) 2 7/60\n\n25. 20.08 + 20.008 + 20.0008 + 20 is equal to JNV 2010\n(a) 80.0642 (b) 80.8000 (c) 81.0888 (d) 80.0888\n\n26. Simplify (0.50 + 0.15 ÷ 0.05) * 2 JNV 2007\n(a) 1 (b) 0 (c) 7 (d) 5\n\n27. What is the result of simplification of the expression 2.5 ÷ 0.5 * 0.1 - 0.05? JNV 2005\n(a) 0.45 (b) 49.95 (c) 0.25 (d) 100\n\n28. The simplification of 1 + 1/10 + 1/100 + 1/1000 in decimal form gives JNV 2004\n(a) 1.0001 (b) 1.111 (c) 1.001 (d) 0.111\n\n29. The simplification of 10 + 4 ÷ 2 - 3 * 2 + 4 ÷ 2 * 2 - 4 gives JNV 2004\n(a) 0 (b) 1 (c) 6 (d) 8\n\n30. The simplification of 6 ÷ 6 + 6 * 6 - 6 gives JNV 2003\n(a) 1 (b) 7 (c) 31 (d) 36\n\n31. If 178 * 34 = 6052, what is 60.52 ÷ 17.8? JNV 2002\n(a) 34 (b) 3.4 (c) 0.34 (d) 0.034\n\n32. On simplifying 15 * 4 - 10 ÷ 5, we get JNV 2002\n(a) 10 (b) 30 (c) 58 (d) 120\n\n33. The simplification of 98 - [65 + {32 - (12 + 5)}] gives the result JNV 2001\n(a) 8 (b) 18 (c) 178 (d) 212\n\n34. The value of 50 * 5 * 0.05 is JNV 2001\n(a) 1.25 (b) 12.50 (c) 125 (d) 1250\n\n35. Which of the following is equal to 3/2 ÷ 3/2 * 2 + 3/2? JNV 2000\n(a) 2 (b) 6 (c) 7/2 (d) 2/7\n\n36. The value of {2(18 - 3)} + 5(12 - 7) is JNV 2000\n(a) 5 (b) 25 (c) 30 (d) 55\n\nCorrect Options\n1. (d) 2. (c) 3. (b) 4. (a) 5. (d) 6. (c) 7. (c) 8. (a) 9. (b) 10. (c)\n11. (c) 12. (b) 13. (c) 14. (c) 15. (c) 16. (b) 17. (d) 18. (b) 19. (d) 20. (d)\n21. (c) 22. (a) 23. (b) 24. (a) 25. (d) 26. (a) 27. (a) 28. (b) 29. (c) 30. (c)\n31. (b) 32. (c) 33. (b) 34. (b) 35. (c) 36. (d)",
+  "math_latex": [
+    "15\\frac{1}{2} - \\left[\\frac{12}{5} \\times \\frac{5}{8} + \\left(7 \\div 1\\frac{3}{4}\\right)\\right] \\times 2",
+    "\\frac{2}{9}",
+    "\\frac{7}{2}",
+    "\\frac{9}{2}",
+    "\\frac{11}{2}",
+    "\\frac{\\frac{7}{3} \\times \\frac{2}{3} \\div \\frac{3}{5}}{2 + 1\\frac{2}{3}}",
+    "\\frac{99}{70}",
+    "\\frac{70}{99}",
+    "\\frac{33}{30}",
+    "\\frac{70}{27}",
+    "9680 \\times 10 \\times 14 \\times 0 \\times 8",
+    "641664 \\div 16",
+    "24 + [6 - \\{5 - 2(4 - 3)\\}]",
+    "12 \\times 10 + \\frac{120}{240} = ? \\times 120",
+    "10\\frac{1}{5} \\times 8\\frac{2}{5} \\div 4\\frac{2}{5}",
+    "20\\frac{4}{5}",
+    "\\frac{5}{104}",
+    "[\\{(6 \\div 2) \\times 3\\} \\times 2]",
+    "1\\frac{1}{24} - 1 + \\frac{7}{36}",
+    "\\frac{17}{72}",
+    "1\\frac{17}{72}",
+    "\\frac{7}{60}",
+    "2\\frac{7}{60}",
+    "20.08 + 20.008 + 20.0008 + 20",
+    "(0.50 + 0.15 \\div 0.05) \\times 2",
+    "2.5 \\div 0.5 \\times 0.1 - 0.05",
+    "1 + \\frac{1}{10} + \\frac{1}{100} + \\frac{1}{1000}",
+    "10 + 4 \\div 2 - 3 \\times 2 + 4 \\div 2 \\times 2 - 4",
+    "6 \\div 6 + 6 \\times 6 - 6",
+    "178 \\times 34 = 6052",
+    "60.52 \\div 17.8",
+    "15 \\times 4 - 10 \\div 5",
+    "98 - [65 + \\{32 - (12 + 5)\\}]",
+    "50 \\times 5 \\times 0.05",
+    "\\frac{3}{2} \\div \\frac{3}{2} \\times 2 + \\frac{3}{2}",
+    "\\frac{7}{2}",
+    "\\frac{2}{7}",
+    "\\{2(18 - 3)\\} + 5(12 - 7)"
+  ],
+  "tables": [
+    {
+      "table_id": "correct_options_table",
+      "headers": [],
+      "rows": [
+        [
+          "1. (d)",
+          "2. (c)",
+          "3. (b)",
+          "4. (a)",
+          "5. (d)",
+          "6. (c)",
+          "7. (c)",
+          "8. (a)",
+          "9. (b)",
+          "10. (c)"
+        ],
+        [
+          "11. (c)",
+          "12. (b)",
+          "13. (c)",
+          "14. (c)",
+          "15. (c)",
+          "16. (b)",
+          "17. (d)",
+          "18. (b)",
+          "19. (d)",
+          "20. (d)"
+        ],
+        [
+          "21. (c)",
+          "22. (a)",
+          "23. (b)",
+          "24. (a)",
+          "25. (d)",
+          "26. (a)",
+          "27. (a)",
+          "28. (b)",
+          "29. (c)",
+          "30. (c)"
+        ],
+        [
+          "31. (b)",
+          "32. (c)",
+          "33. (b)",
+          "34. (b)",
+          "35. (c)",
+          "36. (d)"
+        ]
+      ],
+      "markdown": "| 1. (d) | 2. (c) | 3. (b) | 4. (a) | 5. (d) | 6. (c) | 7. (c) | 8. (a) | 9. (b) | 10. (c) |\n|---|---|---|---|---|---|---|---|---|---|\n| 11. (c) | 12. (b) | 13. (c) | 14. (c) | 15. (c) | 16. (b) | 17. (d) | 18. (b) | 19. (d) | 20. (d) |\n| 21. (c) | 22. (a) | 23. (b) | 24. (a) | 25. (d) | 26. (a) | 27. (a) | 28. (b) | 29. (c) | 30. (c) |\n| 31. (b) | 32. (c) | 33. (b) | 34. (b) | 35. (c) | 36. (d) | | | | |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplification of the following gives\n$$15\\frac{1}{2} - \\left[\\frac{12}{5} \\times \\frac{5}{8} + \\left(7 \\div 1\\frac{3}{4}\\right)\\right] \\times 2$$",
+      "options": {
+        "a": "\\frac{2}{9}",
+        "b": "\\frac{7}{2}",
+        "c": "\\frac{9}{2}",
+        "d": "\\frac{11}{2}"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15\\frac{1}{2} - \\left[\\frac{12}{5} \\times \\frac{5}{8} + \\left(7 \\div 1\\frac{3}{4}\\right)\\right] \\times 2",
+        "\\frac{2}{9}",
+        "\\frac{7}{2}",
+        "\\frac{9}{2}",
+        "\\frac{11}{2}"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $$\\frac{\\frac{7}{3} \\times \\frac{2}{3} \\div \\frac{3}{5}}{2 + 1\\frac{2}{3}}$$",
+      "options": {
+        "a": "\\frac{99}{70}",
+        "b": "\\frac{70}{99}",
+        "c": "\\frac{33}{30}",
+        "d": "\\frac{70}{27}"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{\\frac{7}{3} \\times \\frac{2}{3} \\div \\frac{3}{5}}{2 + 1\\frac{2}{3}}",
+        "\\frac{99}{70}",
+        "\\frac{70}{99}",
+        "\\frac{33}{30}",
+        "\\frac{70}{27}"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the product of $9680 \\times 10 \\times 14 \\times 0 \\times 8$?",
+      "options": {
+        "a": "561260",
+        "b": "642976",
+        "c": "912040",
+        "d": "0"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9680 \\times 10 \\times 14 \\times 0 \\times 8"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "The simplification of $641664 \\div 16$ will be",
+      "options": {
+        "a": "4104",
+        "b": "40104",
+        "c": "41404",
+        "d": "41004"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "641664 \\div 16"
+      ]
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "The simplification of $24 + [6 - \\{5 - 2(4 - 3)\\}]$ gives the result",
+      "options": {
+        "a": "22",
+        "b": "23",
+        "c": "24",
+        "d": "27"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24 + [6 - \\{5 - 2(4 - 3)\\}]"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "Karan obtains 10 more marks than Bhavana. Isha obtain 5 less marks than Bhavana. What is the marks of Karan if all three obtain total 140 marks?",
+      "options": {
+        "a": "40",
+        "b": "45",
+        "c": "50",
+        "d": "55"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solve $12 \\times 10 + \\frac{120}{240} = ? \\times 120$.",
+      "options": {
+        "a": "12",
+        "b": "10",
+        "c": "2",
+        "d": "240"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "12 \\times 10 + \\frac{120}{240} = ? \\times 120"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $10\\frac{1}{5} \\times 8\\frac{2}{5} \\div 4\\frac{2}{5}$.",
+      "options": {
+        "a": "20\\frac{4}{5}",
+        "b": "\\frac{5}{104}",
+        "c": "64",
+        "d": "21"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10\\frac{1}{5} \\times 8\\frac{2}{5} \\div 4\\frac{2}{5}",
+        "20\\frac{4}{5}",
+        "\\frac{5}{104}"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "$[\\{(6 \\div 2) \\times 3\\} \\times 2]$ is equal to",
+      "options": {
+        "a": "11",
+        "b": "18",
+        "c": "13",
+        "d": "27"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "[\\{(6 \\div 2) \\times 3\\} \\times 2]"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "$1\\frac{1}{24} - 1 + \\frac{7}{36}$ is equal to",
+      "options": {
+        "a": "\\frac{17}{72}",
+        "b": "1\\frac{17}{72}",
+        "c": "\\frac{7}{60}",
+        "d": "2\\frac{7}{60}"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1\\frac{1}{24} - 1 + \\frac{7}{36}",
+        "\\frac{17}{72}",
+        "1\\frac{17}{72}",
+        "\\frac{7}{60}",
+        "2\\frac{7}{60}"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "$20.08 + 20.008 + 20.0008 + 20$ is equal to",
+      "options": {
+        "a": "80.0642",
+        "b": "80.8000",
+        "c": "81.0888",
+        "d": "80.0888"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20.08 + 20.008 + 20.0008 + 20"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify $(0.50 + 0.15 \\div 0.05) \\times 2$",
+      "options": {
+        "a": "1",
+        "b": "0",
+        "c": "7",
+        "d": "5"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(0.50 + 0.15 \\div 0.05) \\times 2"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the result of simplification of the expression $2.5 \\div 0.5 \\times 0.1 - 0.05$?",
+      "options": {
+        "a": "0.45",
+        "b": "49.95",
+        "c": "0.25",
+        "d": "100"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2.5 \\div 0.5 \\times 0.1 - 0.05"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "The simplification of $1 + \\frac{1}{10} + \\frac{1}{100} + \\frac{1}{1000}$ in decimal form gives",
+      "options": {
+        "a": "1.0001",
+        "b": "1.111",
+        "c": "1.001",
+        "d": "0.111"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 + \\frac{1}{10} + \\frac{1}{100} + \\frac{1}{1000}"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "The simplification of $10 + 4 \\div 2 - 3 \\times 2 + 4 \\div 2 \\times 2 - 4$ gives",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "6",
+        "d": "8"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10 + 4 \\div 2 - 3 \\times 2 + 4 \\div 2 \\times 2 - 4"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "The simplification of $6 \\div 6 + 6 \\times 6 - 6$ gives",
+      "options": {
+        "a": "1",
+        "b": "7",
+        "c": "31",
+        "d": "36"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 \\div 6 + 6 \\times 6 - 6"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "If $178 \\times 34 = 6052$, what is $60.52 \\div 17.8$?",
+      "options": {
+        "a": "34",
+        "b": "3.4",
+        "c": "0.34",
+        "d": "0.034"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "178 \\times 34 = 6052",
+        "60.52 \\div 17.8"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "On simplifying $15 \\times 4 - 10 \\div 5$, we get",
+      "options": {
+        "a": "10",
+        "b": "30",
+        "c": "58",
+        "d": "120"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 \\times 4 - 10 \\div 5"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "The simplification of $98 - [65 + \\{32 - (12 + 5)\\}]$ gives the result",
+      "options": {
+        "a": "8",
+        "b": "18",
+        "c": "178",
+        "d": "212"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "98 - [65 + \\{32 - (12 + 5)\\}]"
+      ]
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of $50 \\times 5 \\times 0.05$ is",
+      "options": {
+        "a": "1.25",
+        "b": "12.50",
+        "c": "125",
+        "d": "1250"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50 \\times 5 \\times 0.05"
+      ]
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following is equal to $\\frac{3}{2} \\div \\frac{3}{2} \\times 2 + \\frac{3}{2}$?",
+      "options": {
+        "a": "2",
+        "b": "6",
+        "c": "\\frac{7}{2}",
+        "d": "\\frac{2}{7}"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{2} \\div \\frac{3}{2} \\times 2 + \\frac{3}{2}",
+        "\\frac{7}{2}",
+        "\\frac{2}{7}"
+      ]
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of $\\{2(18 - 3)\\} + 5(12 - 7)$ is",
+      "options": {
+        "a": "5",
+        "b": "25",
+        "c": "30",
+        "d": "55"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\{2(18 - 3)\\} + 5(12 - 7)"
+      ]
+    }
+  ]
+}

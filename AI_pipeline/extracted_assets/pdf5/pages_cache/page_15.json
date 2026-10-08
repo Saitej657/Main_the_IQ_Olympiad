@@ -1,0 +1,252 @@
+{
+  "page_number": 15,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_15.png",
+  "page_type": "questions",
+  "raw_text": "04\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nPart - 3\nDirections : In Question Nos. 9 to 12, there is a question figure on the left side, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) on the right side and find out the answer figure which, without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure. Indicate your answer by darkening the circle in the OMR Answer Sheet against the number corresponding to the question.\n\n9. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n11. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n10. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n12. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\nPart - 4\nDirections : In Question Nos. 13 to 16, there are three question figures and the space for the fourth figure is left blank. The question figures are in a series. Find out one figure from among the answer figures which occupies the blank space for the fourth figure and completes the series. Indicate your answer by darkening the circle in the OMR Answer Sheet against the number corresponding to the question.\n\n13. Question Figures\n?\nAnswer Figures\n(a) (b) (c) (d)\n\n15. Question Figures\n?\nAnswer Figures\n(a) (b) (c) (d)\n\n14. Question Figures\n?\nAnswer Figures\n(a) (b) (c) (d)\n\n16. Question Figures\n?\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p15_d9",
+      "bounding_box_norm": [
+        190,
+        70,
+        275,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with nested squares and concentric L-shaped line patterns on three corners, missing the bottom-right quadrant pattern. Four answer choices (a, b, c, d) show different corner orientations of L-shaped lines."
+    },
+    {
+      "diagram_id": "p15_d10",
+      "bounding_box_norm": [
+        276,
+        65,
+        360,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing square pattern with diagonal lines and missing top-right quadrant. Four answer choices (a, b, c, d) show options for the missing quadrant."
+    },
+    {
+      "diagram_id": "p15_d11",
+      "bounding_box_norm": [
+        190,
+        530,
+        275,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure showing intersecting diagonal lines forming triangles with shaded/line features in three quadrants and missing bottom-right quadrant. Answer choices (a, b, c, d) show options to complete the square pattern."
+    },
+    {
+      "diagram_id": "p15_d12",
+      "bounding_box_norm": [
+        276,
+        530,
+        360,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure with vertical and horizontal divisions and missing bottom-right sector. Answer choices (a, b, c, d) present square/line options to complete the figure."
+    },
+    {
+      "diagram_id": "p15_d13",
+      "bounding_box_norm": [
+        495,
+        65,
+        665,
+        445
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Series of three question figures showing a triangle shifting positions and changing orientations across a step-shaped line, followed by a question mark for the 4th figure. Answer options (a, b, c, d) present different positions and orientations of triangles."
+    },
+    {
+      "diagram_id": "p15_d14",
+      "bounding_box_norm": [
+        670,
+        65,
+        855,
+        445
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Series of three question figures showing circles containing combinations of small square, circle, and cross symbols rotating or shifting through quadrants, with a question mark for the 4th figure. Answer options (a, b, c, d) give choices for the next state in the series."
+    },
+    {
+      "diagram_id": "p15_d15",
+      "bounding_box_norm": [
+        495,
+        525,
+        665,
+        905
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Series showing stylized figures or letters ('2', 'K', 'R') with tick/feather marks at the top left increasing from 1, 2, to 3 marks. The 4th box is '?'. Answer options (a, b, c, d) show figures with 4 tick marks."
+    },
+    {
+      "diagram_id": "p15_d16",
+      "bounding_box_norm": [
+        670,
+        525,
+        855,
+        905
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Series showing a square frame with an arrow moving clockwise around the edges and vertex corner symbols. 4th box is '?'. Answer options (a, b, c, d) show different arrow positions and orientations."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "9",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In Question No. 9, there is a question figure on the left side, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) on the right side and find out the answer figure which, without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In Question No. 10, there is a question figure on the left side, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) on the right side and find out the answer figure which, without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In Question No. 11, there is a question figure on the left side, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) on the right side and find out the answer figure which, without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In Question No. 12, there is a question figure on the left side, a part of which is missing. Observe the answer figures (a), (b), (c) and (d) on the right side and find out the answer figure which, without changing the direction, fits in the missing part of the question figure in order to complete the pattern in the question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In Question No. 13, there are three question figures and the space for the fourth figure is left blank. The question figures are in a series. Find out one figure from among the answer figures which occupies the blank space for the fourth figure and completes the series.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In Question No. 14, there are three question figures and the space for the fourth figure is left blank. The question figures are in a series. Find out one figure from among the answer figures which occupies the blank space for the fourth figure and completes the series.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In Question No. 15, there are three question figures and the space for the fourth figure is left blank. The question figures are in a series. Find out one figure from among the answer figures which occupies the blank space for the fourth figure and completes the series.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "In Question No. 16, there are three question figures and the space for the fourth figure is left blank. The question figures are in a series. Find out one figure from among the answer figures which occupies the blank space for the fourth figure and completes the series.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p15_d16"
+      ],
+      "math_latex": []
+    }
+  ]
+}

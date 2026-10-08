@@ -1,0 +1,282 @@
+{
+  "page_number": 43,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_43.png",
+  "page_type": "questions",
+  "raw_text": "26 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nQuestion Figures\nAnswer Figures\n\n36.\nQuestion Figures:\n[ + - ÷ × ] sequence boxes\nAnswer Figures:\n(a) (b) (c) (d)\nJNV 2019\n\n37.\nQuestion Figures:\nV | W | WWW | ?\nAnswer Figures:\n(a) WWWWW | (b) WWWWWW | (c) WWWW | (d) WW\nJNV 2018\n\n38.\nQuestion Figures:\nCircle divided into 4 parts with symbols (O, X, Δ)\nAnswer Figures:\n(a) (b) (c) (d)\nJNV 2018\n\n39.\nQuestion Figures:\nIPOZ | POZI | OZIP | ?\nAnswer Figures:\n(a) IZPO | (b) ZIOP | (c) ZPOI | (d) ZIPO\nJNV 2018\n\n40.\nQuestion Figures:\nAnchor with 1, 2, 3 concentric circles at top\nAnswer Figures:\n(a) (b) (c) (d)\nJNV 2018\n\n41.\nQuestion Figures:\nSquare with vertical lines and diagonal\nAnswer Figures:\n(a) (b) (c) (d)\nJNV 2018\n\n42.\nQuestion Figures:\nHorizontal lines with end bends\nAnswer Figures:\n(a) (b) (c) (d)\nJNV 2017\n\n43.\nQuestion Figures:\nCircle in quadrants with dots\nAnswer Figures:\n(a) (b) (c) (d)\nJNV 2017\n\n44.\nQuestion Figures:\nSquare with diagonals and moving circle\nAnswer Figures:\n(a) (b) (c) (d)\nJNV 2017",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p43_d36",
+      "bounding_box_norm": [
+        70,
+        60,
+        155,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "grid",
+      "visual_description": "Series of grid boxes with arithmetic symbols (+, -, ×, ÷) shifting positions systematically across four frames, followed by four choice figures (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p43_d37",
+      "bounding_box_norm": [
+        160,
+        60,
+        235,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "Pattern of 'V' shapes: 1 'V', 2 'V's ('W'), 3 'V's ('WWW'), and '?'. Options show combinations of 5, 6, 4, and 2 connected 'V' shapes."
+    },
+    {
+      "diagram_id": "p43_d38",
+      "bounding_box_norm": [
+        240,
+        60,
+        315,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Circles divided into 4 quadrants containing symbols (O, X, Δ) rotating positions in sequence."
+    },
+    {
+      "diagram_id": "p43_d39",
+      "bounding_box_norm": [
+        325,
+        60,
+        395,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "illustration",
+      "visual_description": "Letter sequence: Box 1 shows 'IPOZ', Box 2 shows 'POZI', Box 3 shows 'OZIP', Box 4 has '?'. Options (a) IZPO, (b) ZIOP, (c) ZPOI, (d) ZIPO."
+    },
+    {
+      "diagram_id": "p43_d40",
+      "bounding_box_norm": [
+        405,
+        60,
+        475,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "illustration",
+      "visual_description": "An anchor shape with 1, 2, and 3 concentric circles at the top in successive figures. Options include an anchor with 4 concentric circles."
+    },
+    {
+      "diagram_id": "p43_d41",
+      "bounding_box_norm": [
+        485,
+        60,
+        560,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "41",
+      "diagram_type": "geometry",
+      "visual_description": "Square figures containing 1, 2, and 3 vertical lines alongside a diagonal line. Options show figures with 4 vertical lines."
+    },
+    {
+      "diagram_id": "p43_d42",
+      "bounding_box_norm": [
+        565,
+        60,
+        640,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "42",
+      "diagram_type": "illustration",
+      "visual_description": "Horizontal line segments with specific angular bends at the ends evolving across figures."
+    },
+    {
+      "diagram_id": "p43_d43",
+      "bounding_box_norm": [
+        645,
+        60,
+        720,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "43",
+      "diagram_type": "illustration",
+      "visual_description": "Circle divided into four quadrants with 1, 2, and 3 small circles added sequentially into the quadrants."
+    },
+    {
+      "diagram_id": "p43_d44",
+      "bounding_box_norm": [
+        725,
+        60,
+        805,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "44",
+      "diagram_type": "geometry",
+      "visual_description": "Square with diagonal lines crossed inside, with a small circle moving from corner to corner across successive figures."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "36",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Complete the figure series established by the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d36"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Complete the figure series established by the Question Figures.",
+      "options": {
+        "a": "Five connected V shapes",
+        "b": "Six connected V shapes",
+        "c": "Four connected V shapes (WWWW)",
+        "d": "Two connected V shapes (WW)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d37"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Complete the figure series established by the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d38"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Find the missing figure in the letter sequence series: IPOZ, POZI, OZIP, ?",
+      "options": {
+        "a": "IZPO",
+        "b": "ZIOP",
+        "c": "ZPOI",
+        "d": "ZIPO"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d39"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Complete the figure series established by the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d40"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Complete the figure series established by the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d41"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Complete the figure series established by the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d42"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Complete the figure series established by the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d43"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Complete the figure series established by the Question Figures.",
+      "options": {
+        "a": "Answer Figure (a)",
+        "b": "Answer Figure (b)",
+        "c": "Answer Figure (c)",
+        "d": "Answer Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p43_d44"
+      ],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "page_number": 16,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_16.png",
+  "page_type": "questions",
+  "raw_text": "Solved Paper | 2026\n07\n\nPart - 9\n\nDirections : In Question Nos. 33 to 36, a question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which can be formed from the cut-out pieces given in the question figure. Darken the circle in the OMR Answer Sheet against the number corresponding to the question.\n\n33. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n34. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n35. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n36. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\nPart - 10\n\nDirections : In Question Nos. 37 to 40, a question figure is given on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure in which the question figure is hidden/embedded. Darken the circle in the OMR Answer Sheet against the number corresponding to the question.\n\n37. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n38. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n39. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n40. Que Fig. Ans. Fig.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p16_d33",
+      "bounding_box_norm": [
+        190,
+        95,
+        258,
+        468
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "illustration",
+      "visual_description": "Question 33 features cut-out pieces (a square with diagonal lines forming triangles) on the left, and four option squares marked (a), (b), (c), (d) containing different arrangements of triangles."
+    },
+    {
+      "diagram_id": "p16_d34",
+      "bounding_box_norm": [
+        280,
+        95,
+        348,
+        468
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "illustration",
+      "visual_description": "Question 34 features a set of line cut-out pieces on the left, and four square options marked (a), (b), (c), (d) showing various configurations formed from those line shapes."
+    },
+    {
+      "diagram_id": "p16_d35",
+      "bounding_box_norm": [
+        190,
+        565,
+        258,
+        938
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "illustration",
+      "visual_description": "Question 35 features cut-out shapes (triangles/strips) on the left, and four option squares marked (a), (b), (c), (d) showing different assembled line designs."
+    },
+    {
+      "diagram_id": "p16_d36",
+      "bounding_box_norm": [
+        280,
+        565,
+        348,
+        938
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "illustration",
+      "visual_description": "Question 36 features rectangular cut-out shapes on the left, and four option squares marked (a), (b), (c), (d) with rectangular layouts inside."
+    },
+    {
+      "diagram_id": "p16_d37",
+      "bounding_box_norm": [
+        478,
+        95,
+        545,
+        468
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "Question 37 features a target shape on the left, and four options (a), (b), (c), (d) with different decorative shapes containing embedded lines."
+    },
+    {
+      "diagram_id": "p16_d38",
+      "bounding_box_norm": [
+        575,
+        95,
+        638,
+        468
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Question 38 features a specific geometric shape on the left, and four options (a), (b), (c), (d) consisting of square boxes with embedded shapes inside."
+    },
+    {
+      "diagram_id": "p16_d39",
+      "bounding_box_norm": [
+        478,
+        565,
+        545,
+        938
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "illustration",
+      "visual_description": "Question 39 shows a question figure with an 'S'-like or stepped pattern on the left, and four option figures (a), (b), (c), (d) inside square boxes."
+    },
+    {
+      "diagram_id": "p16_d40",
+      "bounding_box_norm": [
+        575,
+        565,
+        638,
+        938
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "illustration",
+      "visual_description": "Question 40 features a 'Y' shape on the left, and four option figures (a), (b), (c), (d) containing complex intersecting lines where the 'Y' shape might be embedded."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "33",
+      "section_or_subject": "Part - 9",
+      "question_text": "Select the answer figure which can be formed from the cut-out pieces given in the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d33"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Part - 9",
+      "question_text": "Select the answer figure which can be formed from the cut-out pieces given in the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d34"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Part - 9",
+      "question_text": "Select the answer figure which can be formed from the cut-out pieces given in the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d35"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Part - 9",
+      "question_text": "Select the answer figure which can be formed from the cut-out pieces given in the question figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d36"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Part - 10",
+      "question_text": "Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d37"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Part - 10",
+      "question_text": "Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d38"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Part - 10",
+      "question_text": "Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d39"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Part - 10",
+      "question_text": "Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d40"
+      ],
+      "math_latex": []
+    }
+  ]
+}

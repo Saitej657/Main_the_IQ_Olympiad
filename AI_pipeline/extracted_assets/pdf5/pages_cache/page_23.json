@@ -1,0 +1,612 @@
+{
+  "page_number": 23,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_23.png",
+  "page_type": "questions",
+  "raw_text": "6 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n35. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n36. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n37. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n38. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n39. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n40. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n41. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n42. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n43. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n44. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n45. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n46. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n47. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n48. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n49. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n50. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n51. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n52. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n53. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n54. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p23_d35",
+      "bounding_box_norm": [
+        80,
+        50,
+        160,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "grid",
+      "visual_description": "2x2 question matrix with top row: triangle, triangle; bottom row: circle, question mark. Answer figures (a)-(d) show a square containing: (a) triangle, (b) circle, (c) square, (d) pentagon."
+    },
+    {
+      "diagram_id": "p23_d36",
+      "bounding_box_norm": [
+        175,
+        50,
+        240,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "grid",
+      "visual_description": "2x2 question matrix with top row: '+', '+'; bottom row: triangle, '?'. Answer figures (a)-(d) show square frames with (a) triangle, (b) triangle, (c) pentagon, (d) circle."
+    },
+    {
+      "diagram_id": "p23_d37",
+      "bounding_box_norm": [
+        248,
+        50,
+        315,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "grid",
+      "visual_description": "Question figure is a square divided into 4 quadrants with criss-cross diagonal patterns, missing bottom-right section '?'. Answer choices (a)-(d) show square options with different line combinations."
+    },
+    {
+      "diagram_id": "p23_d38",
+      "bounding_box_norm": [
+        323,
+        50,
+        390,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "grid",
+      "visual_description": "Square divided into four quadrants with diagonal/corner lines and missing bottom-right part '?'. Answer figures (a)-(d) offer four square pattern options."
+    },
+    {
+      "diagram_id": "p23_d39",
+      "bounding_box_norm": [
+        400,
+        50,
+        468,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "grid",
+      "visual_description": "Square figure with triangular corner segments, bottom-right labeled '?'. Answer figures (a)-(d) show completing geometric parts."
+    },
+    {
+      "diagram_id": "p23_d40",
+      "bounding_box_norm": [
+        475,
+        50,
+        545,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "grid",
+      "visual_description": "Square divided into 4 quadrants with curved arc lines, bottom-right is '?'. Answer options (a)-(d) show arc pattern options."
+    },
+    {
+      "diagram_id": "p23_d41",
+      "bounding_box_norm": [
+        550,
+        50,
+        618,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "41",
+      "diagram_type": "grid",
+      "visual_description": "Square divided into 4 quadrants with line hatchings, bottom-right missing part '?'. Answer figures (a)-(d) show hatched/shaded options."
+    },
+    {
+      "diagram_id": "p23_d42",
+      "bounding_box_norm": [
+        638,
+        50,
+        702,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "42",
+      "diagram_type": "grid",
+      "visual_description": "Square figure showing a grid with horizontal/vertical lines and '?' in the right box. Answer figures (a)-(d) show shaded vertical bar options."
+    },
+    {
+      "diagram_id": "p23_d43",
+      "bounding_box_norm": [
+        712,
+        50,
+        780,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "43",
+      "diagram_type": "grid",
+      "visual_description": "2x2 pattern matrix with interlocking arcs and missing bottom-right sector labeled '?'. Answer choices (a)-(d) show arc variations."
+    },
+    {
+      "diagram_id": "p23_d44",
+      "bounding_box_norm": [
+        788,
+        50,
+        855,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "44",
+      "diagram_type": "grid",
+      "visual_description": "Square divided into four quadrants with rounded curves, bottom-right containing '?'. Answer figures (a)-(d) show shaded curve options."
+    },
+    {
+      "diagram_id": "p23_d45",
+      "bounding_box_norm": [
+        80,
+        520,
+        160,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "45",
+      "diagram_type": "grid",
+      "visual_description": "Square pattern with small corner elements and top-right section missing labeled '?'. Answer figures (a)-(d) show small corner loop options."
+    },
+    {
+      "diagram_id": "p23_d46",
+      "bounding_box_norm": [
+        170,
+        520,
+        235,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "46",
+      "diagram_type": "grid",
+      "visual_description": "Square split into 4 quadrants with shaded triangular corners, top-right labeled '?'. Answer figures (a)-(d) show corner triangle choices."
+    },
+    {
+      "diagram_id": "p23_d47",
+      "bounding_box_norm": [
+        245,
+        520,
+        310,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "47",
+      "diagram_type": "grid",
+      "visual_description": "Square divided into four parts with diagonal hatchings, top-right quadrant labeled '?'. Answer figures (a)-(d) show corner hatching orientation options."
+    },
+    {
+      "diagram_id": "p23_d48",
+      "bounding_box_norm": [
+        320,
+        520,
+        385,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "48",
+      "diagram_type": "grid",
+      "visual_description": "2x2 matrix containing circles, dot, and '?' in bottom-left. Answer figures (a)-(d) show circle, filled dot, triangle, and circle with horizontal diameter."
+    },
+    {
+      "diagram_id": "p23_d49",
+      "bounding_box_norm": [
+        390,
+        520,
+        460,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "49",
+      "diagram_type": "grid",
+      "visual_description": "Octagonal figure with divided sectors and top region missing labeled '?'. Answer figures (a)-(d) show circle wheels with different radial lines/spokes."
+    },
+    {
+      "diagram_id": "p23_d50",
+      "bounding_box_norm": [
+        465,
+        520,
+        535,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "50",
+      "diagram_type": "grid",
+      "visual_description": "Square figure with shaded background and bottom-right quadrant marked '?'. Answer figures (a)-(d) show different line fill styles."
+    },
+    {
+      "diagram_id": "p23_d51",
+      "bounding_box_norm": [
+        545,
+        520,
+        615,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "51",
+      "diagram_type": "grid",
+      "visual_description": "Square figure containing trapezoid/triangular shapes, bottom-right quadrant marked '?'. Answer options (a)-(d) show right-angled geometric shapes."
+    },
+    {
+      "diagram_id": "p23_d52",
+      "bounding_box_norm": [
+        630,
+        520,
+        698,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "52",
+      "diagram_type": "grid",
+      "visual_description": "Square figure with radiating center lines, bottom-right labeled '?'. Answer choices (a)-(d) show diagonal line segments."
+    },
+    {
+      "diagram_id": "p23_d53",
+      "bounding_box_norm": [
+        705,
+        520,
+        775,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "53",
+      "diagram_type": "grid",
+      "visual_description": "2x2 grid with symbols: top row 'X', 'xx'; bottom row '+', '?'. Answer figures: (a) 'W', (b) '++', (c) 'xx', (d) two horizontal dots."
+    },
+    {
+      "diagram_id": "p23_d54",
+      "bounding_box_norm": [
+        785,
+        520,
+        855,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "54",
+      "diagram_type": "grid",
+      "visual_description": "2x2 matrix with double parallel lines: top row '||', '=='; bottom row '==', '?'. Answer figures: (a) '||', (b) '==', (c) '//', (d) '//'."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "35",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "In the question figure, a part is missing. Find out from the answer figures (a), (b), (c), and (d) the figure which replaces the question mark (?) to complete the matrix/pattern.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d35"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Select the correct figure from the answer figures (a), (b), (c), and (d) that fits in the place of the question mark (?).",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d36"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Select the correct figure from the answer figures (a), (b), (c), and (d) that completes the square pattern.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d37"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Select the figure from the answer options (a), (b), (c), and (d) that replaces the question mark (?).",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d38"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Identify which figure among (a), (b), (c), and (d) completes the pattern given in the question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d39"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Select the correct answer figure (a, b, c, or d) to complete the matrix.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d40"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Find the figure from options (a), (b), (c), and (d) that completes the missing quadrant of the question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d41"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Choose the correct figure from answer choices (a), (b), (c), and (d) to replace '?'.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d42"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Select the correct figure among (a), (b), (c), and (d) to complete the design.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d43"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Find the missing piece from options (a), (b), (c), and (d) that fits into the question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d44"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Identify the option among (a), (b), (c), and (d) that replaces the question mark (?) in the question figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d45"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Select the correct figure from (a), (b), (c), and (d) to replace '?'.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d46"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) to complete the missing section.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d47"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Which of the answer figures (a), (b), (c), or (d) replaces the question mark (?) in the matrix?",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d48"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Identify the correct option among (a), (b), (c), and (d) that completes the figure.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d49"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Select the correct figure from the answer figures (a), (b), (c), and (d) to complete the pattern.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d50"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Select the correct answer figure from (a), (b), (c), and (d) to replace '?'.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d51"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Choose the correct figure from options (a), (b), (c), and (d) to complete the diagram.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d52"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Which symbol among options (a), (b), (c), and (d) replaces the question mark (?) in the grid?",
+      "options": {
+        "a": "(a) W",
+        "b": "(b) ++",
+        "c": "(c) xx",
+        "d": "(d) .."
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d53"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": "Non-Verbal Reasoning / Mental Ability",
+      "question_text": "Find the missing line pattern among (a), (b), (c), and (d) to replace the question mark (?) in the matrix.",
+      "options": {
+        "a": "(a) ||",
+        "b": "(b) ==",
+        "c": "(c) //",
+        "d": "(d) //"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d54"
+      ],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "page_number": 6,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf4\\page_6.png",
+  "page_type": "questions",
+  "raw_text": "Solved Paper 2025 / 12\n\n182. Which of these is not a polygon?\n(a) Triangle\n(b) Square\n(c) Rectangle\n(d) Circle\n\n183. A school has 45 classrooms. If each classroom has 35 students, what is the total number of students in the school?\n(a) 1525\n(b) 1425\n(c) 1475\n(d) 1575\n\n184. If a cuboidal water tank is 6 m long, 3 m wide and 2 m high, how much water can it hold?\n(a) 11 m³\n(b) 12 m³\n(c) 18 m³\n(d) 36 m³\n\n185. If a bike runs at 40 km/h. How much time in min, will it take to cover 80 km?\n(a) 4 min\n(b) 2 min\n(c) 100 min\n(d) 120 min\n\n186. The radius of a circle is 50 cm. What is the diameter in metre?\n(a) 50\n(b) 1\n(c) 100\n(d) 5\n\n187. What is the value of 50 - 20 ÷ 5 × 2 ?\n(a) 12\n(b) 42\n(c) 92\n(d) 3\n\n188. A sack of ₹ 5 coins weighs 18 kg. If one ₹ 5 coin weighs 9 gm, how many coins are in the sack?\n(a) 162\n(b) 200\n(c) 2000\n(d) 2\n\n189. Find the missing number (?)\n? × 12 = 1500\n(a) 150\n(b) 180\n(c) 125\n(d) 18000\n\n190. What is the greatest 3-digit number?\n(a) 999\n(b) 1000\n(c) 998\n(d) 899\n\n191. A basket contains red and white balls. If 5% of total balls are red and the number of white balls is 190. Then, total number of balls in a basket are .........\n(a) 200\n(b) 250\n(c) 195\n(d) 300\n\n192. Convert 725 paise into rupees.\n(a) ₹ 725\n(b) ₹ 0.725\n(c) ₹ 72.5\n(d) ₹ 7.25\n\n193. If the length of a rectangle is 8 cm and its width is 5 cm, what is its area?\n(a) 40 cm²\n(b) 20 cm²\n(c) 80 cm²\n(d) 45 cm²\n\n194. If a pizza is divided into 8 equal slices and you eat 3 of them, what fraction of the pizza did you eat?\n(a) 5/8\n(b) 1/3\n(c) 8/3\n(d) 3/8\n\n195. Find the LCM of 40 and 550.\n(a) 2200\n(b) 2000\n(c) 1100\n(d) 1000\n\n196. What is the Roman numeral for 100?\n(a) L\n(b) C\n(c) D\n(d) M\n\n197. If 125 books are to be packed equally in 8 boxes, how many maximum books will be in each box and how many will be left over?\n(a) 14 books in each box, 3 left over\n(b) 16 books in each box, 3 left over\n(c) 15 books in each box, 5 left over\n(d) 15 books in each box, 3 left over\n\n198. What is the value of 1 1/5 + 1/3 = ?\n(a) 23/15\n(b) 22/15\n(c) 8/5\n(d) 7/5\n\n199. Which of the following numbers is a prime number?\n(a) 15\n(b) 1\n(c) 9\n(d) 2\n\n200. The successor of 999 is .........\n(a) 998\n(b) 9999\n(c) 1000\n(d) 100",
+  "math_latex": [
+    "6 \\text{ m}",
+    "3 \\text{ m}",
+    "2 \\text{ m}",
+    "11 \\text{ m}^3",
+    "12 \\text{ m}^3",
+    "18 \\text{ m}^3",
+    "36 \\text{ m}^3",
+    "40 \\text{ km/h}",
+    "80 \\text{ km}",
+    "50 \\text{ cm}",
+    "50 - 20 \\div 5 \\times 2",
+    "\\text{₹ } 5",
+    "18 \\text{ kg}",
+    "9 \\text{ gm}",
+    "? \\times 12 = 1500",
+    "5\\%",
+    "190",
+    "8 \\text{ cm}",
+    "5 \\text{ cm}",
+    "40 \\text{ cm}^2",
+    "20 \\text{ cm}^2",
+    "80 \\text{ cm}^2",
+    "45 \\text{ cm}^2",
+    "\\frac{5}{8}",
+    "\\frac{1}{3}",
+    "\\frac{8}{3}",
+    "\\frac{3}{8}",
+    "1 \\frac{1}{5} + \\frac{1}{3} = ?",
+    "\\frac{23}{15}",
+    "\\frac{22}{15}",
+    "\\frac{8}{5}",
+    "\\frac{7}{5}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "182",
+      "section_or_subject": null,
+      "question_text": "Which of these is not a polygon?",
+      "options": {
+        "a": "Triangle",
+        "b": "Square",
+        "c": "Rectangle",
+        "d": "Circle"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "183",
+      "section_or_subject": null,
+      "question_text": "A school has 45 classrooms. If each classroom has 35 students, what is the total number of students in the school?",
+      "options": {
+        "a": "1525",
+        "b": "1425",
+        "c": "1475",
+        "d": "1575"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "184",
+      "section_or_subject": null,
+      "question_text": "If a cuboidal water tank is 6 m long, 3 m wide and 2 m high, how much water can it hold?",
+      "options": {
+        "a": "11 m³",
+        "b": "12 m³",
+        "c": "18 m³",
+        "d": "36 m³"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6 \\text{ m}",
+        "3 \\text{ m}",
+        "2 \\text{ m}",
+        "11 \\text{ m}^3",
+        "12 \\text{ m}^3",
+        "18 \\text{ m}^3",
+        "36 \\text{ m}^3"
+      ]
+    },
+    {
+      "item_number": "185",
+      "section_or_subject": null,
+      "question_text": "If a bike runs at 40 km/h. How much time in min, will it take to cover 80 km?",
+      "options": {
+        "a": "4 min",
+        "b": "2 min",
+        "c": "100 min",
+        "d": "120 min"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "40 \\text{ km/h}",
+        "80 \\text{ km}"
+      ]
+    },
+    {
+      "item_number": "186",
+      "section_or_subject": null,
+      "question_text": "The radius of a circle is 50 cm. What is the diameter in metre?",
+      "options": {
+        "a": "50",
+        "b": "1",
+        "c": "100",
+        "d": "5"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50 \\text{ cm}"
+      ]
+    },
+    {
+      "item_number": "187",
+      "section_or_subject": null,
+      "question_text": "What is the value of $50 - 20 \\div 5 \\times 2$?",
+      "options": {
+        "a": "12",
+        "b": "42",
+        "c": "92",
+        "d": "3"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50 - 20 \\div 5 \\times 2"
+      ]
+    },
+    {
+      "item_number": "188",
+      "section_or_subject": null,
+      "question_text": "A sack of ₹ 5 coins weighs 18 kg. If one ₹ 5 coin weighs 9 gm, how many coins are in the sack?",
+      "options": {
+        "a": "162",
+        "b": "200",
+        "c": "2000",
+        "d": "2"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{₹ } 5",
+        "18 \\text{ kg}",
+        "9 \\text{ gm}"
+      ]
+    },
+    {
+      "item_number": "189",
+      "section_or_subject": null,
+      "question_text": "Find the missing number (?)\n$? \\times 12 = 1500$",
+      "options": {
+        "a": "150",
+        "b": "180",
+        "c": "125",
+        "d": "18000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? \\times 12 = 1500"
+      ]
+    },
+    {
+      "item_number": "190",
+      "section_or_subject": null,
+      "question_text": "What is the greatest 3-digit number?",
+      "options": {
+        "a": "999",
+        "b": "1000",
+        "c": "998",
+        "d": "899"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "191",
+      "section_or_subject": null,
+      "question_text": "A basket contains red and white balls. If 5% of total balls are red and the number of white balls is 190. Then, total number of balls in a basket are .........",
+      "options": {
+        "a": "200",
+        "b": "250",
+        "c": "195",
+        "d": "300"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5\\%",
+        "190"
+      ]
+    },
+    {
+      "item_number": "192",
+      "section_or_subject": null,
+      "question_text": "Convert 725 paise into rupees.",
+      "options": {
+        "a": "₹ 725",
+        "b": "₹ 0.725",
+        "c": "₹ 72.5",
+        "d": "₹ 7.25"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "193",
+      "section_or_subject": null,
+      "question_text": "If the length of a rectangle is 8 cm and its width is 5 cm, what is its area?",
+      "options": {
+        "a": "40 cm²",
+        "b": "20 cm²",
+        "c": "80 cm²",
+        "d": "45 cm²"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 \\text{ cm}",
+        "5 \\text{ cm}",
+        "40 \\text{ cm}^2",
+        "20 \\text{ cm}^2",
+        "80 \\text{ cm}^2",
+        "45 \\text{ cm}^2"
+      ]
+    },
+    {
+      "item_number": "194",
+      "section_or_subject": null,
+      "question_text": "If a pizza is divided into 8 equal slices and you eat 3 of them, what fraction of the pizza did you eat?",
+      "options": {
+        "a": "5/8",
+        "b": "1/3",
+        "c": "8/3",
+        "d": "3/8"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{5}{8}",
+        "\\frac{1}{3}",
+        "\\frac{8}{3}",
+        "\\frac{3}{8}"
+      ]
+    },
+    {
+      "item_number": "195",
+      "section_or_subject": null,
+      "question_text": "Find the LCM of 40 and 550.",
+      "options": {
+        "a": "2200",
+        "b": "2000",
+        "c": "1100",
+        "d": "1000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "196",
+      "section_or_subject": null,
+      "question_text": "What is the Roman numeral for 100?",
+      "options": {
+        "a": "L",
+        "b": "C",
+        "c": "D",
+        "d": "M"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "197",
+      "section_or_subject": null,
+      "question_text": "If 125 books are to be packed equally in 8 boxes, how many maximum books will be in each box and how many will be left over?",
+      "options": {
+        "a": "14 books in each box, 3 left over",
+        "b": "16 books in each box, 3 left over",
+        "c": "15 books in each box, 5 left over",
+        "d": "15 books in each box, 3 left over"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "198",
+      "section_or_subject": null,
+      "question_text": "What is the value of $1 \\frac{1}{5} + \\frac{1}{3} = ?$?",
+      "options": {
+        "a": "\\frac{23}{15}",
+        "b": "\\frac{22}{15}",
+        "c": "\\frac{8}{5}",
+        "d": "\\frac{7}{5}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 \\frac{1}{5} + \\frac{1}{3} = ?",
+        "\\frac{23}{15}",
+        "\\frac{22}{15}",
+        "\\frac{8}{5}",
+        "\\frac{7}{5}"
+      ]
+    },
+    {
+      "item_number": "199",
+      "section_or_subject": null,
+      "question_text": "Which of the following numbers is a prime number?",
+      "options": {
+        "a": "15",
+        "b": "1",
+        "c": "9",
+        "d": "2"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "200",
+      "section_or_subject": null,
+      "question_text": "The successor of 999 is .........",
+      "options": {
+        "a": "998",
+        "b": "9999",
+        "c": "1000",
+        "d": "100"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

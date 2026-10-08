@@ -1,0 +1,59 @@
+{
+  "page_number": 63,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_63.png",
+  "page_type": "mixed",
+  "raw_text": "Number and Numeric System | 05\n\nTypes of Numbers\nThere are following types of numbers\n\nNatural Numbers\nThe counting numbers such as 1, 2, 3, 4, ... are called as natural numbers.\nThe set of natural numbers is denoted by N.\nN = {1, 2, 3, 4, ...}\n\nWhole Numbers\nAll natural numbers together with 0 (zero) are called whole numbers.\nThe set of whole numbers is denoted by W.\nW = {0, 1, 2, 3, 4, ...}\n\nIntegers\nAll natural numbers together with 0 and negative numbers are called integers.\nThe set of integer numbers is denoted by Z.\nZ = {..., -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, ...}\n(i) Z^+ = 1, 2, 3, 4, ... are positive integers.\n(ii) Z^- = -1, -2, -3, -4, ... are negative integers.\n(iii) 0 (zero) is neither positive integer nor negative integer.\n\nEven Numbers\nThe natural numbers which are divisible by 2 are called even numbers. e.g., 2, 4, 6, 8, 10, ...\nHere, 2 is the smallest even number.\n\nOdd Numbers\nThe natural numbers which are not divisible by 2 are called as odd numbers. e.g., 1, 3, 5, 7, 9, ...\nHere, 1 is the smallest odd number.\n\nRational Numbers\nNumbers which can be written in the form of p/q (q ≠ 0), where p and q are integers, are called rational numbers.\ne.g., 5/4, 1/7, 3/8\n\nIrrational Numbers\nNumbers which cannot be written in the form of p/q (q ≠ 0), where p and q are integers, are called irrational numbers.\ne.g., √2, √5\n\nPrime Numbers\nThe natural numbers greater than 1 which are not divisible by any number except 1 and itself are called prime numbers. e.g. 2, 3, 5, 7, ...\nThe prime numbers upto 100 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89 and 97.\n\nComposite Numbers\nA positive integer that has atleast one divisor other than 1 and itself is called a composite number.\ne.g., 4, 6, 8, 9, ......\n\nRemember This !\n• 0 (zero) is not a natural number but it is the smallest whole number.\n• 1 is neither prime nor composite number.\n• 2 is the least and only even prime number.\n• 4 is the smallest composite number.\n• 1 is the smallest number which by adding or subtracting from an even number or odd number, the number will be odd or even number respectively.\n\nEx. 6 Which of the following numbers is not a natural number?\n(a) 23\n(b) 999\n(c) 0\n(d) 3\nSol. (c) We know that, the natural number starts with 1. Zero is not included in them. Zero is a number from whole number family.\nHence, zero is not a natural number.\n\nSum of Special Numbers\n• Sum of first n natural numbers = n(n+1)/2\n• Sum of first n odd numbers = n^2\n• Sum of first n even numbers = n(n+1)\n• Sum of first n multiples of x = x × n(n+1)/2\n\nEx. 7 Sum of first 50 natural numbers is\n(a) 1175\n(b) 1275\n(c) 1575\n(d) 1000\nSol. (b) ∵ Sum of first n natural number = n(n+1)/2\n∴ Sum of first 50 natural numbers = 50(50 + 1)/2 = 25 × 51 = 1275\n\nAscending and Descending Order\n• Ascending order means arranging numbers from smallest to largest.\n• Descending order means arranging numbers from largest to smallest.",
+  "math_latex": [
+    "N = \\{1, 2, 3, 4, ...\\}",
+    "W = \\{0, 1, 2, 3, 4, ...\\}",
+    "Z = \\{..., -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, ...\\}",
+    "Z^+ = 1, 2, 3, 4, ...",
+    "Z^- = -1, -2, -3, -4, ...",
+    "\\frac{p}{q} (q \\neq 0)",
+    "\\frac{5}{4}, \\frac{1}{7}, \\frac{3}{8}",
+    "\\sqrt{2}, \\sqrt{5}",
+    "\\text{Sum of first } n \\text{ natural numbers} = \\frac{n(n+1)}{2}",
+    "\\text{Sum of first } n \\text{ odd numbers} = n^2",
+    "\\text{Sum of first } n \\text{ even numbers} = n(n+1)",
+    "\\text{Sum of first } n \\text{ multiples of } x = \\frac{x \\times n(n+1)}{2}",
+    "\\because \\text{Sum of first } n \\text{ natural number} = \\frac{n(n+1)}{2}",
+    "\\therefore \\text{Sum of first 50 natural numbers} = \\frac{50(50+1)}{2} = 25 \\times 51 = 1275"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following numbers is not a natural number?",
+      "options": {
+        "a": "23",
+        "b": "999",
+        "c": "0",
+        "d": "3"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) We know that, the natural number starts with 1. Zero is not included in them. Zero is a number from whole number family.\nHence, zero is not a natural number.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Sum of first 50 natural numbers is",
+      "options": {
+        "a": "1175",
+        "b": "1275",
+        "c": "1575",
+        "d": "1000"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) \\because \\text{Sum of first } n \\text{ natural number} = \\frac{n(n+1)}{2}\n\\therefore \\text{Sum of first 50 natural numbers} = \\frac{50(50 + 1)}{2} = 25 \\times 51 = 1275",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{n(n+1)}{2}",
+        "\\frac{50(50 + 1)}{2} = 25 \\times 51 = 1275"
+      ]
+    }
+  ]
+}

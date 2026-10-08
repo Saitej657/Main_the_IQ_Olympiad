@@ -1,0 +1,299 @@
+{
+  "page_number": 5,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_5.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 08: Mathematical Operations\n\nMathematical operations are basic functions applied to numbers to perform arithmetic or complex calculations. It is basically solving of an expression containing numbers and different mathematical signs.\nThe primary mathematical operations include Addition (+), Subtraction (-), Division (÷) and Multiplication (×).\nTo solve such questions, we need to follow the VBODMAS rule for simplification of mathematical operations.\nOrder of various operations is same as the order of letters in the 'VBODMAS'.\n\nVBODMAS Rule Table:\nDo First:\nV - Vinculum - — or bar\nB - Brackets - (), {}, []\nO - Of - ×\nD - Division - ÷\nM - Multiplication - ×\nA - Addition - +\nDo Last:\nS - Subtraction - -\n\nEx. 1 If '×' means '-', '÷' means '+', '+' means '×', then 18 × 5 ÷ 5 + 6 is equal to\n(a) 58 (b) 49 (c) 43 (d) 37\nSol. (c) After changing the signs according to the question,\n? = 18 × 5 ÷ 5 + 6 = 18 - 5 + 5 × 6\n(using VBODMAS rule)\n= 18 - 5 + 30 = (18 + 30) - 5 = 43\n\nEx. 2 If the following equation has to be balance, then the signs of which of the following options will be used?\n24_6_12_16 = 0\n(a) ÷, + and - (b) -, + and ÷ (c) -, - and - (d) +, ÷ and +\nSol. (a) From option (a),\n24 ÷ 6 + 12 - 16 = 0\nLHS = 24/6 + 12 - 16 = 4 + 12 - 16 = 16 - 16 = 0\n∴ LHS = RHS\n\nEx. 3 If '-' stands for '÷', '+' stands for '×', '÷' stands for '-', and '×' stands for '+', which one of the following equations is correct?\n(a) 30 - 6 + 5 × 4 ÷ 2 = 27\n(b) 30 + 6 - 5 ÷ 4 × 2 = 30\n(c) 30 × 6 ÷ 5 - 4 + 2 = 32\n(d) 30 ÷ 6 × 5 + 4 - 2 = 40\nSol. (a) According to the question,\n- ⇒ ÷\n+ ⇒ ×\n÷ ⇒ -\n× ⇒ +\nFrom option (a),\n30 - 6 + 5 × 4 ÷ 2 = 27\n⇒ 30 ÷ 6 × 5 + 4 - 2 = 27\n⇒ 5 × 5 + 4 - 2 = 27 ⇒ 25 + 4 - 2 = 27\n⇒ 29 - 2 = 27 ⇒ 27 = 27\n∴ LHS = RHS\n\nCheck Points\nDraw a line to match each equation on the left with its answer on the right.\n1. (9 × 8 - 7) ÷ 13\t(a) 0\n2. 8 × 6 - 96 ÷ 2\t(b) 12\n3. √100 + √16 ÷ 2\t(c) 5\n4. 17 * 3 * 6 = 45\t(d) + × =\n5. 8 * 4 * 6 * 5 = 60\t(e) ÷ + = ×\n6. 40 * 2 * 4 * 3 * 8\t(f) × -\n\nAnswers\n1. (c)\t2. (a)\t3. (b)\n4. (f)\t5. (d)\t6. (e)",
+  "math_latex": [
+    "18 \\times 5 \\div 5 + 6",
+    "? = 18 \\times 5 \\div 5 + 6 = 18 - 5 + 5 \\times 6",
+    "= 18 - 5 + 30 = (18 + 30) - 5 = 43",
+    "24\\_6\\_12\\_16 = 0",
+    "24 \\div 6 + 12 - 16 = 0",
+    "\\text{LHS} = \\frac{24}{6} + 12 - 16 = 4 + 12 - 16 = 16 - 16 = 0",
+    "\\therefore \\text{LHS} = \\text{RHS}",
+    "30 - 6 + 5 \\times 4 \\div 2 = 27",
+    "30 + 6 - 5 \\div 4 \\times 2 = 30",
+    "30 \\times 6 \\div 5 - 4 + 2 = 32",
+    "30 \\div 6 \\times 5 + 4 - 2 = 40",
+    "- \\Rightarrow \\div",
+    "+ \\Rightarrow \\times",
+    "\\div \\Rightarrow -",
+    "\\times \\Rightarrow +",
+    "30 \\div 6 \\times 5 + 4 - 2 = 27",
+    "5 \\times 5 + 4 - 2 = 27 \\Rightarrow 25 + 4 - 2 = 27",
+    "29 - 2 = 27 \\Rightarrow 27 = 27",
+    "(9 \\times 8 - 7) \\div 13",
+    "8 \\times 6 - 96 \\div 2",
+    "\\sqrt{100} + \\sqrt{16} \\div 2",
+    "17 * 3 * 6 = 45",
+    "8 * 4 * 6 * 5 = 60",
+    "40 * 2 * 4 * 3 * 8"
+  ],
+  "tables": [
+    {
+      "table_id": "vbodmas_rule_table",
+      "headers": [
+        "Order",
+        "Letter",
+        "Rule",
+        "VBODMAS"
+      ],
+      "rows": [
+        [
+          "Do First",
+          "V",
+          "Vinculum",
+          "— or bar"
+        ],
+        [
+          "Do First",
+          "B",
+          "Brackets",
+          "(), {}, []"
+        ],
+        [
+          "Do First",
+          "O",
+          "Of",
+          "×"
+        ],
+        [
+          "Do First",
+          "D",
+          "Division",
+          "÷"
+        ],
+        [
+          "Do First",
+          "M",
+          "Multiplication",
+          "×"
+        ],
+        [
+          "Do First",
+          "A",
+          "Addition",
+          "+"
+        ],
+        [
+          "Do Last",
+          "S",
+          "Subtraction",
+          "-"
+        ]
+      ],
+      "markdown": "| Order | Letter | Rule | VBODMAS |\n|---|---|---|---|\n| Do First | V | Vinculum | — or bar |\n| Do First | B | Brackets | (), {}, [] |\n| Do First | O | Of | × |\n| Do First | D | Division | ÷ |\n| Do First | M | Multiplication | × |\n| Do First | A | Addition | + |\n| Do Last | S | Subtraction | - |",
+      "caption": "VBODMAS Rule Table"
+    },
+    {
+      "table_id": "ex3_sign_mapping",
+      "headers": [
+        "Original Sign",
+        "Replaced Sign"
+      ],
+      "rows": [
+        [
+          "-",
+          "÷"
+        ],
+        [
+          "+",
+          "×"
+        ],
+        [
+          "÷",
+          "-"
+        ],
+        [
+          "×",
+          "+"
+        ]
+      ],
+      "markdown": "| Original Sign | Replaced Sign |\n|---|---|\n| - | ÷ |\n| + | × |\n| ÷ | - |\n| × | + |",
+      "caption": "Sign transformations for Ex. 3"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": null,
+      "question_text": "If '×' means '-', '÷' means '+', '+' means '×', then $18 \\times 5 \\div 5 + 6$ is equal to",
+      "options": {
+        "a": "58",
+        "b": "49",
+        "c": "43",
+        "d": "37"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "After changing the signs according to the question,\n$? = 18 \\times 5 \\div 5 + 6 = 18 - 5 + 5 \\times 6$\n(using VBODMAS rule)\n$= 18 - 5 + 30 = (18 + 30) - 5 = 43$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "18 \\times 5 \\div 5 + 6",
+        "? = 18 \\times 5 \\div 5 + 6 = 18 - 5 + 5 \\times 6",
+        "= 18 - 5 + 30 = (18 + 30) - 5 = 43"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": null,
+      "question_text": "If the following equation has to be balance, then the signs of which of the following options will be used?\n$24\\_6\\_12\\_16 = 0$",
+      "options": {
+        "a": "÷, + and -",
+        "b": "-, + and ÷",
+        "c": "-, - and -",
+        "d": "+, ÷ and +"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "From option (a),\n$24 \\div 6 + 12 - 16 = 0$\n$\\text{LHS} = \\frac{24}{6} + 12 - 16 = 4 + 12 - 16 = 16 - 16 = 0$\n$\\therefore \\text{LHS} = \\text{RHS}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "24\\_6\\_12\\_16 = 0",
+        "24 \\div 6 + 12 - 16 = 0",
+        "\\text{LHS} = \\frac{24}{6} + 12 - 16 = 4 + 12 - 16 = 16 - 16 = 0",
+        "\\text{LHS} = \\text{RHS}"
+      ]
+    },
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": null,
+      "question_text": "If '-' stands for '÷', '+' stands for '×', '÷' stands for '-', and '×' stands for '+', which one of the following equations is correct?",
+      "options": {
+        "a": "30 - 6 + 5 × 4 ÷ 2 = 27",
+        "b": "30 + 6 - 5 ÷ 4 × 2 = 30",
+        "c": "30 × 6 ÷ 5 - 4 + 2 = 32",
+        "d": "30 ÷ 6 × 5 + 4 - 2 = 40"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question,\n$-$ $\\Rightarrow$ $\\div$\n$+$ $\\Rightarrow$ $\\times$\n$\\div$ $\\Rightarrow$ $-$\n$\\times$ $\\Rightarrow$ $+$\nFrom option (a),\n$30 - 6 + 5 \\times 4 \\div 2 = 27$\n$\\Rightarrow 30 \\div 6 \\times 5 + 4 - 2 = 27$\n$\\Rightarrow 5 \\times 5 + 4 - 2 = 27 \\Rightarrow 25 + 4 - 2 = 27$\n$\\Rightarrow 29 - 2 = 27 \\Rightarrow 27 = 27$\n$\\therefore \\text{LHS} = \\text{RHS}$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "30 - 6 + 5 \\times 4 \\div 2 = 27",
+        "30 + 6 - 5 \\div 4 \\times 2 = 30",
+        "30 \\times 6 \\div 5 - 4 + 2 = 32",
+        "30 \\div 6 \\times 5 + 4 - 2 = 40",
+        "- \\Rightarrow \\div",
+        "+ \\Rightarrow \\times",
+        "\\div \\Rightarrow -",
+        "\\times \\Rightarrow +",
+        "30 \\div 6 \\times 5 + 4 - 2 = 27",
+        "5 \\times 5 + 4 - 2 = 27 \\Rightarrow 25 + 4 - 2 = 27",
+        "29 - 2 = 27 \\Rightarrow 27 = 27"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "$(9 \\times 8 - 7) \\div 13$",
+      "options": {
+        "a": "0",
+        "b": "12",
+        "c": "5",
+        "d": "+ × =",
+        "e": "÷ + = ×",
+        "f": "× -"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(9 \\times 8 - 7) \\div 13"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "$8 \\times 6 - 96 \\div 2$",
+      "options": {
+        "a": "0",
+        "b": "12",
+        "c": "5",
+        "d": "+ × =",
+        "e": "÷ + = ×",
+        "f": "× -"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 \\times 6 - 96 \\div 2"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Check Points",
+      "question_text": "$\\sqrt{100} + \\sqrt{16} \\div 2$",
+      "options": {
+        "a": "0",
+        "b": "12",
+        "c": "5",
+        "d": "+ × =",
+        "e": "÷ + = ×",
+        "f": "× -"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{100} + \\sqrt{16} \\div 2"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Check Points",
+      "question_text": "Fill in the blanks with correct operators: $17 * 3 * 6 = 45$",
+      "options": {
+        "a": "0",
+        "b": "12",
+        "c": "5",
+        "d": "+ × =",
+        "e": "÷ + = ×",
+        "f": "× -"
+      },
+      "correct_answer": "f",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "17 * 3 * 6 = 45"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Check Points",
+      "question_text": "Fill in the blanks with correct operators: $8 * 4 * 6 * 5 = 60$",
+      "options": {
+        "a": "0",
+        "b": "12",
+        "c": "5",
+        "d": "+ × =",
+        "e": "÷ + = ×",
+        "f": "× -"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 * 4 * 6 * 5 = 60"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Check Points",
+      "question_text": "Fill in the blanks with correct operators: $40 * 2 * 4 * 3 * 8$",
+      "options": {
+        "a": "0",
+        "b": "12",
+        "c": "5",
+        "d": "+ × =",
+        "e": "÷ + = ×",
+        "f": "× -"
+      },
+      "correct_answer": "e",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "40 * 2 * 4 * 3 * 8"
+      ]
+    }
+  ]
+}

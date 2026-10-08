@@ -1,0 +1,46 @@
+{
+  "page_number": 25,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_25.png",
+  "page_type": "text",
+  "raw_text": "Chapter 11\nClock and Calendar\n\nClock\nA clock is an instrument used for indicating the time. It is an electronic device that presents the duration of hour, minute and second.\nThere are mainly four important parts of a clock—dial, hour hand, minute hand and second hand.\n\nO' clock\n:60\n:00\n12\n11 1\n10 2\n9 3\n8 4\n7 5\n6\n:05\n:10\n:15\n:20\n:25\n:30\n:35\n:40\n:45\n:50\n:55\nQuarter To\nQuarter Past\nHalf Past\nHour hand\nMinute hand\nSecond hand\n\n60 sec = 1 min\n60 min = 1 hour\n30 min = Half of an hour\n15 min = Quarter past of an hour\n45 min = Quarter to an hour\n\nAngle Between the Hands of Clock\nThe angle between two consecutive digits/numbers of a clock is 30°. When minute hand completes one round, then it crosses 60 min spaces of dial.\nClearly, minute hand traces an angle of 6° in 1 min.\nWhen hour hand completes a round, then it crosses 12 h spaces of dial. Hour hand traces an angle of 30° in 1 h.\nClearly, hour hand traces an angle of (1/2)° in 1 min.\n\nTo calculate, the angle 'θ' between the hand of a clock, we use the following formulas.\n(i) θ = 11/2 min - 30 h (when 11/2 min > 30 h).\n(ii) θ = 30 h - 11/2 min (when 30 h > 11/2 min)\nWhere, min = minutes, h = hours\n\nCalendar\nA calender is a systematic arrangement of days, weeks and months in a defined pattern with which we can easily recognise the required date, month or week of a particular day.\n\nDays\nA day is the 7th part of a week. It is the smallest unit of a calendar.\n\nMonday 1\nTuesday 2\nWednesday 3\nThursday 4\nFriday 5\nSaturday 6\nSunday 7\n\nThere are seven days in a week. A week starts with Monday and ends at Sunday. The same cycle goes on and on. It has 24 hour.\n\nCentury\nA block of 100 yr is called a century. A century has, thus a total of 100 yr. Thus, each one of the years 1100, 1800, 2000, 2100 is a century.",
+  "math_latex": [
+    "30^\\circ",
+    "6^\\circ",
+    "30^\\circ",
+    "\\left(\\frac{1}{2}\\right)^\\circ",
+    "\\theta = \\frac{11}{2} \\text{ min} - 30 \\text{ h}",
+    "\\frac{11}{2} \\text{ min} > 30 \\text{ h}",
+    "\\theta = 30 \\text{ h} - \\frac{11}{2} \\text{ min}",
+    "30 \\text{ h} > \\frac{11}{2} \\text{ min}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p25_d1",
+      "bounding_box_norm": [
+        412,
+        68,
+        598,
+        477
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "A labeled clock dial diagram showing hours (1 to 12), minutes (:00 to :55), labels for 'Quarter To', 'Quarter Past', 'O' clock', 'Half Past', and pointers identifying the Hour hand, Minute hand, and Second hand."
+    },
+    {
+      "diagram_id": "p25_d2",
+      "bounding_box_norm": [
+        611,
+        636,
+        698,
+        838
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "A circular diagram depicting the 7 days of the week in sequence starting from Monday 1, Tuesday 2, Wednesday 3, Thursday 4, Friday 5, Saturday 6, to Sunday 7."
+    }
+  ],
+  "items": []
+}

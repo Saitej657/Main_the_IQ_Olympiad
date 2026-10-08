@@ -1,0 +1,293 @@
+{
+  "page_number": 78,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_78.png",
+  "page_type": "solutions",
+  "raw_text": "20 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n6. (c) 11 × (12 × 13) = (11 × 12) × 13\nThis is true according to associative law of multiplication.\n\n7. (c) 99 × 101 = 101 × 99\nThis is true according to commutative law of multiplication.\n\n8. (c) Total spent = 2500 + 4000 + 3000 + 3500 = ₹ 13000\nSalary = ₹ 25000\n∴ His monthly saving = 25000 - 13000 = ₹ 12000\n\n9. (b) For divisibility by 3, the sum of digits of a number must be divisible by 3.\n10 * 4 = 1 + 0 + * + 4 = 5 + * = 5 + 1 (* = 1)\n= 6 which is divisible by 3\n∴ * = 1\n\n10. (b) For divisibility by 3, the sum of digits of a number must be divisible by 3.\nThe sum of digits of the number 325 * 6\n= 3 + 2 + 5 + 6 = 16, which must be 18.\nSo, the digit at * place must be (18 - 16) = 2\n\n11. (a) For divisibility by 9, the sum of digits of a number must be divisible by 9.\nThe sum of digits of the number 34 * 24\n= 3 + 4 + 2 + 4 = 13, which must be 18.\nSo, the digit at * place must be (18 - 13) = 5\n\n12. (b) ∵ In 1331; (1 + 3) - (3 + 1) = 0\n[The difference between the sum of digits at even places and sum of the digits at odd places is 0]\nSo, the number 1331 is exactly divisible by 11.\n\n13. (a) If the sum of digits of a number is divisible by both 9 and 3, that number will also be divisible by 9 and 3. Here, sum of digits = 9 + 7 + 0 + 8 + * + 3 = 27 + *,\n27 is divisible by both 9 and 3.\n∴ The number which comes at the place of * is 0.\n\n14. (a) A number is divisible by 3 when sum of the digits is divisible by 3.\n4 + 3 + p = 7 + p\nSo, p can be 2, 5, 8.\nSo, the largest value is 8.\n\n15. (a) 11) 581173 (52833\n55\n31\n22\n91\n88\n37\n33\n43\n33\n10\n∴ Required number = 11 - 10 = 1\n\n16. (b) Saving in 2 days = 40 - 25 = ₹ 15\n∵ 2 × 4 days = 15 × 4 ⇒ 8 days = ₹ 60\nNow, 9th day = 60 + 40 = ₹ 100\n∴ He will have ₹ 100 in 9 days.\n\n17. (c) Dividend = Quotient × Divisor + Remainder\n= 12 × 9 + 7 = 108 + 7 = 115\n\n18. (d) 8) 543 (67\n48\n63\n56\n7 Remainder\n∴ 7 is the required least number.\n\n19. (b) The required number = 4318 / 17 = 254\n\n20. (d) The required number = (243 × 12) - 2910\n= 2916 - 2910 = 6\n\n21. (a) The greatest number of four digits is 9999.\n88) 9999 (113\n88\n319\n264\n55\n∴ Required number = 9999 - 55 = 9944\n\n22. (b) 11) 55055 (5005\n55\n055\n55\nX\nSo, quotient is 5005.\n\n23. (a) 9999 ÷ 75, remainder = 24\n∴ The required number = 9999 - 24 = 9975\n\n24. (a) The remainder when 152 is divided by 5 = 2\nThe remainder when 698 is divided by 5 = 3\nTheir product = 2 × 3 = 6\n∴ Required remainder when 6 is divided by 5 = 1\n\n25. (b) The largest four digit number = 9999\n55) 9999 (181\n55\n449\n440\n99\n55\n44\n∴ The required number = 9999 - 44 = 9955\n\n26. (a) Product of unit's digits = 1 × 2 × 3 × 4 × 5 × 6 × 7 × 8 × 9 × 0 ......... = 0\n∴ Required digit in the unit's place is 0.",
+  "math_latex": [
+    "11 \\times (12 \\times 13) = (11 \\times 12) \\times 13",
+    "99 \\times 101 = 101 \\times 99",
+    "2500 + 4000 + 3000 + 3500 = ₹ 13000",
+    "25000 - 13000 = ₹ 12000",
+    "1 + 0 + * + 4 = 5 + * = 5 + 1 = 6",
+    "3 + 2 + 5 + 6 = 16",
+    "18 - 16 = 2",
+    "3 + 4 + 2 + 4 = 13",
+    "18 - 13 = 5",
+    "(1 + 3) - (3 + 1) = 0",
+    "9 + 7 + 0 + 8 + * + 3 = 27 + *",
+    "4 + 3 + p = 7 + p",
+    "11 - 10 = 1",
+    "40 - 25 = ₹ 15",
+    "2 \\times 4 \\text{ days} = 15 \\times 4 \\implies 8 \\text{ days} = ₹ 60",
+    "60 + 40 = ₹ 100",
+    "\\text{Dividend} = \\text{Quotient} \\times \\text{Divisor} + \\text{Remainder}",
+    "12 \\times 9 + 7 = 108 + 7 = 115",
+    "\\frac{4318}{17} = 254",
+    "(243 \\times 12) - 2910 = 2916 - 2910 = 6",
+    "9999 - 55 = 9944",
+    "9999 \\div 75",
+    "9999 - 24 = 9975",
+    "2 \\times 3 = 6",
+    "9999 - 44 = 9955",
+    "1 \\times 2 \\times 3 \\times 4 \\times 5 \\times 6 \\times 7 \\times 8 \\times 9 \\times 0 \\dots = 0"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "6",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 6",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) 11 × (12 × 13) = (11 × 12) × 13\nThis is true according to associative law of multiplication.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "11 \\times (12 \\times 13) = (11 \\times 12) \\times 13"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 7",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) 99 × 101 = 101 × 99\nThis is true according to commutative law of multiplication.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "99 \\times 101 = 101 \\times 99"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 8",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) Total spent = 2500 + 4000 + 3000 + 3500 = ₹ 13000\nSalary = ₹ 25000\n∴ His monthly saving = 25000 - 13000 = ₹ 12000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2500 + 4000 + 3000 + 3500 = ₹ 13000",
+        "25000 - 13000 = ₹ 12000"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 9",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) For divisibility by 3, the sum of digits of a number must be divisible by 3.\n10 * 4 = 1 + 0 + * + 4 = 5 + * = 5 + 1 (* = 1)\n= 6 which is divisible by 3\n∴ * = 1",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 + 0 + * + 4 = 5 + * = 5 + 1 = 6"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 10",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) For divisibility by 3, the sum of digits of a number must be divisible by 3.\nThe sum of digits of the number 325 * 6\n= 3 + 2 + 5 + 6 = 16, which must be 18.\nSo, the digit at * place must be (18 - 16) = 2",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 + 2 + 5 + 6 = 16",
+        "18 - 16 = 2"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 11",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) For divisibility by 9, the sum of digits of a number must be divisible by 9.\nThe sum of digits of the number 34 * 24\n= 3 + 4 + 2 + 4 = 13, which must be 18.\nSo, the digit at * place must be (18 - 13) = 5",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 + 4 + 2 + 4 = 13",
+        "18 - 13 = 5"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 12",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) ∵ In 1331; (1 + 3) - (3 + 1) = 0\n[The difference between the sum of digits at even places and sum of the digits at odd places is 0]\nSo, the number 1331 is exactly divisible by 11.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(1 + 3) - (3 + 1) = 0"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 13",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) If the sum of digits of a number is divisible by both 9 and 3, that number will also be divisible by 9 and 3. Here, sum of digits = 9 + 7 + 0 + 8 + * + 3 = 27 + *,\n27 is divisible by both 9 and 3.\n∴ The number which comes at the place of * is 0.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9 + 7 + 0 + 8 + * + 3 = 27 + *"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 14",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) A number is divisible by 3 when sum of the digits is divisible by 3.\n4 + 3 + p = 7 + p\nSo, p can be 2, 5, 8.\nSo, the largest value is 8.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 + 3 + p = 7 + p"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 15",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) Long division of 581173 by 11 gives remainder 10.\n∴ Required number = 11 - 10 = 1",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "11 - 10 = 1"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 16",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) Saving in 2 days = 40 - 25 = ₹ 15\n∵ 2 × 4 days = 15 × 4 ⇒ 8 days = ₹ 60\nNow, 9th day = 60 + 40 = ₹ 100\n∴ He will have ₹ 100 in 9 days.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "40 - 25 = ₹ 15",
+        "2 \\times 4 \\text{ days} = 15 \\times 4 \\implies 8 \\text{ days} = ₹ 60",
+        "60 + 40 = ₹ 100"
+      ]
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 17",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "(c) Dividend = Quotient × Divisor + Remainder\n= 12 × 9 + 7 = 108 + 7 = 115",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Dividend} = \\text{Quotient} \\times \\text{Divisor} + \\text{Remainder}",
+        "12 \\times 9 + 7 = 108 + 7 = 115"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 18",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) 8) 543 (67\n48\n63\n56\n7 Remainder\n∴ 7 is the required least number.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 19",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) The required number = 4318 / 17 = 254",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{4318}{17} = 254"
+      ]
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 20",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(d) The required number = (243 × 12) - 2910\n= 2916 - 2910 = 6",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(243 \\times 12) - 2910 = 2916 - 2910 = 6"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 21",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) The greatest number of four digits is 9999.\n88) 9999 (113, remainder 55\n∴ Required number = 9999 - 55 = 9944",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9999 - 55 = 9944"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 22",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) 11) 55055 (5005\nSo, quotient is 5005.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 23",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) 9999 ÷ 75, remainder = 24\n∴ The required number = 9999 - 24 = 9975",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9999 \\div 75",
+        "9999 - 24 = 9975"
+      ]
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 24",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) The remainder when 152 is divided by 5 = 2\nThe remainder when 698 is divided by 5 = 3\nTheir product = 2 × 3 = 6\n∴ Required remainder when 6 is divided by 5 = 1",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 3 = 6"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 25",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "(b) The largest four digit number = 9999\n55) 9999 (181, remainder 44\n∴ The required number = 9999 - 44 = 9955",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9999 - 44 = 9955"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 26",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "(a) Product of unit's digits = 1 × 2 × 3 × 4 × 5 × 6 × 7 × 8 × 9 × 0 ......... = 0\n∴ Required digit in the unit's place is 0.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 \\times 2 \\times 3 \\times 4 \\times 5 \\times 6 \\times 7 \\times 8 \\times 9 \\times 0 \\dots = 0"
+      ]
+    }
+  ]
+}

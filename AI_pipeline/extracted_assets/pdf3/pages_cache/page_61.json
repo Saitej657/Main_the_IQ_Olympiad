@@ -1,0 +1,296 @@
+{
+  "page_number": 61,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_61.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 106\n\n69. Select a figure from the options in which figure (X) is exactly embedded as one of its part.\nRMS 2021\nQuestion Figure\n(X)\nAnswer Figures\n(a) (b) (c) (d)\n\n70. There is a certain relationship between figures (1) and (2). Establish the similar relationship between figures (3) and (4) by selecting a suitable figure from the options, which will replace the question mark (?) in the figure (4).\nRMS 2021\nQuestion Figures\n(1) (2) (3) (4) ?\nAnswer Figures\n(a) (b) (c) (d)\n\n71. Which of the following options will complete the pattern in figure (X)?\nRMS 2021\nQuestion Figure\n(X) ?\nAnswer Figures\n(a) (b) (c) (d)\n\n72. Count the number of triangles in the given figure.\nRMS 2021\n(a) 12 (b) 16 (c) 22 (d) 24\n\n73. Select a suitable figure from the four alternatives that would complete the figure matrix.\nRMS 2021\nQuestion Figures\nAnswer Figures\n1 2 3 4\n(a) 1 (b) 2\n(c) 3 (d) 4\n\n74. Choose the figure which is different from the rest.\nRMS 2021\n1 2 3 4\n(a) 1 (b) 2\n(c) 3 (d) 4\n\nDirections (Q. Nos. 75 and 76) Choose the alternative which closely resembles the mirror image of the given combination.\n\n75. TARAIN1014A\nRMS 2021\n(1) A4101NIARAT\n(2) A1014NIARAT\n(3) AI014TARA1N\n(4) A4101NIARA T\n(a) 1 (b) 2\n(c) 3 (d) 4\n\n76. 2 4 7 5 9 6\nRMS 2021\n(1) 695472\n(2) 695472\n(3) 695472\n(4) 695472\n(a) 1 (b) 2\n(c) 3 (d) 4\n\n77. If a mirror is placed on the line MN, then which of the answer figures is the right image of the given figure?\nRMS 2021\nQuestion Figure\nM N\nAnswer Figures\n(a) (b) (c) (d)\n\n78. Identify the figure that completes the pattern.\nRMS 2020\nQuestion Figure\n(X) ?\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p61_d69",
+      "bounding_box_norm": [
+        116,
+        90,
+        178,
+        461
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "69",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figure (X) shows an hourglass-like quadrilateral structure with crossing internal lines. Answer figures (a), (b), (c), (d) show different geometric shapes composed of squares, diamonds, and overlapping lines containing embedded patterns."
+    },
+    {
+      "diagram_id": "p61_d70",
+      "bounding_box_norm": [
+        273,
+        90,
+        407,
+        335
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "70",
+      "diagram_type": "illustration",
+      "visual_description": "Analogy series: Figure 1 is a square divided into two rectangles; Figure 2 is a square divided into two triangles; Figure 3 is a pentagon divided vertically. Figure 4 has a question mark. Answer figures (a), (b), (c), (d) show various divided geometric shapes."
+    },
+    {
+      "diagram_id": "p61_d71",
+      "bounding_box_norm": [
+        463,
+        90,
+        538,
+        477
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "71",
+      "diagram_type": "illustration",
+      "visual_description": "A square split into 4 quadrants; three are filled with diagonal line patterns and one has a question mark '?'. Answer figures (a)-(d) show options to complete the pattern in the missing quadrant."
+    },
+    {
+      "diagram_id": "p61_d72",
+      "bounding_box_norm": [
+        583,
+        244,
+        646,
+        305
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "72",
+      "diagram_type": "geometry",
+      "visual_description": "A complex geometric shape composed of two intersecting diamonds/polygons with internal diagonal lines forming multiple overlapping triangles."
+    },
+    {
+      "diagram_id": "p61_d73_matrix",
+      "bounding_box_norm": [
+        715,
+        87,
+        835,
+        258
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "73",
+      "diagram_type": "grid",
+      "visual_description": "A 3x3 matrix showing combinations of triangles, squares, circles, lines, and crosses, with the bottom-right cell containing a question mark '?'."
+    },
+    {
+      "diagram_id": "p61_d73_options",
+      "bounding_box_norm": [
+        93,
+        558,
+        143,
+        807
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "73",
+      "diagram_type": "illustration",
+      "visual_description": "Four options labeled 1, 2, 3, 4 showing square boxes with varying diagonal lines and cross patterns to complete the 3x3 matrix."
+    },
+    {
+      "diagram_id": "p61_d74",
+      "bounding_box_norm": [
+        221,
+        559,
+        276,
+        807
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "74",
+      "diagram_type": "illustration",
+      "visual_description": "Four figures labeled 1, 2, 3, 4: 1 is a circle split with shade, 2 is a pill shape, 3 is a grid of 4 squares with shading, 4 is a divided circle with shading."
+    },
+    {
+      "diagram_id": "p61_d77",
+      "bounding_box_norm": [
+        621,
+        558,
+        678,
+        940
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "77",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figure shows an M-shaped letter inside a square with a vertical mirror line MN to its right. Answer Figures (a), (b), (c), (d) show potential lateral inversions of the figure."
+    },
+    {
+      "diagram_id": "p61_d78",
+      "bounding_box_norm": [
+        748,
+        558,
+        810,
+        941
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "78",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure (X) is a square grid pattern missing its bottom-right quarter (marked with '?'). Answer figures (a), (b), (c), (d) present different options to complete the square."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "69",
+      "section_or_subject": null,
+      "question_text": "Select a figure from the options in which figure (X) is exactly embedded as one of its part.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p61_d69"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "70",
+      "section_or_subject": null,
+      "question_text": "There is a certain relationship between figures (1) and (2). Establish the similar relationship between figures (3) and (4) by selecting a suitable figure from the options, which will replace the question mark (?) in the figure (4).",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p61_d70"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "71",
+      "section_or_subject": null,
+      "question_text": "Which of the following options will complete the pattern in figure (X)?",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p61_d71"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "72",
+      "section_or_subject": null,
+      "question_text": "Count the number of triangles in the given figure.",
+      "options": {
+        "a": "12",
+        "b": "16",
+        "c": "22",
+        "d": "24"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p61_d72"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "73",
+      "section_or_subject": null,
+      "question_text": "Select a suitable figure from the four alternatives that would complete the figure matrix.",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p61_d73_matrix",
+        "p61_d73_options"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "74",
+      "section_or_subject": null,
+      "question_text": "Choose the figure which is different from the rest.",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p61_d74"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "75",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 75 and 76) Choose the alternative which closely resembles the mirror image of the given combination.\n\nTARAIN1014A",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "76",
+      "section_or_subject": null,
+      "question_text": "2 4 7 5 9 6",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "77",
+      "section_or_subject": null,
+      "question_text": "If a mirror is placed on the line MN, then which of the answer figures is the right image of the given figure?",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p61_d77"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "78",
+      "section_or_subject": null,
+      "question_text": "Identify the figure that completes the pattern.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p61_d78"
+      ],
+      "math_latex": []
+    }
+  ]
+}

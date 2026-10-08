@@ -1,0 +1,363 @@
+{
+  "page_number": 50,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_50.png",
+  "page_type": "solutions",
+  "raw_text": "Hints & Solutions\n\n1. (b) The pattern in clockwise direction is as 2³, 3³, 4³, 5³, 6³ and 7³.\n? = 7³ = 343\n\n2. (b) The pattern in clockwise direction\n2 --x2--> 4 --x4--> 16 --x16--> 256\n∴ ? = 4\n\n3. (c) In figure I, 1 + 1 + 2 = 4\n4 x 2 = 8\nIn figure II, 2 + 2 + 3 = 7\n7 x 2 = 14\nSimilarly, In figure III,\n3 + 3 + 4 = 10\n10 x 2 = 20\nHence, option (c) is correct.\n\n4. (b) Here, the number written on the left side of the line is the square of the number written on right side.\nAs, 1² = 1 and 5² = 25\nSimilarly, 9² = 81\nHence, option (b) is correct.\n\n5. (a) As, 14 + 12 + 3 + 7 = 36\nSimilarly, 9 + 11 + ? + 16 = 54\n? = 54 - 36\n∴ ? = 18\n\n6. (b) As, 4 x 3 = 12 and (12)² = 144\n11 x 9 = 99 and (99)² = 9801\nSimilarly, 15 x 6 = 90\nand (90)² = 8100\n\n7. (d) As, 8 x 10 = 80 ⇒ 80 + 10 = 90\nSimilarly, 3 x 10 = 30 ⇒ 30 + 10 = 40\n∴ ? = 40\n\n8. (d) The number is obtained by adding the positional values of alphabet in English alphabetical series\nAs, 16 + 6 = 22, 20 + 11 = 31\n P   F       T   K\nand 23 + 7 = 30\n   W   G\nSimilarly, Missing letter is E such that\n13 + 5 = 18\n M   E\nHence, the answer is option (d).\n\n9. (b) Moving clockwise, starting with AZ, each quadrant is having a pair of opposite letters in succession.\nA + Z = 1 + 26 = 27\nB + Y = 2 + 25 = 27\nC + X = 3 + 24 = 27\nD + W = 4 + 23 = 27\nSimilarly,\nSo, the missing character is DW.\n\n10. (c) As, 9 x 9 = 81\n⇒ 81 x 9 = 729 and 8 x 8 = 64\n⇒ 64 x 8 = 512\nSimilarly, 7 x 7 = 49\n⇒ 49 x 7 = 343\n\n11. (b) Replacing the letters with their positional value in alphabetical series,\nWe get,\n16 13 17\n6  3  6\n10 10 ?\nAs, 16 - 6 = 10 and 13 - 3 = 10\nSimilarly, 17 - 6 = 11\n∴ 11 is the positional value of K in English alphabetical series.\n∴ ? = K\n\n12. (d) As, sum of the letter's positions is multiplied by 5.\n(20 + 6) x 5 = 130\n T   F\nSimilarly, (12 + 2) x 5 = 70\n L   B\n∴ ? = 70\n\n13. (d) As,\n1   8   12  5\nA   H   L   E\nE   N   T   ?\n5   14  20\nThe gaps between the top and bottom letters in each figure form the series 4, 6, 8, 10. The final gap will therefore be 10.\n∴ ? = E + 10\n? = 5 + 10 = 15 ⇒ O\n\n14. (c) The pattern followed here is,\n5\nP  U\n9  66  9\nK  R\n3\n⇒ (9 x 9) - (5 x 3) = 66\nand P + U + R + K = 16 + 21 + 18 + 11 = 66\n\nAnd\n8\nA  D\n5  12  4\nE  B\n1\n⇒ (5 x 4) - (8 x 1) = 12\nand A + D + B + E = 1 + 4 + 2 + 5 = 12\n\nSimilarly,\n4\nD  O\n6  50  9\nF  Y\n1\n⇒ (6 x 9) - (4 x 1) = 50\nD + O + F + ? = 50\n4 + 15 + 6 + ? = 50\n? = 50 - 25\n? = 25 = Y\n\nHence, the correct answer is 50 and Y.",
+  "math_latex": [
+    "2^3, 3^3, 4^3, 5^3, 6^3 \\text{ and } 7^3",
+    "? = 7^3 = 343",
+    "1 + 1 + 2 = 4",
+    "4 \\times 2 = 8",
+    "2 + 2 + 3 = 7",
+    "7 \\times 2 = 14",
+    "3 + 3 + 4 = 10",
+    "10 \\times 2 = 20",
+    "1^2 = 1 \\text{ and } 5^2 = 25",
+    "9^2 = 81",
+    "14 + 12 + 3 + 7 = 36",
+    "9 + 11 + ? + 16 = 54",
+    "? = 54 - 36",
+    "? = 18",
+    "4 \\times 3 = 12 \\text{ and } (12)^2 = 144",
+    "11 \\times 9 = 99 \\text{ and } (99)^2 = 9801",
+    "15 \\times 6 = 90",
+    "(90)^2 = 8100",
+    "8 \\times 10 = 80 \\Rightarrow 80 + 10 = 90",
+    "3 \\times 10 = 30 \\Rightarrow 30 + 10 = 40",
+    "? = 40",
+    "16 + 6 = 22, 20 + 11 = 31",
+    "23 + 7 = 30",
+    "13 + 5 = 18",
+    "A + Z = 1 + 26 = 27",
+    "B + Y = 2 + 25 = 27",
+    "C + X = 3 + 24 = 27",
+    "D + W = 4 + 23 = 27",
+    "9 \\times 9 = 81",
+    "81 \\times 9 = 729 \\text{ and } 8 \\times 8 = 64",
+    "64 \\times 8 = 512",
+    "7 \\times 7 = 49",
+    "49 \\times 7 = 343",
+    "16 - 6 = 10 \\text{ and } 13 - 3 = 10",
+    "17 - 6 = 11",
+    "? = K",
+    "(20 + 6) \\times 5 = 130",
+    "(12 + 2) \\times 5 = 70",
+    "? = 70",
+    "? = E + 10",
+    "? = 5 + 10 = 15 \\Rightarrow O",
+    "(9 \\times 9) - (5 \\times 3) = 66",
+    "P + U + R + K = 16 + 21 + 18 + 11 = 66",
+    "(5 \\times 4) - (8 \\times 1) = 12",
+    "A + D + B + E = 1 + 4 + 2 + 5 = 12",
+    "(6 \\times 9) - (4 \\times 1) = 50",
+    "D + O + F + ? = 50",
+    "4 + 15 + 6 + ? = 50",
+    "? = 50 - 25",
+    "? = 25 = Y"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "16",
+        "13",
+        "17"
+      ],
+      "rows": [
+        [
+          "6",
+          "3",
+          "6"
+        ],
+        [
+          "10",
+          "10",
+          "?"
+        ]
+      ],
+      "markdown": "| 16 | 13 | 17 |\n|---|---|---|\n| 6 | 3 | 6 |\n| 10 | 10 | ? |",
+      "caption": null
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "1",
+        "8",
+        "12",
+        "5"
+      ],
+      "rows": [
+        [
+          "A",
+          "H",
+          "L",
+          "E"
+        ],
+        [
+          "E",
+          "N",
+          "T",
+          "?"
+        ],
+        [
+          "5",
+          "14",
+          "20",
+          ""
+        ]
+      ],
+      "markdown": "| 1 | 8 | 12 | 5 |\n|---|---|---|---|\n| A | H | L | E |\n| E | N | T | ? |\n| 5 | 14 | 20 | |",
+      "caption": null
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p50_d1",
+      "bounding_box_norm": [
+        308,
+        775,
+        394,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Circular puzzle diagram with central square containing 66, outer numbers 5, 9, 3, 9 and letters P, U, R, K."
+    },
+    {
+      "diagram_id": "p50_d2",
+      "bounding_box_norm": [
+        443,
+        773,
+        530,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Circular puzzle diagram with central square containing 12, outer numbers 8, 5, 1, 4 and letters A, D, B, E."
+    },
+    {
+      "diagram_id": "p50_d3",
+      "bounding_box_norm": [
+        583,
+        775,
+        668,
+        914
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Circular puzzle diagram with central square containing 50, outer numbers 4, 6, 1, 9 and letters D, O, Y, F."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "Solution for question 1.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The pattern in clockwise direction is as 2³, 3³, 4³, 5³, 6³ and 7³.\n∴ ? = 7³ = 343",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2^3, 3^3, 4^3, 5^3, 6^3 \\text{ and } 7^3",
+        "? = 7^3 = 343"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "Solution for question 2.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "The pattern in clockwise direction\n2 --x2--> 4 --x4--> 16 --x16--> 256\n∴ ? = 4",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "Solution for question 3.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "In figure I, 1 + 1 + 2 = 4\n4 x 2 = 8\nIn figure II, 2 + 2 + 3 = 7\n7 x 2 = 14\nSimilarly, In figure III,\n3 + 3 + 4 = 10\n10 x 2 = 20\nHence, option (c) is correct.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 + 1 + 2 = 4",
+        "4 \\times 2 = 8",
+        "2 + 2 + 3 = 7",
+        "7 \\times 2 = 14",
+        "3 + 3 + 4 = 10",
+        "10 \\times 2 = 20"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "Solution for question 4.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Here, the number written on the left side of the line is the square of the number written on right side.\nAs, 1² = 1 and 5² = 25\nSimilarly, 9² = 81\nHence, option (b) is correct.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1^2 = 1 \\text{ and } 5^2 = 25",
+        "9^2 = 81"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "Solution for question 5.",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "As, 14 + 12 + 3 + 7 = 36\nSimilarly, 9 + 11 + ? + 16 = 54\n? = 54 - 36\n∴ ? = 18",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "14 + 12 + 3 + 7 = 36",
+        "9 + 11 + ? + 16 = 54",
+        "? = 54 - 36",
+        "? = 18"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "Solution for question 6.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "As, 4 x 3 = 12 and (12)² = 144\n11 x 9 = 99 and (99)² = 9801\nSimilarly, 15 x 6 = 90\nand (90)² = 8100",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4 \\times 3 = 12 \\text{ and } (12)^2 = 144",
+        "11 \\times 9 = 99 \\text{ and } (99)^2 = 9801",
+        "15 \\times 6 = 90",
+        "(90)^2 = 8100"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "Solution for question 7.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "As, 8 x 10 = 80 ⇒ 80 + 10 = 90\nSimilarly, 3 x 10 = 30 ⇒ 30 + 10 = 40\n∴ ? = 40",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 \\times 10 = 80 \\Rightarrow 80 + 10 = 90",
+        "3 \\times 10 = 30 \\Rightarrow 30 + 10 = 40",
+        "? = 40"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "Solution for question 8.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "The number is obtained by adding the positional values of alphabet in English alphabetical series\nAs, 16 + 6 = 22, 20 + 11 = 31\n P   F       T   K\nand 23 + 7 = 30\n   W   G\nSimilarly, Missing letter is E such that\n13 + 5 = 18\n M   E\nHence, the answer is option (d).",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "16 + 6 = 22, 20 + 11 = 31",
+        "23 + 7 = 30",
+        "13 + 5 = 18"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "Solution for question 9.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Moving clockwise, starting with AZ, each quadrant is having a pair of opposite letters in succession.\nA + Z = 1 + 26 = 27\nB + Y = 2 + 25 = 27\nC + X = 3 + 24 = 27\nD + W = 4 + 23 = 27\nSimilarly,\nSo, the missing character is DW.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "A + Z = 1 + 26 = 27",
+        "B + Y = 2 + 25 = 27",
+        "C + X = 3 + 24 = 27",
+        "D + W = 4 + 23 = 27"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "Solution for question 10.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "As, 9 x 9 = 81\n⇒ 81 x 9 = 729 and 8 x 8 = 64\n⇒ 64 x 8 = 512\nSimilarly, 7 x 7 = 49\n⇒ 49 x 7 = 343",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "9 \\times 9 = 81",
+        "81 \\times 9 = 729 \\text{ and } 8 \\times 8 = 64",
+        "64 \\times 8 = 512",
+        "7 \\times 7 = 49",
+        "49 \\times 7 = 343"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "Solution for question 11.",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "Replacing the letters with their positional value in alphabetical series,\nWe get,\n16  13  17\n6   3   6\n10  10  ?\nAs, 16 - 6 = 10 and 13 - 3 = 10\nSimilarly, 17 - 6 = 11\n∴ 11 is the positional value of K in English alphabetical series.\n∴ ? = K",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "16 - 6 = 10 \\text{ and } 13 - 3 = 10",
+        "17 - 6 = 11",
+        "? = K"
+      ]
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "Solution for question 12.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "As, sum of the letter's positions is multiplied by 5.\n(20 + 6) x 5 = 130\n T   F\nSimilarly, (12 + 2) x 5 = 70\n L   B\n∴ ? = 70",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(20 + 6) \\times 5 = 130",
+        "(12 + 2) \\times 5 = 70",
+        "? = 70"
+      ]
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "Solution for question 13.",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "As,\n1   8   12  5\nA   H   L   E\nE   N   T   ?\n5   14  20\nThe gaps between the top and bottom letters in each figure form the series 4, 6, 8, 10. The final gap will therefore be 10.\n∴ ? = E + 10\n? = 5 + 10 = 15 ⇒ O",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? = E + 10",
+        "? = 5 + 10 = 15 \\Rightarrow O"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "Solution for question 14.",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "The pattern followed here is,\n(9 x 9) - (5 x 3) = 66\nand P + U + R + K = 16 + 21 + 18 + 11 = 66\n\nAnd\n(5 x 4) - (8 x 1) = 12\nand A + D + B + E = 1 + 4 + 2 + 5 = 12\n\nSimilarly,\n(6 x 9) - (4 x 1) = 50\nD + O + F + ? = 50\n4 + 15 + 6 + ? = 50\n? = 50 - 25\n? = 25 = Y\n\nHence, the correct answer is 50 and Y.",
+      "associated_diagram_ids": [
+        "p50_d1",
+        "p50_d2",
+        "p50_d3"
+      ],
+      "math_latex": [
+        "(9 \\times 9) - (5 \\times 3) = 66",
+        "P + U + R + K = 16 + 21 + 18 + 11 = 66",
+        "(5 \\times 4) - (8 \\times 1) = 12",
+        "A + D + B + E = 1 + 4 + 2 + 5 = 12",
+        "(6 \\times 9) - (4 \\times 1) = 50",
+        "D + O + F + ? = 50",
+        "4 + 15 + 6 + ? = 50",
+        "? = 50 - 25",
+        "? = 25 = Y"
+      ]
+    }
+  ]
+}

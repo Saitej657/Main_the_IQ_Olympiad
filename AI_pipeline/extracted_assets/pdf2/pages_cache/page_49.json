@@ -1,0 +1,94 @@
+{
+  "page_number": 49,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_49.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 14 Measurement\n\nMetric System\nThe metric system is a standardised system of measurement used worldwide, based on powers of ten for easy conversion. It includes units like meters for length, grams for mass and liters for volume.\n\nUnits in Metric System\nInternational name of main units of metric system are as follow,\n• Length = metre (m)\n• Time = second (sec)\n• Volume = cm³ or 1 m³\n• Weight = gram (gm)\n• Area = cm² or 1 m²\n\nMeasurement of Length\nLength is the term used for identifying the size of an object or distance from one point to the other.\n\nMeasures of Length in Metric System\n• 1 kilometre (km) = 10 hectometre (hm)\n• 1 hectometre (hm) = 10 decametre (dam)\n• 1 decametre (dam) = 10 metre (m)\n• 1 metre (m) = 10 decimetre (dm)\n• 1 decimetre (dm) = 10 centimetre (cm)\n• 1 centimetre (cm) = 10 millimetre (mm)\n\nmm ÷10 cm ÷10 dm ÷10 m ÷10 dam ÷10 hm ÷10 km\nmm ×10 cm ×10 dm ×10 m ×10 dam ×10 hm ×10 km\n\nEx. 1 Convert 3/5 m into centimetre.\n(a) 6 cm\n(b) 60 cm\n(c) 50 cm\n(d) 600 cm\nSol. (b) ∵ 1 m = 100 cm\n∴ 3/5 m = 3/5 × 100 cm = 60 cm\n\nMeasurement of Weight\nWeight determines how heavy an object or quantity of a substance is. A body with more weight is considered heavy, like an elephant or a bus.\n\nMeasures of Quantity in Metric System\n• 1 metric tonne = 10 quintal\n• 1 quintal = 100 kilogram (kg)\n• 1 kilogram (kg) = 10 hectogram (hg)\n• 1 hectogram (hg) = 10 decagram (dag)\n• 1 decagram (dag) = 10 gram (gm)\n• 1 gram (gm) = 10 decigram (dg)\n• 1 decigram (dg) = 10 centigram (cg)\n• 1 centigram (cg) = 10 milligram (mg)\n• 1 kilogram (kg) = 1000 gram (gm)\n\nmg ÷10 cg ÷10 dg ÷10 gm ÷10 dag ÷10 hg ÷10 kg ÷10 quintal ÷10 tonne\nmg ×10 cg ×10 dg ×10 gm ×10 dag ×10 hg ×10 kg ×10 quintal ×10 tonne\n\nEx. 2 Convert 3 gm 2 dg 5 cg in mg.\n(a) 3570 mg\n(b) 3100 mg\n(c) 3250 mg\n(d) 3450 mg\nSol. (c) ∵ 3 gm = 3 × 1000 mg = 3000 mg\n2 dg = 2 × 100 mg = 200 mg\n5 cg = 5 × 10 mg = 50 mg\n∴ 3 gm 2 dg 5 cg = (3000 + 200 + 50) mg = 3250 mg\n\nMeasures of Liquid Substance in Metric System\n• 1 kilolitre (kL) = 10 hectolitre (hL)\n• 1 hectolitre (hL) = 10 decalitre (daL)\n• 1 decalitre (daL) = 10 litre (L)\n• 1 litre (L) = 10 decilitre (dL)",
+  "math_latex": [
+    "\\text{cm}^3",
+    "1\\text{ m}^3",
+    "\\text{cm}^2",
+    "1\\text{ m}^2",
+    "\\frac{3}{5}\\text{ m}",
+    "1\\text{ m} = 100\\text{ cm}",
+    "\\frac{3}{5}\\text{ m} = \\frac{3}{5} \\times 100\\text{ cm} = 60\\text{ cm}",
+    "3\\text{ gm} = 3 \\times 1000\\text{ mg} = 3000\\text{ mg}",
+    "2\\text{ dg} = 2 \\times 100\\text{ mg} = 200\\text{ mg}",
+    "5\\text{ cg} = 5 \\times 10\\text{ mg} = 50\\text{ mg}",
+    "3\\text{ gm } 2\\text{ dg } 5\\text{ cg} = (3000 + 200 + 50)\\text{ mg} = 3250\\text{ mg}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p49_d1",
+      "bounding_box_norm": [
+        722,
+        126,
+        792,
+        452
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Conversion diagram for metric units of length showing mm, cm, dm, m, dam, hm, km with ÷10 arrows moving left-to-right on top and ×10 arrows moving right-to-left on bottom."
+    },
+    {
+      "diagram_id": "p49_d2",
+      "bounding_box_norm": [
+        565,
+        555,
+        635,
+        920
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 2",
+      "diagram_type": "illustration",
+      "visual_description": "Conversion diagram for metric units of weight showing mg, cg, dg, gm, dag, hg, kg, quintal, tonne with ÷10 arrows moving left-to-right on top and ×10 arrows moving right-to-left on bottom."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Convert $\\frac{3}{5}\\text{ m}$ into centimetre.",
+      "options": {
+        "a": "6 cm",
+        "b": "60 cm",
+        "c": "50 cm",
+        "d": "600 cm"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) $\\because 1\\text{ m} = 100\\text{ cm}$\n$\\therefore \\frac{3}{5}\\text{ m} = \\frac{3}{5} \\times 100\\text{ cm} = 60\\text{ cm}$",
+      "associated_diagram_ids": [
+        "p49_d1"
+      ],
+      "math_latex": [
+        "\\frac{3}{5}\\text{ m}",
+        "1\\text{ m} = 100\\text{ cm}",
+        "\\frac{3}{5}\\text{ m} = \\frac{3}{5} \\times 100\\text{ cm} = 60\\text{ cm}"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Convert $3\\text{ gm } 2\\text{ dg } 5\\text{ cg}$ in mg.",
+      "options": {
+        "a": "3570 mg",
+        "b": "3100 mg",
+        "c": "3250 mg",
+        "d": "3450 mg"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Sol. (c) $\\because 3\\text{ gm} = 3 \\times 1000\\text{ mg} = 3000\\text{ mg}$\n$2\\text{ dg} = 2 \\times 100\\text{ mg} = 200\\text{ mg}$\n$5\\text{ cg} = 5 \\times 10\\text{ mg} = 50\\text{ mg}$\n$\\therefore 3\\text{ gm } 2\\text{ dg } 5\\text{ cg} = (3000 + 200 + 50)\\text{ mg} = 3250\\text{ mg}$",
+      "associated_diagram_ids": [
+        "p49_d2"
+      ],
+      "math_latex": [
+        "3\\text{ gm } 2\\text{ dg } 5\\text{ cg}",
+        "3\\text{ gm} = 3 \\times 1000\\text{ mg} = 3000\\text{ mg}",
+        "2\\text{ dg} = 2 \\times 100\\text{ mg} = 200\\text{ mg}",
+        "5\\text{ cg} = 5 \\times 10\\text{ mg} = 50\\text{ mg}",
+        "3\\text{ gm } 2\\text{ dg } 5\\text{ cg} = (3000 + 200 + 50)\\text{ mg} = 3250\\text{ mg}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "page_number": 24,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_24.png",
+  "page_type": "solutions",
+  "raw_text": "Direction Sense Test / 69\n\n13. (c) According to the question,\nThe shortest distance between point A and point P is 3 km.\nHence, Aman has to drive 3 km towards West direction to reach point A again.\n\n14. (c) According to the question,\nClearly, the man is in South direction from the starting place.\n\n15. (c) The diagrammatic representation of direction is as shown below.\nClearly, the directions are moving 90° anti-clockwise .\nHence, East will become North on moving 90° anti-clockwise.\n\n16. (d) According to the question,\nClearly, the school is in South direction.\n\n17. (a) According to the question,\nClearly, all direction are rotating 135° in anti-clockwise direction. So, West becomes South-East.\n\n18. (d) According to the question,\nClearly, he is in North-West direction from his starting point. Hence, the correct answer is 'North-West'.\n\n19. (c) According to the question,\nClearly, he is going towards 'East' direction.\nHence, the correct answer is 'East'.\n\n20. (a) According to the question,\nClearly, he covers 7 km of total distance.\nHence, the correct answer is 7 km.\n\n21. (b) According to the question,\nHence, both are 100 m far from each other.\n\n22. (b) According to the given information.\n∴ Finally, Piya faces towards South direction.\n\n23. (b) From the below diagram, it is clear that, rat is facing North direction.",
+  "math_latex": [
+    "90^\\circ",
+    "135^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p24_d13",
+      "bounding_box_norm": [
+        90,
+        190,
+        195,
+        430
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Path diagram showing points A, P, and distances 19 km, 8 km, 19 km, and P 5 km to the right, along with a direction compass (N, N-E, E, S-E, S, S-W, W, N-W)."
+    },
+    {
+      "diagram_id": "p24_d14",
+      "bounding_box_norm": [
+        270,
+        185,
+        385,
+        435
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Path diagram showing Starting point, paths 3 km, 5 km, 5 km, and Ending point, along with a direction compass (N, N-E, E, S-E, S, S-W, W, N-W)."
+    },
+    {
+      "diagram_id": "p24_d15",
+      "bounding_box_norm": [
+        445,
+        175,
+        525,
+        445
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Two direction compasses showing 90-degree anti-clockwise rotation where N-W becomes 90 deg, N becomes N-W, E becomes N, etc."
+    },
+    {
+      "diagram_id": "p24_d16",
+      "bounding_box_norm": [
+        585,
+        185,
+        685,
+        430
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Map diagram showing Theatre at North, School at South, Akshit Home at West, Hospital at East, and Crossing at center, with a standard direction compass."
+    },
+    {
+      "diagram_id": "p24_d17",
+      "bounding_box_norm": [
+        720,
+        190,
+        855,
+        380
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Direction circle showing 135-degree anti-clockwise rotations labelled between principal directions (N, N-E, E, S-E, S, S-W, W, N-W)."
+    },
+    {
+      "diagram_id": "p24_d18",
+      "bounding_box_norm": [
+        120,
+        605,
+        210,
+        960
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Path diagram showing Starting point, 10 Yards right, 10 Yards down, leading to Final-point (25 Yards diagonal), alongside a standard direction compass."
+    },
+    {
+      "diagram_id": "p24_d19",
+      "bounding_box_norm": [
+        265,
+        595,
+        325,
+        905
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "Path diagram showing Starting point, 5km left, 4km down, 5km right to End point, alongside a standard direction compass."
+    },
+    {
+      "diagram_id": "p24_d20",
+      "bounding_box_norm": [
+        375,
+        655,
+        455,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "illustration",
+      "visual_description": "Path diagram from House up 5km to Market, then 2km up to Faids (total 7km), alongside a standard direction compass."
+    },
+    {
+      "diagram_id": "p24_d21",
+      "bounding_box_norm": [
+        520,
+        600,
+        580,
+        900
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "illustration",
+      "visual_description": "Path diagram showing Govind Starting Point, Rahul, 40m, 60m, total 100m between two points 50m high, alongside a direction compass."
+    },
+    {
+      "diagram_id": "p24_d22",
+      "bounding_box_norm": [
+        620,
+        635,
+        685,
+        885
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "illustration",
+      "visual_description": "Path diagram showing Initial point, 4m down, 3m right, 4m down, alongside a direction compass."
+    },
+    {
+      "diagram_id": "p24_d23",
+      "bounding_box_norm": [
+        735,
+        615,
+        845,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "illustration",
+      "visual_description": "Path diagram showing Starting point, 20m right, 10m down, 9m left, 5m down, 12m right, 6m up to Final point facing North, alongside a standard compass."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "According to the question,\nThe shortest distance between point A and point P is 3 km.\nHence, Aman has to drive 3 km towards West direction to reach point A again.",
+      "associated_diagram_ids": [
+        "p24_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "According to the question,\nClearly, the man is in South direction from the starting place.",
+      "associated_diagram_ids": [
+        "p24_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "The diagrammatic representation of direction is as shown below.\nClearly, the directions are moving 90° anti-clockwise .\nHence, East will become North on moving 90° anti-clockwise.",
+      "associated_diagram_ids": [
+        "p24_d15"
+      ],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "According to the question,\nClearly, the school is in South direction.",
+      "associated_diagram_ids": [
+        "p24_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "According to the question,\nClearly, all direction are rotating 135° in anti-clockwise direction. So, West becomes South-East.",
+      "associated_diagram_ids": [
+        "p24_d17"
+      ],
+      "math_latex": [
+        "135^\\circ"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "According to the question,\nClearly, he is in North-West direction from his starting point. Hence, the correct answer is 'North-West'.",
+      "associated_diagram_ids": [
+        "p24_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "According to the question,\nClearly, he is going towards 'East' direction.\nHence, the correct answer is 'East'.",
+      "associated_diagram_ids": [
+        "p24_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "According to the question,\nClearly, he covers 7 km of total distance.\nHence, the correct answer is 7 km.",
+      "associated_diagram_ids": [
+        "p24_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "According to the question,\nHence, both are 100 m far from each other.",
+      "associated_diagram_ids": [
+        "p24_d21"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "According to the given information.\n∴ Finally, Piya faces towards South direction.",
+      "associated_diagram_ids": [
+        "p24_d22"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "From the below diagram, it is clear that, rat is facing North direction.",
+      "associated_diagram_ids": [
+        "p24_d23"
+      ],
+      "math_latex": []
+    }
+  ]
+}

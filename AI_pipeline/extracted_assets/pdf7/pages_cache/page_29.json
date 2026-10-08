@@ -1,0 +1,109 @@
+{
+  "page_number": 29,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_29.png",
+  "page_type": "mixed",
+  "raw_text": "Data Analysis | 115\n\nBar Graph\n\nA bar graph is a pictorial representation of numerical data in the form of rectangles (or bars) of equal width and varying heights. Bars of uniform width can be drawn horizontally or vertically with equal spacing between them and the length of each bar represents the given number. Such method of representing data is called a bar diagram or a bar graph.\n\ne.g., Number of Employees Over the Years 2001-2005 (in Thousands)\n\nFrom the above graph, it is clear that number of employees are increasing constantly by 500 and the number of employees in year 2002 are 3000 while as in year 2005 are 4500.\n\nEx. 2 The given graph here shows the production of food grains of a country in different years. Find the percentage increase in production from 1984 to 1985.\n\n(a) 50\n(b) 100\n(c) 75\n(d) 150\n\nSol. (b) Production in 1984 = 15 (thousand Tonne)\nProduction in 1985 = 30 (thousand Tonne)\n∴ Percentage increase = (30 - 15) / 15 * 100 = 100%\n\nHistogram\n\nA histogram is the graphical representation of a grouped frequency distribution in exclusive form with continuous classes in the form of rectangles with class-intervals as bases and the corresponding frequencies as heights.\n\nThere is no gap between any two consecutive rectangles.\n\ne.g., The number of hours for which students of a particular class watched television during holidays has been shown through the given graph.\n\nFrom the above graph it is clear that number of maximum students (32) watching TV in hours 4 to 5, while minimum students (4) watching TV in hours 1 to 2.\n\nEx. 3 In a histogram, the number of students having height less than 140 cm is\n\n(a) 32\n(b) 28\n(c) 40\n(d) 34\n\nSol. (b) Number of students who have height less than 140 cm = 6 + 8 + 14 = 28.",
+  "math_latex": [
+    "\\text{Production in 1984} = 15",
+    "\\text{Production in 1985} = 30",
+    "\\therefore \\text{Percentage increase} = \\frac{30 - 15}{15} \\times 100 = 100\\%",
+    "6 + 8 + 14 = 28"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p29_d1",
+      "bounding_box_norm": [
+        245,
+        80,
+        415,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar graph showing 'Number of Employees' vs 'Years' (2001 to 2005). The heights/values are: 2001 (2500), 2002 (3000), 2003 (3500), 2004 (4000), 2005 (4500)."
+    },
+    {
+      "diagram_id": "p29_d2",
+      "bounding_box_norm": [
+        535,
+        95,
+        715,
+        450
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "chart",
+      "visual_description": "A vertical bar graph showing 'Production of Food Grains (in thousand Tonne)' vs 'Years' (1980 to 1985). Values: 1980 (30), 1981 (35), 1982 (20), 1983 (22.5), 1984 (15), 1985 (30)."
+    },
+    {
+      "diagram_id": "p29_d3",
+      "bounding_box_norm": [
+        255,
+        555,
+        420,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "chart",
+      "visual_description": "A histogram displaying 'Number of Students' on the y-axis (0 to 32) against 'Number of Hours TV Watched Per Day' on the x-axis (1 to 7). The bars have heights: 1-2 (4), 2-3 (8), 3-4 (22), 4-5 (32), 5-6 (8), 6-7 (6)."
+    },
+    {
+      "diagram_id": "p29_d4",
+      "bounding_box_norm": [
+        530,
+        620,
+        710,
+        885
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "chart",
+      "visual_description": "A histogram showing 'Number of students' on the y-axis against 'Height of students (in cm)' on the x-axis. The intervals and frequencies are: 125-130 (6), 130-135 (8), 135-140 (14), 140-145 (18), 145-150 (10), 150-155 (4)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "2",
+      "section_or_subject": "Data Analysis",
+      "question_text": "The given graph here shows the production of food grains of a country in different years. Find the percentage increase in production from 1984 to 1985.",
+      "options": {
+        "(a)": "50",
+        "(b)": "100",
+        "(c)": "75",
+        "(d)": "150"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Production in 1984 = 15 (thousand Tonne)\nProduction in 1985 = 30 (thousand Tonne)\n\\therefore \\text{Percentage increase} = \\frac{30 - 15}{15} \\times 100 = 100\\%",
+      "associated_diagram_ids": [
+        "p29_d2"
+      ],
+      "math_latex": [
+        "\\text{Production in 1984} = 15",
+        "\\text{Production in 1985} = 30",
+        "\\therefore \\text{Percentage increase} = \\frac{30 - 15}{15} \\times 100 = 100\\%"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Data Analysis",
+      "question_text": "In a histogram, the number of students having height less than 140 cm is",
+      "options": {
+        "(a)": "32",
+        "(b)": "28",
+        "(c)": "40",
+        "(d)": "34"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Number of students who have height less than 140 cm = 6 + 8 + 14 = 28.",
+      "associated_diagram_ids": [
+        "p29_d4"
+      ],
+      "math_latex": [
+        "6 + 8 + 14 = 28"
+      ]
+    }
+  ]
+}

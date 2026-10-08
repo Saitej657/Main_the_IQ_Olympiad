@@ -1,0 +1,84 @@
+{
+  "page_number": 4,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_4.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 05 Square and Square Root\n\nSquare\nWhen a number is multiplied by itself, the resultant number is called the square of that number.\nThe square of x is written as x².\ne.g., 2 × 2 = 2² = 4; 4 is the square of 2.\n\nPerfect Square\nThe product of two equal natural numbers is called the perfect square of that number.\ne.g., 4 × 4 = 16, 5 × 5 = 25\nHere, 16 and 25 are perfect squares of 4 and 5, respectively.\n\nEx. 1 Square of 21 is\n(a) 221\n(b) 441\n(c) 400\n(d) 256\nSol. (b) Square of 21 = 21 × 21 = 441\n\nSquare Root\nThe square root is a number that produces the given number when squared. It is denoted by symbol \"√\".\nThe square root of 'x' is written as √x.\ne.g., √25 = 5, √64 = 8\nHere, the numbers 5 and 8 are the square roots of 25 and 64, respectively.\n\nMethods of Finding Square Root\nThere are two methods to find the square root of any number.\n1. Prime Factorisation Method\n2. Division Method\n\n1. Prime Factorisation Method\nThis method is suitable for finding square root of small numbers.\nStep I Write the number as a product of its prime factors.\nStep II Group identical factors into pairs.\nStep III Take one factor from each pair and multiply them to get the square root.\ne.g., Find the square root of 144.\nPrime factors of 144 = 2 × 2 × 2 × 2 × 3 × 3\n√144 = 2 × 2 × 3 = 12\n\nEx. 2 Find the square root of 1089.\n(a) 33\n(b) 23\n(c) 43\n(d) 53\nSol. (a)\n3 | 1089\n3 | 363\n11 | 121\n11 | 11\n   | 1\nPrime factor of 1089 = 11 × 11 × 3 × 3\n∴ √1089 = √(11 × 11 × 3 × 3) = 11 × 3 = 33\n\nEx. 3 √441 + √144\n(a) 33\n(b) 35\n(c) 29\n(d) 21\nSol. (a) √441 = √(3 × 3 × 7 × 7) = 3 × 7 = 21\n√144 = √(2 × 2 × 2 × 2 × 3 × 3) = 2 × 2 × 3 = 12\nSo, √441 + √144 = 21 + 12 = 33\n\n2. Division Method\nThe other method to calculate the square root of a number is division method. The steps of this method can be easily understood with the help of following example,",
+  "math_latex": [
+    "x^2",
+    "2 \\times 2 = 2^2 = 4",
+    "4 \\times 4 = 16",
+    "5 \\times 5 = 25",
+    "21 \\times 21 = 441",
+    "\\sqrt{\\quad}",
+    "\\sqrt{x}",
+    "\\sqrt{25} = 5",
+    "\\sqrt{64} = 8",
+    "144 = 2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3",
+    "\\sqrt{144} = 2 \\times 2 \\times 3 = 12",
+    "1089 = 11 \\times 11 \\times 3 \\times 3",
+    "\\sqrt{1089} = \\sqrt{(11 \\times 11 \\times 3 \\times 3)} = 11 \\times 3 = 33",
+    "\\sqrt{441} + \\sqrt{144}",
+    "\\sqrt{441} = \\sqrt{3 \\times 3 \\times 7 \\times 7} = 3 \\times 7 = 21",
+    "\\sqrt{144} = \\sqrt{2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3} = 2 \\times 2 \\times 3 = 12",
+    "\\sqrt{441} + \\sqrt{144} = 21 + 12 = 33"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Square of 21 is",
+      "options": {
+        "a": "221",
+        "b": "441",
+        "c": "400",
+        "d": "256"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Square of $21 = 21 \\times 21 = 441$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "21 \\times 21 = 441"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the square root of 1089.",
+      "options": {
+        "a": "33",
+        "b": "23",
+        "c": "43",
+        "d": "53"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Prime factor of $1089 = 11 \\times 11 \\times 3 \\times 3$\n$\\therefore \\sqrt{1089} = \\sqrt{(11 \\times 11 \\times 3 \\times 3)} = 11 \\times 3 = 33$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1089 = 11 \\times 11 \\times 3 \\times 3",
+        "\\sqrt{1089} = \\sqrt{(11 \\times 11 \\times 3 \\times 3)} = 11 \\times 3 = 33"
+      ]
+    },
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Mathematics",
+      "question_text": "$\\sqrt{441} + \\sqrt{144}$",
+      "options": {
+        "a": "33",
+        "b": "35",
+        "c": "29",
+        "d": "21"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": "$\\sqrt{441} = \\sqrt{3 \\times 3 \\times 7 \\times 7} = 3 \\times 7 = 21$\n$\\sqrt{144} = \\sqrt{2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3} = 2 \\times 2 \\times 3 = 12$\nSo, $\\sqrt{441} + \\sqrt{144} = 21 + 12 = 33$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\sqrt{441} + \\sqrt{144}",
+        "\\sqrt{441} = \\sqrt{3 \\times 3 \\times 7 \\times 7} = 3 \\times 7 = 21",
+        "\\sqrt{144} = \\sqrt{2 \\times 2 \\times 2 \\times 2 \\times 3 \\times 3} = 2 \\times 2 \\times 3 = 12",
+        "\\sqrt{441} + \\sqrt{144} = 21 + 12 = 33"
+      ]
+    }
+  ]
+}

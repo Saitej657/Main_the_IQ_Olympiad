@@ -1,0 +1,552 @@
+{
+  "page_number": 22,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_22.png",
+  "page_type": "questions",
+  "raw_text": "JNV PYQs Section\n\nDirections (Q.Nos. 1-54) In the given questions, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.\n\n1. Ques. Fig. Ans. Fig.\nJNV 2025 II\n\n2. Ques. Fig. Ans. Fig.\nJNV 2025 II\n\n3. Ques. Fig. Ans. Fig.\n246\nJNV 2025 II\n\n4. Ques. Fig. Ans. Fig.\nJNV 2025 II\n\n5. Ques. Fig. Ans. Fig.\nJNV 2025 I\n\n6. Ques. Fig. Ans. Fig.\nJNV 2025 I\n\n7. Ques. Fig. Ans. Fig.\nJNV 2025 I\n\n8. Ques. Fig. Ans. Fig.\nJNV 2025 I\n\n9. Ques. Fig. Ans. Fig.\nJNV 2024 II\n\n10. Ques. Fig. Ans. Fig.\nTOM\nJNV 2024 II\n\n11. Ques. Fig. Ans. Fig.\nJNV 2024 II\n\n12. Ques. Fig. Ans. Fig.\nJNV 2024 II\n\n13. Ques. Fig. Ans. Fig.\nJNV 2024 I\n\n14. Ques. Fig. Ans. Fig.\nP\nJNV 2024 I\n\n15. Ques. Fig. Ans. Fig.\nJNV 2024 I\n\n16. Ques. Fig. Ans. Fig.\nJNV 2024 I\n\n17. Ques. Fig. Ans. Fig.\n7\nJNV 2023\n\n18. Ques. Fig. Ans. Fig.\nAVP\nJNV 2023",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p22_d1",
+      "bounding_box_norm": [
+        178,
+        122,
+        245,
+        452
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows vertical lines with line segment inside a square box, with vertical mirror line XY on right. Answer figures (a), (b), (c), (d) show different orientations of vertical lines."
+    },
+    {
+      "diagram_id": "p22_d2",
+      "bounding_box_norm": [
+        260,
+        122,
+        322,
+        448
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a square with vertical dividing line and horizontal line with number 4. Mirror XY on right. Answer figures show modified orientations."
+    },
+    {
+      "diagram_id": "p22_d3",
+      "bounding_box_norm": [
+        342,
+        122,
+        405,
+        450
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays the number '246' with a vertical mirror line XY on the right. Options (a), (b), (c), (d) show different mirror-flipped versions of the digits."
+    },
+    {
+      "diagram_id": "p22_d4",
+      "bounding_box_norm": [
+        422,
+        122,
+        485,
+        450
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays horizontal lines with arrows facing right, with vertical mirror line XY. Options show mirror images of horizontal arrow lines."
+    },
+    {
+      "diagram_id": "p22_d5",
+      "bounding_box_norm": [
+        505,
+        122,
+        565,
+        448
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains letters 'TWN' inside a box with mirror line XY on the right. Options show various reflections of the letters."
+    },
+    {
+      "diagram_id": "p22_d6",
+      "bounding_box_norm": [
+        582,
+        122,
+        642,
+        448
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays a shape resembling the letter 'K' with arrows/dots inside a box next to mirror line XY. Options show horizontal mirror reflections."
+    },
+    {
+      "diagram_id": "p22_d7",
+      "bounding_box_norm": [
+        662,
+        122,
+        722,
+        448
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a gem/diamond shape above triangles inside a box, with vertical mirror line XY. Options present reflections."
+    },
+    {
+      "diagram_id": "p22_d8",
+      "bounding_box_norm": [
+        742,
+        122,
+        802,
+        448
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an X shape with horizontal top/bottom bars in a box next to mirror line XY. Options show various reflections."
+    },
+    {
+      "diagram_id": "p22_d9",
+      "bounding_box_norm": [
+        178,
+        588,
+        238,
+        922
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a cup-like shape 'U' with small square dots near top corners, with mirror line XY. Options (a)-(d) show reflections."
+    },
+    {
+      "diagram_id": "p22_d10",
+      "bounding_box_norm": [
+        248,
+        588,
+        302,
+        922
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays the word 'TOM' with mirror line XY on the right. Options show inverted or flipped text representations."
+    },
+    {
+      "diagram_id": "p22_d11",
+      "bounding_box_norm": [
+        312,
+        588,
+        368,
+        920
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows diagonal arrows and shaded triangles inside a square box with mirror XY. Options show reflections."
+    },
+    {
+      "diagram_id": "p22_d12",
+      "bounding_box_norm": [
+        375,
+        588,
+        430,
+        920
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays an hourglass/X shape with circles inside a square frame beside mirror XY. Options present reflections."
+    },
+    {
+      "diagram_id": "p22_d13",
+      "bounding_box_norm": [
+        438,
+        588,
+        492,
+        918
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays a question mark symbol '?' inside a square with vertical mirror line XY. Options show reflected shapes."
+    },
+    {
+      "diagram_id": "p22_d14",
+      "bounding_box_norm": [
+        500,
+        588,
+        555,
+        918
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows letter 'P' inside a square box near vertical mirror line XY. Options show mirror reflections."
+    },
+    {
+      "diagram_id": "p22_d15",
+      "bounding_box_norm": [
+        562,
+        588,
+        618,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays small squares attached to diagonal corners of a larger box near mirror XY. Options show reflections."
+    },
+    {
+      "diagram_id": "p22_d16",
+      "bounding_box_norm": [
+        625,
+        588,
+        680,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a kite shape with '+' signs in top and bottom triangles next to mirror XY. Options show reflections."
+    },
+    {
+      "diagram_id": "p22_d17",
+      "bounding_box_norm": [
+        685,
+        588,
+        740,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays digit '7' with a small dot inside a square frame beside mirror XY. Options show flipped figures."
+    },
+    {
+      "diagram_id": "p22_d18",
+      "bounding_box_norm": [
+        748,
+        588,
+        802,
+        915
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays letters 'AVP' inside a square frame near vertical mirror line XY. Options show mirror reflections."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "JNV PYQs Section",
+      "question_text": "In the given question, there is a question figure and four answer figures (a), (b), (c) and (d). Find out the correct answer figure when a mirror is held on XY line.",
+      "options": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p22_d18"
+      ],
+      "math_latex": []
+    }
+  ]
+}

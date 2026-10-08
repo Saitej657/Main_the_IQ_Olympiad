@@ -1,0 +1,397 @@
+{
+  "page_number": 45,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_45.png",
+  "page_type": "questions",
+  "raw_text": "Section Test 02\n71\n\nPart - 4\nDirections (Q. Nos. 13-16) There is a question figure and four answer figures marked (a), (b), (c) and (d) are given. Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.\n\n13. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n14. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n15. Question Figure\nAnswer Figures\nETAD ƎTAꓷ TAED DATE\n(a) (b) (c) (d)\n\n16. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\nPart - 5\nDirections (Q. Nos. 17-20) A question figure is given and four answer figures, marked (a), (b), (c) and (d) are also given. Select the answer figure in which the question figure is hidden/embedded.\n\n17. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n18. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n19. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\n20. Question Figure\nAnswer Figures\n(a) (b) (c) (d)\n\nCorrect Options\n1 (b) 2 (d) 3 (a) 4 (b) 5 (a) 6 (d) 7 (d) 8 (b) 9 (a) 10 (a)\n11 (d) 12 (b) 13 (d) 14 (c) 15 (b) 16 (a) 17 (c) 18 (b) 19 (a) 20 (a)",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [],
+      "rows": [
+        [
+          "1 (b)",
+          "2 (d)",
+          "3 (a)",
+          "4 (b)",
+          "5 (a)",
+          "6 (d)",
+          "7 (d)",
+          "8 (b)",
+          "9 (a)",
+          "10 (a)"
+        ],
+        [
+          "11 (d)",
+          "12 (b)",
+          "13 (d)",
+          "14 (c)",
+          "15 (b)",
+          "16 (a)",
+          "17 (c)",
+          "18 (b)",
+          "19 (a)",
+          "20 (a)"
+        ]
+      ],
+      "markdown": "| 1 (b) | 2 (d) | 3 (a) | 4 (b) | 5 (a) | 6 (d) | 7 (d) | 8 (b) | 9 (a) | 10 (a) |\n|---|---|---|---|---|---|---|---|---|---|\n| 11 (d) | 12 (b) | 13 (d) | 14 (c) | 15 (b) | 16 (a) | 17 (c) | 18 (b) | 19 (a) | 20 (a) |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p45_d13_q",
+      "bounding_box_norm": [
+        162,
+        91,
+        216,
+        172
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "grid",
+      "visual_description": "Square divided into 4 smaller squares. Top-left has a diagonal line, top-right has horizontal lines, bottom-right has a cross, and mirror line XY on the right side."
+    },
+    {
+      "diagram_id": "p45_d13_a",
+      "bounding_box_norm": [
+        243,
+        90,
+        292,
+        381
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "grid",
+      "visual_description": "Four options (a), (b), (c), (d) showing variations of the mirrored grid pattern."
+    },
+    {
+      "diagram_id": "p45_d14_q",
+      "bounding_box_norm": [
+        337,
+        91,
+        391,
+        176
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "geometry",
+      "visual_description": "Hexagon divided into segments with a shaded triangular region and vertical mirror line XY on the right."
+    },
+    {
+      "diagram_id": "p45_d14_a",
+      "bounding_box_norm": [
+        414,
+        91,
+        465,
+        382
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "geometry",
+      "visual_description": "Four options (a), (b), (c), (d) showing different orientations of the mirrored hexagon."
+    },
+    {
+      "diagram_id": "p45_d15_q",
+      "bounding_box_norm": [
+        159,
+        560,
+        212,
+        652
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "The word 'DATE' printed inside a rectangular box with vertical mirror XY on the right."
+    },
+    {
+      "diagram_id": "p45_d15_a",
+      "bounding_box_norm": [
+        236,
+        560,
+        287,
+        850
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Four answer boxes: (a) ETAD, (b) mirrored DATE (ƎTAꓷ), (c) TAED, (d) DATE."
+    },
+    {
+      "diagram_id": "p45_d16_q",
+      "bounding_box_norm": [
+        328,
+        560,
+        383,
+        642
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "geometry",
+      "visual_description": "Hexagonal figure containing top triangle 'A', bottom-left circle 'B', bottom-right circle 'C', with mirror line XY."
+    },
+    {
+      "diagram_id": "p45_d16_a",
+      "bounding_box_norm": [
+        407,
+        560,
+        458,
+        843
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "geometry",
+      "visual_description": "Four answer choices (a), (b), (c), (d) with mirrored positions and orientations of letters A, B, C inside the hexagonal frame."
+    },
+    {
+      "diagram_id": "p45_d17_q",
+      "bounding_box_norm": [
+        588,
+        90,
+        636,
+        166
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "geometry",
+      "visual_description": "A square containing a T-shaped figure with two parallel vertical legs."
+    },
+    {
+      "diagram_id": "p45_d17_a",
+      "bounding_box_norm": [
+        588,
+        206,
+        636,
+        492
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "geometry",
+      "visual_description": "Four complex geometric answer figures (a), (b), (c), (d) to find the embedded T-shape."
+    },
+    {
+      "diagram_id": "p45_d18_q",
+      "bounding_box_norm": [
+        679,
+        90,
+        731,
+        165
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "geometry",
+      "visual_description": "A square with diagonal lines forming an hourglass / double triangle shape inside."
+    },
+    {
+      "diagram_id": "p45_d18_a",
+      "bounding_box_norm": [
+        679,
+        208,
+        729,
+        495
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "geometry",
+      "visual_description": "Four complex geometric figures (a), (b), (c), (d) containing square grids and diagonals."
+    },
+    {
+      "diagram_id": "p45_d19_q",
+      "bounding_box_norm": [
+        587,
+        558,
+        635,
+        632
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "geometry",
+      "visual_description": "A Z-like zig-zag path drawn inside a square frame."
+    },
+    {
+      "diagram_id": "p45_d19_a",
+      "bounding_box_norm": [
+        587,
+        676,
+        635,
+        963
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "geometry",
+      "visual_description": "Four square grid answer figures (a), (b), (c), (d) with diagonal cross-lines."
+    },
+    {
+      "diagram_id": "p45_d20_q",
+      "bounding_box_norm": [
+        674,
+        558,
+        724,
+        633
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "geometry",
+      "visual_description": "A T-like shape with an inverted bucket or step structure."
+    },
+    {
+      "diagram_id": "p45_d20_a",
+      "bounding_box_norm": [
+        674,
+        674,
+        724,
+        962
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "geometry",
+      "visual_description": "Four circular/patterned answer options (a), (b), (c), (d) containing various line patterns."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "13",
+      "section_or_subject": "Part - 4",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d13_q",
+        "p45_d13_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Part - 4",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d14_q",
+        "p45_d14_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Part - 4",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "(a)": "ETAD",
+        "(b)": "ƎTAꓷ",
+        "(c)": "TAED",
+        "(d)": "DATE"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d15_q",
+        "p45_d15_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Part - 4",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d16_q",
+        "p45_d16_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Part - 5",
+      "question_text": "Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d17_q",
+        "p45_d17_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Part - 5",
+      "question_text": "Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d18_q",
+        "p45_d18_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Part - 5",
+      "question_text": "Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d19_q",
+        "p45_d19_a"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Part - 5",
+      "question_text": "Select the answer figure in which the question figure is hidden/embedded.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p45_d20_q",
+        "p45_d20_a"
+      ],
+      "math_latex": []
+    }
+  ]
+}

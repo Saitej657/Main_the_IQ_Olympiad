@@ -1,0 +1,510 @@
+{
+  "page_number": 48,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_48.png",
+  "page_type": "mixed",
+  "raw_text": "Rashtriya Military School - Class 6 /78\n\n32. An Isosceles triangle has two sides with length x, the third side is half of x, what is its perimeter. RMS 2020\n(a) 5x\n(b) 2 1/2 x\n(c) 3x\n(d) 4 1/2 x\n\n33. Find the supplementary angle of 55°.\n(a) 125°\n(b) 135°\n(c) 45°\n(d) 35°\n\n34. The sum of two angles of a triangle is 130. Find the third angle of the triangle?\n(a) 50°\n(b) 65°\n(c) 40°\n(d) 60°\n\n35. Which shape never has parallel sides?\n(a) Rhombus\n(b) Rectangle\n(c) Octagon\n(d) Triangle\n\n36. What is the complementary angle of 60°? RMS 2020\n(a) 120°\n(b) 300°\n(c) 30°\n(d) 90°\n\n37. A triangle in which one angle is 90° and two sides are equal is called? RMS 2019\n(a) Isosceles right-angled triangle\n(b) Right-angled triangle\n(c) Isosceles triangle\n(d) Equilateral triangle\n\n38. Which is the complementary angle of 40°? RMS 2019\n(a) 140°\n(b) 80°\n(c) 90°\n(d) 50°\n\n39. The angle whose degree measure is twice its supplementary angle is RMS 2018\n(a) 60°\n(b) 120°\n(c) 30°\n(d) None of these\n\nRight Answers\n1 (b) 2 (b) 3 (d) 4 (c) 5 (c) 6 (c) 7 (c) 8 (b) 9 (d) 10 (a)\n11 (c) 12 (c) 13 (a) 14 (d) 15 (c) 16 (b) 17 (a) 18 (d) 19 (c) 20 (a)\n21 (a) 22 (b) 23 (d) 24 (b) 25 (c) 26 (a) 27 (c) 28 (a) 29 (a) 30 (c)\n31 (a) 32 (b) 33 (a) 34 (a) 35 (d) 36 (c) 37 (a) 38 (d) 39 (b)\n\nHints & Solutions\n\n1. (b) Only one line can pass through 2 given points.\n2. (b) ∠ACB = 180° - ∠CBA - ∠BAC = 180° - 90° - 45° = 180° - 135° = 45°\n3. (d) ∠A + ∠B + ∠C = 180°\n[Sum of angles of a triangle is 180°]\n⇒ ∠A + 150° = 180°\n[∵ ∠B + ∠C = 150°]\n⇒ ∠A = 180° - 150° = 30°\nand ∠A + ∠B = 75° [Given]\n⇒ 30° + ∠B = 75°\n⇒ ∠B = 75° - 30°\n∴ ∠B = 45°\n4. (c) Let the angle be x, then its supplementary angle will be (180° - x).\nAccording to the question,\nx = 180° - x\n⇒ x + x = 180°\n⇒ 2x = 180° ⇒ x = 180° / 2\nx = 90°\n5. (c) Both angles are complement to each other.\n∠x + 57° = 90°; ∠x = 90° - 57° = 33°\n6. (c) Suppose one angle is x, then second angle will be (180° - x), as angles are supplementary.\nAccording to the question,\nx - (180° - x) = 20°\n⇒ x - 180° + x = 20°\n⇒ 2x = 20° + 180° ⇒ 2x = 200°\n∴ x = 200° / 2 = 100°\nSo, angles will be 100° and (180° - 100°) = 80°\n7. (c) Let one angle be x, then the other one will be (90° - x), as the angles are complementary.\nAccording to the question,\nx - (90° - x) = 10°\n⇒ x - 90° + x = 10°\n⇒ 2x = 10° + 90° ⇒ 2x = 100°\n∴ x = 100° / 2 = 50°\nSo, the angles will be 50° and (90° - 50°) = 40°.\n8. (b) The angle formed is of measure 180° or straight angle.\n9. (d) Let the angle be x, then its complement be (90° - x).\nx = (90° - x) + 14°\n⇒ 2x = 104°\n∴ x = 104° / 2 = 52°\n10. (a) Consider ∠A and ∠B\n∠A + ∠B = 90°\n[∵ ∠A and ∠B are complement to each other]\n∴ ∠A, ∠B < 90°",
+  "math_latex": [
+    "2\\frac{1}{2}x",
+    "4\\frac{1}{2}x",
+    "55^\\circ",
+    "125^\\circ",
+    "135^\\circ",
+    "45^\\circ",
+    "35^\\circ",
+    "50^\\circ",
+    "65^\\circ",
+    "40^\\circ",
+    "60^\\circ",
+    "300^\\circ",
+    "30^\\circ",
+    "90^\\circ",
+    "140^\\circ",
+    "80^\\circ",
+    "120^\\circ",
+    "\\angle ACB = 180^\\circ - \\angle CBA - \\angle BAC = 180^\\circ - 90^\\circ - 45^\\circ = 180^\\circ - 135^\\circ = 45^\\circ",
+    "\\angle A + \\angle B + \\angle C = 180^\\circ",
+    "\\angle A + 150^\\circ = 180^\\circ",
+    "\\angle B + \\angle C = 150^\\circ",
+    "\\angle A = 180^\\circ - 150^\\circ = 30^\\circ",
+    "\\angle A + \\angle B = 75^\\circ",
+    "30^\\circ + \\angle B = 75^\\circ",
+    "\\angle B = 75^\\circ - 30^\\circ = 45^\\circ",
+    "x = 180^\\circ - x",
+    "2x = 180^\\circ",
+    "x = \\frac{180^\\circ}{2} = 90^\\circ",
+    "\\angle x + 57^\\circ = 90^\\circ",
+    "\\angle x = 90^\\circ - 57^\\circ = 33^\\circ",
+    "x - (180^\\circ - x) = 20^\\circ",
+    "x - 180^\\circ + x = 20^\\circ",
+    "2x = 200^\\circ",
+    "x = \\frac{200^\\circ}{2} = 100^\\circ",
+    "x - (90^\\circ - x) = 10^\\circ",
+    "x - 90^\\circ + x = 10^\\circ",
+    "2x = 100^\\circ",
+    "x = \\frac{100^\\circ}{2} = 50^\\circ",
+    "x = (90^\\circ - x) + 14^\\circ",
+    "2x = 104^\\circ",
+    "x = \\frac{104^\\circ}{2} = 52^\\circ",
+    "\\angle A + \\angle B = 90^\\circ",
+    "\\angle A, \\angle B < 90^\\circ"
+  ],
+  "tables": [
+    {
+      "table_id": "right_answers",
+      "headers": [
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1",
+          "(b)",
+          "2",
+          "(b)",
+          "3",
+          "(d)",
+          "4",
+          "(c)",
+          "5",
+          "(c)",
+          "6",
+          "(c)",
+          "7",
+          "(c)",
+          "8",
+          "(b)",
+          "9",
+          "(d)",
+          "10",
+          "(a)"
+        ],
+        [
+          "11",
+          "(c)",
+          "12",
+          "(c)",
+          "13",
+          "(a)",
+          "14",
+          "(d)",
+          "15",
+          "(c)",
+          "16",
+          "(b)",
+          "17",
+          "(a)",
+          "18",
+          "(d)",
+          "19",
+          "(c)",
+          "20",
+          "(a)"
+        ],
+        [
+          "21",
+          "(a)",
+          "22",
+          "(b)",
+          "23",
+          "(d)",
+          "24",
+          "(b)",
+          "25",
+          "(c)",
+          "26",
+          "(a)",
+          "27",
+          "(c)",
+          "28",
+          "(a)",
+          "29",
+          "(a)",
+          "30",
+          "(c)"
+        ],
+        [
+          "31",
+          "(a)",
+          "32",
+          "(b)",
+          "33",
+          "(a)",
+          "34",
+          "(a)",
+          "35",
+          "(d)",
+          "36",
+          "(c)",
+          "37",
+          "(a)",
+          "38",
+          "(d)",
+          "39",
+          "(b)"
+        ]
+      ],
+      "markdown": "| 1 (b) | 2 (b) | 3 (d) | 4 (c) | 5 (c) | 6 (c) | 7 (c) | 8 (b) | 9 (d) | 10 (a) |\n| 11 (c) | 12 (c) | 13 (a) | 14 (d) | 15 (c) | 16 (b) | 17 (a) | 18 (d) | 19 (c) | 20 (a) |\n| 21 (a) | 22 (b) | 23 (d) | 24 (b) | 25 (c) | 26 (a) | 27 (c) | 28 (a) | 29 (a) | 30 (c) |\n| 31 (a) | 32 (b) | 33 (a) | 34 (a) | 35 (d) | 36 (c) | 37 (a) | 38 (d) | 39 (b) |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p48_d1",
+      "bounding_box_norm": [
+        558,
+        93,
+        570,
+        288
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "A horizontal straight line passing through two distinct points labeled on it."
+    },
+    {
+      "diagram_id": "p48_d2",
+      "bounding_box_norm": [
+        602,
+        792,
+        668,
+        888
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "A clock face showing numbers 12, 3, 6, and 9. The clock hands are pointing straight up to 12 and straight down to 6, forming a 180-degree straight line angle."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "An Isosceles triangle has two sides with length $x$, the third side is half of $x$, what is its perimeter.",
+      "options": {
+        "a": "$5x$",
+        "b": "$2\\frac{1}{2}x$",
+        "c": "$3x$",
+        "d": "$4\\frac{1}{2}x$"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "2\\frac{1}{2}x",
+        "4\\frac{1}{2}x"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the supplementary angle of $55^\\circ$.",
+      "options": {
+        "a": "$125^\\circ$",
+        "b": "$135^\\circ$",
+        "c": "$45^\\circ$",
+        "d": "$35^\\circ$"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "55^\\circ",
+        "125^\\circ",
+        "135^\\circ",
+        "45^\\circ",
+        "35^\\circ"
+      ]
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of two angles of a triangle is 130. Find the third angle of the triangle?",
+      "options": {
+        "a": "$50^\\circ$",
+        "b": "$65^\\circ$",
+        "c": "$40^\\circ$",
+        "d": "$60^\\circ$"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50^\\circ",
+        "65^\\circ",
+        "40^\\circ",
+        "60^\\circ"
+      ]
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which shape never has parallel sides?",
+      "options": {
+        "a": "Rhombus",
+        "b": "Rectangle",
+        "c": "Octagon",
+        "d": "Triangle"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the complementary angle of $60^\\circ$?",
+      "options": {
+        "a": "$120^\\circ$",
+        "b": "$300^\\circ$",
+        "c": "$30^\\circ$",
+        "d": "$90^\\circ$"
+      },
+      "correct_answer": "(c)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "60^\\circ",
+        "120^\\circ",
+        "300^\\circ",
+        "30^\\circ",
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Mathematics",
+      "question_text": "A triangle in which one angle is $90^\\circ$ and two sides are equal is called?",
+      "options": {
+        "a": "Isosceles right-angled triangle",
+        "b": "Right-angled triangle",
+        "c": "Isosceles triangle",
+        "d": "Equilateral triangle"
+      },
+      "correct_answer": "(a)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which is the complementary angle of $40^\\circ$?",
+      "options": {
+        "a": "$140^\\circ$",
+        "b": "$80^\\circ$",
+        "c": "$90^\\circ$",
+        "d": "$50^\\circ$"
+      },
+      "correct_answer": "(d)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "40^\\circ",
+        "140^\\circ",
+        "80^\\circ",
+        "90^\\circ",
+        "50^\\circ"
+      ]
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mathematics",
+      "question_text": "The angle whose degree measure is twice its supplementary angle is",
+      "options": {
+        "a": "$60^\\circ$",
+        "b": "$120^\\circ$",
+        "c": "$30^\\circ$",
+        "d": "None of these"
+      },
+      "correct_answer": "(b)",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "60^\\circ",
+        "120^\\circ",
+        "30^\\circ"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Only one line can pass through 2 given points.",
+      "associated_diagram_ids": [
+        "p48_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "$\\angle ACB = 180^\\circ - \\angle CBA - \\angle BAC = 180^\\circ - 90^\\circ - 45^\\circ = 180^\\circ - 135^\\circ = 45^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\angle ACB = 180^\\circ - \\angle CBA - \\angle BAC = 180^\\circ - 90^\\circ - 45^\\circ = 180^\\circ - 135^\\circ = 45^\\circ"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "$\\angle A + \\angle B + \\angle C = 180^\\circ$\n[Sum of angles of a triangle is $180^\\circ$]\n$\\implies \\angle A + 150^\\circ = 180^\\circ$\n$[\\because \\angle B + \\angle C = 150^\\circ]$\n$\\implies \\angle A = 180^\\circ - 150^\\circ = 30^\\circ$\nand $\\angle A + \\angle B = 75^\\circ$ [Given]\n$\\implies 30^\\circ + \\angle B = 75^\\circ$\n$\\implies \\angle B = 75^\\circ - 30^\\circ$\n$\\therefore \\angle B = 45^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\angle A + \\angle B + \\angle C = 180^\\circ",
+        "\\angle A + 150^\\circ = 180^\\circ",
+        "\\angle B + \\angle C = 150^\\circ",
+        "\\angle A = 180^\\circ - 150^\\circ = 30^\\circ",
+        "\\angle A + \\angle B = 75^\\circ",
+        "30^\\circ + \\angle B = 75^\\circ",
+        "\\angle B = 75^\\circ - 30^\\circ",
+        "\\angle B = 45^\\circ"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Let the angle be $x$, then its supplementary angle will be $(180^\\circ - x)$.\nAccording to the question,\n$x = 180^\\circ - x$\n$\\implies x + x = 180^\\circ$\n$\\implies 2x = 180^\\circ \\implies x = \\frac{180^\\circ}{2}$\n$x = 90^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "180^\\circ - x",
+        "x = 180^\\circ - x",
+        "x + x = 180^\\circ",
+        "2x = 180^\\circ",
+        "x = \\frac{180^\\circ}{2}",
+        "x = 90^\\circ"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Both angles are complement to each other.\n$\\angle x + 57^\\circ = 90^\\circ; \\angle x = 90^\\circ - 57^\\circ = 33^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\angle x + 57^\\circ = 90^\\circ",
+        "\\angle x = 90^\\circ - 57^\\circ = 33^\\circ"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Suppose one angle is $x$, then second angle will be $(180^\\circ - x)$, as angles are supplementary.\nAccording to the question,\n$x - (180^\\circ - x) = 20^\\circ$\n$\\implies x - 180^\\circ + x = 20^\\circ$\n$\\implies 2x = 20^\\circ + 180^\\circ \\implies 2x = 200^\\circ$\n$\\therefore x = \\frac{200^\\circ}{2} = 100^\\circ$\nSo, angles will be $100^\\circ$ and $(180^\\circ - 100^\\circ) = 80^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "180^\\circ - x",
+        "x - (180^\\circ - x) = 20^\\circ",
+        "x - 180^\\circ + x = 20^\\circ",
+        "2x = 20^\\circ + 180^\\circ",
+        "2x = 200^\\circ",
+        "x = \\frac{200^\\circ}{2} = 100^\\circ",
+        "100^\\circ",
+        "180^\\circ - 100^\\circ = 80^\\circ"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Let one angle be $x$, then the other one will be $(90^\\circ - x)$, as the angles are complementary.\nAccording to the question,\n$x - (90^\\circ - x) = 10^\\circ$\n$\\implies x - 90^\\circ + x = 10^\\circ$\n$\\implies 2x = 10^\\circ + 90^\\circ \\implies 2x = 100^\\circ$\n$\\therefore x = \\frac{100^\\circ}{2} = 50^\\circ$\nSo, the angles will be $50^\\circ$ and $(90^\\circ - 50^\\circ) = 40^\\circ$.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "90^\\circ - x",
+        "x - (90^\\circ - x) = 10^\\circ",
+        "x - 90^\\circ + x = 10^\\circ",
+        "2x = 10^\\circ + 90^\\circ",
+        "2x = 100^\\circ",
+        "x = \\frac{100^\\circ}{2} = 50^\\circ",
+        "50^\\circ",
+        "90^\\circ - 50^\\circ = 40^\\circ"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The angle formed is of measure $180^\\circ$ or straight angle.",
+      "associated_diagram_ids": [
+        "p48_d2"
+      ],
+      "math_latex": [
+        "180^\\circ"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Let the angle be $x$, then its complement be $(90^\\circ - x)$.\n$x = (90^\\circ - x) + 14^\\circ$\n$\\implies 2x = 104^\\circ$\n$\\therefore x = \\frac{104^\\circ}{2} = 52^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "90^\\circ - x",
+        "x = (90^\\circ - x) + 14^\\circ",
+        "2x = 104^\\circ",
+        "x = \\frac{104^\\circ}{2} = 52^\\circ"
+      ]
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Hints & Solutions",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Consider $\\angle A$ and $\\angle B$\n$\\angle A + \\angle B = 90^\\circ$\n$[\\because \\angle A \\text{ and } \\angle B \\text{ are complement to each other}]$\n$\\therefore \\angle A, \\angle B < 90^\\circ$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\angle A",
+        "\\angle B",
+        "\\angle A + \\angle B = 90^\\circ",
+        "\\angle A, \\angle B < 90^\\circ"
+      ]
+    }
+  ]
+}

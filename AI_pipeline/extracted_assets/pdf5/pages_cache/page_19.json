@@ -1,0 +1,252 @@
+{
+  "page_number": 19,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_19.png",
+  "page_type": "questions",
+  "raw_text": "06 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nPart - 7\n\nDirections : In Question Nos. 25 to 28, there is a question figure on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY. Indicate your answer by darkening the circle in the OMR Answer Sheet against the number corresponding to the question.\n\n25. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n26. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n27. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n28. Que Fig. Ans. Fig.\n(a) (b) (c) (d)\n\nPart - 8\n\nDirections : In Question Nos. 29 to 32, a piece of paper is folded and punched as shown in the question figures on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right side. Select the answer figure which indicates how the paper will appear when opened (unfolded). Indicate your answer by darkening the circle in the OMR Answer Sheet against the number corresponding to the question.\n\n29. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n30. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n31. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n32. Question Figures\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p19_d25",
+      "bounding_box_norm": [
+        180,
+        60,
+        270,
+        468
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem showing a question figure with an 'L'-like stepped path and a mirror XY on the right, followed by 4 options (a, b, c, d) representing possible mirror images."
+    },
+    {
+      "diagram_id": "p19_d26",
+      "bounding_box_norm": [
+        273,
+        62,
+        360,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem featuring a pentagonal shape containing arrows/angles and a vertical mirror line XY on the right, with 4 answer choices."
+    },
+    {
+      "diagram_id": "p19_d27",
+      "bounding_box_norm": [
+        180,
+        528,
+        273,
+        935
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem showing a zigzag line in a square with a mirror line XY on the right, followed by 4 rotated/reflected options."
+    },
+    {
+      "diagram_id": "p19_d28",
+      "bounding_box_norm": [
+        275,
+        528,
+        370,
+        932
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem showing the letters 'TVL' with a vertical mirror line XY on the right, and 4 answer figures (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p19_d29",
+      "bounding_box_norm": [
+        488,
+        60,
+        648,
+        412
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding and hole punching problem showing a square paper folded left-to-right, then bottom-to-top, and a triangular hole punched along with a dot. Below are 4 unfolded pattern options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p19_d30",
+      "bounding_box_norm": [
+        650,
+        60,
+        822,
+        412
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding and punching problem showing folding steps and cuts, followed by 4 candidate unfolded paper designs (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p19_d31",
+      "bounding_box_norm": [
+        488,
+        525,
+        648,
+        882
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding problem with triangular folds and punched marks ('x'), followed by 4 options (a, b, c, d) showing different distributions of 'x' marks."
+    },
+    {
+      "diagram_id": "p19_d32",
+      "bounding_box_norm": [
+        650,
+        525,
+        822,
+        882
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "illustration",
+      "visual_description": "Paper folding and punching puzzle showing double vertical folds and holes punched, with 4 unfolded pattern options (a, b, c, d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "25",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d25"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d26"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d27"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d28"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure which indicates how the paper will appear when opened (unfolded).",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d29"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure which indicates how the paper will appear when opened (unfolded).",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d30"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure which indicates how the paper will appear when opened (unfolded).",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the answer figure which indicates how the paper will appear when opened (unfolded).",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p19_d32"
+      ],
+      "math_latex": []
+    }
+  ]
+}

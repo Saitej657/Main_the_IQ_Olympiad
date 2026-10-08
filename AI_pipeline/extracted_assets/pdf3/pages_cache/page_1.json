@@ -1,0 +1,269 @@
+{
+  "page_number": 1,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_1.png",
+  "page_type": "mixed",
+  "raw_text": "Ranking Test / 49\n\nSequential Order of Arrangement\nArrangement involves determining the sequential ordering of two or more than two persons/things on comparison of parameters such as age, height, marks, salary, weight, length, size etc.\n\nEx. 4 A is taller than B. C and D are of equal height. E is shorter than B but taller than D. F is shorter than C, who is shorter than B. Who is the shortest among all?\n(a) F\n(b) E\n(c) D\n(d) C\nSol. (a) According to the question,\nA > B ... (i)\nC = D ... (ii)\nB > E > D ... (iii)\nB > C > F ... (iv)\nOn combining all, we get\nA > B > E > D = C > F\nHence, 'F' is shortest among all.\n\nEx. 5 The age of Ram is twice the age of Shyam and half the age of Sohan. Shyam is elder than Mohan. Who is the eldest?\n(a) Ram\n(b) Mohan\n(c) Sohan\n(d) Shyam\nSol. (c) According to the question,\nSohan > Ram > Shyam > Mohan\nHence, Sohan is the eldest.\n\nCheck Points\nRead the question given below and answer accordingly.\n1. How many compartments have to be crossed by the hawker to move into the Engine?\nEngine Hawker\n2. If\n[ A ] > [ B ]  [ A ] = [ D ]  [ C ] < [ B ]\nthen, which is the shortest?\n3. Grace has a chain containing forty six hooks. A hook is twelfth from the top. What will be its position from the bottom?\n4. F M F M F M F F M\nIf F = Females, M = Males, then find total number of females in row.\nAnswers\n1. 8\n2. C\n3. 35\n4. 5\n\nExam Style MCQs\n\n1. In class of 45 students, rank of Ayush is 15 from top, then rank of Ayush from bottom is\n(a) 30\n(b) 32\n(c) 31\n(d) 35\n\n2. Sunita is the 11th from either end of a row of girls. How many girls are there in that row?\n(a) 19\n(b) 20\n(c) 21\n(d) 22\n\n3. Rashmi is 14th from the right end in a row of 40 girls. What is her position from the left end?\n(a) 25th\n(b) 27th\n(c) 21st\n(d) None of these\n\n4. Kavi ranked 9th from the top and 38th from the bottom in a class. How many students are there in the class?\n(a) 45\n(b) 42\n(c) 46\n(d) 44\n\n5. Surbhi ranks 18th in a class of 49 students. What is her rank from the last?\n(a) 31\n(b) 28\n(c) 35\n(d) 32\n\n6. In a row of letters, a letter is 5th from left end and 12th from the right end. How many letters are there in a row?\n(a) 15\n(b) 16\n(c) 17\n(d) 18\n\n7. In a queue, Sohan is 10th from left and 28th from right. How many people in the queue?\n(a) 38\n(b) 35\n(c) 37\n(d) 42\n\n8. In a row of 25 children, Nayan is 14th from the right end. Arun is 3rd to the left of Nayan in the row. What is Arun's position from the left end of the row?\n(a) 8th\n(b) 9th\n(c) 7th\n(d) 10th",
+  "math_latex": [
+    "A > B",
+    "C = D",
+    "B > E > D",
+    "B > C > F",
+    "A > B > E > D = C > F",
+    "\\text{Sohan} > \\text{Ram} > \\text{Shyam} > \\text{Mohan}",
+    "A > B",
+    "A = D",
+    "C < B"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p1_d1",
+      "bounding_box_norm": [
+        151,
+        529,
+        227,
+        942
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Check Points 1",
+      "diagram_type": "illustration",
+      "visual_description": "A train with an Engine on the left followed by 9 circular compartments. An arrow points down at the 9th compartment labeled 'Hawker'."
+    },
+    {
+      "diagram_id": "p1_d2",
+      "bounding_box_norm": [
+        239,
+        568,
+        292,
+        863
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Check Points 2",
+      "diagram_type": "illustration",
+      "visual_description": "Three box comparisons: [A] > [B], [A] = [D], and [C] < [B]."
+    },
+    {
+      "diagram_id": "p1_d3",
+      "bounding_box_norm": [
+        336,
+        672,
+        423,
+        786
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Check Points 3",
+      "diagram_type": "illustration",
+      "visual_description": "A diagonal chain made of interlocking oval links."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Sequential Order of Arrangement",
+      "question_text": "A is taller than B. C and D are of equal height. E is shorter than B but taller than D. F is shorter than C, who is shorter than B. Who is the shortest among all?",
+      "options": {
+        "a": "F",
+        "b": "E",
+        "c": "D",
+        "d": "C"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question,\nA > B ...(i)\nC = D ...(ii)\nB > E > D ...(iii)\nB > C > F ...(iv)\nOn combining all, we get\nA > B > E > D = C > F\nHence, 'F' is shortest among all.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "A > B",
+        "C = D",
+        "B > E > D",
+        "B > C > F",
+        "A > B > E > D = C > F"
+      ]
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Sequential Order of Arrangement",
+      "question_text": "The age of Ram is twice the age of Shyam and half the age of Sohan. Shyam is elder than Mohan. Who is the eldest?",
+      "options": {
+        "a": "Ram",
+        "b": "Mohan",
+        "c": "Sohan",
+        "d": "Shyam"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "According to the question,\nSohan > Ram > Shyam > Mohan\nHence, Sohan is the eldest.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Sohan} > \\text{Ram} > \\text{Shyam} > \\text{Mohan}"
+      ]
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Check Points",
+      "question_text": "How many compartments have to be crossed by the hawker to move into the Engine?",
+      "options": {},
+      "correct_answer": "8",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Check Points",
+      "question_text": "If [A] > [B], [A] = [D], [C] < [B], then, which is the shortest?",
+      "options": {},
+      "correct_answer": "C",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d2"
+      ],
+      "math_latex": [
+        "A > B",
+        "A = D",
+        "C < B"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Check Points",
+      "question_text": "Grace has a chain containing forty six hooks. A hook is twelfth from the top. What will be its position from the bottom?",
+      "options": {},
+      "correct_answer": "35",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p1_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Check Points",
+      "question_text": "F M F M F M F F M\nIf F = Females, M = Males, then find total number of females in row.",
+      "options": {},
+      "correct_answer": "5",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "In class of 45 students, rank of Ayush is 15 from top, then rank of Ayush from bottom is",
+      "options": {
+        "a": "30",
+        "b": "32",
+        "c": "31",
+        "d": "35"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Sunita is the 11th from either end of a row of girls. How many girls are there in that row?",
+      "options": {
+        "a": "19",
+        "b": "20",
+        "c": "21",
+        "d": "22"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Rashmi is 14th from the right end in a row of 40 girls. What is her position from the left end?",
+      "options": {
+        "a": "25th",
+        "b": "27th",
+        "c": "21st",
+        "d": "None of these"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Kavi ranked 9th from the top and 38th from the bottom in a class. How many students are there in the class?",
+      "options": {
+        "a": "45",
+        "b": "42",
+        "c": "46",
+        "d": "44"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Surbhi ranks 18th in a class of 49 students. What is her rank from the last?",
+      "options": {
+        "a": "31",
+        "b": "28",
+        "c": "35",
+        "d": "32"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "In a row of letters, a letter is 5th from left end and 12th from the right end. How many letters are there in a row?",
+      "options": {
+        "a": "15",
+        "b": "16",
+        "c": "17",
+        "d": "18"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "In a queue, Sohan is 10th from left and 28th from right. How many people in the queue?",
+      "options": {
+        "a": "38",
+        "b": "35",
+        "c": "37",
+        "d": "42"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "In a row of 25 children, Nayan is 14th from the right end. Arun is 3rd to the left of Nayan in the row. What is Arun's position from the left end of the row?",
+      "options": {
+        "a": "8th",
+        "b": "9th",
+        "c": "7th",
+        "d": "10th"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

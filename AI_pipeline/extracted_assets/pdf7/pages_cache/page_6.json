@@ -1,0 +1,87 @@
+{
+  "page_number": 6,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_6.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 09 | Average |\nJNV Syllabus Average\n\nAverage\nThe average (or mean) of a given observation or data is a number which is found on dividing the sum of observations or data by the number of observations or given data.\nAverage = (Sum of observations) / (Number of observations)\nor\nSum of observations = Average × Number of observations\nIf x₁, x₂, x₃, ..., xₙ are n numbers, then the average of these numbers = (x₁ + x₂ + x₃ + ... + xₙ) / n\n\nImportant Formulae Related to Average of Numbers\n• Average of first n natural numbers = ((n + 1) / 2)\n• Average of first n even numbers = (n + 1)\n• Average of first n odd numbers = n\n• Average of consecutive numbers = (First number + Last number) / 2\n• Average of n multiples of any number = (Number × (n + 1)) / 2\n\nRemember This !\n• Average of consecutive numbers is always their middle term.\n• If zero is also a data in the given terms, then it will also be considered while calculating the average.\n• If all the numbers get increased or decreased by 'a', then their average will also be increased or decreased by 'a' respectively.\n• If all the numbers are multiplied or divided by 'a' then their average is also multiplied or divided by 'a' respectively.\n\nEx. 1 The marks obtained by a student are 40, 50, 60, 70, 80. Find his average marks.\n(a) 60\n(b) 50\n(c) 40\n(d) 30\nSol. (a) Average marks = (40 + 50 + 60 + 70 + 80) / 5 = 300 / 5 = 60\n\nEx. 2 The average of 5 numbers is 496. If two of them are 117 and 140, find the average of remaining three numbers.\n(a) 239\n(b) 717\n(c) 741\n(d) 637\nSol. (c) Sum of 5 numbers = 496 × 5 = 2480\nSum of two given numbers = 117 + 140 = 257\nSum of remaining 3 numbers = 2480 - 257 = 2223\n∴ Average of these 3 numbers = 2223 / 3 = 741\n\nEx. 3 Rahul Dravid in his 12 th inning makes a score of 63 runs and thereby increase his average score by 2. What is his average after the 12th inning?\n(a) 50\n(b) 41\n(c) 25\n(d) 30\nSol. (b) Let the average of Dravid's 11 innings be x.\nThen, the average of 12 innings = x + 2\n∴ (11x + 63) / 12 = x + 2 ⇒ 12x + 24 = 11x + 63\n⇒ x = 39\nHence, the average of 12 innings = 39 + 2 = 41",
+  "math_latex": [
+    "\\text{Average} = \\frac{\\text{Sum of observations}}{\\text{Number of observations}}",
+    "\\text{Sum of observations} = \\text{Average} \\times \\text{Number of observations}",
+    "\\frac{x_1 + x_2 + x_3 + ... + x_n}{n}",
+    "\\left(\\frac{n + 1}{2}\\right)",
+    "n + 1",
+    "n",
+    "\\frac{\\text{First number} + \\text{Last number}}{2}",
+    "\\frac{\\text{Number} \\times (n + 1)}{2}",
+    "\\frac{40 + 50 + 60 + 70 + 80}{5} = \\frac{300}{5} = 60",
+    "496 \\times 5 = 2480",
+    "117 + 140 = 257",
+    "2480 - 257 = 2223",
+    "\\frac{2223}{3} = 741",
+    "x + 2",
+    "\\frac{11x + 63}{12} = x + 2 \\Rightarrow 12x + 24 = 11x + 63",
+    "x = 39",
+    "39 + 2 = 41"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "The marks obtained by a student are 40, 50, 60, 70, 80. Find his average marks.",
+      "options": {
+        "a": "60",
+        "b": "50",
+        "c": "40",
+        "d": "30"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Average marks = \\frac{40 + 50 + 60 + 70 + 80}{5} = \\frac{300}{5} = 60",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{40 + 50 + 60 + 70 + 80}{5} = \\frac{300}{5} = 60"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of 5 numbers is 496. If two of them are 117 and 140, find the average of remaining three numbers.",
+      "options": {
+        "a": "239",
+        "b": "717",
+        "c": "741",
+        "d": "637"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Sum of 5 numbers = 496 × 5 = 2480\nSum of two given numbers = 117 + 140 = 257\nSum of remaining 3 numbers = 2480 - 257 = 2223\n∴ Average of these 3 numbers = \\frac{2223}{3} = 741",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "496 \\times 5 = 2480",
+        "117 + 140 = 257",
+        "2480 - 257 = 2223",
+        "\\frac{2223}{3} = 741"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Rahul Dravid in his 12 th inning makes a score of 63 runs and thereby increase his average score by 2. What is his average after the 12th inning?",
+      "options": {
+        "a": "50",
+        "b": "41",
+        "c": "25",
+        "d": "30"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Let the average of Dravid's 11 innings be $x$.\nThen, the average of 12 innings = $x + 2$\n$\\therefore \\frac{11x + 63}{12} = x + 2 \\Rightarrow 12x + 24 = 11x + 63$\n$\\Rightarrow x = 39$\nHence, the average of 12 innings = $39 + 2 = 41$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x",
+        "x + 2",
+        "\\frac{11x + 63}{12} = x + 2 \\Rightarrow 12x + 24 = 11x + 63",
+        "x = 39",
+        "39 + 2 = 41"
+      ]
+    }
+  ]
+}

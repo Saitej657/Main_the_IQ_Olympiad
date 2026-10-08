@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-09-23T08:53:38.776732+00:00",
+  "pipeline_version": "2.0.0",
+  "total_documents": 7,
+  "total_chunks": 4653,
+  "total_question_chunks": 3449,
+  "total_table_chunks": 114,
+  "total_passage_chunks": 4,
+  "total_other_chunks": 1086,
+  "total_diagram_chunks": 1378,
+  "avg_tokens_per_chunk": 106.5,
+  "subject_breakdown": {
+    "Mathematics": 2299,
+    "Mental Ability": 1263,
+    "Language / English": 3,
+    "General": 1088
+  },
+  "quality_breakdown": {
+    "VALIDATED": 3092,
+    "REVIEW_REQUIRED": 1561
+  },
+  "documents_summary": [
+    {
+      "pdf_name": "pdf1.pdf",
+      "total_chunks": 396,
+      "question_chunks": 232,
+      "table_chunks": 8,
+      "passage_chunks": 2,
+      "other_chunks": 154,
+      "diagram_chunks": 2,
+      "avg_tokens": 95.5
+    },
+    {
+      "pdf_name": "pdf2.pdf",
+      "total_chunks": 790,
+      "question_chunks": 562,
+      "table_chunks": 17,
+      "passage_chunks": 1,
+      "other_chunks": 210,
+      "diagram_chunks": 18,
+      "avg_tokens": 104.5
+    },
+    {
+      "pdf_name": "pdf3.pdf",
+      "total_chunks": 828,
+      "question_chunks": 649,
+      "table_chunks": 34,
+      "passage_chunks": 1,
+      "other_chunks": 144,
+      "diagram_chunks": 395,
+      "avg_tokens": 111.9
+    },
+    {
+      "pdf_name": "pdf4.pdf",
+      "total_chunks": 301,
+      "question_chunks": 140,
+      "table_chunks": 1,
+      "passage_chunks": 0,
+      "other_chunks": 160,
+      "diagram_chunks": 26,
+      "avg_tokens": 85.8
+    },
+    {
+      "pdf_name": "pdf5.pdf",
+      "total_chunks": 480,
+      "question_chunks": 428,
+      "table_chunks": 6,
+      "passage_chunks": 0,
+      "other_chunks": 46,
+      "diagram_chunks": 360,
+      "avg_tokens": 128.5
+    },
+    {
+      "pdf_name": "pdf6.pdf",
+      "total_chunks": 717,
+      "question_chunks": 597,
+      "table_chunks": 9,
+      "passage_chunks": 0,
+      "other_chunks": 111,
+      "diagram_chunks": 554,
+      "avg_tokens": 94.8
+    },
+    {
+      "pdf_name": "pdf7.pdf",
+      "total_chunks": 1141,
+      "question_chunks": 841,
+      "table_chunks": 39,
+      "passage_chunks": 0,
+      "other_chunks": 261,
+      "diagram_chunks": 23,
+      "avg_tokens": 111.4
+    }
+  ]
+}

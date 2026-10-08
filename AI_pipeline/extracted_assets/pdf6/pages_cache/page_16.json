@@ -1,0 +1,642 @@
+{
+  "page_number": 16,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_16.png",
+  "page_type": "questions",
+  "raw_text": "42 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n35. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2019\n\n36.\n(a) (b) (c) (d)\nJNV 2019\n\n37.\n(a) (b) (c) (d)\nJNV 2018\n\n38.\n(a) (b) (c) (d)\nJNV 2018\n\n39.\n(a) (b) (c) (d)\nJNV 2018\n\n40.\n(a) (b) (c) (d)\nJNV 2018\n\n41.\n(a) (b) (c) (d)\nJNV 2018\n\n42.\n(a) (b) (c) (d)\nJNV 2017\n\n43.\n(a) (b) (c) (d)\nJNV 2017\n\n44.\n(a) (b) (c) (d)\nJNV 2017\n\n45. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2017\n\n46.\n(a) (b) (c) (d)\nJNV 2017\n\n47.\n(a) (b) (c) (d)\nJNV 2016, 2015\n\n48.\n(a) (b) (c) (d)\nJNV 2016\n\n49.\n(a) (b) (c) (d)\nJNV 2016\n\n50.\n(a) (b) (c) (d)\nJNV 2015, 2003\n\n51.\n(a) (b) (c) (d)\nJNV 2015\n\n52.\n(a) (b) (c) (d)\nJNV 2015\n\n53.\n(a) (b) (c) (d)\nJNV 2014\n\n54.\n(a) (b) (c) (d)\nJNV 2014\n\n55.\n(a) (b) (c) (d)\nJNV 2013",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p16_d35",
+      "bounding_box_norm": [
+        75,
+        75,
+        170,
+        515
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an L-shaped corner figure with stair-like inner steps. Answer figures (a)-(d) show different geometric patterns containing triangular or L-shaped configurations."
+    },
+    {
+      "diagram_id": "p16_d36",
+      "bounding_box_norm": [
+        175,
+        75,
+        255,
+        515
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure displays a polygon with an indented notch on the left side. Answer figures (a)-(d) show various vertical rectangular frames with interior square shapes."
+    },
+    {
+      "diagram_id": "p16_d37",
+      "bounding_box_norm": [
+        255,
+        75,
+        330,
+        515
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a rectangular block with an inner cutout. Answer figures (a)-(d) show modified rectangular blocks with tabs or cutouts at different positions."
+    },
+    {
+      "diagram_id": "p16_d38",
+      "bounding_box_norm": [
+        330,
+        75,
+        410,
+        515
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains a V shape inside a square box. Answer figures (a)-(d) show various 5-sided pentagonal outer outlines."
+    },
+    {
+      "diagram_id": "p16_d39",
+      "bounding_box_norm": [
+        405,
+        75,
+        480,
+        515
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a vertical rectangular block with a triangular notch pointing inward from the left edge. Answer figures (a)-(d) show rectangular frames with internal triangular folds or notches."
+    },
+    {
+      "diagram_id": "p16_d40",
+      "bounding_box_norm": [
+        475,
+        75,
+        550,
+        515
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a curved hook-like line shape inside a square box. Answer figures (a)-(d) depict various curved/wavy shapes inside square boxes."
+    },
+    {
+      "diagram_id": "p16_d41",
+      "bounding_box_norm": [
+        550,
+        75,
+        625,
+        515
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "41",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a triangle inside a square box. Answer figures (a), (b), (c), (d) show oval/ellipse, line, letter B, and oval shape respectively."
+    },
+    {
+      "diagram_id": "p16_d42",
+      "bounding_box_norm": [
+        625,
+        75,
+        705,
+        515
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "42",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an L-shape figure inside a square box. Answer figures (a)-(d) show triangle, square, trapezoid, and rotated quadrangle."
+    },
+    {
+      "diagram_id": "p16_d43",
+      "bounding_box_norm": [
+        700,
+        75,
+        780,
+        515
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "43",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a square with a small notch at the bottom. Answer figures (a)-(d) show a boot/L-shape, parallelogram, sloped polygon, and arrowhead polygon."
+    },
+    {
+      "diagram_id": "p16_d44",
+      "bounding_box_norm": [
+        780,
+        75,
+        860,
+        515
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "44",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a C-like block figure. Answer figures (a)-(d) show various rotated or indented polygonal block shapes."
+    },
+    {
+      "diagram_id": "p16_d45",
+      "bounding_box_norm": [
+        75,
+        540,
+        168,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "45",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a jagged zigzag shape. Answer figures (a)-(d) show various geometric figures containing zigzags or straight segments."
+    },
+    {
+      "diagram_id": "p16_d46",
+      "bounding_box_norm": [
+        168,
+        540,
+        240,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "46",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a T-like or stepped polygon. Answer figures (a)-(d) show different geometric forms including an open E-shape/bracket."
+    },
+    {
+      "diagram_id": "p16_d47",
+      "bounding_box_norm": [
+        240,
+        540,
+        315,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "47",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a circle with a cross inside. Answer figures (a)-(d) show a semicircle-like shape in different orientations inside square frames."
+    },
+    {
+      "diagram_id": "p16_d48",
+      "bounding_box_norm": [
+        315,
+        540,
+        380,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "48",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a U-shaped outline with vertical prongs. Answer figures (a)-(d) show a crown-like line, T-like shape, bracket-like shape, and F-like block."
+    },
+    {
+      "diagram_id": "p16_d49",
+      "bounding_box_norm": [
+        380,
+        540,
+        445,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "49",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an E-like block figure. Answer figures (a)-(d) show variations of E-shaped figures with different horizontal bar arrangements."
+    },
+    {
+      "diagram_id": "p16_d50",
+      "bounding_box_norm": [
+        445,
+        540,
+        520,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "50",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a vertical shape with a chevron notch. Answer figures (a)-(d) show various irregular polygonal shapes."
+    },
+    {
+      "diagram_id": "p16_d51",
+      "bounding_box_norm": [
+        520,
+        540,
+        585,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "51",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a crown/mountain peak outline. Answer figures (a)-(d) show shapes with rounded or sharp peaks."
+    },
+    {
+      "diagram_id": "p16_d52",
+      "bounding_box_norm": [
+        585,
+        540,
+        650,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "52",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a polygon with a stepped notch. Answer figures (a)-(d) show various roof-like or stepped polygonal outlines."
+    },
+    {
+      "diagram_id": "p16_d53",
+      "bounding_box_norm": [
+        650,
+        540,
+        720,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "53",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a rectangular block with an attached lower section. Answer figures (a)-(d) show a square, rectangle with diagonal, and right triangles."
+    },
+    {
+      "diagram_id": "p16_d54",
+      "bounding_box_norm": [
+        720,
+        540,
+        790,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "54",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a quadrilateral with a diagonal top edge. Answer figures (a)-(d) show trapezoids and right-angled quadrilaterals."
+    },
+    {
+      "diagram_id": "p16_d55",
+      "bounding_box_norm": [
+        790,
+        540,
+        860,
+        975
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "55",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a circular arc shape with a line. Answer figures (a)-(d) show crescent and arc shapes in various rotations."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "35",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d35"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d36"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d37"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d38"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d39"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d40"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d41"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d42"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d43"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d44"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d45"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d46"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d47"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d48"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d49"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d50"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d51"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d52"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d53"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d54"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the Answer Figure in which the Question Figure is embedded/hidden.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p16_d55"
+      ],
+      "math_latex": []
+    }
+  ]
+}

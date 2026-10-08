@@ -1,0 +1,419 @@
+{
+  "page_number": 75,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_75.png",
+  "page_type": "questions",
+  "raw_text": "Four Fundamental Operations on Whole Numbers 17\n\n15. What must be added to 581173 to make it exactly divisible by 11?\n(a) 1\n(b) 2\n(c) 0\n(d) 3\n\n16. A worker earns ₹ 40 the first day and spends ₹ 25 on the second day. He earns ₹ 40 on the third day and spends ₹ 25 on the fourth day and so on. On which day would he have ₹ 100?\n(a) 10\n(b) 9\n(c) 8\n(d) 11\n\n17. On dividing a number by 9, the quotient is 12 and remainder is 7. The number is\n(a) 114\n(b) 93\n(c) 115\n(d) 108\n\n18. What least number must be subtracted from 543 to get a number exactly divisible by 8?\n(a) 9\n(b) 1\n(c) 5\n(d) 7\n\n19. The number 4318 should be divided by which number, so that the quotient is 17.\n(a) 253\n(b) 254\n(c) 244\n(d) 354\n\n20. What must be added to 2910, so that the quotient is 243 on dividing by 12?\n(a) 7\n(b) 4\n(c) 5\n(d) 6\n\n21. Which of the greatest four digits number, is exactly divisible by 88?\n(a) 9944\n(b) 9988\n(c) 9996\n(d) 9966\n\n22. On dividing 55055 by 11, the quotient obtained is\n(a) 550\n(b) 5005\n(c) 505\n(d) 50005\n\n23. Find the greatest number of 4 digits which is exactly divisible by 75.\n(a) 9975\n(b) 9927\n(c) 7799\n(d) 9978\n\n24. What is the remainder, when 152 × 698 is divided by 5?\n(a) 1\n(b) 2\n(c) 4\n(d) 3\n\n25. Find the largest four digits number exactly divisible by 55.\n(a) 9900\n(b) 9955\n(c) 9945\n(d) 9960\n\n26. The digit in the unit's place of the product 81 × 82 × 83 × 84 × .......... × 90 is\n(a) 0\n(b) 4\n(c) 6\n(d) 8\n\n27. What least number must be added to 15763, so that it is exactly divisible by 18?\n(a) 5\n(b) 18\n(c) 12\n(d) 13\n\n28. A number when divided by 225 gives a remainder of 32. What will be the remainder, when the same number is divided by 15?\n(a) 4\n(b) 2\n(c) 3\n(d) 1\n\n29. A certain number when successively divided by 5 and 7 leaves the remainders 3 and 4, respectively. What is the remainder, if the same number is divided by 35?\n(a) 21\n(b) 23\n(c) 24\n(d) 29\n\n30. Find the unit's digit in the product of (4326 × 5321).\n(a) 6\n(b) 8\n(c) 1\n(d) 3\n\n31. The unit's digit in the product of (2467)^153 × (341)^72 is\n(a) 9\n(b) 3\n(c) 1\n(d) 7\n\n32. The unit's digit in the product of 163 × 87 × * × 239 be 1, the digit that the place of * will be\n(a) 1\n(b) 3\n(c) 7\n(d) 9\n\n33. In 337^337, the unit's digit is occupied by\n(a) 1\n(b) 3\n(c) 7\n(d) 9\n\nCorrect Options\n1. (a) 2. (a) 3. (a) 4. (b) 5. (c) 6. (c) 7. (c) 8. (c) 9. (b) 10. (b)\n11. (a) 12. (b) 13. (a) 14. (a) 15. (a) 16. (b) 17. (c) 18. (d) 19. (b) 20. (d)\n21. (a) 22. (b) 23. (a) 24. (a) 25. (b) 26. (a) 27. (a) 28. (b) 29. (b) 30. (a)\n31. (d) 32. (b) 33. (c)",
+  "math_latex": [
+    "152 \\times 698",
+    "81 \\times 82 \\times 83 \\times 84 \\times \\dots \\times 90",
+    "4326 \\times 5321",
+    "(2467)^{153} \\times (341)^{72}",
+    "163 \\times 87 \\times * \\times 239",
+    "337^{337}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Q. No.",
+        "Ans.",
+        "Q. No.",
+        "Ans.",
+        "Q. No.",
+        "Ans.",
+        "Q. No.",
+        "Ans.",
+        "Q. No.",
+        "Ans."
+      ],
+      "rows": [
+        [
+          "1.",
+          "(a)",
+          "2.",
+          "(a)",
+          "3.",
+          "(a)",
+          "4.",
+          "(b)",
+          "5.",
+          "(c)"
+        ],
+        [
+          "6.",
+          "(c)",
+          "7.",
+          "(c)",
+          "8.",
+          "(c)",
+          "9.",
+          "(b)",
+          "10.",
+          "(b)"
+        ],
+        [
+          "11.",
+          "(a)",
+          "12.",
+          "(b)",
+          "13.",
+          "(a)",
+          "14.",
+          "(a)",
+          "15.",
+          "(a)"
+        ],
+        [
+          "16.",
+          "(b)",
+          "17.",
+          "(c)",
+          "18.",
+          "(d)",
+          "19.",
+          "(b)",
+          "20.",
+          "(d)"
+        ],
+        [
+          "21.",
+          "(a)",
+          "22.",
+          "(b)",
+          "23.",
+          "(a)",
+          "24.",
+          "(a)",
+          "25.",
+          "(b)"
+        ],
+        [
+          "26.",
+          "(a)",
+          "27.",
+          "(a)",
+          "28.",
+          "(b)",
+          "29.",
+          "(b)",
+          "30.",
+          "(a)"
+        ],
+        [
+          "31.",
+          "(d)",
+          "32.",
+          "(b)",
+          "33.",
+          "(c)",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Q. No. | Ans. | Q. No. | Ans. | Q. No. | Ans. | Q. No. | Ans. | Q. No. | Ans. |\n|---|---|---|---|---|---|---|---|---|---|\n| 1. | (a) | 2. | (a) | 3. | (a) | 4. | (b) | 5. | (c) |\n| 6. | (c) | 7. | (c) | 8. | (c) | 9. | (b) | 10. | (b) |\n| 11. | (a) | 12. | (b) | 13. | (a) | 14. | (a) | 15. | (a) |\n| 16. | (b) | 17. | (c) | 18. | (d) | 19. | (b) | 20. | (d) |\n| 21. | (a) | 22. | (b) | 23. | (a) | 24. | (a) | 25. | (b) |\n| 26. | (a) | 27. | (a) | 28. | (b) | 29. | (b) | 30. | (a) |\n| 31. | (d) | 32. | (b) | 33. | (c) | | | | |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "What must be added to 581173 to make it exactly divisible by 11?",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "0",
+        "d": "3"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "A worker earns ₹ 40 the first day and spends ₹ 25 on the second day. He earns ₹ 40 on the third day and spends ₹ 25 on the fourth day and so on. On which day would he have ₹ 100?",
+      "options": {
+        "a": "10",
+        "b": "9",
+        "c": "8",
+        "d": "11"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "On dividing a number by 9, the quotient is 12 and remainder is 7. The number is",
+      "options": {
+        "a": "114",
+        "b": "93",
+        "c": "115",
+        "d": "108"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "What least number must be subtracted from 543 to get a number exactly divisible by 8?",
+      "options": {
+        "a": "9",
+        "b": "1",
+        "c": "5",
+        "d": "7"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "The number 4318 should be divided by which number, so that the quotient is 17.",
+      "options": {
+        "a": "253",
+        "b": "254",
+        "c": "244",
+        "d": "354"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "What must be added to 2910, so that the quotient is 243 on dividing by 12?",
+      "options": {
+        "a": "7",
+        "b": "4",
+        "c": "5",
+        "d": "6"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the greatest four digits number, is exactly divisible by 88?",
+      "options": {
+        "a": "9944",
+        "b": "9988",
+        "c": "9996",
+        "d": "9966"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "On dividing 55055 by 11, the quotient obtained is",
+      "options": {
+        "a": "550",
+        "b": "5005",
+        "c": "505",
+        "d": "50005"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the greatest number of 4 digits which is exactly divisible by 75.",
+      "options": {
+        "a": "9975",
+        "b": "9927",
+        "c": "7799",
+        "d": "9978"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the remainder, when $152 \\times 698$ is divided by 5?",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "4",
+        "d": "3"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "152 \\times 698"
+      ]
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the largest four digits number exactly divisible by 55.",
+      "options": {
+        "a": "9900",
+        "b": "9955",
+        "c": "9945",
+        "d": "9960"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "The digit in the unit's place of the product $81 \\times 82 \\times 83 \\times 84 \\times \\dots \\times 90$ is",
+      "options": {
+        "a": "0",
+        "b": "4",
+        "c": "6",
+        "d": "8"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "81 \\times 82 \\times 83 \\times 84 \\times \\dots \\times 90"
+      ]
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "What least number must be added to 15763, so that it is exactly divisible by 18?",
+      "options": {
+        "a": "5",
+        "b": "18",
+        "c": "12",
+        "d": "13"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "A number when divided by 225 gives a remainder of 32. What will be the remainder, when the same number is divided by 15?",
+      "options": {
+        "a": "4",
+        "b": "2",
+        "c": "3",
+        "d": "1"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "A certain number when successively divided by 5 and 7 leaves the remainders 3 and 4, respectively. What is the remainder, if the same number is divided by 35?",
+      "options": {
+        "a": "21",
+        "b": "23",
+        "c": "24",
+        "d": "29"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the unit's digit in the product of $(4326 \\times 5321)$.",
+      "options": {
+        "a": "6",
+        "b": "8",
+        "c": "1",
+        "d": "3"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4326 \\times 5321"
+      ]
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "The unit's digit in the product of $(2467)^{153} \\times (341)^{72}$ is",
+      "options": {
+        "a": "9",
+        "b": "3",
+        "c": "1",
+        "d": "7"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "(2467)^{153} \\times (341)^{72}"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "The unit's digit in the product of $163 \\times 87 \\times * \\times 239$ be 1, the digit that the place of $*$ will be",
+      "options": {
+        "a": "1",
+        "b": "3",
+        "c": "7",
+        "d": "9"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "163 \\times 87 \\times * \\times 239"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "In $337^{337}$, the unit's digit is occupied by",
+      "options": {
+        "a": "1",
+        "b": "3",
+        "c": "7",
+        "d": "9"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "337^{337}"
+      ]
+    }
+  ]
+}

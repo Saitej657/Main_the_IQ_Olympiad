@@ -1,0 +1,312 @@
+{
+  "page_number": 42,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_42.png",
+  "page_type": "questions",
+  "raw_text": "Figure Series Completion\n25\n\nQuestion Figures Answer Figures\n26. JNV 2021\n(a) (b) (c) (d)\n\n27. JNV 2021\n(a) (b) (c) (d)\n\n28. JNV 2021\n(a) (b) (c) (d)\n\n29. JNV 2020\n(a) (b) (c) (d)\n\n30. JNV 2020\n(a) (b) (c) (d)\n\n31. JNV 2020\n(a) (b) (c) (d)\n\n32. JNV 2020\n(a) (b) (c) (d)\n\n33. JNV 2019\n(a) (b) (c) (d)\n\n34. JNV 2019\n(a) (b) (c) (d)\n\n35. JNV 2019\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p42_d26",
+      "bounding_box_norm": [
+        88,
+        110,
+        143,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "illustration",
+      "visual_description": "Figure series completion problem 26. Question figures show horizontal lines with symbols (+, square, circle, x, arrowheads) shifting position in sequence. Answer figures show options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p42_d27",
+      "bounding_box_norm": [
+        165,
+        112,
+        222,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "illustration",
+      "visual_description": "Figure series completion problem 27. Question figures show an L-shaped line with a perpendicular arc/corner mark rotating in steps. Answer figures show options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p42_d28",
+      "bounding_box_norm": [
+        238,
+        112,
+        297,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "illustration",
+      "visual_description": "Figure series completion problem 28. Question figures show a shaded semi-circle and small circles moving around a central shape in a counter-clockwise/clockwise pattern. Answer figures show options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p42_d29",
+      "bounding_box_norm": [
+        312,
+        112,
+        372,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "illustration",
+      "visual_description": "Figure series completion problem 29. Question figures alternate between the letter 'Z' with an internal diagonal line or arrow changing direction. Answer figures show options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p42_d30",
+      "bounding_box_norm": [
+        387,
+        112,
+        452,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "illustration",
+      "visual_description": "Figure series completion problem 30. Question figures show geometric shapes (triangles, squares, circles, arrows) shifting across two rows within each box. Answer figures show options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p42_d31",
+      "bounding_box_norm": [
+        468,
+        112,
+        528,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "illustration",
+      "visual_description": "Figure series completion problem 31. Question figures show a vertical pattern building up with letters 'O' and 'X' sequentially. Answer figures show options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p42_d32",
+      "bounding_box_norm": [
+        547,
+        112,
+        606,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "illustration",
+      "visual_description": "Figure series completion problem 32. Question figures show alternating structures with 'X' and 'O' symbols increasing in count and arrangement. Answer figures show options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p42_d33",
+      "bounding_box_norm": [
+        625,
+        112,
+        683,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "illustration",
+      "visual_description": "Figure series completion problem 33. Question figures show swastika/cross-like structures with distinct symbols (+, circle, triangle, x) at line ends rotating clockwise/counter-clockwise. Answer figures show options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p42_d34",
+      "bounding_box_norm": [
+        701,
+        112,
+        759,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "illustration",
+      "visual_description": "Figure series completion problem 34. Question figures show curved petal-like shapes increasing in number or position. Answer figures show options (a), (b), (c), and (d)."
+    },
+    {
+      "diagram_id": "p42_d35",
+      "bounding_box_norm": [
+        778,
+        112,
+        836,
+        856
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "illustration",
+      "visual_description": "Figure series completion problem 35. Question figures show a triangle containing symbols ('x', '+', '-', line) rotating around its outer edges/vertices. Answer figures show options (a), (b), (c), and (d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "26",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select a figure from the Answer Figures which will continue the same series as established by the Question Figures.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d26"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select a figure from the Answer Figures which will continue the same series as established by the Question Figures.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d27"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select a figure from the Answer Figures which will continue the same series as established by the Question Figures.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d28"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select a figure from the Answer Figures which will continue the same series as established by the Question Figures.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d29"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select a figure from the Answer Figures which will continue the same series as established by the Question Figures.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d30"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select a figure from the Answer Figures which will continue the same series as established by the Question Figures.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select a figure from the Answer Figures which will continue the same series as established by the Question Figures.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d32"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select a figure from the Answer Figures which will continue the same series as established by the Question Figures.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d33"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select a figure from the Answer Figures which will continue the same series as established by the Question Figures.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d34"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select a figure from the Answer Figures which will continue the same series as established by the Question Figures.",
+      "options": {
+        "(a)": "Answer figure (a)",
+        "(b)": "Answer figure (b)",
+        "(c)": "Answer figure (c)",
+        "(d)": "Answer figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p42_d35"
+      ],
+      "math_latex": []
+    }
+  ]
+}

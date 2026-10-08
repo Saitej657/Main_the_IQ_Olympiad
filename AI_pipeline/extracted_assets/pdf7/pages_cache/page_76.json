@@ -1,0 +1,363 @@
+{
+  "page_number": 76,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_76.png",
+  "page_type": "questions",
+  "raw_text": "JNV PYQs Section\n\n1. In a question of division, if divisor is 51, quotient is 16 and remainder is 27, then the dividend is JNV 2025 (I)\n(a) 843\n(b) 483\n(c) 9\n(d) 1393\n\n2. A number with 4 or more digits is divisible by 8 if the JNV 2023\n(a) number is even.\n(b) last digit is divisible by 8.\n(c) last two digits are divisible by 8.\n(d) last three digits are divisible by 8.\n\n3. The sum of the digits of a number is subtracted from the number. The resulting number is always divisible by JNV 2022\n(a) 2\n(b) 5\n(c) 8\n(d) 9\n\n4. Which of the following is not equal to 25? JNV 2020\n(a) 50 - (100 + 4)\n(b) 20 + (20 ÷ 4)\n(c) 10 + (5 × 2) + (10 - 5)\n(d) 24 + (2 × 1)\n\n5. When -1 is multiplied by itself 100 times, the product is JNV 2019\n(a) 1\n(b) -1\n(c) 100\n(d) -100\n\n6. A store sells a packet of 5 apples in ₹ 25 and a single apple in ₹ 6, if a lady purchase 27 apples. How much money will she pay? JNV 2018\n(a) ₹ 128\n(b) ₹ 130\n(c) ₹ 137\n(d) ₹ 150\n\n7. Kaku got 7 marks less than Bakshi while Raman got 3 marks more than Kaku. If the total marks obtained by all three is 76. Find the marks obtained by Raman. JNV 2018\n(a) 22\n(b) 25\n(c) 29\n(d) 31\n\n8. Ram got 8 marks more than Shyam in an examination. Anil got 4 marks more than Ram in the same examination. If all three of them got 128 marks together as a total, Ram's marks would be JNV 2016\n(a) 36\n(b) 44\n(c) 48\n(d) 54\n\n9. Rajesh's weight is 5 kg less than Ram's weight and Neha's weight is 3 kg more than Ram's weight. If the weight of three is 103 kg, then the weight of Ram is JNV 2015\n(a) 34 kg\n(b) 38 kg\n(c) 33 kg\n(d) 35 kg\n\n10. In an examination, Karan got 10 marks more than Bhavna. Isha got 5 marks less than Bhavna. If Trio get a total of 170, then what is the marks obtained by Isha? JNV 2014\n(a) 65\n(b) 55\n(c) 50\n(d) 45\n\n11. 1000000 is obtained, when a number is subtracted from the sum of 893645 and 635489, find that number. JNV 2014\n(a) 106355\n(b) 364511\n(c) 51329\n(d) 529134\n\n12. A shopkeeper charges ₹ 10 for every bottle of coke or ₹ 240 for every crate of 30 bottles. If Vandana wants to buy 185 bottle of coke, then what amount she will have to pay? JNV 2014\n(a) ₹ 1480\n(b) ₹ 1490\n(c) ₹ 1600\n(d) ₹ 1850\n\n13. What is the maximum difference between the smallest number formed by 7 numerals and the largest number formed by 6 numerals? JNV 2014\n(a) 1\n(b) 35802\n(c) 38502\n(d) 999998\n\n14. Unit digit of product of first ten prime number is JNV 2014\n(a) 6\n(b) 4\n(c) 2\n(d) 0\n\n15. The difference between the highest and lowest five digits number using 0, 3, 6, 8 and 9 digit (each digits using once time). JNV 2013\n(a) 94941\n(b) 61821\n(c) 61740\n(d) 67941\n\n16. The sum of two numbers is 234560. If one number is more than other number by ten thousand ten. Find the greatest number. JNV 2013\n(a) 112272\n(b) 112275\n(c) 122285\n(d) 117280\n\n17. Find out the unit's digit in the product of (3207 × 12 × 17 × 13). JNV 2013\n(a) 0\n(b) 3\n(c) 4\n(d) 7\n\n18. Which of the following is the smallest four digits number? JNV 2011\n(a) 1000\n(b) 1100\n(c) 1300\n(d) 1900\n\n19. The multiple of 7 between 14 and 77 is JNV 2011\n(a) 10\n(b) 9\n(c) 8\n(d) 7\n\n20. What value must be given to *, so that the number 6912* is divisible by 25? JNV 2011, 1997\n(a) 3\n(b) 5\n(c) 4\n(d) 7\n\n21. The value of 20.91 ÷ 0.17 is JNV 2011\n(a) 0.0123\n(b) 1.230\n(c) 12.30\n(d) 123.0\n\n22. 14 rows in a park 420 cars stand in every row. Then, how many cars will stand in the park? JNV 2010\n(a) 5880\n(b) 434\n(c) 406\n(d) 30",
+  "math_latex": [
+    "50 - (100 + 4)",
+    "20 + (20 \\div 4)",
+    "10 + (5 \\times 2) + (10 - 5)",
+    "24 + (2 \\times 1)",
+    "-1",
+    "3207 \\times 12 \\times 17 \\times 13",
+    "6912*",
+    "20.91 \\div 0.17"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "In a question of division, if divisor is 51, quotient is 16 and remainder is 27, then the dividend is",
+      "options": {
+        "a": "843",
+        "b": "483",
+        "c": "9",
+        "d": "1393"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "A number with 4 or more digits is divisible by 8 if the",
+      "options": {
+        "a": "number is even.",
+        "b": "last digit is divisible by 8.",
+        "c": "last two digits are divisible by 8.",
+        "d": "last three digits are divisible by 8."
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "The sum of the digits of a number is subtracted from the number. The resulting number is always divisible by",
+      "options": {
+        "a": "2",
+        "b": "5",
+        "c": "8",
+        "d": "9"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "Which of the following is not equal to 25?",
+      "options": {
+        "a": "50 - (100 + 4)",
+        "b": "20 + (20 ÷ 4)",
+        "c": "10 + (5 × 2) + (10 - 5)",
+        "d": "24 + (2 × 1)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50 - (100 + 4)",
+        "20 + (20 \\div 4)",
+        "10 + (5 \\times 2) + (10 - 5)",
+        "24 + (2 \\times 1)"
+      ]
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "When -1 is multiplied by itself 100 times, the product is",
+      "options": {
+        "a": "1",
+        "b": "-1",
+        "c": "100",
+        "d": "-100"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "-1"
+      ]
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "A store sells a packet of 5 apples in ₹ 25 and a single apple in ₹ 6, if a lady purchase 27 apples. How much money will she pay?",
+      "options": {
+        "a": "₹ 128",
+        "b": "₹ 130",
+        "c": "₹ 137",
+        "d": "₹ 150"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "Kaku got 7 marks less than Bakshi while Raman got 3 marks more than Kaku. If the total marks obtained by all three is 76. Find the marks obtained by Raman.",
+      "options": {
+        "a": "22",
+        "b": "25",
+        "c": "29",
+        "d": "31"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "Ram got 8 marks more than Shyam in an examination. Anil got 4 marks more than Ram in the same examination. If all three of them got 128 marks together as a total, Ram's marks would be",
+      "options": {
+        "a": "36",
+        "b": "44",
+        "c": "48",
+        "d": "54"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "Rajesh's weight is 5 kg less than Ram's weight and Neha's weight is 3 kg more than Ram's weight. If the weight of three is 103 kg, then the weight of Ram is",
+      "options": {
+        "a": "34 kg",
+        "b": "38 kg",
+        "c": "33 kg",
+        "d": "35 kg"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "In an examination, Karan got 10 marks more than Bhavna. Isha got 5 marks less than Bhavna. If Trio get a total of 170, then what is the marks obtained by Isha?",
+      "options": {
+        "a": "65",
+        "b": "55",
+        "c": "50",
+        "d": "45"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "1000000 is obtained, when a number is subtracted from the sum of 893645 and 635489, find that number.",
+      "options": {
+        "a": "106355",
+        "b": "364511",
+        "c": "51329",
+        "d": "529134"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "A shopkeeper charges ₹ 10 for every bottle of coke or ₹ 240 for every crate of 30 bottles. If Vandana wants to buy 185 bottle of coke, then what amount she will have to pay?",
+      "options": {
+        "a": "₹ 1480",
+        "b": "₹ 1490",
+        "c": "₹ 1600",
+        "d": "₹ 1850"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "What is the maximum difference between the smallest number formed by 7 numerals and the largest number formed by 6 numerals?",
+      "options": {
+        "a": "1",
+        "b": "35802",
+        "c": "38502",
+        "d": "999998"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "Unit digit of product of first ten prime number is",
+      "options": {
+        "a": "6",
+        "b": "4",
+        "c": "2",
+        "d": "0"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "The difference between the highest and lowest five digits number using 0, 3, 6, 8 and 9 digit (each digits using once time).",
+      "options": {
+        "a": "94941",
+        "b": "61821",
+        "c": "61740",
+        "d": "67941"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "The sum of two numbers is 234560. If one number is more than other number by ten thousand ten. Find the greatest number.",
+      "options": {
+        "a": "112272",
+        "b": "112275",
+        "c": "122285",
+        "d": "117280"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "Find out the unit's digit in the product of (3207 × 12 × 17 × 13).",
+      "options": {
+        "a": "0",
+        "b": "3",
+        "c": "4",
+        "d": "7"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3207 \\times 12 \\times 17 \\times 13"
+      ]
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "Which of the following is the smallest four digits number?",
+      "options": {
+        "a": "1000",
+        "b": "1100",
+        "c": "1300",
+        "d": "1900"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "The multiple of 7 between 14 and 77 is",
+      "options": {
+        "a": "10",
+        "b": "9",
+        "c": "8",
+        "d": "7"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "What value must be given to *, so that the number 6912* is divisible by 25?",
+      "options": {
+        "a": "3",
+        "b": "5",
+        "c": "4",
+        "d": "7"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "6912*"
+      ]
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "The value of 20.91 ÷ 0.17 is",
+      "options": {
+        "a": "0.0123",
+        "b": "1.230",
+        "c": "12.30",
+        "d": "123.0"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "20.91 \\div 0.17"
+      ]
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "14 rows in a park 420 cars stand in every row. Then, how many cars will stand in the park?",
+      "options": {
+        "a": "5880",
+        "b": "434",
+        "c": "406",
+        "d": "30"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "page_number": 14,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_14.png",
+  "page_type": "text",
+  "raw_text": "Chapter 02 HCF and LCM\n\nFactors\nA factor of a number is a number that divides given number completely without leaving any remainder.\n\nMultiples\nThe product of a number/integer that is multiplied by another number/integer is called as multiples.\ne.g. 5 × 4 = 20\nFactors of 20 = Multiple of 4 & 5\n\nCommon Factors\nWhen two or more than two numbers are exactly divided by the same number, then these common divisor are called as common factors.\nFactors of 12\nFactors of 30\nCommon factors of 12 and 30\n\nCommon Multiples\nA common multiple of two or more numbers are the numbers, which is completely divisible (without leaving remainder) by each of them.\nMultiples of 2\nMultiples of 5\nCommon multiples of 2 and 5\n\nPrime Factors\nA factor may have other factors which can be further factorised in such a way that all factors are prime numbers then these factors are called prime factors.\n36\n6 6\n2 3 2 3 (Prime factors of 36)\n\nToppers Tips\n■ 1 is the factor of every number.\n■ Every number is a factor & multiple of itself.\n■ Factors of a number are always less than the given number.\n\nHighest Common Factor (HCF)\nHCF of two or more numbers is the greatest number that exactly divides all the given number. It is also known as Greatest Common Divisor (GCD).\ne.g., 6 is the HCF of 12 and 18, as there is no number greater than 6 that divides both 12 and 18.\n\nMethods to Calculate HCF\nThere are two methods of calculating HCF of a given set of numbers.\n\n1. Prime Factorisation Method\nFollowing are the steps for calculating HCF through prime factorisation method\nStep I. Resolve the given numbers into product of their prime factors.\nStep II. Find the product of all the prime factors (with least powers) common to all the numbers.",
+  "math_latex": [
+    "5 \\times 4 = 20"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p14_d1",
+      "bounding_box_norm": [
+        530,
+        160,
+        638,
+        400
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing Common Factors of 12 and 30. Left circle has unique factors of 12 (4, 12), right circle has unique factors of 30 (5, 10, 15, 30), and intersection contains common factors (1, 2, 3, 6)."
+    },
+    {
+      "diagram_id": "p14_d2",
+      "bounding_box_norm": [
+        373,
+        563,
+        455,
+        775
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Factor tree diagram for number 36. 36 splits into 6 and 6. Each 6 splits into 2 and 3, resulting in prime factors 2, 3, 2, 3."
+    },
+    {
+      "diagram_id": "p14_d3",
+      "bounding_box_norm": [
+        740,
+        160,
+        840,
+        390
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing Common Multiples of 2 and 5. Left circle has unique multiples of 2 (2, 4, 6), right circle has unique multiples of 5 (5, 15, 25), and intersection contains common multiples (10, 20, 30)."
+    }
+  ],
+  "items": []
+}

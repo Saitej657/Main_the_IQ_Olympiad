@@ -1,0 +1,282 @@
+{
+  "page_number": 38,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_38.png",
+  "page_type": "questions",
+  "raw_text": "Figure Series Completion\n21\n\n58. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n59.\n(a) (b) (c) (d)\n\n60.\n(a) (b) (c) (d)\n\n61.\n(a) (b) (c) (d)\n\n62.\n(a) (b) (c) (d)\n\n63.\n(a) (b) (c) (d)\n\n64.\n(a) (b) (c) (d)\n\n65.\n(a) (b) (c) (d)\n\n66.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p38_d58",
+      "bounding_box_norm": [
+        89,
+        107,
+        245,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "58",
+      "diagram_type": "grid",
+      "visual_description": "Question Figures show a sequence of 3x3 star patterns decreasing in number of stars: 9 stars, 7 stars, 5 stars, ?. Answer Figures show four options (a) 3 stars in top row, (b) 3 top stars and 1 middle star, (c) 6 stars, (d) 2 stars."
+    },
+    {
+      "diagram_id": "p38_d59",
+      "bounding_box_norm": [
+        178,
+        107,
+        248,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "59",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures show a line with an arrow rotating clockwise by 45 degrees: vertical pointing up, diagonal pointing up-right, horizontal pointing right, ?. Answer Figures show options (a) horizontal right, (b) vertical down, (c) diagonal down-right, (d) vertical up."
+    },
+    {
+      "diagram_id": "p38_d60",
+      "bounding_box_norm": [
+        260,
+        107,
+        342,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "60",
+      "diagram_type": "geometry",
+      "visual_description": "Question Figures show alternating upright and inverted triangles: upright, inverted, upright, ?. Answer Figures show options (a) inverted triangle, (b) right-pointing triangle, (c) upright triangle, (d) left-pointing triangle."
+    },
+    {
+      "diagram_id": "p38_d61",
+      "bounding_box_norm": [
+        348,
+        107,
+        424,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "61",
+      "diagram_type": "geometry",
+      "visual_description": "Question Figures show lines being added inside a square sequentially: one diagonal, diagonal + vertical, diagonal + vertical + opposite diagonal, ?. Answer Figures show options (a) single diagonal line, (b) single vertical line, (c) three lines, (d) asterisk/crossed lines inside a square."
+    },
+    {
+      "diagram_id": "p38_d62",
+      "bounding_box_norm": [
+        433,
+        107,
+        508,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "62",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures show circles containing 'x' symbols decreasing in count: 4 'x's, 3 'x's, 2 'x's, ?. Answer Figures show options (a) 1 'x' at center-left, (b) 1 'x' at top-center, (c) 2 'x's at top, (d) 2 'x's at bottom."
+    },
+    {
+      "diagram_id": "p38_d63",
+      "bounding_box_norm": [
+        516,
+        107,
+        594,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "63",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures show alternating normal and inverted letter patterns: 'A', inverted 'A', 'Y', ?. Answer Figures show options (a) inverted 'Y', (b) 'Y' rotated 90 degrees clockwise, (c) 'Y' rotated 90 degrees counter-clockwise, (d) curved vertical line."
+    },
+    {
+      "diagram_id": "p38_d64",
+      "bounding_box_norm": [
+        608,
+        107,
+        683,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "64",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures show numbers and their mirror images: '1', mirrored '1', '2', ?. Answer Figures show options (a) mirrored '2', (b) Devanagari '2', (c) standard '2', (d) alternative mirrored '2'."
+    },
+    {
+      "diagram_id": "p38_d65",
+      "bounding_box_norm": [
+        697,
+        107,
+        772,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "65",
+      "diagram_type": "grid",
+      "visual_description": "Question Figures show a 2x2 grid square with a single black quadrant rotating clockwise: top-left, top-right, bottom-right, ?. Answer Figures show options (a) bottom-left, (b) bottom-right, (c) top-left, (d) top-right."
+    },
+    {
+      "diagram_id": "p38_d66",
+      "bounding_box_norm": [
+        780,
+        107,
+        856,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "66",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures show stick figures with circular heads and legs alternating orientation: legs pointing down, legs pointing up, legs pointing down, ?. Answer Figures show options (a) legs pointing down, (b) legs pointing up, (c) legs pointing sideways, (d) hooked base."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "58",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "a": "Figure with 3 stars in top row",
+        "b": "Figure with 4 stars",
+        "c": "Figure with 6 stars",
+        "d": "Figure with 2 stars"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d58"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "59",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "a": "Horizontal line pointing right",
+        "b": "Vertical line pointing down",
+        "c": "Diagonal line pointing down-right",
+        "d": "Vertical line pointing up"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d59"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "60",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "a": "Inverted triangle",
+        "b": "Right-pointing triangle",
+        "c": "Upright triangle",
+        "d": "Left-pointing triangle"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d60"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "61",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "a": "Single diagonal line",
+        "b": "Single vertical line",
+        "c": "Three connected lines",
+        "d": "Asterisk / star pattern inside square"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d61"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "62",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "a": "Circle with 1 'x' on the left",
+        "b": "Circle with 1 'x' on top",
+        "c": "Circle with 2 'x's at top",
+        "d": "Circle with 2 'x's at bottom"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d62"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "63",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "a": "Inverted 'Y'",
+        "b": "'Y' rotated 90 degrees clockwise",
+        "c": "'Y' rotated 90 degrees counter-clockwise",
+        "d": "S-like vertical line"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d63"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "64",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "a": "Mirrored '2'",
+        "b": "Devanagari '2'",
+        "c": "Standard '2'",
+        "d": "Alternative mirrored '2'"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d64"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "65",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "a": "2x2 grid with bottom-left quadrant shaded",
+        "b": "2x2 grid with bottom-right quadrant shaded",
+        "c": "2x2 grid with top-left quadrant shaded",
+        "d": "2x2 grid with top-right quadrant shaded"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d65"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "66",
+      "section_or_subject": null,
+      "question_text": "Select the figure from the Answer Figures that completes the series established by the Question Figures.",
+      "options": {
+        "a": "Figure with legs pointing down",
+        "b": "Figure with legs pointing up",
+        "c": "Figure with horizontal base line",
+        "d": "Figure with hooked base"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d66"
+      ],
+      "math_latex": []
+    }
+  ]
+}

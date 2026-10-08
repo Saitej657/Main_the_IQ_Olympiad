@@ -1,0 +1,255 @@
+{
+  "page_number": 45,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_45.png",
+  "page_type": "mixed",
+  "raw_text": "Geometry /75\n\n(iii) Equilateral Triangle A triangle having all sides equal is known as equilateral triangle. In this triangle, each angle is always equal to 60°.\nAB = BC = CA\n\nTypes on the Basis of Angles\n(i) Acute-Angled Triangle A triangle in which each angle is less than 90°.\n∠A < 90°, ∠B < 90°, ∠C < 90°\n\n(ii) Right-Angled Triangle A triangle in which one of the angle is 90°.\n\n(iii) Obtuse-Angled Triangle A triangle in which one of the angle lie between 90° and 180°.\nIn △ABC, ∠B > 90°\n\nEx. 3 The angles of triangle are in the ratio 3 : 5 : 7. The triangle is\n(a) Right-angled triangle (b) Acute-angled triangle\n(c) Obtuse-angled triangle (d) None of these\nSol. (b) Let the angle measure (3x), (5x) and (7x).\nThen, 3x + 5x + 7x = 180°\n[:. Sum of angles of a triangle is 180°]\n⇒ 15x = 180° ⇒ x = 12°\n∴ These angles are 36°, 60° and 84°.\nHence, the triangle is acute-angled.\n\nEx. 4 In a triangle ABC, Angle A is twice of C and angle B is thrice of angle A. Find the largest angle.\n(a) 120° (b) 140°\n(c) 160° (d) 100°\nSol. (a) According to the question,\nLet angle C of triangle ABC is x. So, angle A of triangle ABC = 2x\nNow, angle B of triangle ABC = 2x × 3 = 6x\nAs we know the sum of all angles of triangle is 180°.\n∠A + ∠B + ∠C = 180°\n⇒ 2x + 6x + x = 180°\n⇒ 9x = 180°\n∴ x = 20°\nSo, largest angle = 6x = 6 × 20 = 120°\n\nQuadrilateral\nA quadrilateral is a shape made by joining four points that do not lie in one straight line. It has four sides, four corners, four angles and two diagonals.\n\nNote The sum of all angles of a quadrilateral is 360°.\n\nCircle\nA circle is a closed round shape where every point on it is the same distance from the centre.\nIn the given figure\n• Centre - Point 'O'\n• Radius - OP and OQ i.e., OP = OQ = r\n• Diameter - PQ\ni.e., PQ = OP + OQ = r + r = 2r\n∴ Diameter = 2 × radius\n\nImportant Terms Related to a Circle\n1. Arc A continuous part of the boundary of a circle is called an arc of the circle. In the figure, the darkened part AB is the arc.\n2. Sector A region in the interior of a circle is enclosed by an arc on one side and pair of radii on the other side is called sector. In figure, OAB is the sector.\n3. Chord A line segment joining any two points on the circumference of a circle is called its chord.\nIn the figure, AB is a chord.\nNote\n■ Diameter is the longest chord in a circle.\n■ A circle can have an infinite number of chords.\n■ An angle in a semi-circle is right angle i.e., 90°.\n\nEx. 5 In the figure, O is the centre of the circle. If AB = 8 cm, then the length of OP is\n(a) 6 cm (b) 4 cm\n(c) 3 cm (d) 5 cm\nSol. (b) From the figure, AB = 8 cm\nAB is the diameter of the circle and OP is the radius of the circle.\n∴ OP = AB / 2 [:. Radius = 1/2 × Diameter]\n= 8 / 2 = 4 cm",
+  "math_latex": [
+    "AB = BC = CA",
+    "\\angle A < 90^\\circ",
+    "\\angle B < 90^\\circ",
+    "\\angle C < 90^\\circ",
+    "\\Delta ABC",
+    "\\angle B > 90^\\circ",
+    "3x + 5x + 7x = 180^\\circ",
+    "180^\\circ",
+    "15x = 180^\\circ",
+    "x = 12^\\circ",
+    "36^\\circ",
+    "60^\\circ",
+    "84^\\circ",
+    "ABC = 2x",
+    "ABC = 2x \\times 3 = 6x",
+    "\\angle A + \\angle B + \\angle C = 180^\\circ",
+    "2x + 6x + x = 180^\\circ",
+    "9x = 180^\\circ",
+    "x = 20^\\circ",
+    "6x = 6 \\times 20 = 120^\\circ",
+    "OP = OQ = r",
+    "PQ = OP + OQ = r + r = 2r",
+    "\\text{Diameter} = 2 \\times \\text{radius}",
+    "AB = 8\\text{ cm}",
+    "OP = \\frac{AB}{2}",
+    "\\text{Radius} = \\frac{1}{2} \\times \\text{Diameter}",
+    "= \\frac{8}{2} = 4\\text{ cm}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p45_d1",
+      "bounding_box_norm": [
+        93,
+        396,
+        163,
+        506
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Equilateral triangle ABC with side labels AB, BC, CA equal and all three interior angles labeled as 60°."
+    },
+    {
+      "diagram_id": "p45_d2",
+      "bounding_box_norm": [
+        172,
+        423,
+        237,
+        505
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Acute-angled triangle ABC with all angles acute, labeled vertices A, B, C."
+    },
+    {
+      "diagram_id": "p45_d3",
+      "bounding_box_norm": [
+        242,
+        365,
+        303,
+        502
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Right-angled triangle ABC with right angle at vertex A."
+    },
+    {
+      "diagram_id": "p45_d4",
+      "bounding_box_norm": [
+        310,
+        362,
+        381,
+        502
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Obtuse-angled triangle ABC with obtuse angle at vertex B."
+    },
+    {
+      "diagram_id": "p45_d5",
+      "bounding_box_norm": [
+        99,
+        689,
+        171,
+        866
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Quadrilateral ABCD with annotations pointing to 'Angle', 'Vertex', 'Side', and 'Diagonal'."
+    },
+    {
+      "diagram_id": "p45_d6",
+      "bounding_box_norm": [
+        650,
+        338,
+        762,
+        497
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 4",
+      "diagram_type": "geometry",
+      "visual_description": "Triangle ABC with angle labels: angle A = 2x, angle B = 6x, angle C = x."
+    },
+    {
+      "diagram_id": "p45_d7",
+      "bounding_box_norm": [
+        272,
+        860,
+        367,
+        968
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Circle with center O, diameter PQ, radius r, and diameter label d."
+    },
+    {
+      "diagram_id": "p45_d8",
+      "bounding_box_norm": [
+        399,
+        862,
+        471,
+        963
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Circle with center O showing a highlighted arc segment AB along its circumference."
+    },
+    {
+      "diagram_id": "p45_d9",
+      "bounding_box_norm": [
+        526,
+        858,
+        597,
+        959
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Circle with center O showing sector OAB shaded."
+    },
+    {
+      "diagram_id": "p45_d10",
+      "bounding_box_norm": [
+        604,
+        843,
+        672,
+        963
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Circle with diameter passing through center O, forming an inscribed right triangle with a 90° angle at vertex B."
+    },
+    {
+      "diagram_id": "p45_d11",
+      "bounding_box_norm": [
+        692,
+        840,
+        768,
+        963
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 5",
+      "diagram_type": "geometry",
+      "visual_description": "Circle with center O, diameter AB, and radius OP perpendicular/extending to point P on the circle."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Geometry",
+      "question_text": "The angles of triangle are in the ratio $3 : 5 : 7$. The triangle is",
+      "options": {
+        "a": "Right-angled triangle",
+        "b": "Acute-angled triangle",
+        "c": "Obtuse-angled triangle",
+        "d": "None of these"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Let the angle measure $(3x)$, $(5x)$ and $(7x)$.\nThen, $3x + 5x + 7x = 180^\\circ$\n$[\\because \\text{Sum of angles of a triangle is } 180^\\circ]$\n$\\Rightarrow 15x = 180^\\circ \\Rightarrow x = 12^\\circ$\n$\\therefore$ These angles are $36^\\circ, 60^\\circ$ and $84^\\circ$.\nHence, the triangle is acute-angled.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3 : 5 : 7",
+        "3x + 5x + 7x = 180^\\circ",
+        "180^\\circ",
+        "15x = 180^\\circ",
+        "x = 12^\\circ",
+        "36^\\circ",
+        "60^\\circ",
+        "84^\\circ"
+      ]
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Geometry",
+      "question_text": "In a triangle ABC, Angle A is twice of C and angle B is thrice of angle A. Find the largest angle.",
+      "options": {
+        "a": "120°",
+        "b": "140°",
+        "c": "160°",
+        "d": "100°"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "According to the question,\nLet angle C of triangle ABC is $x$. So, angle A of triangle $ABC = 2x$\nNow, angle B of triangle $ABC = 2x \\times 3 = 6x$\nAs we know the sum of all angles of triangle is $180^\\circ$.\n$\\angle A + \\angle B + \\angle C = 180^\\circ$\n$\\Rightarrow 2x + 6x + x = 180^\\circ$\n$\\Rightarrow 9x = 180^\\circ$\n$\\therefore x = 20^\\circ$\nSo, largest angle $= 6x = 6 \\times 20 = 120^\\circ$",
+      "associated_diagram_ids": [
+        "p45_d6"
+      ],
+      "math_latex": [
+        "ABC = 2x",
+        "ABC = 2x \\times 3 = 6x",
+        "180^\\circ",
+        "\\angle A + \\angle B + \\angle C = 180^\\circ",
+        "2x + 6x + x = 180^\\circ",
+        "9x = 180^\\circ",
+        "x = 20^\\circ",
+        "6x = 6 \\times 20 = 120^\\circ"
+      ]
+    },
+    {
+      "item_number": "Ex. 5",
+      "section_or_subject": "Geometry",
+      "question_text": "In the figure, O is the centre of the circle. If $AB = 8\\text{ cm}$, then the length of OP is",
+      "options": {
+        "a": "6 cm",
+        "b": "4 cm",
+        "c": "3 cm",
+        "d": "5 cm"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "From the figure, $AB = 8\\text{ cm}$\nAB is the diameter of the circle and OP is the radius of the circle.\n$\\therefore OP = \\frac{AB}{2} \\quad [\\because \\text{Radius} = \\frac{1}{2} \\times \\text{Diameter}]$\n$= \\frac{8}{2} = 4\\text{ cm}$",
+      "associated_diagram_ids": [
+        "p45_d11"
+      ],
+      "math_latex": [
+        "AB = 8\\text{ cm}",
+        "OP = \\frac{AB}{2}",
+        "\\text{Radius} = \\frac{1}{2} \\times \\text{Diameter}",
+        "= \\frac{8}{2} = 4\\text{ cm}"
+      ]
+    }
+  ]
+}

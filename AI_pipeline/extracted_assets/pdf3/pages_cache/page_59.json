@@ -1,0 +1,327 @@
+{
+  "page_number": 59,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_59.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 104\n\n47. Find out the number of circles in the figure given below?\n(a) 18 (b) 19 (c) 16 (d) 20\n\n48. Find the total number of circles in the figure given below.\n(a) 10 (b) 11 (c) 12 (d) 13\n\n49. Find out the number of triangles in the given pattern.\n(a) 23 (b) 26 (c) 28 (d) 27\n\n50. Select the option that represents the number of triangles in the given figure.\n(a) 12 (b) 10 (c) 14 (d) 15\n\nRMS PYQs\n\n51. Identify the figures that completes the pattern.\nRMS 2024\n(a) (b) (c) (d)\n\n52. Choose the alternative that closely resembles the mirror image of the given combination. RMS 2024\nMALAYALAM\n(a) MALAYALAM (b) MAJAYAJAM\n(c) W∀Γ∀Λ∀Γ∀W (d) MAΓAYAΓAM\n\n53. Identify the figure that completes the pattern. RMS 2024\n(X)\n(a) (b) (c) (d)\n\n54. How many triangles are in the figure? RMS 2024\n(a) 5 (b) 7 (c) 10 (d) 12\n\nDirections (Q. Nos. 55-58) Find out the alternative figure which contains figure (X) as its part.\n\n55. Question Figure Answer Figures RMS 2022\n(X) (a) (b) (c) (d)\n\n56. Question Figure Answer Figures RMS 2022\n(X) (a) (b) (c) (d)\n\n57. Question Figure Answer Figures RMS 2022\n(X) (a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p59_d1",
+      "bounding_box_norm": [
+        110,
+        150,
+        190,
+        400
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "47",
+      "diagram_type": "geometry",
+      "visual_description": "Three interconnected larger circles placed horizontally, each filled with several smaller inner circles."
+    },
+    {
+      "diagram_id": "p59_d2",
+      "bounding_box_norm": [
+        235,
+        200,
+        330,
+        345
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "48",
+      "diagram_type": "geometry",
+      "visual_description": "A flower-like symmetric pattern composed of multiple overlapping circles."
+    },
+    {
+      "diagram_id": "p59_d3",
+      "bounding_box_norm": [
+        380,
+        215,
+        455,
+        335
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "49",
+      "diagram_type": "geometry",
+      "visual_description": "A large equilateral triangle subdivided into smaller triangles forming a 4-row triangular grid."
+    },
+    {
+      "diagram_id": "p59_d4",
+      "bounding_box_norm": [
+        518,
+        128,
+        560,
+        415
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "50",
+      "diagram_type": "geometry",
+      "visual_description": "A row of four adjacent square sections, each divided by diagonal lines into triangles."
+    },
+    {
+      "diagram_id": "p59_d5",
+      "bounding_box_norm": [
+        660,
+        85,
+        770,
+        338
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "51",
+      "diagram_type": "grid",
+      "visual_description": "A circle divided into four quadrants with striped patterns in three quadrants and a question mark '?' in the missing fourth quadrant, accompanied by 4 square options (a, b, c, d) with striped patterns."
+    },
+    {
+      "diagram_id": "p59_d6",
+      "bounding_box_norm": [
+        200,
+        550,
+        325,
+        815
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "53",
+      "diagram_type": "grid",
+      "visual_description": "A 2x2 grid (X) with a missing top-left quadrant containing '?', a black filled square in bottom-left, and dots in top-right and bottom-right. Four square options (a, b, c, d) show different quadrant shading/dots."
+    },
+    {
+      "diagram_id": "p59_d7",
+      "bounding_box_norm": [
+        365,
+        680,
+        435,
+        818
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "54",
+      "diagram_type": "geometry",
+      "visual_description": "A triangle divided into smaller sub-triangles by straight lines originating from the top vertex to the base."
+    },
+    {
+      "diagram_id": "p59_d8",
+      "bounding_box_norm": [
+        528,
+        555,
+        570,
+        945
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "55",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure (X) showing a specific geometric shape/hook, followed by four complex options (a), (b), (c), (d) to find the embedded figure."
+    },
+    {
+      "diagram_id": "p59_d9",
+      "bounding_box_norm": [
+        610,
+        555,
+        682,
+        945
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "56",
+      "diagram_type": "grid",
+      "visual_description": "Question figure (X) consisting of a square pattern with a missing quadrant '?', followed by four answer figures (a), (b), (c), (d) containing overlapping diagonal lines."
+    },
+    {
+      "diagram_id": "p59_d10",
+      "bounding_box_norm": [
+        725,
+        555,
+        792,
+        945
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "57",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure (X) displaying a swastika-like line pattern inside a square, followed by four answer option figures (a), (b), (c), (d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "47",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find out the number of circles in the figure given below?",
+      "options": {
+        "a": "18",
+        "b": "19",
+        "c": "16",
+        "d": "20"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p59_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the total number of circles in the figure given below.",
+      "options": {
+        "a": "10",
+        "b": "11",
+        "c": "12",
+        "d": "13"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p59_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find out the number of triangles in the given pattern.",
+      "options": {
+        "a": "23",
+        "b": "26",
+        "c": "28",
+        "d": "27"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p59_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Select the option that represents the number of triangles in the given figure.",
+      "options": {
+        "a": "12",
+        "b": "10",
+        "c": "14",
+        "d": "15"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p59_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Identify the figures that completes the pattern.",
+      "options": {
+        "a": "Pattern (a)",
+        "b": "Pattern (b)",
+        "c": "Pattern (c)",
+        "d": "Pattern (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p59_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Choose the alternative that closely resembles the mirror image of the given combination.\nMALAYALAM",
+      "options": {
+        "a": "MALAYALAM",
+        "b": "MAJAYAJAM",
+        "c": "W∀Γ∀Λ∀Γ∀W",
+        "d": "MAΓAYAΓAM"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Identify the figure that completes the pattern.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p59_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": "General Intelligence",
+      "question_text": "How many triangles are in the figure?",
+      "options": {
+        "a": "5",
+        "b": "7",
+        "c": "10",
+        "d": "12"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p59_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Directions (Q. Nos. 55-58) Find out the alternative figure which contains figure (X) as its part.\n\n55. Question Figure (X)",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p59_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "56",
+      "section_or_subject": "General Intelligence",
+      "question_text": "56. Question Figure (X)",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p59_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "57",
+      "section_or_subject": "General Intelligence",
+      "question_text": "57. Question Figure (X)",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p59_d10"
+      ],
+      "math_latex": []
+    }
+  ]
+}

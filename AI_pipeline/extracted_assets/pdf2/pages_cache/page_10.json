@@ -1,0 +1,372 @@
+{
+  "page_number": 10,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_10.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 40\n\n14. The average of 35, 39, 41, 46, 27 and x is 38. What is the value of x?\n(a) 44 (b) 40 (c) 38 (d) 42\n\n15. The average of 7.5, 3.2, 11.3, 20.5 and x is 10. Find the value of x.\n(a) 5.5 (b) 4 (c) 6.5 (d) 7.5\n\n16. 30 pens and 75 pencils were purchased for ₹ 510. If the average price of a pencil was ₹ 2, find the average price of a pen.\n(a) ₹ 15 (b) ₹ 12 (c) ₹ 16 (d) ₹ 18\n\n17. If the average of two numbers is 26 and one of them is 12, then find the other number.\n(a) 52 (b) 20 (c) 14 (d) 40\n\n18. The average of 5 quantities is 6. The average of three of them is 4. What is the average of remaining two quantities?\n(a) 7 (b) 11 (c) 9 (d) 8\n\n19. The average of eleven results is 50. If the average of the first six results is 49 and that of the last six is 52, the sixth result is\n(a) 48 (b) 50 (c) 52 (d) 56\n\n20. In a class of 39 students, there are 26 girls. The average weight of these girls is 42 kg and average weight of the full class is 48 kg. What is the average weight of the boys of the class?\n(a) 54 kg (b) 66 kg (c) 60 kg (d) 62 kg\n\n21. Present age of Ravi, Sumit, Rohan, and Krishna are 27, 33, 39 and 21, respectively. Find the average age of all of them after 5 yr.\n(a) 32 yr (b) 35 yr (c) 38 yr (d) 42 yr\n\n22. The average temperature of the first 4 days of a week was 37° C and that of the last 4 days of the week was 41°C. If the average temperature of the whole week was 39° C, then temperature of the fourth day was\n(a) 38°C (b) 38.5°C (c) 39°C (d) 40°C\n\n23. In a test match, average of five players are 84 runs. If runs scored by four players are 122, 62, 79 and 24 respectively, then find out the runs scored by fifth player.\n(a) 135 (b) 133 (c) 140 (d) 125\n\n24. The average of runs of a cricket player of 10 innings was 32. How many runs must he make in his next innings, so as to increase his average of runs by 4?\n(a) 76 (b) 70 (c) 4 (d) 2\n\nRMS PYQs\n\n25. The average of the two numbers is ab. If one number is a, then the other number is RMS 2024\n(a) 2ab - a (b) a(b - 1) (c) ab (d) b\n\n26. Age of Ajay, Amit and Satish are 10, 12 and 14 years, respectively. Find the average age. RMS 2023\n(a) 10 (b) 12 (c) 11 (d) 13\n\n27. The average of 4 numbers is 16 and the average of another 4 numbers is 20. Find the average of the 8 numbers taken together. RMS 2023\n(a) 16 (b) 17 (c) 18 (d) 19\n\n28. The average of 7 consecutive numbers is 20. The largest of these is RMS 2022\n(a) 24 (b) 23 (c) 22 (d) 20\n\n29. The average age of three sisters is 15. If the ages of two sisters are 12 yr and 15 yr respectively, the age of the third sister will be RMS 2021\n(a) 21 yr (b) 17 yr (c) 18 yr (d) 16 yr\n\n30. The average of first five prime numbers is RMS 2021, 2018\n(a) 3.6 (b) 7.8 (c) 5.6 (d) 8.7\n\n31. The rainfall recorded in a city in four months is 2.8 cm, 5.8 cm, 12.5 cm and 4.4 cm, respectively. Find the average rainfall? RMS 2019\n(a) 6.275 cm (b) 6.375 cm (c) 6.385 cm (d) 6.475 cm\n\n32. The weight of 4 boys in a class is 47.2 kg, 39.4 kg, 40.8 kg and 45.2 kg. Then, their average weight is? RMS 2019\n(a) 41.5 kg (b) 42.25 kg (c) 431.5 kg (d) 43.15 kg\n\n33. A batsman has a certain average runs for 11 innings. In the 12th inning he made a score of 90 runs and there by decrease his average by 5. His average after 12 th inning is RMS 2018\n(a) 127 (b) 150 (c) 145 (d) 217\n\n34. The average temperature of first 3 days is 27° and of the next 3 days is 29°. If the average of the whole week is 28.5°C, the temperature of the last day is RMS 2018\n(a) 31.5° (b) 10.5° (c) 21° (d) 42°\n\n35. The average of first five multiples of 3 is RMS 2018\n(a) 3 (b) 9 (c) 12 (d) 15",
+  "math_latex": [
+    "x",
+    "₹ 510",
+    "₹ 2",
+    "37^{\\circ}\\text{C}",
+    "41^{\\circ}\\text{C}",
+    "39^{\\circ}\\text{C}",
+    "ab",
+    "a",
+    "2ab - a",
+    "a(b - 1)",
+    "27^{\\circ}",
+    "29^{\\circ}",
+    "28.5^{\\circ}\\text{C}"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "14",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of 35, 39, 41, 46, 27 and $x$ is 38. What is the value of $x$?",
+      "options": {
+        "A": "44",
+        "B": "40",
+        "C": "38",
+        "D": "42"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x"
+      ]
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of 7.5, 3.2, 11.3, 20.5 and $x$ is 10. Find the value of $x$.",
+      "options": {
+        "A": "5.5",
+        "B": "4",
+        "C": "6.5",
+        "D": "7.5"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x"
+      ]
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Mathematics",
+      "question_text": "30 pens and 75 pencils were purchased for ₹ 510. If the average price of a pencil was ₹ 2, find the average price of a pen.",
+      "options": {
+        "A": "₹ 15",
+        "B": "₹ 12",
+        "C": "₹ 16",
+        "D": "₹ 18"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Mathematics",
+      "question_text": "If the average of two numbers is 26 and one of them is 12, then find the other number.",
+      "options": {
+        "A": "52",
+        "B": "20",
+        "C": "14",
+        "D": "40"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of 5 quantities is 6. The average of three of them is 4. What is the average of remaining two quantities?",
+      "options": {
+        "A": "7",
+        "B": "11",
+        "C": "9",
+        "D": "8"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of eleven results is 50. If the average of the first six results is 49 and that of the last six is 52, the sixth result is",
+      "options": {
+        "A": "48",
+        "B": "50",
+        "C": "52",
+        "D": "56"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mathematics",
+      "question_text": "In a class of 39 students, there are 26 girls. The average weight of these girls is 42 kg and average weight of the full class is 48 kg. What is the average weight of the boys of the class?",
+      "options": {
+        "A": "54 kg",
+        "B": "66 kg",
+        "C": "60 kg",
+        "D": "62 kg"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mathematics",
+      "question_text": "Present age of Ravi, Sumit, Rohan, and Krishna are 27, 33, 39 and 21, respectively. Find the average age of all of them after 5 yr.",
+      "options": {
+        "A": "32 yr",
+        "B": "35 yr",
+        "C": "38 yr",
+        "D": "42 yr"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average temperature of the first 4 days of a week was $37^{\\circ}\\text{C}$ and that of the last 4 days of the week was $41^{\\circ}\\text{C}$. If the average temperature of the whole week was $39^{\\circ}\\text{C}$, then temperature of the fourth day was",
+      "options": {
+        "A": "38°C",
+        "B": "38.5°C",
+        "C": "39°C",
+        "D": "40°C"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "37^{\\circ}\\text{C}",
+        "41^{\\circ}\\text{C}",
+        "39^{\\circ}\\text{C}"
+      ]
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mathematics",
+      "question_text": "In a test match, average of five players are 84 runs. If runs scored by four players are 122, 62, 79 and 24 respectively, then find out the runs scored by fifth player.",
+      "options": {
+        "A": "135",
+        "B": "133",
+        "C": "140",
+        "D": "125"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of runs of a cricket player of 10 innings was 32. How many runs must he make in his next innings, so as to increase his average of runs by 4?",
+      "options": {
+        "A": "76",
+        "B": "70",
+        "C": "4",
+        "D": "2"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of the two numbers is $ab$. If one number is $a$, then the other number is [RMS 2024]",
+      "options": {
+        "A": "2ab - a",
+        "B": "a(b - 1)",
+        "C": "ab",
+        "D": "b"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "ab",
+        "a",
+        "2ab - a",
+        "a(b - 1)"
+      ]
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "Age of Ajay, Amit and Satish are 10, 12 and 14 years, respectively. Find the average age. [RMS 2023]",
+      "options": {
+        "A": "10",
+        "B": "12",
+        "C": "11",
+        "D": "13"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of 4 numbers is 16 and the average of another 4 numbers is 20. Find the average of the 8 numbers taken together. [RMS 2023]",
+      "options": {
+        "A": "16",
+        "B": "17",
+        "C": "18",
+        "D": "19"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of 7 consecutive numbers is 20. The largest of these is [RMS 2022]",
+      "options": {
+        "A": "24",
+        "B": "23",
+        "C": "22",
+        "D": "20"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average age of three sisters is 15. If the ages of two sisters are 12 yr and 15 yr respectively, the age of the third sister will be [RMS 2021]",
+      "options": {
+        "A": "21 yr",
+        "B": "17 yr",
+        "C": "18 yr",
+        "D": "16 yr"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of first five prime numbers is [RMS 2021, 2018]",
+      "options": {
+        "A": "3.6",
+        "B": "7.8",
+        "C": "5.6",
+        "D": "8.7"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "The rainfall recorded in a city in four months is 2.8 cm, 5.8 cm, 12.5 cm and 4.4 cm, respectively. Find the average rainfall? [RMS 2019]",
+      "options": {
+        "A": "6.275 cm",
+        "B": "6.375 cm",
+        "C": "6.385 cm",
+        "D": "6.475 cm"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "The weight of 4 boys in a class is 47.2 kg, 39.4 kg, 40.8 kg and 45.2 kg. Then, their average weight is? [RMS 2019]",
+      "options": {
+        "A": "41.5 kg",
+        "B": "42.25 kg",
+        "C": "431.5 kg",
+        "D": "43.15 kg"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "A batsman has a certain average runs for 11 innings. In the 12th inning he made a score of 90 runs and there by decrease his average by 5. His average after 12 th inning is [RMS 2018]",
+      "options": {
+        "A": "127",
+        "B": "150",
+        "C": "145",
+        "D": "217"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average temperature of first 3 days is $27^{\\circ}$ and of the next 3 days is $29^{\\circ}$. If the average of the whole week is $28.5^{\\circ}\\text{C}$, the temperature of the last day is [RMS 2018]",
+      "options": {
+        "A": "31.5°",
+        "B": "10.5°",
+        "C": "21°",
+        "D": "42°"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "27^{\\circ}",
+        "29^{\\circ}",
+        "28.5^{\\circ}\\text{C}"
+      ]
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mathematics",
+      "question_text": "The average of first five multiples of 3 is [RMS 2018]",
+      "options": {
+        "A": "3",
+        "B": "9",
+        "C": "12",
+        "D": "15"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

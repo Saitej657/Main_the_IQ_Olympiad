@@ -1,0 +1,99 @@
+{
+  "page_number": 28,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_28.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 14 Data Analysis\n\nJNV Syllabus | Data | Pictograph | Bar Graph | Histogram | Table\n\nData\nA collection of numbers (values) gathered to give some information is called data. Data is a collection of numbers or facts that can be used to learn about something.\n\nPictograph\nPictograph is the way of representing data using image/picture of objects. Each picture (image) stands for a certain number of objects. It helps us to answer the questions on the data at a glance.\ne.g., Rajesh was asked to find the number of students playing different games in the school. The information collected by him is as follows\nFootball 40, Cricket 30, Basketball 20, Badminton 10\nRepresent the given information with a pictograph.\nGiven, information by Rajesh\nFootball → 40,\nCricket → 30,\nBasketball → 20,\nBadminton → 10\nThe given data can be represented by a pictograph as shown below :\n\n(😃) = 10 students\n\nFootball: 😃 😃 😃 😃\nCricket: 😃 😃 😃\nBasketball: 😃 😃\nBadminton: 😃\n\nDirection (Example 1) Read the given information carefully and answer the question given below.\n\nMonths | Sold Apples\nMarch | 🎡 🎡 🎡 🎡 🎡\nApril | 🎡 🎡 🎡 🎡 🎡\nMay | 🎡 🎡 🎡 🎡\nJune | 🎡 🎡 🎡 🎡\nJuly | 🎡 🎡 🎡 🎡 🎡 🎡 🎡\n\n[Here, 🎡 = 6 dozen]\n\nEx. 1 What is the number of sold apples during all the given months?\n(a) 1800\n(b) 1500\n(c) 1680\n(d) 1750\n\nSol. (a) ∵ 1 dozen = 12\n∴ 🎡 = 6 dozen = 6 × 12\nNumber of sold apples in March = 6 × 12 × 5 = 360 apples\nNumber of sold apples in April = 6 × 12 × 5 = 360 apples\nNumber of sold apples in May = 6 × 12 × 4 = 288 apples\nNumber of sold apples in June = 6 × 12 × 4 = 288 apples\nNumber of sold apples in July = 6 × 12 × 7 = 504 apples\nHence, number of sold apples in all the given months = 360 + 360 + 288 + 288 + 504 = 1800",
+  "math_latex": [
+    "1 \\text{ dozen} = 12",
+    "= 6 \\text{ dozen} = 6 \\times 12",
+    "6 \\times 12 \\times 5 = 360 \\text{ apples}",
+    "6 \\times 12 \\times 4 = 288 \\text{ apples}",
+    "6 \\times 12 \\times 7 = 504 \\text{ apples}",
+    "360 + 360 + 288 + 288 + 504 = 1800"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Sport",
+        "Pictograph Representation"
+      ],
+      "rows": [
+        [
+          "Football",
+          "😃 😃 😃 😃"
+        ],
+        [
+          "Cricket",
+          "😃 😃 😃"
+        ],
+        [
+          "Basketball",
+          "😃 😃"
+        ],
+        [
+          "Badminton",
+          "😃"
+        ]
+      ],
+      "markdown": "| Sport | Pictograph Representation |\n|---|---|\n| Football | 😃 😃 😃 😃 |\n| Cricket | 😃 😃 😃 |\n| Basketball | 😃 😃 |\n| Badminton | 😃 |",
+      "caption": "Pictograph representing students playing different games [Legend: 😃 = 10 students]"
+    },
+    {
+      "table_id": "table_2",
+      "headers": [
+        "Months",
+        "Sold Apples"
+      ],
+      "rows": [
+        [
+          "March",
+          "🎡 🎡 🎡 🎡 🎡"
+        ],
+        [
+          "April",
+          "🎡 🎡 🎡 🎡 🎡"
+        ],
+        [
+          "May",
+          "🎡 🎡 🎡 🎡"
+        ],
+        [
+          "June",
+          "🎡 🎡 🎡 🎡"
+        ],
+        [
+          "July",
+          "🎡 🎡 🎡 🎡 🎡 🎡 🎡"
+        ]
+      ],
+      "markdown": "| Months | Sold Apples |\n|---|---|\n| March | 🎡 🎡 🎡 🎡 🎡 |\n| April | 🎡 🎡 🎡 🎡 🎡 |\n| May | 🎡 🎡 🎡 🎡 |\n| June | 🎡 🎡 🎡 🎡 |\n| July | 🎡 🎡 🎡 🎡 🎡 🎡 🎡 |",
+      "caption": "Apples sold by month [Legend: 🎡 = 6 dozen]"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Data Analysis",
+      "question_text": "What is the number of sold apples during all the given months?",
+      "options": {
+        "a": "1800",
+        "b": "1500",
+        "c": "1680",
+        "d": "1750"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (a) ∵ 1 dozen = 12\n∴ 🎡 = 6 dozen = 6 × 12\nNumber of sold apples in March = 6 × 12 × 5 = 360 apples\nNumber of sold apples in April = 6 × 12 × 5 = 360 apples\nNumber of sold apples in May = 6 × 12 × 4 = 288 apples\nNumber of sold apples in June = 6 × 12 × 4 = 288 apples\nNumber of sold apples in July = 6 × 12 × 7 = 504 apples\nHence, number of sold apples in all the given months = 360 + 360 + 288 + 288 + 504 = 1800",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 \\text{ dozen} = 12",
+        "6 \\text{ dozen} = 6 \\times 12",
+        "6 \\times 12 \\times 5 = 360 \\text{ apples}",
+        "6 \\times 12 \\times 4 = 288 \\text{ apples}",
+        "6 \\times 12 \\times 7 = 504 \\text{ apples}",
+        "360 + 360 + 288 + 288 + 504 = 1800"
+      ]
+    }
+  ]
+}

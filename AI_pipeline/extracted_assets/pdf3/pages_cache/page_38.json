@@ -1,0 +1,359 @@
+{
+  "page_number": 38,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_38.png",
+  "page_type": "questions",
+  "raw_text": "Logical Venn Diagrams / 83\n\n5. Computer, Bicycles, Forest\n(a) OOO\n(b) OO\n(c) OO\n(d) O\n\n6. Mobile phones, Electronic devices, Laptops\n(a) OO\n(b) OO\n(c) OO\n(d) OO\n\n7. Tree, Branches, Root\n(a)\n(b)\n(c)\n(d)\n\n8. Lion, Fox and Carnivorous\n(a)\n(b)\n(c)\n(d)\n\n9. Politicians, Poets, Women\n(a)\n(b)\n(c)\n(d)\n\n10. Cement, Bricks, Building material.\n(a)\n(b)\n(c)\n(d)\n\n11. Zebra, Grass eating animals, Lions\n(a)\n(b)\n(c)\n(d)\n\n12. Males, Fathers, Advocates\n(a)\n(b)\n(c)\n(d)\n\nDirections (Q. Nos. 13 and 14) Study the figure given below carefully and answer the questions that follow.\n\nLiterate -> A\nDoctor -> B, G, E, D\nMales -> C, E, D\n\n13. Which parts shows literate males, who are doctors?\n(a) G\n(b) E\n(c) D\n(d) F\n\n14. Which part shows males, who are neither doctor nor literate?\n(a) A\n(b) B\n(c) C\n(d) D\n\n15. Study the given diagram carefully and answer the questions. The numbers in different sections indicate the number of persons.\nGirls MBA\n97 29 79\n18\n33 41\n63\nUSA\nHow many girls have MBA degrees?\n(a) 18\n(b) 47\n(c) 29\n(d) 51\n\n16. In the given diagram, the circle stands for 'Farmers' the rectangle stands for 'rural' and the triangle stands for 'rich'.\nRich Farmers\n16 14 4 6 22 9\n12\n11 17 Rural\nHow many rural people are either farmers or rich but not both?\n(a) 28\n(b) 36\n(c) 25\n(d) 47",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p38_d1",
+      "bounding_box_norm": [
+        110,
+        70,
+        210,
+        370
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Four Venn diagram choices: (a) three disjoint circles, (b) two overlapping circles and one separate, (c) two overlapping circles, (d) two concentric circles."
+    },
+    {
+      "diagram_id": "p38_d2",
+      "bounding_box_norm": [
+        230,
+        70,
+        330,
+        370
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Four Venn diagram choices: (a) two overlapping circles inside a large circle, (b) two disjoint circles inside a large circle, (c) three disjoint circles, (d) two disjoint circles."
+    },
+    {
+      "diagram_id": "p38_d3",
+      "bounding_box_norm": [
+        360,
+        70,
+        440,
+        400
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Four box options with Venn diagrams: (a) a large circle containing two separate smaller circles, (b) two separate circles, (c) three mutually overlapping circles, (d) two overlapping circles."
+    },
+    {
+      "diagram_id": "p38_d4",
+      "bounding_box_norm": [
+        465,
+        70,
+        540,
+        410
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Four box options: (a) three separate circles, (b) two separate circles inside a larger outer circle, (c) two separate circles, (d) three overlapping circles."
+    },
+    {
+      "diagram_id": "p38_d5",
+      "bounding_box_norm": [
+        560,
+        70,
+        635,
+        400
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Four box options: (a) three mutually overlapping circles, (b) three separate circles, (c) two separate circles inside a large circle, (d) three connected/overlapping circles."
+    },
+    {
+      "diagram_id": "p38_d6",
+      "bounding_box_norm": [
+        670,
+        70,
+        750,
+        400
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Four box options: (a) three overlapping circles, (b) two concentric circles, (c) two separate circles inside a large circle, (d) two separate circles inside a large circle."
+    },
+    {
+      "diagram_id": "p38_d7",
+      "bounding_box_norm": [
+        780,
+        70,
+        865,
+        360
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Four options: (a) a circle inside another with a separate circle outside, (b) two overlapping circles, (c) three overlapping circles, (d) three separate circles."
+    },
+    {
+      "diagram_id": "p38_d8",
+      "bounding_box_norm": [
+        105,
+        540,
+        190,
+        860
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Four options: (a) two overlapping circles, (b) one circle inside another with a third separate circle, (c) three separate circles, (d) two concentric circles intersected by a third circle."
+    },
+    {
+      "diagram_id": "p38_d9",
+      "bounding_box_norm": [
+        240,
+        600,
+        350,
+        840
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram with three shapes: Circle (Literate) labeled with region A, Triangle (Doctor) labeled with B, G, E, D, and Rectangle (Males) labeled with C, E, D."
+    },
+    {
+      "diagram_id": "p38_d10",
+      "bounding_box_norm": [
+        490,
+        670,
+        615,
+        810
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Three overlapping circles representing Girls, MBA, and USA. Values in distinct regions: Girls only = 97, MBA only = 79, USA only = 63, Girls & MBA = 29, Girls & USA = 33, MBA & USA = 41, All three = 18."
+    },
+    {
+      "diagram_id": "p38_d11",
+      "bounding_box_norm": [
+        710,
+        620,
+        810,
+        870
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram with Triangle (Rich), Circle (Farmers), and Rectangle (Rural). Regions contain values: 16 (Rich only), 14 (Rich & Rural), 4 (Rich, Farmers & Rural), 6 (Farmers only), 22 (Farmers & Rural), 9 (Rural only)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "Computer, Bicycles, Forest",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "Mobile phones, Electronic devices, Laptops",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "Tree, Branches, Root",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "Lion, Fox and Carnivorous",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "Politicians, Poets, Women",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "Cement, Bricks, Building material.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "Zebra, Grass eating animals, Lions",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "Males, Fathers, Advocates",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "Directions (Q. Nos. 13 and 14) Study the figure given below carefully and answer the questions that follow.\n\nWhich parts shows literate males, who are doctors?",
+      "options": {
+        "(a)": "G",
+        "(b)": "E",
+        "(c)": "D",
+        "(d)": "F"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "Which part shows males, who are neither doctor nor literate?",
+      "options": {
+        "(a)": "A",
+        "(b)": "B",
+        "(c)": "C",
+        "(d)": "D"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "Study the given diagram carefully and answer the questions. The numbers in different sections indicate the number of persons.\nHow many girls have MBA degrees?",
+      "options": {
+        "(a)": "18",
+        "(b)": "47",
+        "(c)": "29",
+        "(d)": "51"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "In the given diagram, the circle stands for 'Farmers' the rectangle stands for 'rural' and the triangle stands for 'rich'.\nHow many rural people are either farmers or rich but not both?",
+      "options": {
+        "(a)": "28",
+        "(b)": "36",
+        "(c)": "25",
+        "(d)": "47"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p38_d11"
+      ],
+      "math_latex": []
+    }
+  ]
+}

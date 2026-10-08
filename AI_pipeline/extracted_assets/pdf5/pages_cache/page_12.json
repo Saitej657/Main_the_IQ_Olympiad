@@ -1,0 +1,310 @@
+{
+  "page_number": 12,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_12.png",
+  "page_type": "solutions",
+  "raw_text": "14 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n39. (b) Given question figure is embedded in option figure (b).\n40. (c) Given question figure is embedded in option figure (c).\n41. (b) Percentage of school result in 2020 = 50%\nPercentage of school result in 2022 = 90%\n∴ Required percentage increase = 90% - 50% = 40%\n\n42. (c) Let the angle be x°.\nComplement of the angle = 90° - x\nAccording to the question\nx = 90° - x + 20°\n⇒ 2x = 110° ⇒ x = 55°\n∴ Measure of the angle is 55°.\n\n43. (b) Length of train = 600 m\nLength of platform = 1400 m\nTotal distance = 600 + 1400 = 2000 m\nSpeed of train = 60 km/h = 60 × 5/18 = 50/3 m/sec\n∴ Time taken by train to pass through the platform\n= 2000 / (50/3) = (2000 × 3)/50 = 120 sec = 2 min\n\n44. (b) Sum of five numbers = 255\nSum of first three numbers = 126\nSum of last three numbers = 177\nTotal sum of (first + last) three numbers\n= 126 + 177 = 303\n∴ Required third number = 303 - 255 = 48\n\n45. (c) Selling price of watch = ₹ 1440\nLoss on watch = ₹ 160\nSo, cost price of watch = S.P. + Loss = 1440 + 160 = ₹ 1600\nNow, there is gain of 240.\nSo, new selling price = 1600 + 240 = ₹ 1840\n\n46. (d) Original salary of worker = ₹ 4000\nFirst increment in his salary = 4000 × 1/20 = ₹ 200\nTotal salary after increment = 4000 + 200 = ₹ 4200\nNow, his salary is decreased = 4200 × 1/20 = ₹ 210\nTotal salary after decrement = ₹ (4200 - 210) = ₹ 3990\n∴ Required change in his salary = 4000 - 3990 = ₹ 10 decrease\n\n47. (b) Let the number be x.\nAccording to the question\nx × 3/4 × 1/5 = 60\n⇒ x = (60 × 4 × 5)/3\n∴ x = 400\n\n48. (d) 15/240 = 0.0625\n\n49. (b) Total weight of seven equal packets = 5 kg 628 g\n= (5000 + 628) g = 5628 g\n∴ Weight of 1 packet = 5628/7 = 804 g\n\n50. (d) Let the two numbers be x and y.\nSum of numbers (x + y) = 45 ...(i)\nAccording to the question\nx - y = 1/9 × 45\nx - y = 5 ...(ii)\nOn adding Eqs. (i) and (ii),\n2x = 50\nx = 25\nand put the value of x in Eq. (i)\n25 + y = 45\ny = 45 - 25 = 20\nSo, lowest common multiple of 20 and 25 = 2 × 2 × 5 × 5 = 100\n\n51. (b) Let the two digit number is 10x + y.\nSum of digits → (x + y) = 14 ...(i)\nDifference of digits → (x - y) = 2 ...(ii)\nOn adding Eqs. (i) and (ii),\n2x = 16\nx = 8\nPut the value of x in Eq. (ii),\n8 + y = 14\ny = 6\nSo, product of two digits = 8 × 6 = 48\n\n52. (d) (1 + 1/2)(1 + 1/3)(1 + 1/4)(1 + 1/5)...(1 + 1/150)\n= 3/2 × 4/3 × 5/4 × 6/5 × ... × 151/150\n= 151/2 = 75 1/2\n\n53. (b) 25 mL of milk in litres\n= 25/1000 = 0.025 L [∵ 1 mL = 1/1000 L]\n\n54. (b) 100 - {(7 of 8 + 4) + 5}\nBy using BODMAS, ⇒ 100 - {(7 × 8 + 4) + 5}\n⇒ 100 - {60 + 5} = 100 - 12 = 88\n\n55. (d) Numbers having more than two factors are called composite numbers.",
+  "math_latex": [
+    "90\\% - 50\\% = 40\\%",
+    "x^\\circ",
+    "90^\\circ - x",
+    "x = 90^\\circ - x + 20^\\circ",
+    "2x = 110^\\circ \\Rightarrow x = 55^\\circ",
+    "60\\text{ km/h} = 60 \\times \\frac{5}{18} = \\frac{50}{3}\\text{ m/sec}",
+    "\\frac{2000}{\\frac{50}{3}} = \\frac{2000 \\times 3}{50} = 120\\text{ sec} = 2\\text{ min}",
+    "126 + 177 = 303",
+    "303 - 255 = 48",
+    "4000 \\times \\frac{1}{20} = 200",
+    "4200 \\times \\frac{1}{20} = 210",
+    "4200 - 210 = 3990",
+    "4000 - 3990 = 10",
+    "x \\times \\frac{3}{4} \\times \\frac{1}{5} = 60",
+    "x = \\frac{60 \\times 4 \\times 5}{3}",
+    "x = 400",
+    "\\frac{15}{240} = 0.0625",
+    "\\frac{5628}{7} = 804",
+    "x + y = 45",
+    "x - y = \\frac{1}{9} \\times 45",
+    "x - y = 5",
+    "2x = 50",
+    "x = 25",
+    "25 + y = 45",
+    "y = 45 - 25 = 20",
+    "2 \\times 2 \\times 5 \\times 5 = 100",
+    "10x + y",
+    "x + y = 14",
+    "x - y = 2",
+    "2x = 16",
+    "x = 8",
+    "8 + y = 14",
+    "y = 6",
+    "8 \\times 6 = 48",
+    "\\left(1 + \\frac{1}{2}\\right)\\left(1 + \\frac{1}{3}\\right)\\left(1 + \\frac{1}{4}\\right)\\left(1 + \\frac{1}{5}\\right)\\dots\\left(1 + \\frac{1}{150}\\right)",
+    "\\frac{3}{2} \\times \\frac{4}{3} \\times \\frac{5}{4} \\times \\frac{6}{5} \\times \\dots \\times \\frac{151}{150}",
+    "\\frac{151}{2} = 75\\frac{1}{2}",
+    "\\frac{25}{1000} = 0.025\\text{ L}",
+    "1\\text{ mL} = \\frac{1}{1000}\\text{ L}",
+    "100 - \\{(7 \\text{ of } 8 + 4) + 5\\}",
+    "100 - \\{(7 \\times 8 + 4) + 5\\}",
+    "100 - \\{60 + 5\\} = 100 - 12 = 88"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p12_d1",
+      "bounding_box_norm": [
+        95,
+        258,
+        145,
+        326
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "grid",
+      "visual_description": "A square divided into four quadrants with diagonal lines intersecting inside, representing option figure (b)."
+    },
+    {
+      "diagram_id": "p12_d2",
+      "bounding_box_norm": [
+        168,
+        258,
+        216,
+        326
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "40",
+      "diagram_type": "grid",
+      "visual_description": "A square figure with embedded line segments and geometric shapes representing option figure (c)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "39",
+      "section_or_subject": "Mathematics",
+      "question_text": "Given question figure is embedded in option figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Given question figure is embedded in option figure (b).",
+      "associated_diagram_ids": [
+        "p12_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Mathematics",
+      "question_text": "Given question figure is embedded in option figure (c).",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Given question figure is embedded in option figure (c).",
+      "associated_diagram_ids": [
+        "p12_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Mathematics",
+      "question_text": "Percentage of school result in 2020 = 50%\nPercentage of school result in 2022 = 90%\nFind the required percentage increase.",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Percentage of school result in 2020 = 50%\nPercentage of school result in 2022 = 90%\n∴ Required percentage increase = 90% - 50% = 40%",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "90\\% - 50\\% = 40\\%"
+      ]
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Mathematics",
+      "question_text": "Let the angle be x°. Complement of the angle = 90° - x. According to the question x = 90° - x + 20°.",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Let the angle be x°.\nComplement of the angle = 90° - x\nAccording to the question\nx = 90° - x + 20°\n⇒ 2x = 110° ⇒ x = 55°\n∴ Measure of the angle is 55°.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x^\\circ",
+        "90^\\circ - x",
+        "x = 90^\\circ - x + 20^\\circ",
+        "2x = 110^\\circ \\Rightarrow x = 55^\\circ"
+      ]
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Mathematics",
+      "question_text": "Length of train = 600 m, Length of platform = 1400 m, Speed of train = 60 km/h. Find time taken by train to pass through the platform.",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Length of train = 600 m\nLength of platform = 1400 m\nTotal distance = 600 + 1400 = 2000 m\nSpeed of train = 60 km/h = 60 × 5/18 = 50/3 m/sec\n∴ Time taken by train to pass through the platform\n= 2000 / (50/3) = (2000 × 3)/50 = 120 sec = 2 min",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "60\\text{ km/h} = 60 \\times \\frac{5}{18} = \\frac{50}{3}\\text{ m/sec}",
+        "\\frac{2000}{\\frac{50}{3}} = \\frac{2000 \\times 3}{50} = 120\\text{ sec} = 2\\text{ min}"
+      ]
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Mathematics",
+      "question_text": "Sum of five numbers = 255. Sum of first three numbers = 126. Sum of last three numbers = 177. Find the third number.",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Sum of five numbers = 255\nSum of first three numbers = 126\nSum of last three numbers = 177\nTotal sum of (first + last) three numbers\n= 126 + 177 = 303\n∴ Required third number = 303 - 255 = 48",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "126 + 177 = 303",
+        "303 - 255 = 48"
+      ]
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Mathematics",
+      "question_text": "Selling price of watch = ₹ 1440, Loss = ₹ 160. If gain is ₹ 240, find new selling price.",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Selling price of watch = ₹ 1440\nLoss on watch = ₹ 160\nSo, cost price of watch = S.P. + Loss = 1440 + 160 = ₹ 1600\nNow, there is gain of 240.\nSo, new selling price = 1600 + 240 = ₹ 1840",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Mathematics",
+      "question_text": "Original salary of worker = ₹ 4000. First increment is 1/20, then decreased by 1/20. Find required change in salary.",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Original salary of worker = ₹ 4000\nFirst increment in his salary = 4000 × 1/20 = ₹ 200\nTotal salary after increment = 4000 + 200 = ₹ 4200\nNow, his salary is decreased = 4200 × 1/20 = ₹ 210\nTotal salary after decrement = ₹ (4200 - 210) = ₹ 3990\n∴ Required change in his salary = 4000 - 3990 = ₹ 10 decrease",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "4000 \\times \\frac{1}{20} = 200",
+        "4200 \\times \\frac{1}{20} = 210",
+        "4200 - 210 = 3990",
+        "4000 - 3990 = 10"
+      ]
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Mathematics",
+      "question_text": "Let the number be x. According to the question x × 3/4 × 1/5 = 60. Find x.",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Let the number be x.\nAccording to the question\nx × 3/4 × 1/5 = 60\n⇒ x = (60 × 4 × 5)/3\n∴ x = 400",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x \\times \\frac{3}{4} \\times \\frac{1}{5} = 60",
+        "x = \\frac{60 \\times 4 \\times 5}{3}",
+        "x = 400"
+      ]
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Mathematics",
+      "question_text": "15/240 = ?",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "15/240 = 0.0625",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{15}{240} = 0.0625"
+      ]
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "Mathematics",
+      "question_text": "Total weight of seven equal packets = 5 kg 628 g. Find the weight of 1 packet.",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Total weight of seven equal packets = 5 kg 628 g = (5000 + 628) g = 5628 g\n∴ Weight of 1 packet = 5628/7 = 804 g",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{5628}{7} = 804"
+      ]
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": "Mathematics",
+      "question_text": "Let the two numbers be x and y. Sum of numbers (x + y) = 45. x - y = 1/9 × 45. Find lowest common multiple of the two numbers.",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Let the two numbers be x and y.\nSum of numbers (x + y) = 45 ...(i)\nAccording to the question\nx - y = 1/9 × 45\nx - y = 5 ...(ii)\nOn adding Eqs. (i) and (ii),\n2x = 50 ⇒ x = 25\nand put the value of x in Eq. (i)\n25 + y = 45 ⇒ y = 45 - 25 = 20\nSo, lowest common multiple of 20 and 25 = 2 × 2 × 5 × 5 = 100",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x + y = 45",
+        "x - y = \\frac{1}{9} \\times 45",
+        "x - y = 5",
+        "2x = 50",
+        "x = 25",
+        "25 + y = 45",
+        "y = 45 - 25 = 20",
+        "2 \\times 2 \\times 5 \\times 5 = 100"
+      ]
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": "Mathematics",
+      "question_text": "Let the two digit number be 10x + y. Sum of digits = 14, difference of digits = 2. Find product of two digits.",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Let the two digit number is 10x + y.\nSum of digits → (x + y) = 14 ...(i)\nDifference of digits → (x - y) = 2 ...(ii)\nOn adding Eqs. (i) and (ii),\n2x = 16 ⇒ x = 8\nPut the value of x in Eq. (ii),\n8 + y = 14 ⇒ y = 6\nSo, product of two digits = 8 × 6 = 48",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10x + y",
+        "x + y = 14",
+        "x - y = 2",
+        "2x = 16",
+        "x = 8",
+        "8 + y = 14",
+        "y = 6",
+        "8 \\times 6 = 48"
+      ]
+    },
+    {
+      "item_number": "52",
+      "section_or_subject": "Mathematics",
+      "question_text": "Evaluate: (1 + 1/2)(1 + 1/3)(1 + 1/4)(1 + 1/5)...(1 + 1/150)",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "(1 + 1/2)(1 + 1/3)(1 + 1/4)(1 + 1/5)...(1 + 1/150)\n= 3/2 × 4/3 × 5/4 × 6/5 × ... × 151/150\n= 151/2 = 75 1/2",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\left(1 + \\frac{1}{2}\\right)\\left(1 + \\frac{1}{3}\\right)\\left(1 + \\frac{1}{4}\\right)\\left(1 + \\frac{1}{5}\\right)\\dots\\left(1 + \\frac{1}{150}\\right)",
+        "\\frac{3}{2} \\times \\frac{4}{3} \\times \\frac{5}{4} \\times \\frac{6}{5} \\times \\dots \\times \\frac{151}{150}",
+        "\\frac{151}{2} = 75\\frac{1}{2}"
+      ]
+    },
+    {
+      "item_number": "53",
+      "section_or_subject": "Mathematics",
+      "question_text": "Convert 25 mL of milk into litres.",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "25 mL of milk in litres\n= 25/1000 = 0.025 L [∵ 1 mL = 1/1000 L]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{25}{1000} = 0.025\\text{ L}",
+        "1\\text{ mL} = \\frac{1}{1000}\\text{ L}"
+      ]
+    },
+    {
+      "item_number": "54",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify: 100 - {(7 of 8 + 4) + 5}",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "100 - {(7 of 8 + 4) + 5}\nBy using BODMAS, ⇒ 100 - {(7 × 8 + 4) + 5}\n⇒ 100 - {60 + 5} = 100 - 12 = 88",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "100 - \\{(7 \\text{ of } 8 + 4) + 5\\}",
+        "100 - \\{(7 \\times 8 + 4) + 5\\}",
+        "100 - \\{60 + 5\\} = 100 - 12 = 88"
+      ]
+    },
+    {
+      "item_number": "55",
+      "section_or_subject": "Mathematics",
+      "question_text": "Numbers having more than two factors are called ________.",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Numbers having more than two factors are called composite numbers.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

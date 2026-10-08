@@ -1,0 +1,477 @@
+{
+  "page_number": 23,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_23.png",
+  "page_type": "questions",
+  "raw_text": "Mirror Image and Water Image\n49\n\n19. Ques. Fig. Ans. Fig.\n[Figure with E]\n(a) (b) (c) (d)\nJNV 2023\n\n20. Ques. Fig. Ans. Fig.\n[Figure with four circles]\n(a) (b) (c) (d)\nJNV 2023\n\n21. Ques. Fig. Ans. Fig.\n[Figure with E symbol with arrow]\n(a) (b) (c) (d)\nJNV 2023\n\n22. Ques. Fig. Ans. Fig.\nCROP\n(a) PORC (b) ЯOЯƆ (c) ЯAƆO (d) ƆЯOЯ\nJNV 2022\n\n23. Ques. Fig. Ans. Fig.\n[Square with diagonals and shaded triangle]\n(a) (b) (c) (d)\nJNV 2022\n\n24. Ques. Fig. Ans. Fig.\n[Cylinder/pencil figure]\n(a) (b) (c) (d)\nJNV 2022\n\n25. Ques. Fig. Ans. Fig.\nBEND\n(a) ƆИЭB (b) ƆNE8 (c) DИEB (d) BNƎD\nJNV 2021\n\n26. Ques. Fig. Ans. Fig.\n[Circle with triangle and square]\n(a) (b) (c) (d)\nJNV 2021\n\n27. Ques. Fig. Ans. Fig.\n[Square with circle and x]\n(a) (b) (c) (d)\nJNV 2021\n\n28. Ques. Fig. Ans. Fig.\n[Arrows and triangle]\n(a) (b) (c) (d)\nJNV 2021\n\n29. Ques. Fig. Ans. Fig.\n[Circle with +, -, x]\n(a) (b) (c) (d)\nJNV 2020\n\n30. Ques. Fig. Ans. Fig.\n[Square with arrow and circle]\n(a) (b) (c) (d)\nJNV 2020\n\n31. Ques. Fig. Ans. Fig.\nX = O = C\n(a) C = O = X (b) C = O = X (c) O = O = X (d) C = O = X\nJNV 2020\n\n32. Ques. Fig. Ans. Fig.\nINK\n(a) IИK (b) XИI (c) XNI (d) XИI\nJNV 2020\n\n33. Ques. Fig. Ans. Fig.\n[Stripped box]\n(a) (b) (c) (d)\nJNV 2019\n\n34. Ques. Fig. Ans. Fig.\nFAN\n(a) 7∀И (b) И∀7 (c) И∀Ǝ (d) 7∀И\nJNV 2019\n\n35. Ques. Fig. Ans. Fig.\n[Letter Z with arrows]\n(a) (b) (c) (d)\nJNV 2019\n\n36. Ques. Fig. Ans. Fig.\n[Grid with circles]\n(a) (b) (c) (d)\nJNV 2019\n\n37. Ques. Fig. Ans. Fig.\n[Crossed arrows]\n(a) (b) (c) (d)\nJNV 2018\n\n38. Ques. Fig. Ans. Fig.\nPUNA\n(a) ANU9 (b) AMU9 (c) VNU9 (d) VUN9\nJNV 2018\n\n39. Ques. Fig. Ans. Fig.\nCLASS\n(a) SSALC (b) ƧƧALƆ (c) SSALƆ (d) SSAJƆ\nJNV 2018\n\n40. Ques. Fig. Ans. Fig.\n[S shape with triangles]\n(a) (b) (c) (d)\nJNV 2018\n\n41. Ques. Fig. Ans. Fig.\n[Lines with circle and T ends]\n(a) (b) (c) (d)\nJNV 2018",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p23_d19",
+      "bounding_box_norm": [
+        108,
+        97,
+        142,
+        427
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem showing Question Figure containing letter 'E' and four Answer Figures (a, b, c, d) across a vertical mirror line XY."
+    },
+    {
+      "diagram_id": "p23_d22",
+      "bounding_box_norm": [
+        316,
+        105,
+        362,
+        429
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem for the word CROP across a mirror line XY."
+    },
+    {
+      "diagram_id": "p23_d25",
+      "bounding_box_norm": [
+        538,
+        110,
+        582,
+        431
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem for the word BEND across a mirror line XY."
+    },
+    {
+      "diagram_id": "p23_d31",
+      "bounding_box_norm": [
+        161,
+        567,
+        203,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem for symbols 'X = O = C' across a mirror line XY."
+    },
+    {
+      "diagram_id": "p23_d32",
+      "bounding_box_norm": [
+        223,
+        566,
+        266,
+        891
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem for the word INK across a mirror line XY."
+    },
+    {
+      "diagram_id": "p23_d34",
+      "bounding_box_norm": [
+        353,
+        574,
+        396,
+        895
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem for the word FAN across a mirror line XY."
+    },
+    {
+      "diagram_id": "p23_d38",
+      "bounding_box_norm": [
+        611,
+        580,
+        655,
+        903
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem for the word PUNA across a mirror line XY."
+    },
+    {
+      "diagram_id": "p23_d39",
+      "bounding_box_norm": [
+        672,
+        581,
+        718,
+        908
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "39",
+      "diagram_type": "illustration",
+      "visual_description": "Mirror image problem for the word CLASS across a mirror line XY."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "19",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the word 'CROP' when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "PORC",
+        "(b)": "ЯOЯƆ",
+        "(c)": "ЯAƆO",
+        "(d)": "ƆЯOЯ"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d22"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the word 'BEND' when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "ƆИЭB",
+        "(b)": "ƆNE8",
+        "(c)": "DИEB",
+        "(d)": "BNƎD"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d25"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of 'X = O = C' when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "C = O = X",
+        "(b)": "Ɔ = O = X",
+        "(c)": "O = O = X",
+        "(d)": "Ɔ = O = X"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the word 'INK' when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "IИK",
+        "(b)": "ʞИI",
+        "(c)": "ʞNI",
+        "(d)": "ʞИI"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d32"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the word 'FAN' when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "И∀Ⅎ",
+        "(b)": "И∀F",
+        "(c)": "И∀Ǝ",
+        "(d)": "Ⅎ∀И"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d34"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the word 'PUNA' when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "ANU9",
+        "(b)": "AИU9",
+        "(c)": "∀ИU9",
+        "(d)": "∀UN9"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d38"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the word 'CLASS' when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "SSALC",
+        "(b)": "ƧƧALƆ",
+        "(c)": "SSALƆ",
+        "(d)": "SSAJƆ"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p23_d39"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Mental Ability Test",
+      "question_text": "Select the correct mirror image of the Question Figure when the mirror XY is placed to the right side.",
+      "options": {
+        "(a)": "Option (a)",
+        "(b)": "Option (b)",
+        "(c)": "Option (c)",
+        "(d)": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

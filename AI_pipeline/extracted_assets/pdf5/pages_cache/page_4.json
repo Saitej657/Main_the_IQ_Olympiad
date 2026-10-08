@@ -1,0 +1,312 @@
+{
+  "page_number": 4,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_4.png",
+  "page_type": "questions",
+  "raw_text": "6\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n23. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n24. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\nPart - 7\n\nDirections (Q. Nos. 25-28) There is a question figure on the left side and four answer figures marked (a), (b), (c) and (d) are given on the right hand side. Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY. Indicate your answer by darkening the circle in the OMR answer sheet against the number corresponding to the question.\n\n25. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n26. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n27. Que. Fig. Ans. Fig.\nCBSE\n(a) (b) (c) (d)\n\n28. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\nPart - 8\n\nDirections (Q. Nos. 29-32) A piece of paper is folded and punched as shown in the question figures on the left hand side and four answer figures marked (a), (b), (c) and (d) are given on the right hand side. Select the answer figure which indicates how the paper will appear when opened (unfolded). Indicate your answer by darkening the circle in the OMR answer sheet against the number corresponding to the question.\n\n29. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n30. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n31. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\n\n32. Question Figures\nAnswer Figures\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p4_d23",
+      "bounding_box_norm": [
+        90,
+        60,
+        175,
+        470
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "illustration",
+      "visual_description": "Question 23: Question figure shows a circle with an incomplete piece cutout. Answer figures (a), (b), (c), and (d) show different geometric shapes designed to complete the circle."
+    },
+    {
+      "diagram_id": "p4_d24",
+      "bounding_box_norm": [
+        85,
+        520,
+        170,
+        935
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "illustration",
+      "visual_description": "Question 24: Question figure shows a large triangle with a section missing from its side. Answer figures (a), (b), (c), and (d) show triangles of various orientations and shapes."
+    },
+    {
+      "diagram_id": "p4_d25",
+      "bounding_box_norm": [
+        280,
+        70,
+        370,
+        500
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "illustration",
+      "visual_description": "Question 25: Question figure shows a large triangle with small shaded triangles attached at the corners, alongside mirror line XY. Answer figures (a), (b), (c), and (d) show different mirror image options."
+    },
+    {
+      "diagram_id": "p4_d26",
+      "bounding_box_norm": [
+        370,
+        70,
+        465,
+        500
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "illustration",
+      "visual_description": "Question 26: Question figure contains a square with diagonal lines crossing, with vertical mirror line XY to its right. Answer figures (a), (b), (c), and (d) show different reflected options."
+    },
+    {
+      "diagram_id": "p4_d27",
+      "bounding_box_norm": [
+        275,
+        530,
+        365,
+        960
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "illustration",
+      "visual_description": "Question 27: Question figure shows the text 'CBSE' with a mirror line XY. Options (a), (b), (c), and (d) show text variations including inverted/reversed letter arrangements."
+    },
+    {
+      "diagram_id": "p4_d28",
+      "bounding_box_norm": [
+        370,
+        530,
+        460,
+        960
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "illustration",
+      "visual_description": "Question 28: Question figure shows a square with diagonals, a circle at the bottom, cross signs, and a triangle, along with mirror line XY. Answer figures (a), (b), (c), and (d) show horizontal/vertical reflections."
+    },
+    {
+      "diagram_id": "p4_d29",
+      "bounding_box_norm": [
+        565,
+        75,
+        720,
+        420
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "illustration",
+      "visual_description": "Question 29: Question figures show a square paper folded vertically, then horizontally, and punched with a small circle. Answer figures (a), (b), (c), and (d) show unfolded hole pattern options."
+    },
+    {
+      "diagram_id": "p4_d30",
+      "bounding_box_norm": [
+        720,
+        80,
+        875,
+        430
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "illustration",
+      "visual_description": "Question 30: Question figures show paper folding steps leading to a punched shape. Answer figures (a), (b), (c), and (d) present different symmetric cutout distributions upon unfolding."
+    },
+    {
+      "diagram_id": "p4_d31",
+      "bounding_box_norm": [
+        555,
+        540,
+        715,
+        880
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "illustration",
+      "visual_description": "Question 31: Question figures show diagonal paper folding steps and punch cuts. Options (a), (b), (c), and (d) show unfolded center square/hole patterns."
+    },
+    {
+      "diagram_id": "p4_d32",
+      "bounding_box_norm": [
+        710,
+        545,
+        870,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "illustration",
+      "visual_description": "Question 32: Question figures show paper folded diagonally and punched with small shapes. Answer figures (a), (b), (c), and (d) show combinations of dots, triangles, and diamonds on unfolding."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "23",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Complete the missing piece of the figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d23"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Complete the missing piece of the figure.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d24"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d25"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d26"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "CBSE",
+        "d": "ESBC"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d27"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the answer figure which is exactly the mirror image of the question figure when the mirror is held at XY.",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d28"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the answer figure which indicates how the paper will appear when opened (unfolded).",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d29"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the answer figure which indicates how the paper will appear when opened (unfolded).",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d30"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the answer figure which indicates how the paper will appear when opened (unfolded).",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d31"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mental Ability",
+      "question_text": "Select the answer figure which indicates how the paper will appear when opened (unfolded).",
+      "options": {
+        "a": "Figure (a)",
+        "b": "Figure (b)",
+        "c": "Figure (c)",
+        "d": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p4_d32"
+      ],
+      "math_latex": []
+    }
+  ]
+}

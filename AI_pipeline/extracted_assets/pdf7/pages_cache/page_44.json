@@ -1,0 +1,292 @@
+{
+  "page_number": 44,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_44.png",
+  "page_type": "mixed",
+  "raw_text": "54 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n24. The LCM of 30, 40 and 60 is, JNV 2008\n(a) 300\n(b) 120\n(c) 180\n(d) 500\n\n25. What will be the HCF of 48, 144 and 576? JNV 2007\n(a) 576\n(b) 144\n(c) 48\n(d) 1\n\n26. What is the LCM of 16, 80 and 48? JNV 2005\n(a) 8\n(b) 16\n(c) 240\n(d) 480\n\n27. The difference between the LCM and HCF of the numbers 30, 36 and 90 is JNV 2004\n(a) 366\n(b) 354\n(c) 186\n(d) 174\n\n28. Three bells start ringing together at 8:35 am, if they ring after 12s, 15s and 18s respectively each time, the next time they will ring together at JNV 2004\n(a) 8:38 am\n(b) 8:40 am\n(c) 8:41 am\n(d) 8:45 am\n\n29. The LCM of 8, 12, 20 and 36 is JNV 2003\n(a) 120\n(b) 180\n(c) 360\n(d) 720\n\n30. The HCF of two co-prime numbers is JNV 2003\n(a) 1\n(b) 0\n(c) sum of the numbers\n(d) difference of the numbers\n\n31. Three bells start ringing together at 8:30 am. If they ring after 4 min, 5 min and 6 min respectively each time, the next time they will ring together at JNV 2003\n(a) 8:45 am\n(b) 9:30 am\n(c) 9:45 am\n(d) 10:15 am\n\n32. The LCM of 12, 24 and 30 is JNV 2002\n(a) 2\n(b) 30\n(c) 60\n(d) 120\n\n33. LCM of 3, 5 and 9 is JNV 2000\n(a) 25\n(b) 45\n(c) 65\n(d) 85\n\n34. HCF of 8, 18, 24 is JNV 2000\n(a) 2\n(b) 4\n(c) 6\n(d) 8\n\nCorrect Options\n1. (b)  2. (d)  3. (b)  4. (d)  5. (c)  6. (c)  7. (d)  8. (a)  9. (c) 10. (b)\n11. (c) 12. (d) 13. (c) 14. (a) 15. (c) 16. (a) 17. (a) 18. (a) 19. (a) 20. (c)\n21. (d) 22. (d) 23. (c) 24. (b) 25. (c) 26. (c) 27. (d) 28. (a) 29. (c) 30. (a)\n31. (b) 32. (d) 33. (b) 34. (a)\n\nHints & Solutions\nPractice Exercise\n1. (c) LCM of 2 × 3 × 5 and 3 × 5 × 7 = 2 × 3 × 5 × 7\n2. (a)\n2 | 8, 14, 26\n2 | 4, 7, 13\n2 | 2, 7, 13\n7 | 1, 7, 13\n13 | 1, 1, 13\n1, 1, 1\nHence, required LCM = 2 × 2 × 2 × 7 × 13 = 728\n\n3. (a) First number = 2 × 3 × 5 × 7\nSecond number = 3 × 5 × 7 × 11\n∴ LCM = 2 × 3 × 5 × 7 × 11\n\n4. (c)\n2 | 12, 30, 60\n2 | 6, 15, 30\n3 | 3, 15, 15\n5 | 1, 5, 5\n1, 1, 1\n∴ LCM = 2 × 2 × 3 × 5 = 60",
+  "math_latex": [
+    "2 \\times 3 \\times 5",
+    "3 \\times 5 \\times 7",
+    "2 \\times 3 \\times 5 \\times 7",
+    "2 \\times 2 \\times 2 \\times 7 \\times 13 = 728",
+    "2 \\times 3 \\times 5 \\times 7 \\times 11",
+    "2 \\times 2 \\times 3 \\times 5 = 60"
+  ],
+  "tables": [
+    {
+      "table_id": "table_correct_options",
+      "headers": [],
+      "rows": [
+        [
+          "1. (b)",
+          "2. (d)",
+          "3. (b)",
+          "4. (d)",
+          "5. (c)",
+          "6. (c)",
+          "7. (d)",
+          "8. (a)",
+          "9. (c)",
+          "10. (b)"
+        ],
+        [
+          "11. (c)",
+          "12. (d)",
+          "13. (c)",
+          "14. (a)",
+          "15. (c)",
+          "16. (a)",
+          "17. (a)",
+          "18. (a)",
+          "19. (a)",
+          "20. (c)"
+        ],
+        [
+          "21. (d)",
+          "22. (d)",
+          "23. (c)",
+          "24. (b)",
+          "25. (c)",
+          "26. (c)",
+          "27. (d)",
+          "28. (a)",
+          "29. (c)",
+          "30. (a)"
+        ],
+        [
+          "31. (b)",
+          "32. (d)",
+          "33. (b)",
+          "34. (a)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 1. (b) | 2. (d) | 3. (b) | 4. (d) | 5. (c) | 6. (c) | 7. (d) | 8. (a) | 9. (c) | 10. (b) |\n| 11. (c) | 12. (d) | 13. (c) | 14. (a) | 15. (c) | 16. (a) | 17. (a) | 18. (a) | 19. (a) | 20. (c) |\n| 21. (d) | 22. (d) | 23. (c) | 24. (b) | 25. (c) | 26. (c) | 27. (d) | 28. (a) | 29. (c) | 30. (a) |\n| 31. (b) | 32. (d) | 33. (b) | 34. (a) | | | | | | |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "24",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 30, 40 and 60 is,",
+      "options": {
+        "a": "300",
+        "b": "120",
+        "c": "180",
+        "d": "500"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": "Mathematics",
+      "question_text": "What will be the HCF of 48, 144 and 576?",
+      "options": {
+        "a": "576",
+        "b": "144",
+        "c": "48",
+        "d": "1"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the LCM of 16, 80 and 48?",
+      "options": {
+        "a": "8",
+        "b": "16",
+        "c": "240",
+        "d": "480"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "The difference between the LCM and HCF of the numbers 30, 36 and 90 is",
+      "options": {
+        "a": "366",
+        "b": "354",
+        "c": "186",
+        "d": "174"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "Three bells start ringing together at 8:35 am, if they ring after 12s, 15s and 18s respectively each time, the next time they will ring together at",
+      "options": {
+        "a": "8:38 am",
+        "b": "8:40 am",
+        "c": "8:41 am",
+        "d": "8:45 am"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 8, 12, 20 and 36 is",
+      "options": {
+        "a": "120",
+        "b": "180",
+        "c": "360",
+        "d": "720"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "The HCF of two co-prime numbers is",
+      "options": {
+        "a": "1",
+        "b": "0",
+        "c": "sum of the numbers",
+        "d": "difference of the numbers"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "Three bells start ringing together at 8:30 am. If they ring after 4 min, 5 min and 6 min respectively each time, the next time they will ring together at",
+      "options": {
+        "a": "8:45 am",
+        "b": "9:30 am",
+        "c": "9:45 am",
+        "d": "10:15 am"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "The LCM of 12, 24 and 30 is",
+      "options": {
+        "a": "2",
+        "b": "30",
+        "c": "60",
+        "d": "120"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "LCM of 3, 5 and 9 is",
+      "options": {
+        "a": "25",
+        "b": "45",
+        "c": "65",
+        "d": "85"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "HCF of 8, 18, 24 is",
+      "options": {
+        "a": "2",
+        "b": "4",
+        "c": "6",
+        "d": "8"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "Solution for Question 1",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "LCM of 2 × 3 × 5 and 3 × 5 × 7 = 2 × 3 × 5 × 7",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 3 \\times 5",
+        "3 \\times 5 \\times 7",
+        "2 \\times 3 \\times 5 \\times 7"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "Solution for Question 2",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "Division method:\n2 | 8, 14, 26\n2 | 4, 7, 13\n2 | 2, 7, 13\n7 | 1, 7, 13\n13 | 1, 1, 13\n   1, 1, 1\nHence, required LCM = 2 × 2 × 2 × 7 × 13 = 728",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 2 \\times 2 \\times 7 \\times 13 = 728"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "Solution for Question 3",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "First number = 2 × 3 × 5 × 7\nSecond number = 3 × 5 × 7 × 11\n∴ LCM = 2 × 3 × 5 × 7 × 11",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 3 \\times 5 \\times 7",
+        "3 \\times 5 \\times 7 \\times 11",
+        "2 \\times 3 \\times 5 \\times 7 \\times 11"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Practice Exercise Solutions",
+      "question_text": "Solution for Question 4",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "Division method:\n2 | 12, 30, 60\n2 | 6, 15, 30\n3 | 3, 15, 15\n5 | 1, 5, 5\n   1, 1, 1\n∴ LCM = 2 × 2 × 3 × 5 = 60",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 2 \\times 3 \\times 5 = 60"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "page_number": 20,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf2\\page_20.png",
+  "page_type": "solutions",
+  "raw_text": "Rashtriya Military School - Class 6 / 50\n\n38. (a) Let tank B contains x L water initially.\nWater in tank A = 6x L\nTotal water = (70 + 70) L = 140 L\n⇒ x + 6x = 140\n⇒ 7x = 140\n⇒ x = 140 / 7 = 20\nWater in tank A = 6x = 120 L\nWater in tank B = x = 20 L\nQuantity of water transferred from tank A to B, so that each contain 70 L = 120 - 70 = 50 L\n\n39. (c) 7 spider make 7 webs in 7 days.\n7 spider make 1 web in 7 / 7 = 1 day\n1 spider make 1 web in 1 × 7 = 7 days\n\n40. (a) Since, the formula,\nM₁ × D₁ = M₂ × D₂\nGiven, M₁ = 10, D₁ = 15 days,\nM₂ = 25\n∴ D₂ = (M₁ × D₁) / M₂ = (10 × 15) / 25 = 150 / 25 = 6 days\n\n41. (a) Let the original amount of money of Jennifer and Joseph be ₹ x and ₹ y, respectively.\nAccording to the question,\nx + y = 90 ...(i)\nand 2 × (x - 20) = y + 20\n⇒ 2x - 40 = y + 20\n⇒ 2x - y = 40 + 20 = 60 ...(ii)\nBy adding Eqs. (i) and (ii), we get\n3x = 150\nx = 150 / 3 = ₹ 50\nand y = 90 - 50 = ₹ 40\n∴ Jennifer (x) = ₹ 50\namd Joseph (y) = ₹ 40\n\n42. (a) Given,\n10 kg sugar = ₹ 250\n1 kg sugar = 250 / 10 = ₹ 25\nSo, cost of 15 kg sugar = 15 × 25 = ₹ 375\n\n43. (b) Given, Jatin reads 200 pages in 10 h.\nSo, he reads 1 page in 10 / 200 h.\nFor 320 pages\n320 × 1 = 10 / 200 × 320\n320 pages = 16 h\nHence, Jatin take 16 h to read 320 pages.\n\n44. (d) Quantity of milk in mixture = 28 × 3 / (3 + 1) = 21 L\nQuantity of water in mixture = 28 × 1 / (3 + 1) = 7 L\n\n45. (c) Petrol for travel of 14 km = 1 L\n∴ Petrol for travel of 126 km = 126 / 14 = 9 L\n\n46. (c) ∵ 1 dozen = 12 items\nCost of 12 notebooks = 252\nCost of 1 notebook = ₹ 252 / 12\n∴ Cost of 10 notebooks = ₹ 252 / 12 × 10 = ₹ 210\n\n47. (b) A can do a piece of work in 30 days and B can do a piece of work in 40 days.\nTogether A and B complete a work in a day = ...\nTotal work done by (A + B) in 1 day = 1 / 30 + 1 / 40 = (4 + 3) / 120 = 7 / 120 = 17 1/7 days\n\n48. (b) Given,\nthe ratio between two numbers are 2 : 3\nand the consequent is 24.\nLet the antecedent is x.\n∴ 2 : 3 :: x : 24\n⇒ 2 / 3 = x / 24 ⇒ x = 16\n[∵ In the ratio a : b, a is antecedent and b is consequent]\n\n49. (a) Let the first number be 'a' and the second number be 'b'.\nAccording to the question,\n0.5 of a = 0.07 of b\n⇒ a × 0.5 = b × 0.07\n⇒ a / b = 0.07 / 0.5 = 7 / 50\n∴ a : b = 7 : 50",
+  "math_latex": [
+    "x + 6x = 140",
+    "7x = 140",
+    "x = \\frac{140}{7} = 20",
+    "M_1 \\times D_1 = M_2 \\times D_2",
+    "D_2 = \\frac{M_1 \\times D_1}{M_2} = \\frac{10 \\times 15}{25} = \\frac{150}{25} = 6",
+    "x + y = 90",
+    "2 \\times (x - 20) = y + 20",
+    "2x - 40 = y + 20",
+    "2x - y = 40 + 20 = 60",
+    "3x = 150",
+    "x = \\frac{150}{3} = 50",
+    "y = 90 - 50 = 40",
+    "10 \\text{ kg sugar} = ₹ 250",
+    "1 \\text{ kg sugar} = \\frac{250}{10} = ₹ 25",
+    "15 \\times 25 = ₹ 375",
+    "\\frac{10}{200} \\text{ h}",
+    "320 \\times 1 = \\frac{10}{200} \\times 320",
+    "28 \\times \\frac{3}{3 + 1} = 21\\text{ L}",
+    "28 \\times \\frac{1}{3 + 1} = 7\\text{ L}",
+    "\\frac{126}{14} = 9\\text{ L}",
+    "₹ \\frac{252}{12}",
+    "₹ \\frac{252}{12} \\times 10 = ₹ 210",
+    "\\frac{1}{30} + \\frac{1}{40} = \\frac{4 + 3}{120} = \\frac{7}{120} = 17\\frac{1}{7} \\text{ days}",
+    "2 : 3 :: x : 24",
+    "\\frac{2}{3} = \\frac{x}{24} \\Rightarrow x = 16",
+    "a : b",
+    "0.5 \\text{ of } a = 0.07 \\text{ of } b",
+    "a \\times 0.5 = b \\times 0.07",
+    "\\frac{a}{b} = \\frac{0.07}{0.5} = \\frac{7}{50}",
+    "a : b = 7 : 50"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "38",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 38",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Let tank B contains x L water initially.\nWater in tank A = 6x L\nTotal water = (70 + 70) L = 140 L\n⇒ x + 6x = 140\n⇒ 7x = 140\n⇒ x = 140 / 7 = 20\nWater in tank A = 6x = 120 L\nWater in tank B = x = 20 L\nQuantity of water transferred from tank A to B, so that each contain 70 L = 120 - 70 = 50 L",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x + 6x = 140",
+        "7x = 140",
+        "x = \\frac{140}{7} = 20"
+      ]
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 39",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "7 spider make 7 webs in 7 days.\n7 spider make 1 web in 7 / 7 = 1 day\n1 spider make 1 web in 1 × 7 = 7 days",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 40",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Since, the formula,\nM₁ × D₁ = M₂ × D₂\nGiven, M₁ = 10, D₁ = 15 days, M₂ = 25\n∴ D₂ = (M₁ × D₁) / M₂ = (10 × 15) / 25 = 150 / 25 = 6 days",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "M_1 \\times D_1 = M_2 \\times D_2",
+        "D_2 = \\frac{M_1 \\times D_1}{M_2} = \\frac{10 \\times 15}{25} = \\frac{150}{25} = 6"
+      ]
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 41",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Let the original amount of money of Jennifer and Joseph be ₹ x and ₹ y, respectively.\nAccording to the question,\nx + y = 90 ...(i)\nand 2 × (x - 20) = y + 20\n⇒ 2x - 40 = y + 20\n⇒ 2x - y = 40 + 20 = 60 ...(ii)\nBy adding Eqs. (i) and (ii), we get\n3x = 150\nx = 150 / 3 = 50\nand y = 90 - 50 = 40\n∴ Jennifer (x) = ₹ 50\namd Joseph (y) = ₹ 40",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "x + y = 90",
+        "2 \\times (x - 20) = y + 20",
+        "2x - 40 = y + 20",
+        "2x - y = 40 + 20 = 60",
+        "3x = 150",
+        "x = \\frac{150}{3} = 50",
+        "y = 90 - 50 = 40"
+      ]
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 42",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Given,\n10 kg sugar = ₹ 250\n1 kg sugar = 250 / 10 = ₹ 25\nSo, cost of 15 kg sugar = 15 × 25 = ₹ 375",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "10 \\text{ kg sugar} = ₹ 250",
+        "1 \\text{ kg sugar} = \\frac{250}{10} = ₹ 25",
+        "15 \\times 25 = ₹ 375"
+      ]
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 43",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Given, Jatin reads 200 pages in 10 h.\nSo, he reads 1 page in 10 / 200 h.\nFor 320 pages\n320 × 1 = 10 / 200 × 320\n320 pages = 16 h\nHence, Jatin take 16 h to read 320 pages.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{10}{200} \\text{ h}",
+        "320 \\times 1 = \\frac{10}{200} \\times 320"
+      ]
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 44",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Quantity of milk in mixture = 28 × 3 / (3 + 1) = 21 L\nQuantity of water in mixture = 28 × 1 / (3 + 1) = 7 L",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "28 \\times \\frac{3}{3 + 1} = 21\\text{ L}",
+        "28 \\times \\frac{1}{3 + 1} = 7\\text{ L}"
+      ]
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 45",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Petrol for travel of 14 km = 1 L\n∴ Petrol for travel of 126 km = 126 / 14 = 9 L",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{126}{14} = 9\\text{ L}"
+      ]
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 46",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "∵ 1 dozen = 12 items\nCost of 12 notebooks = 252\nCost of 1 notebook = ₹ 252 / 12\n∴ Cost of 10 notebooks = ₹ 252 / 12 × 10 = ₹ 210",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "₹ \\frac{252}{12}",
+        "₹ \\frac{252}{12} \\times 10 = ₹ 210"
+      ]
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 47",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "A can do a piece of work in 30 days and B can do a piece of work in 40 days.\nTogether A and B complete a work in a day = 1 / 120 ...\nTotal work done by (A + B) in 1 day = 1 / 30 + 1 / 40 = (4 + 3) / 120 = 7 / 120 = 17 1/7 days",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{1}{30} + \\frac{1}{40} = \\frac{4 + 3}{120} = \\frac{7}{120} = 17\\frac{1}{7} \\text{ days}"
+      ]
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 48",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Given, the ratio between two numbers are 2 : 3 and the consequent is 24.\nLet the antecedent is x.\n∴ 2 : 3 :: x : 24\n⇒ 2 / 3 = x / 24 ⇒ x = 16\n[∵ In the ratio a : b, a is antecedent and b is consequent]",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 : 3 :: x : 24",
+        "\\frac{2}{3} = \\frac{x}{24} \\Rightarrow x = 16",
+        "a : b"
+      ]
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "Mathematics",
+      "question_text": "Solution for Question 49",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Let the first number be 'a' and the second number be 'b'.\nAccording to the question,\n0.5 of a = 0.07 of b\n⇒ a × 0.5 = b × 0.07\n⇒ a / b = 0.07 / 0.5 = 7 / 50\n∴ a : b = 7 : 50",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "0.5 \\text{ of } a = 0.07 \\text{ of } b",
+        "a \\times 0.5 = b \\times 0.07",
+        "\\frac{a}{b} = \\frac{0.07}{0.5} = \\frac{7}{50}",
+        "a : b = 7 : 50"
+      ]
+    }
+  ]
+}

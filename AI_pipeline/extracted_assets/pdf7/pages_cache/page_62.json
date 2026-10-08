@@ -1,0 +1,182 @@
+{
+  "page_number": 62,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_62.png",
+  "page_type": "mixed",
+  "raw_text": "04 | Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nFace Value\nThe face value of a digit in a numeral is equal to the digit of number itself, irrespective of the place occupied.\ne.g. In 364, face value of 6 is 6.\n\nPlace Value\nThe place value of a digit in a numeral depends on the place it occupies.\nPlace value of a digit = Face value of the digit × Value of the place occupied\ne.g., In 3548, the place value of 5 is 5 × 100 = 500\n\nEx. 3 Find the difference between face value and place value of 8 in 35829.\n(a) 834\n(b) 729\n(c) 792\n(d) None of these\nSol. (c) In 35829,\nFace value of 8 = 8 and place value of 8 = 8 × 100 = 800\n∴ Difference = 800 - 8 = 792\n\nLeast and Greatest Numbers of n-digits\nWe know that 1 is the least one digit number and 9 is the greatest one digit number. For finding the least number of n digit, we write (n-1) zeros in the right side of 1 and for greatest number of n digit, we write the number 9 for n times.\ne.g. Least 4-digit number = 1000\nGreatest 4-digit number = 9999\n\nForming Numbers\nTo form the largest number, arrange the digits in descending order and to form the smallest number arrange the digits in ascending order.\n\nEx. 4 The greatest 8-digits number with given digits 3, 5, 1, 2, 2, 7, 0 and 4 is\n(a) 75432210\n(b) 75432201\n(c) 75432021\n(d) 75430221\nSol. (a) The greatest 8-digits number = 75432210\n\nNote If there is a zero (0) in the given digits, always consider '0' at the second place to form the smallest number.\ne.g., The smallest number, which is formed by the digits 4, 1, 0, 3, 2 is 10234.\n\nSuccessor and Predecessor of a Number\nSuccessor is the number just after the given number and predecessor is the number just before the given number.\nSuccessor = Given number + 1\nPredecessor = Given number - 1\ne.g., Successor of 856979 is 856980 and predecessor is 856978.\n\nRoman Numbers\nThe numbers which we use are called 'Arabic Numbers' but sometimes we use the another system for writing numbers called roman system.\nMostly, roman numbers are used to denote the class standard and position (Rank) of a candidate, in faces of clocks, in page numbering etc.\nThe letters used in roman numbers are\nI = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000\n\nRoman Numerals Chart\nRoman | Arabic | Roman | Arabic\nI | 1 | XV | 15\nII | 2 | XVI | 16\nIII | 3 | XVII | 17\nIV | 4 | XVIII | 18\nV | 5 | XIX | 19\nVI | 6 | XX | 20\nVII | 7 | XXX | 30\nVIII | 8 | XL | 40\nIX | 9 | L | 50\nX | 10 | C | 100\nXI | 11 | D | 500\nXII | 12 | M | 1000\nXIII | 13 | MM | 2000\nXIV | 14 | | \n\n• Symbols I, X and C can be repeated only for three times\n• Symbols V, L and D can never be repeated.\n• If a lower value digit is written to the left of a higher value digit, then it is subtracted.\ne.g., XC = 100 - 10 = 90\nCD = 500 - 100 = 400\n• If a lower value digit is written to the right of a higher value digit, then it is added.\ne.g., CX = 100 + 10 = 110\nDC = 500 + 100 = 600\n\nEx. 5 Number 93 in roman number\n(a) XXIII\n(b) IIIX\n(c) XCIII\n(d) XMIII\nSol. (c) 93 = (100 - 10) + 3 = XCIII\n[∵ C = 100, X = 10, III = 3]",
+  "math_latex": [
+    "5 \\times 100 = 500",
+    "8 \\times 100 = 800",
+    "800 - 8 = 792",
+    "n - 1",
+    "\\text{Successor} = \\text{Given number} + 1",
+    "\\text{Predecessor} = \\text{Given number} - 1",
+    "\\text{I} = 1",
+    "\\text{V} = 5",
+    "\\text{X} = 10",
+    "\\text{L} = 50",
+    "\\text{C} = 100",
+    "\\text{D} = 500",
+    "\\text{M} = 1000",
+    "\\text{XC} = 100 - 10 = 90",
+    "\\text{CD} = 500 - 100 = 400",
+    "\\text{CX} = 100 + 10 = 110",
+    "\\text{DC} = 500 + 100 = 600",
+    "93 = (100 - 10) + 3 = \\text{XCIII}"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Roman",
+        "Arabic",
+        "Roman",
+        "Arabic"
+      ],
+      "rows": [
+        [
+          "I",
+          "1",
+          "XV",
+          "15"
+        ],
+        [
+          "II",
+          "2",
+          "XVI",
+          "16"
+        ],
+        [
+          "III",
+          "3",
+          "XVII",
+          "17"
+        ],
+        [
+          "IV",
+          "4",
+          "XVIII",
+          "18"
+        ],
+        [
+          "V",
+          "5",
+          "XIX",
+          "19"
+        ],
+        [
+          "VI",
+          "6",
+          "XX",
+          "20"
+        ],
+        [
+          "VII",
+          "7",
+          "XXX",
+          "30"
+        ],
+        [
+          "VIII",
+          "8",
+          "XL",
+          "40"
+        ],
+        [
+          "IX",
+          "9",
+          "L",
+          "50"
+        ],
+        [
+          "X",
+          "10",
+          "C",
+          "100"
+        ],
+        [
+          "XI",
+          "11",
+          "D",
+          "500"
+        ],
+        [
+          "XII",
+          "12",
+          "M",
+          "1000"
+        ],
+        [
+          "XIII",
+          "13",
+          "MM",
+          "2000"
+        ],
+        [
+          "XIV",
+          "14",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| Roman | Arabic | Roman | Arabic |\n|---|---|---|---|\n| I | 1 | XV | 15 |\n| II | 2 | XVI | 16 |\n| III | 3 | XVII | 17 |\n| IV | 4 | XVIII | 18 |\n| V | 5 | XIX | 19 |\n| VI | 6 | XX | 20 |\n| VII | 7 | XXX | 30 |\n| VIII | 8 | XL | 40 |\n| IX | 9 | L | 50 |\n| X | 10 | C | 100 |\n| XI | 11 | D | 500 |\n| XII | 12 | M | 1000 |\n| XIII | 13 | MM | 2000 |\n| XIV | 14 | | |",
+      "caption": "Roman Numerals Chart"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the difference between face value and place value of 8 in 35829.",
+      "options": {
+        "a": "834",
+        "b": "729",
+        "c": "792",
+        "d": "None of these"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "In 35829,\nFace value of $8 = 8$ and place value of $8 = 8 \\times 100 = 800$\n$\\therefore \\text{Difference} = 800 - 8 = 792$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "8 = 8",
+        "8 = 8 \\times 100 = 800",
+        "800 - 8 = 792"
+      ]
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Mathematics",
+      "question_text": "The greatest 8-digits number with given digits 3, 5, 1, 2, 2, 7, 0 and 4 is",
+      "options": {
+        "a": "75432210",
+        "b": "75432201",
+        "c": "75432021",
+        "d": "75430221"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "The greatest 8-digits number $= 75432210$",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Mathematics",
+      "question_text": "Number 93 in roman number",
+      "options": {
+        "a": "XXIII",
+        "b": "IIIX",
+        "c": "XCIII",
+        "d": "XMIII"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "$93 = (100 - 10) + 3 = \\text{XCIII}$\n$[\\because \\text{C} = 100, \\text{X} = 10, \\text{III} = 3]$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "93 = (100 - 10) + 3 = \\text{XCIII}",
+        "\\text{C} = 100",
+        "\\text{X} = 10",
+        "\\text{III} = 3"
+      ]
+    }
+  ]
+}

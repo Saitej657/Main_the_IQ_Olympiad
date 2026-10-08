@@ -1,0 +1,166 @@
+{
+  "page_number": 31,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_31.png",
+  "page_type": "mixed",
+  "raw_text": "14 Jawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\nBased on rotation of Designs\nIn this type, the designs rotate in a certain pattern to obtain the next figure.\n\nEx. 3 Which of the following answer figure will continue the series made by question figures?\nQuestion Figures\n[Square with circle in top-left] | [Square with circle in top-right] | [Square with circle in bottom-right] | ?\n\nAnswer Figures\n(a) [Square with circle in top-left] | (b) [Square with circle in bottom-left] | (c) [Square with circle in bottom-right] | (d) [Square with circle in top-right]\n\nSol. (a) In each successive figure the figure rotates 90° in clockwise direction.\n\nBased on Size and Colour of Designs\nIn this type, shaded designs become unshaded and vice-versa, small designs become larger and vice-versa and a new design replaces the other design.\n\nEx. 4 Which of the following answer figure will continue the series made by question figures?\nQuestion Figures\n[Square, Triangle, Circle - all unshaded] | [Square, Triangle, Circle - circle shaded] | [Square, Triangle, Circle - triangle & circle shaded] | ?\n\nAnswer Figures\n(a) [Square, Triangle, Circle - circle shaded] | (b) [Square, Triangle, Circle - all shaded] | (c) [Square, Triangle, Circle - square & triangle shaded] | (d) [Square, Triangle, Circle - circle shaded, square unshaded, triangle unshaded]\n\nSol. (b) In each successive figure one more design becomes shaded from the right side.\n\nPractice Exercise\nDirections (Q. Nos. 1-66) In the following questions three question figures are given and the space for the fourth place has a question mark (?). The question figures are in a fixed pattern series. Choose the figure out of the four answer figures marked as (a), (b), (c) and (d) which may complete the series.\n\n1. Question Figures\n[Triangle with 1 dot] | [Triangle with 3 dots] | [Square with 4 dots] | ?\nAnswer Figures\n(a) [Pentagon with 6 dots] | (b) [Pentagon with 5 dots] | (c) [Pentagon with 7 dots] | (d) [Pentagon with 8 dots]\n\n2. Question Figures\n[Line with circle on left] | [Line with circle on right] | [Arrow pointing left with circle on right] | ?\nAnswer Figures\n(a) [Line with circle on left] | (b) [Arrow pointing left with circle on left] | (c) [Arrow pointing left with circle on right] | (d) [Arrow pointing right with circle on left]\n\n3. Question Figures\n[Digit 3 facing right] | [Digit 3 facing up] | [Digit 3 facing left] | ?\nAnswer Figures\n(a) [Digit 3 facing right] | (b) [Digit 3 facing down] | (c) [Digit 3 facing up] | (d) [Digit 3 facing left]",
+  "math_latex": [
+    "90^\\circ"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p31_d1",
+      "bounding_box_norm": [
+        207,
+        116,
+        371,
+        488
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 3",
+      "diagram_type": "illustration",
+      "visual_description": "Series showing a square with a small circle moving clockwise around its corners: top-left, top-right, bottom-right, followed by a question mark. Answer choices show four squares with the small circle at different corners."
+    },
+    {
+      "diagram_id": "p31_d2",
+      "bounding_box_norm": [
+        217,
+        582,
+        375,
+        951
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 4",
+      "diagram_type": "illustration",
+      "visual_description": "Series showing three geometric shapes (square, triangle, circle) in a row, with shapes becoming shaded one by one from right to left: 0 shaded, 1 shaded (circle), 2 shaded (triangle and circle), followed by a question mark. Answer choices show four variations of shaded and unshaded shapes."
+    },
+    {
+      "diagram_id": "p31_d3",
+      "bounding_box_norm": [
+        583,
+        104,
+        646,
+        831
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: A 3-sided triangle with 1 dot, a 3-sided triangle with 3 dots, a 4-sided square with 4 dots, and a question mark. Answer Figures: (a) 5-sided pentagon with 6 dots, (b) 5-sided pentagon with 5 dots, (c) 5-sided pentagon with 7 dots, (d) 5-sided pentagon with 8 dots."
+    },
+    {
+      "diagram_id": "p31_d4",
+      "bounding_box_norm": [
+        660,
+        104,
+        725,
+        833
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: Horizontal line segment with a small circle at left end, horizontal line segment with circle at right end, horizontal arrow pointing left with circle at right end, and a question mark. Answer Figures: Four rectangular boxes containing variations of lines, arrows, and circles at different positions."
+    },
+    {
+      "diagram_id": "p31_d5",
+      "bounding_box_norm": [
+        740,
+        104,
+        804,
+        833
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Question Figures: The digit '3' rotated in steps: facing right (0 degrees), facing up (90 degrees counter-clockwise), facing left (180 degrees), and a question mark. Answer Figures: (a) '3' facing right, (b) '3' facing down (270 degrees counter-clockwise), (c) '3' facing up, (d) '3' facing left."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Which of the following answer figure will continue the series made by question figures?",
+      "options": {
+        "a": "Square with circle at top-left corner",
+        "b": "Square with circle at bottom-left corner",
+        "c": "Square with circle at bottom-right corner",
+        "d": "Square with circle at top-right corner"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (a) In each successive figure the figure rotates 90° in clockwise direction.",
+      "associated_diagram_ids": [
+        "p31_d1"
+      ],
+      "math_latex": [
+        "90^\\circ"
+      ]
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Which of the following answer figure will continue the series made by question figures?",
+      "options": {
+        "a": "Square, triangle, and circle with only circle shaded",
+        "b": "Square, triangle, and circle with all three shapes shaded",
+        "c": "Square, triangle, and circle with square and triangle shaded",
+        "d": "Square, triangle, and circle with circle shaded"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) In each successive figure one more design becomes shaded from the right side.",
+      "associated_diagram_ids": [
+        "p31_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "1",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Directions (Q. Nos. 1-66) In the following questions three question figures are given and the space for the fourth place has a question mark (?). The question figures are in a fixed pattern series. Choose the figure out of the four answer figures marked as (a), (b), (c) and (d) which may complete the series.",
+      "options": {
+        "a": "Pentagon shape containing 6 dots",
+        "b": "Pentagon shape containing 5 dots",
+        "c": "Pentagon shape containing 7 dots",
+        "d": "Pentagon shape containing 8 dots"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p31_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Directions (Q. Nos. 1-66) In the following questions three question figures are given and the space for the fourth place has a question mark (?). The question figures are in a fixed pattern series. Choose the figure out of the four answer figures marked as (a), (b), (c) and (d) which may complete the series.",
+      "options": {
+        "a": "Horizontal line with circle on left",
+        "b": "Horizontal line with arrow on left and circle on left",
+        "c": "Horizontal line with arrow on left and circle on right",
+        "d": "Horizontal line with arrow on right and circle on left"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p31_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Directions (Q. Nos. 1-66) In the following questions three question figures are given and the space for the fourth place has a question mark (?). The question figures are in a fixed pattern series. Choose the figure out of the four answer figures marked as (a), (b), (c) and (d) which may complete the series.",
+      "options": {
+        "a": "Digit '3' facing right",
+        "b": "Digit '3' facing down",
+        "c": "Digit '3' facing up",
+        "d": "Digit '3' facing left"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p31_d5"
+      ],
+      "math_latex": []
+    }
+  ]
+}

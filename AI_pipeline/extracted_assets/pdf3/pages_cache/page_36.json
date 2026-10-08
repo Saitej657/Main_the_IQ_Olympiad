@@ -1,0 +1,163 @@
+{
+  "page_number": 36,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_36.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 13\nLogical Venn Diagrams\n\nThe Venn diagrams are used to represent logical relationship among given group of elements.\nDifferent geometrical shapes like circle, triangle, square, rectangle etc are used to represent these diagrams.\nLogical Venn diagrams are divided into two types:\n\nIdentification of Venn Diagram\nIn this type, different classes or categories of data are given and students have to find venn diagram from the options that correctly represents the relationship among those classes.\nSome Important cases of this type are discussed below\n\nRelation | Venn diagram\nIf two separate group of items are completely unrelated to each other but they are all completely included in the third group. | e.g. Mango, Fruits, Banana\nBoth Mango and Banana are type of fruits but both are different from each other.\nIf the items evidently belong to three different groups, then they are represented by three non-intersecting circles. | e.g. Pens, Pencils, Eraser\nIf one item belongs to the class of second and the second belongs to the class of third. | e.g. Human being, Society, Family\nAs, human being is the part of the family and family is the part of the society.\n\nDirections (Ex. Nos. 1 and 2) In the following questions, select the venn diagrams that best illustrates the relationship between the following classes.\n\nEx. 1 Plum, Litchi, Fruits\n(a)\n(b)\n(c)\n(d)\nSol. (b) According to the question,\nAs, both Litchi and Plum are fruits.\n\nEx. 2 Doctor, Educated, Employed\n(a)\n(b)\n(c)\n(d)\nSol. (b) According to the question,\nAll the doctors are educated, but some are employed.",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Relation",
+        "Venn diagram"
+      ],
+      "rows": [
+        [
+          "If two separate group of items are completely unrelated to each other but they are all completely included in the third group.",
+          "e.g. Mango, Fruits, Banana\n\nBoth Mango and Banana are type of fruits but both are different from each other."
+        ],
+        [
+          "If the items evidently belong to three different groups, then they are represented by three non-intersecting circles.",
+          "e.g. Pens, Pencils, Eraser"
+        ],
+        [
+          "If one item belongs to the class of second and the second belongs to the class of third.",
+          "e.g. Human being, Society, Family\n\nAs, human being is the part of the family and family is the part of the society."
+        ]
+      ],
+      "markdown": "| Relation | Venn diagram |\n|---|---|\n| If two separate group of items are completely unrelated to each other but they are all completely included in the third group. | e.g. Mango, Fruits, Banana<br><br>Both Mango and Banana are type of fruits but both are different from each other. |\n| If the items evidently belong to three different groups, then they are represented by three non-intersecting circles. | e.g. Pens, Pencils, Eraser |\n| If one item belongs to the class of second and the second belongs to the class of third. | e.g. Human being, Society, Family<br><br>As, human being is the part of the family and family is the part of the society. |",
+      "caption": null
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p36_d1",
+      "bounding_box_norm": [
+        530,
+        303,
+        610,
+        434
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Venn diagram showing two separate inner circles labeled 'Mango' and 'Banana' inside a larger outer circle labeled 'Fruits'."
+    },
+    {
+      "diagram_id": "p36_d2",
+      "bounding_box_norm": [
+        662,
+        298,
+        706,
+        462
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Three separate non-intersecting circles labeled 'Pen', 'Pencils', and 'Eraser'."
+    },
+    {
+      "diagram_id": "p36_d3",
+      "bounding_box_norm": [
+        740,
+        325,
+        828,
+        452
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Three concentric circles labeled from innermost to outermost: 'Human Being', 'Family', and 'Society'."
+    },
+    {
+      "diagram_id": "p36_d4",
+      "bounding_box_norm": [
+        356,
+        526,
+        460,
+        825
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Four options (a), (b), (c), (d) showing various Venn diagram circle arrangements: (a) two intersecting circles inside a large circle, (b) two disjoint circles inside a large circle, (c) two concentric circles inside a outer circle, (d) two intersecting circles."
+    },
+    {
+      "diagram_id": "p36_d5",
+      "bounding_box_norm": [
+        513,
+        680,
+        591,
+        810
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 1",
+      "diagram_type": "illustration",
+      "visual_description": "Solution Venn diagram for Ex. 1 showing two separate circles labeled 'Plum' and 'Litchi' inside a larger circle labeled 'Fruits'."
+    },
+    {
+      "diagram_id": "p36_d6",
+      "bounding_box_norm": [
+        635,
+        550,
+        730,
+        880
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 2",
+      "diagram_type": "illustration",
+      "visual_description": "Four options (a), (b), (c), (d) showing various Venn diagram configurations for three classes."
+    },
+    {
+      "diagram_id": "p36_d7",
+      "bounding_box_norm": [
+        760,
+        630,
+        835,
+        845
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 2",
+      "diagram_type": "illustration",
+      "visual_description": "Solution Venn diagram for Ex. 2 showing circle 'Doctor' completely inside circle 'Educated', with circle 'Employed' intersecting both."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Logical Venn Diagrams",
+      "question_text": "Directions (Ex. Nos. 1 and 2) In the following questions, select the venn diagrams that best illustrates the relationship between the following classes.\n\nPlum, Litchi, Fruits",
+      "options": {
+        "a": "Two intersecting circles inside a larger circle",
+        "b": "Two non-intersecting circles inside a larger circle",
+        "c": "Concentric circles",
+        "d": "Two intersecting circles"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) According to the question, As, both Litchi and Plum are fruits.",
+      "associated_diagram_ids": [
+        "p36_d4",
+        "p36_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Logical Venn Diagrams",
+      "question_text": "Doctor, Educated, Employed",
+      "options": {
+        "a": "Three separate non-intersecting circles",
+        "b": "One circle completely inside a second circle, with a third circle intersecting both",
+        "c": "Two intersecting circles and one separate circle",
+        "d": "Three overlapping circles in a sequence"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) According to the question, All the doctors are educated, but some are employed.",
+      "associated_diagram_ids": [
+        "p36_d6",
+        "p36_d7"
+      ],
+      "math_latex": []
+    }
+  ]
+}

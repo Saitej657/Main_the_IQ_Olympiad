@@ -1,0 +1,88 @@
+{
+  "page_number": 39,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_39.png",
+  "page_type": "text",
+  "raw_text": "Chapter 06\nLCM and HCF of Numbers\n\nJNV Syllabus\nLCM | HCF\n\nLCM\nLCM (Least Common Multiple) of two or more numbers is a number which is smallest common multiple of the numbers.\ne.g., Multiple of 5 are 5, 10, 15, 20, 25, 30, 35, 40.\nMultiple of 6 are 6, 12, 18, 24, 30, 36, 42.\ne.g., Among the multiple of 5 and 6; 30 is the smallest multiple, which is common to both.\nSo, 30 is the LCM of 5 and 6.\nSimilarly, 28 is the LCM of 4 and 7.\n\nMethods for Finding LCM\nThere are two methods for finding LCM\n1. Prime factorisation method\n2. Division method\n\nPrime Factorisation Method\nStep I Write each of the given numbers as product of prime factors.\nStep II Find the product of the highest powers of the prime factors, which will be the required LCM.\n\nEx. 1 Find the LCM of 54 and 21.\n(a) 350 (b) 256 (c) 378 (d) 415\nSol. (c) Prime factors of,\n54 = 2 x 3 x 3 x 3\n21 = 3 x 7\nIn both numbers,\nFactor '2' appears maximum 'one' time.\nFactor '3' appears maximum 'three' times.\nFactor '7' appears maximum 'one' time.\n∴ Product = 2 x 3 x 3 x 3 x 7 = 378, which is the required LCM.\n\nDivision Method\nStep I Write the given numbers in a row.\nStep II Divide by anyone of the prime numbers which exactly divides atleast two of the given numbers.\nStep III Write down the quotients and the undivided numbers in the row below the first row.\nStep IV Repeat steps II and III until we get a row, where all the numbers are prime to each other.\nStep V The product of all the factors/divisors and the numbers left in the last row is the required LCM.\n\nEx. 2 Find the LCM of 36, 56, 105 and 108.\n(a) 6730 (b) 7577 (c) 6578 (d) 7560\nSol. (d)\n2 | 36, 56, 105, 108\n2 | 18, 28, 105, 54\n3 | 9, 14, 105, 27\n3 | 3, 14, 35, 9\n7 | 1, 14, 35, 3\n  | 1, 2, 5, 3\n\n∴ Required LCM = 2 x 2 x 3 x 3 x 7 x 2 x 5 x 3 = 7560\n\nRemember This !\n• LCM of two or more prime numbers is the product of the prime numbers.\n• LCM of the given numbers is always divisible by their HCF.",
+  "math_latex": [
+    "54 = 2 \\times 3 \\times 3 \\times 3",
+    "21 = 3 \\times 7",
+    "\\text{Product} = 2 \\times 3 \\times 3 \\times 3 \\times 7 = 378",
+    "\\text{Required LCM} = 2 \\times 2 \\times 3 \\times 3 \\times 7 \\times 2 \\times 5 \\times 3 = 7560"
+  ],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Divisor",
+        "Numbers"
+      ],
+      "rows": [
+        [
+          "2",
+          "36, 56, 105, 108"
+        ],
+        [
+          "2",
+          "18, 28, 105, 54"
+        ],
+        [
+          "3",
+          "9, 14, 105, 27"
+        ],
+        [
+          "3",
+          "3, 14, 35, 9"
+        ],
+        [
+          "7",
+          "1, 14, 35, 3"
+        ],
+        [
+          "-",
+          "1, 2, 5, 3"
+        ]
+      ],
+      "markdown": "| Divisor | Numbers |\n|---|---|\n| 2 | 36, 56, 105, 108 |\n| 2 | 18, 28, 105, 54 |\n| 3 | 9, 14, 105, 27 |\n| 3 | 3, 14, 35, 9 |\n| 7 | 1, 14, 35, 3 |\n| - | 1, 2, 5, 3 |",
+      "caption": "Division method for finding LCM of 36, 56, 105 and 108"
+    }
+  ],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of 54 and 21.",
+      "options": {
+        "a": "350",
+        "b": "256",
+        "c": "378",
+        "d": "415"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Prime factors of,\n$54 = 2 \\times 3 \\times 3 \\times 3$\n$21 = 3 \\times 7$\nIn both numbers,\nFactor '2' appears maximum 'one' time.\nFactor '3' appears maximum 'three' times.\nFactor '7' appears maximum 'one' time.\n$\\therefore \\text{Product} = 2 \\times 3 \\times 3 \\times 3 \\times 7 = 378$, which is the required LCM.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "54 = 2 \\times 3 \\times 3 \\times 3",
+        "21 = 3 \\times 7",
+        "\\text{Product} = 2 \\times 3 \\times 3 \\times 3 \\times 7 = 378"
+      ]
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the LCM of 36, 56, 105 and 108.",
+      "options": {
+        "a": "6730",
+        "b": "7577",
+        "c": "6578",
+        "d": "7560"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Using division method:\n$\\therefore \\text{Required LCM} = 2 \\times 2 \\times 3 \\times 3 \\times 7 \\times 2 \\times 5 \\times 3 = 7560$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required LCM} = 2 \\times 2 \\times 3 \\times 3 \\times 7 \\times 2 \\times 5 \\times 3 = 7560"
+      ]
+    }
+  ]
+}

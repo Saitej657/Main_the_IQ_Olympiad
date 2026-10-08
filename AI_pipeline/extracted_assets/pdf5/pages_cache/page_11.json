@@ -1,0 +1,437 @@
+{
+  "page_number": 11,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_11.png",
+  "page_type": "solutions",
+  "raw_text": "Solved Paper | 2026\n13\n\n22. (a) Option figure (a) will complete the question figure.\n23. (a) Option figure (a) will complete the given question figure.\n24. (c) Option figure (c) will complete the given question figure.\n25. (d) Figure given in option (d) is the correct mirror image of the given question figure.\n26. (b) Figure given in option (b) is the correct mirror image of the given question figure.\n27. (b) Figure given in option (b) is the correct mirror image of the given question figure.\n28. (a) Figure given in option (a) is the correct mirror image of the given question figure.\n29. (a) On unfolding the paper it will appear as the figure given in option (a).\n30. (d) On unfolding the paper it will appear as the figure given in option (d).\n31. (d) On unfolding the paper it will appear as the figure given in option (d).\n32. (c) On unfolding the paper, it will appear as the figure given in option (c).\n33. (d) Option figure (d) will be formed from the pieces given in the question figure.\n34. (b) Option figure (b) will be formed from the pieces given in the question figure.\n35. (c) Option figure (c) will be formed from the pieces given in the question figure.\n36. (b) Option figure (b) will be formed from the pieces given in the question figure.\n37. (a) Given question figure is embedded in answer figure (a).\n38. (c) Given question figure is embedded in answer figure (c).",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p11_d1",
+      "bounding_box_norm": [
+        100,
+        245,
+        150,
+        315
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "illustration",
+      "visual_description": "A square split into four quadrants, showing completed lines and a small rectangle in the lower-left quadrant completing the figure."
+    },
+    {
+      "diagram_id": "p11_d2",
+      "bounding_box_norm": [
+        180,
+        245,
+        235,
+        315
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "23",
+      "diagram_type": "illustration",
+      "visual_description": "A square pattern with triangular inner line segments completing a full geometric pattern."
+    },
+    {
+      "diagram_id": "p11_d3",
+      "bounding_box_norm": [
+        265,
+        245,
+        315,
+        315
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "24",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing triangular corner segments and diagonal lines completing the pattern."
+    },
+    {
+      "diagram_id": "p11_d4",
+      "bounding_box_norm": [
+        360,
+        202,
+        427,
+        365
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "25",
+      "diagram_type": "illustration",
+      "visual_description": "A mirror image diagram showing a triangle with internal circles reflected across a vertical mirror line XY."
+    },
+    {
+      "diagram_id": "p11_d5",
+      "bounding_box_norm": [
+        463,
+        202,
+        535,
+        366
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "26",
+      "diagram_type": "illustration",
+      "visual_description": "A mirror image diagram showing a square with internal criss-cross lines reflected across vertical mirror line XY."
+    },
+    {
+      "diagram_id": "p11_d6",
+      "bounding_box_norm": [
+        572,
+        205,
+        642,
+        366
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "27",
+      "diagram_type": "illustration",
+      "visual_description": "A mirror image diagram showing the letters 'CBSE' reflected horizontally across vertical line XY."
+    },
+    {
+      "diagram_id": "p11_d7",
+      "bounding_box_norm": [
+        685,
+        208,
+        755,
+        368
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "28",
+      "diagram_type": "illustration",
+      "visual_description": "A mirror image diagram with diagonal crossed lines, circles, and triangles reflected across vertical mirror line XY."
+    },
+    {
+      "diagram_id": "p11_d8",
+      "bounding_box_norm": [
+        792,
+        250,
+        850,
+        323
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "29",
+      "diagram_type": "illustration",
+      "visual_description": "A paper unfolding pattern showing four small circles positioned symmetrically inside a square."
+    },
+    {
+      "diagram_id": "p11_d9",
+      "bounding_box_norm": [
+        100,
+        715,
+        155,
+        775
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "30",
+      "diagram_type": "illustration",
+      "visual_description": "An unfolded paper pattern displaying symmetrical central cuts."
+    },
+    {
+      "diagram_id": "p11_d10",
+      "bounding_box_norm": [
+        185,
+        715,
+        240,
+        780
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "31",
+      "diagram_type": "illustration",
+      "visual_description": "An unfolded paper pattern showing a square with circular cutouts."
+    },
+    {
+      "diagram_id": "p11_d11",
+      "bounding_box_norm": [
+        270,
+        715,
+        325,
+        775
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "32",
+      "diagram_type": "illustration",
+      "visual_description": "An unfolded paper figure showing triangular cutouts along the edges."
+    },
+    {
+      "diagram_id": "p11_d12",
+      "bounding_box_norm": [
+        360,
+        665,
+        412,
+        825
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "33",
+      "diagram_type": "illustration",
+      "visual_description": "A visual puzzle showing divided numbered triangular pieces (1, 2, 3, 4) assembled into a complete geometric figure."
+    },
+    {
+      "diagram_id": "p11_d13",
+      "bounding_box_norm": [
+        445,
+        660,
+        498,
+        830
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "34",
+      "diagram_type": "illustration",
+      "visual_description": "A visual puzzle showing numbered triangular pieces forming a square partitioned into regions 1, 2, 3, 4."
+    },
+    {
+      "diagram_id": "p11_d14",
+      "bounding_box_norm": [
+        535,
+        665,
+        588,
+        830
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "35",
+      "diagram_type": "illustration",
+      "visual_description": "A visual puzzle showing 3 numbered component pieces assembled into a larger shape."
+    },
+    {
+      "diagram_id": "p11_d15",
+      "bounding_box_norm": [
+        625,
+        668,
+        680,
+        830
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "36",
+      "diagram_type": "illustration",
+      "visual_description": "A visual puzzle displaying numbered block pieces (2, 3, 4, 5) forming a composite rectangular structure."
+    },
+    {
+      "diagram_id": "p11_d16",
+      "bounding_box_norm": [
+        710,
+        718,
+        762,
+        782
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "37",
+      "diagram_type": "illustration",
+      "visual_description": "An embedded figure puzzle showing a hidden line structure inside a larger rotated square."
+    },
+    {
+      "diagram_id": "p11_d17",
+      "bounding_box_norm": [
+        795,
+        720,
+        850,
+        785
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "38",
+      "diagram_type": "illustration",
+      "visual_description": "An embedded figure puzzle showing an 'M' shape embedded within a square structure with diagonal lines."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "(a) Option figure (a) will complete the question figure.",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Option figure (a) completes the question figure pattern.",
+      "associated_diagram_ids": [
+        "p11_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "23",
+      "section_or_subject": null,
+      "question_text": "(a) Option figure (a) will complete the given question figure.",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Option figure (a) completes the given figure.",
+      "associated_diagram_ids": [
+        "p11_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "24",
+      "section_or_subject": null,
+      "question_text": "(c) Option figure (c) will complete the given question figure.",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Option figure (c) completes the given figure.",
+      "associated_diagram_ids": [
+        "p11_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "25",
+      "section_or_subject": null,
+      "question_text": "(d) Figure given in option (d) is the correct mirror image of the given question figure.",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Figure given in option (d) represents the correct mirror reflection along mirror line XY.",
+      "associated_diagram_ids": [
+        "p11_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "26",
+      "section_or_subject": null,
+      "question_text": "(b) Figure given in option (b) is the correct mirror image of the given question figure.",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Figure given in option (b) represents the correct mirror reflection along mirror line XY.",
+      "associated_diagram_ids": [
+        "p11_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "27",
+      "section_or_subject": null,
+      "question_text": "(b) Figure given in option (b) is the correct mirror image of the given question figure.",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "Figure given in option (b) represents the correct mirror reflection of text 'CBSE' along mirror line XY.",
+      "associated_diagram_ids": [
+        "p11_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": null,
+      "question_text": "(a) Figure given in option (a) is the correct mirror image of the given question figure.",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Figure given in option (a) represents the correct mirror reflection along line XY.",
+      "associated_diagram_ids": [
+        "p11_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": null,
+      "question_text": "(a) On unfolding the paper it will appear as the figure given in option (a).",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "Unfolding the paper yields the pattern shown in option figure (a).",
+      "associated_diagram_ids": [
+        "p11_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": null,
+      "question_text": "(d) On unfolding the paper it will appear as the figure given in option (d).",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Unfolding the paper yields the pattern shown in option figure (d).",
+      "associated_diagram_ids": [
+        "p11_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": null,
+      "question_text": "(d) On unfolding the paper it will appear as the figure given in option (d).",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "Unfolding the paper yields the pattern shown in option figure (d).",
+      "associated_diagram_ids": [
+        "p11_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": null,
+      "question_text": "(c) On unfolding the paper, it will appear as the figure given in option (c).",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "Unfolding the paper yields the pattern shown in option figure (c).",
+      "associated_diagram_ids": [
+        "p11_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": null,
+      "question_text": "(d) Option figure (d) will be formed from the pieces given in the question figure.",
+      "options": {},
+      "correct_answer": "(d)",
+      "solution_or_explanation": "The cut pieces 1, 2, 3, and 4 form option figure (d).",
+      "associated_diagram_ids": [
+        "p11_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": null,
+      "question_text": "(b) Option figure (b) will be formed from the pieces given in the question figure.",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The cut pieces 1, 2, 3, and 4 form option figure (b).",
+      "associated_diagram_ids": [
+        "p11_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": null,
+      "question_text": "(c) Option figure (c) will be formed from the pieces given in the question figure.",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "The cut pieces 1, 2, and 3 form option figure (c).",
+      "associated_diagram_ids": [
+        "p11_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": null,
+      "question_text": "(b) Option figure (b) will be formed from the pieces given in the question figure.",
+      "options": {},
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The component pieces form option figure (b).",
+      "associated_diagram_ids": [
+        "p11_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": null,
+      "question_text": "(a) Given question figure is embedded in answer figure (a).",
+      "options": {},
+      "correct_answer": "(a)",
+      "solution_or_explanation": "The question figure is hidden/embedded in answer figure (a).",
+      "associated_diagram_ids": [
+        "p11_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": null,
+      "question_text": "(c) Given question figure is embedded in answer figure (c).",
+      "options": {},
+      "correct_answer": "(c)",
+      "solution_or_explanation": "The question figure is hidden/embedded in answer figure (c).",
+      "associated_diagram_ids": [
+        "p11_d17"
+      ],
+      "math_latex": []
+    }
+  ]
+}

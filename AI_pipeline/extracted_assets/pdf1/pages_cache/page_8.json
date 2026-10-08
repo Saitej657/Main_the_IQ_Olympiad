@@ -1,0 +1,402 @@
+{
+  "page_number": 8,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_8.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 06\n\n27. A number written in Roman Numerals LXXIX-XXXIX is equal to\n(a) CIX (b) XC\n(c) XL (d) XXIX\n\n28. Which of the following is the correct representation of 446 in Roman Numerals?\n(a) CDXLVI (b) CCXLVI\n(c) CLXXVI (d) DCXLVI\n\nRMS PYQs\n\n29. Which of the following pair is not co-prime?\nRMS 2024\n(a) 4, 9 (b) 5, 7\n(c) 9, 16 (d) 12, 24\n\n30. What is the sum of the greatest and smallest 3-digit numbers formed using the digits 2, 7 and 8 ?\nRMS 2024\n(a) 1050 (b) 1005\n(c) 1150 (d) 1110\n\n31. The greatest number of 5 digits using three different digits with 3 in hundred's place is\nRMS 2024\n(a) 99398 (b) 99893\n(c) 99389 (d) 99999\n\n32. Replace * with the smallest number in 367 * 381 to make it divisible by 3.\nRMS 2024\n(a) 2 (b) 3\n(c) 4 (d) 5\n\n33. What is the difference between the place value and face value of 6 in 12356?\nRMS 2024\n(a) 0 (b) 9\n(c) -1 (d) 2\n\n34. What is the difference between the smallest whole number and natural number?\nRMS 2024\n(a) 0 (b) -2\n(c) -1 (d) 2\n\n35. A number is eleven thousand less than 2586921. The number is\nRMS 2024\n(a) 2575920 (b) 2575921\n(c) 1100000 (d) 2547893\n\n36. What is the product of the successor and predecessor of 999?\nRMS 2024\n(a) 998000 (b) 989000\n(c) 990000 (d) 9999\n\n37. A whole number is added to 100 to get the sum as X. Then, the same whole number is subtracted from 100 to get the difference Y. Now, both X and Y are added. What will be the sum of two numbers?\nRMS 2024\n(a) 100 (b) 200\n(c) 150 (d) -100\n\n38. What is the greatest four-digit number formed using the digits 4,0 and 8?\nRMS 2024\n(a) 8804 (b) 8840\n(c) 8400 (d) 8444\n\n39. Subtract CDXCVIII - XCVIII.\nRMS 2024\n(a) 400 (b) 98\n(c) 300 (d) 250\n\n40. The difference between the greatest two digits number and the least two digits number\nRMS 2023\n(a) 10 (b) 89\n(c) 2 (d) 99\n\n41. The sum of three consecutive odd numbers is always divisible by\nRMS 2023\n(a) 3 (b) 9\n(c) 15 (d) 21\n\n42. I am a prime number, if you subtract 1 from me, I will become divisible by 9. Who am I?\nRMS 2023\n(a) 29 (b) 19\n(c) 17 (d) 11\n\n43. The smallest composite number is\nRMS 2023\n(a) 4 (b) 1\n(c) 9 (d) 6\n\n44. The least number of 4-digits exactly divisible by 7 is\nRMS 2023\n(a) 1007 (b) 1001\n(c) 1006 (d) 1009\n\n45. The sum of all prime numbers between 58 and 68 is\nRMS 2023\n(a) 179 (b) 178\n(c) 187 (d) 183\n\n46. The sum of two numbers is 11009. If one of them is 9999. The other number is\nRMS 2023\n(a) 1010 (b) 1110\n(c) 2110 (d) 21008\n\n47. Write the smallest 3-digits number, which will not change on reversing the digits.\nRMS 2023\n(a) 100 (b) 888\n(c) 999 (d) 101\n\n48. How many three digits numbers are there in all?\nRMS 2023\n(a) 900 (b) 999\n(c) 499 (d) 566\n\n49. The greatest 8-digits number with given digits 5, 8, 7, 5, 2, 0, 6 and 1 is\nRMS 2023\n(a) 88765210 (b) 87765210\n(c) 88765521 (d) 87655210\n\n50. Find the value of abc If a = 18, b = 10, c = 6.\nRMS 2023\n(a) 1008 (b) 1800\n(c) 1080 (d) 1006\n\n51. The smallest 5-digits number that divisible by 19 is\nRMS 2023\n(a) 10019 (b) 10013\n(c) 10032 (d) 10000",
+  "math_latex": [
+    "\\text{LXXIX} - \\text{XXXIX}",
+    "\\text{CDXCVIII} - \\text{XCVIII}",
+    "a = 18",
+    "b = 10",
+    "c = 6",
+    "abc"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "27",
+      "section_or_subject": "Mathematics",
+      "question_text": "A number written in Roman Numerals LXXIX-XXXIX is equal to",
+      "options": {
+        "a": "CIX",
+        "b": "XC",
+        "c": "XL",
+        "d": "XXIX"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LXXIX} - \\text{XXXIX}"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following is the correct representation of 446 in Roman Numerals?",
+      "options": {
+        "a": "CDXLVI",
+        "b": "CCXLVI",
+        "c": "CLXXVI",
+        "d": "DCXLVI"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "Which of the following pair is not co-prime?",
+      "options": {
+        "a": "4, 9",
+        "b": "5, 7",
+        "c": "9, 16",
+        "d": "12, 24"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the sum of the greatest and smallest 3-digit numbers formed using the digits 2, 7 and 8 ?",
+      "options": {
+        "a": "1050",
+        "b": "1005",
+        "c": "1150",
+        "d": "1110"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "The greatest number of 5 digits using three different digits with 3 in hundred's place is",
+      "options": {
+        "a": "99398",
+        "b": "99893",
+        "c": "99389",
+        "d": "99999"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "Replace * with the smallest number in 367 * 381 to make it divisible by 3.",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "5"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the difference between the place value and face value of 6 in 12356?",
+      "options": {
+        "a": "0",
+        "b": "9",
+        "c": "-1",
+        "d": "2"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the difference between the smallest whole number and natural number?",
+      "options": {
+        "a": "0",
+        "b": "-2",
+        "c": "-1",
+        "d": "2"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "35",
+      "section_or_subject": "Mathematics",
+      "question_text": "A number is eleven thousand less than 2586921. The number is",
+      "options": {
+        "a": "2575920",
+        "b": "2575921",
+        "c": "1100000",
+        "d": "2547893"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "36",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the product of the successor and predecessor of 999?",
+      "options": {
+        "a": "998000",
+        "b": "989000",
+        "c": "990000",
+        "d": "9999"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "37",
+      "section_or_subject": "Mathematics",
+      "question_text": "A whole number is added to 100 to get the sum as X. Then, the same whole number is subtracted from 100 to get the difference Y. Now, both X and Y are added. What will be the sum of two numbers?",
+      "options": {
+        "a": "100",
+        "b": "200",
+        "c": "150",
+        "d": "-100"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "38",
+      "section_or_subject": "Mathematics",
+      "question_text": "What is the greatest four-digit number formed using the digits 4,0 and 8?",
+      "options": {
+        "a": "8804",
+        "b": "8840",
+        "c": "8400",
+        "d": "8444"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "39",
+      "section_or_subject": "Mathematics",
+      "question_text": "Subtract CDXCVIII - XCVIII.",
+      "options": {
+        "a": "400",
+        "b": "98",
+        "c": "300",
+        "d": "250"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{CDXCVIII} - \\text{XCVIII}"
+      ]
+    },
+    {
+      "item_number": "40",
+      "section_or_subject": "Mathematics",
+      "question_text": "The difference between the greatest two digits number and the least two digits number",
+      "options": {
+        "a": "10",
+        "b": "89",
+        "c": "2",
+        "d": "99"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "41",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of three consecutive odd numbers is always divisible by",
+      "options": {
+        "a": "3",
+        "b": "9",
+        "c": "15",
+        "d": "21"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "42",
+      "section_or_subject": "Mathematics",
+      "question_text": "I am a prime number, if you subtract 1 from me, I will become divisible by 9. Who am I?",
+      "options": {
+        "a": "29",
+        "b": "19",
+        "c": "17",
+        "d": "11"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "43",
+      "section_or_subject": "Mathematics",
+      "question_text": "The smallest composite number is",
+      "options": {
+        "a": "4",
+        "b": "1",
+        "c": "9",
+        "d": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "44",
+      "section_or_subject": "Mathematics",
+      "question_text": "The least number of 4-digits exactly divisible by 7 is",
+      "options": {
+        "a": "1007",
+        "b": "1001",
+        "c": "1006",
+        "d": "1009"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "45",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of all prime numbers between 58 and 68 is",
+      "options": {
+        "a": "179",
+        "b": "178",
+        "c": "187",
+        "d": "183"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "46",
+      "section_or_subject": "Mathematics",
+      "question_text": "The sum of two numbers is 11009. If one of them is 9999. The other number is",
+      "options": {
+        "a": "1010",
+        "b": "1110",
+        "c": "2110",
+        "d": "21008"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "47",
+      "section_or_subject": "Mathematics",
+      "question_text": "Write the smallest 3-digits number, which will not change on reversing the digits.",
+      "options": {
+        "a": "100",
+        "b": "888",
+        "c": "999",
+        "d": "101"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "48",
+      "section_or_subject": "Mathematics",
+      "question_text": "How many three digits numbers are there in all?",
+      "options": {
+        "a": "900",
+        "b": "999",
+        "c": "499",
+        "d": "566"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "49",
+      "section_or_subject": "Mathematics",
+      "question_text": "The greatest 8-digits number with given digits 5, 8, 7, 5, 2, 0, 6 and 1 is",
+      "options": {
+        "a": "88765210",
+        "b": "87765210",
+        "c": "88765521",
+        "d": "87655210"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "50",
+      "section_or_subject": "Mathematics",
+      "question_text": "Find the value of $abc$ If $a = 18$, $b = 10$, $c = 6$.",
+      "options": {
+        "a": "1008",
+        "b": "1800",
+        "c": "1080",
+        "d": "1006"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "a = 18",
+        "b = 10",
+        "c = 6",
+        "abc"
+      ]
+    },
+    {
+      "item_number": "51",
+      "section_or_subject": "Mathematics",
+      "question_text": "The smallest 5-digits number that divisible by 19 is",
+      "options": {
+        "a": "10019",
+        "b": "10013",
+        "c": "10032",
+        "d": "10000"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

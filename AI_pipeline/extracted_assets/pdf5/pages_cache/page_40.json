@@ -1,0 +1,282 @@
+{
+  "page_number": 40,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf5\\page_40.png",
+  "page_type": "questions",
+  "raw_text": "Figure Series Completion\n23\n\n7. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\nJNV 2025\n\n8. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\nJNV 2025\n\n9. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\nJNV 2024\n\n10. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\nJNV 2024 II\n\n11. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\nJNV 2024 II\n\n12. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\nJNV 2024 II\n\n13. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\nJNV 2024 I\n\n14. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\nJNV 2024 I\n\n15. Question Figures\nAnswer Figures\n(a) (b) (c) (d)\nJNV 2024 I",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p40_d7",
+      "bounding_box_norm": [
+        80,
+        120,
+        155,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Series of line drawings inside squares: Frame 1 has a diagonal line from top-left to bottom-right; Frame 2 shows a top-right corner angle; Frame 3 shows a bottom-right angle; Frame 4 has a question mark '?'. Answer options (a), (b), (c), (d) present different geometric line configurations to complete the sequence."
+    },
+    {
+      "diagram_id": "p40_d8",
+      "bounding_box_norm": [
+        165,
+        120,
+        245,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Series of central elements with circles, bars, and arrowheads rotating or altering positions across frames. Frame 1 has a vertical line with circle at top and arrow at bottom; Frame 2 has a horizontal line; Frame 3 rotates again with a triangle top and circle bottom; Frame 4 is '?'. Answer options (a) to (d) show various vertical/horizontal arrow-line-circle combinations."
+    },
+    {
+      "diagram_id": "p40_d9",
+      "bounding_box_norm": [
+        250,
+        120,
+        330,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Series of X-shaped crosses inside squares with symbols (arrowhead, circle, arc) at various ends. Frame 1 has circle at top-left, arrow at bottom-left; Frame 2 shifts arrow to top-left, circle to bottom-right; Frame 3 shifts arc to top-left, circle to bottom-right; Frame 4 is '?'. Options (a)-(d) show different arrangements of circles, arcs, and arrowheads at the ends of the cross."
+    },
+    {
+      "diagram_id": "p40_d10",
+      "bounding_box_norm": [
+        335,
+        120,
+        410,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Series showing a vertical line with horizontal arrow-headed branches added incrementally: Frame 1 has 1 arrow branch; Frame 2 has 2 arrow branches; Frame 3 has 3 arrow branches; Frame 4 is '?'. Options (a)-(d) present 4 horizontal branches with different arrow direction combinations."
+    },
+    {
+      "diagram_id": "p40_d11",
+      "bounding_box_norm": [
+        415,
+        120,
+        490,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Series showing a vertical line with left-pointing chevron arms attached (like the letter K): Frame 1 has 1 chevron; Frame 2 has 2 chevrons; Frame 3 has 3 chevrons; Frame 4 is '?'. Options (a)-(d) show combinations with 3 or 4 chevrons facing left or right."
+    },
+    {
+      "diagram_id": "p40_d12",
+      "bounding_box_norm": [
+        495,
+        120,
+        570,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Series showing squares divided by a central vertical line with triangular sectors added: Frame 1 has a left-pointing triangle; Frame 2 has left and right top triangles; Frame 3 adds another triangle section; Frame 4 is '?'. Options (a)-(d) show various combinations of filled-in triangular segments."
+    },
+    {
+      "diagram_id": "p40_d13",
+      "bounding_box_norm": [
+        575,
+        120,
+        650,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Series showing square split into 4 triangular regions by diagonals: Frame 1 has '+' in top triangle; Frame 2 adds horizontal shading lines to bottom triangle; Frame 3 moves shading to top-right/left and '+' to bottom; Frame 4 is '?'. Options (a)-(d) show different shading and '+' position variations."
+    },
+    {
+      "diagram_id": "p40_d14",
+      "bounding_box_norm": [
+        655,
+        120,
+        730,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Series showing stacked triangle structures: Frame 1 has 1 triangle; Frame 2 has 2 connected triangles in a step pattern; Frame 3 has 3 connected triangles along a diagonal chain; Frame 4 is '?'. Options (a)-(d) show chains of 2, 3, or 4 triangles."
+    },
+    {
+      "diagram_id": "p40_d15",
+      "bounding_box_norm": [
+        735,
+        120,
+        815,
+        890
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Series showing arcs added along the inner edges of a square: Frame 1 has 1 arc at the top; Frame 2 has 2 arcs (top and bottom); Frame 3 has 4 arcs forming a central flower/petal pattern; Frame 4 is '?'. Options (a)-(d) show various arc and diagonal line arrangements inside the square."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "7",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Figure Series Completion",
+      "question_text": "Select the figure from the Answer Figures which will continue the series established by the Question Figures.",
+      "options": {
+        "(a)": "Figure (a)",
+        "(b)": "Figure (b)",
+        "(c)": "Figure (c)",
+        "(d)": "Figure (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p40_d15"
+      ],
+      "math_latex": []
+    }
+  ]
+}

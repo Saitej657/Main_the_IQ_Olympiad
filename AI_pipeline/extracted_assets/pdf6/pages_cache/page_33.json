@@ -1,0 +1,454 @@
+{
+  "page_number": 33,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_33.png",
+  "page_type": "solutions",
+  "raw_text": "Correct Options\n1. (b) 2. (a) 3. (b) 4. (b) 5. (c) 6. (c) 7. (c) 8. (a) 9. (c) 10. (a)\n11. (c) 12. (a) 13. (a) 14. (b) 15. (d) 16. (b) 17. (a) 18. (b) 19. (a) 20. (d)\n21. (b) 22. (d) 23. (c) 24. (a) 25. (a) 26. (a) 27. (a) 28. (b) 29. (b) 30. (c)\n31. (d) 32. (b) 33. (c) 34. (b) 35. (b) 36. (d) 37. (a) 38. (c) 39. (a) 40. (c)\n41. (c) 42. (c) 43. (b) 44. (a) 45. (c) 46. (a) 47. (a) 48. (c) 49. (a) 50. (d)\n51. (c) 52. (a)\n\nHints & Solutions\nPractice Exercise\n\n1. (a) The question figure is embedded in answer figure (a).\n2. (a) The question figure is embedded in answer figure (a).\n3. (b) The question figure is embedded in answer figure (b).\n4. (c) The question figure is embedded in answer figure (c).\n5. (b) The question figure is embedded in answer figure (b).\n6. (a) The question figure is embedded in answer figure (a).\n7. (d) The question figure is embedded in answer figure (d).\n8. (b) The question figure is embedded in answer figure (b).\n9. (b) The question figure is embedded in answer figure (b).\n10. (b) The question figure is embedded in answer figure (b).\n11. (c) The question figure is embedded in answer figure (c).\n12. (b) The question figure is embedded in answer figure (b).\n13. (b) The question figure is embedded in answer figure (b).\n14. (b) The question figure is embedded in answer figure (b).",
+  "math_latex": [],
+  "tables": [
+    {
+      "table_id": "table_1",
+      "headers": [
+        "Col 1",
+        "Col 2",
+        "Col 3",
+        "Col 4",
+        "Col 5",
+        "Col 6",
+        "Col 7",
+        "Col 8",
+        "Col 9",
+        "Col 10"
+      ],
+      "rows": [
+        [
+          "1. (b)",
+          "2. (a)",
+          "3. (b)",
+          "4. (b)",
+          "5. (c)",
+          "6. (c)",
+          "7. (c)",
+          "8. (a)",
+          "9. (c)",
+          "10. (a)"
+        ],
+        [
+          "11. (c)",
+          "12. (a)",
+          "13. (a)",
+          "14. (b)",
+          "15. (d)",
+          "16. (b)",
+          "17. (a)",
+          "18. (b)",
+          "19. (a)",
+          "20. (d)"
+        ],
+        [
+          "21. (b)",
+          "22. (d)",
+          "23. (c)",
+          "24. (a)",
+          "25. (a)",
+          "26. (a)",
+          "27. (a)",
+          "28. (b)",
+          "29. (b)",
+          "30. (c)"
+        ],
+        [
+          "31. (d)",
+          "32. (b)",
+          "33. (c)",
+          "34. (b)",
+          "35. (b)",
+          "36. (d)",
+          "37. (a)",
+          "38. (c)",
+          "39. (a)",
+          "40. (c)"
+        ],
+        [
+          "41. (c)",
+          "42. (c)",
+          "43. (b)",
+          "44. (a)",
+          "45. (c)",
+          "46. (a)",
+          "47. (a)",
+          "48. (c)",
+          "49. (a)",
+          "50. (d)"
+        ],
+        [
+          "51. (c)",
+          "52. (a)",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "markdown": "| Col 1 | Col 2 | Col 3 | Col 4 | Col 5 | Col 6 | Col 7 | Col 8 | Col 9 | Col 10 |\n|---|---|---|---|---|---|---|---|---|---|\n| 1. (b) | 2. (a) | 3. (b) | 4. (b) | 5. (c) | 6. (c) | 7. (c) | 8. (a) | 9. (c) | 10. (a) |\n| 11. (c) | 12. (a) | 13. (a) | 14. (b) | 15. (d) | 16. (b) | 17. (a) | 18. (b) | 19. (a) | 20. (d) |\n| 21. (b) | 22. (d) | 23. (c) | 24. (a) | 25. (a) | 26. (a) | 27. (a) | 28. (b) | 29. (b) | 30. (c) |\n| 31. (d) | 32. (b) | 33. (c) | 34. (b) | 35. (b) | 36. (d) | 37. (a) | 38. (c) | 39. (a) | 40. (c) |\n| 41. (c) | 42. (c) | 43. (b) | 44. (a) | 45. (c) | 46. (a) | 47. (a) | 48. (c) | 49. (a) | 50. (d) |\n| 51. (c) | 52. (a) | - | - | - | - | - | - | - | - |",
+      "caption": "Correct Options"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p33_d1",
+      "bounding_box_norm": [
+        328,
+        256,
+        370,
+        321
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing a triangle with two circular eyes and an inverted triangle mouth inside."
+    },
+    {
+      "diagram_id": "p33_d2",
+      "bounding_box_norm": [
+        400,
+        258,
+        446,
+        324
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "A square frame with internal vertical and diagonal lines showing embedded figure (a)."
+    },
+    {
+      "diagram_id": "p33_d3",
+      "bounding_box_norm": [
+        476,
+        260,
+        522,
+        326
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "A square split by diagonal lines forming triangular subdivisions highlighting embedded figure (b)."
+    },
+    {
+      "diagram_id": "p33_d4",
+      "bounding_box_norm": [
+        554,
+        264,
+        599,
+        329
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing an internal triangle with vertical bisector."
+    },
+    {
+      "diagram_id": "p33_d5",
+      "bounding_box_norm": [
+        632,
+        266,
+        679,
+        332
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing diagonal intersecting line segments forming a sub-pattern."
+    },
+    {
+      "diagram_id": "p33_d6",
+      "bounding_box_norm": [
+        700,
+        268,
+        747,
+        334
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing a roof/house-shaped outline."
+    },
+    {
+      "diagram_id": "p33_d7",
+      "bounding_box_norm": [
+        777,
+        270,
+        822,
+        336
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "A square with internal crossed diagonal lines and a central square."
+    },
+    {
+      "diagram_id": "p33_d8",
+      "bounding_box_norm": [
+        308,
+        723,
+        355,
+        789
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "A figure showing a triangle and trapezoidal shapes inside a rectangular border."
+    },
+    {
+      "diagram_id": "p33_d9",
+      "bounding_box_norm": [
+        386,
+        725,
+        432,
+        792
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "A square grid with triangular line segments."
+    },
+    {
+      "diagram_id": "p33_d10",
+      "bounding_box_norm": [
+        465,
+        729,
+        511,
+        794
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "A rectangle with a vertically oriented rhombus inside."
+    },
+    {
+      "diagram_id": "p33_d11",
+      "bounding_box_norm": [
+        545,
+        731,
+        591,
+        798
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "A rectangle containing a curved arc and triangular structure."
+    },
+    {
+      "diagram_id": "p33_d12",
+      "bounding_box_norm": [
+        622,
+        734,
+        663,
+        801
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "A 3D cube representation with dots on visible faces."
+    },
+    {
+      "diagram_id": "p33_d13",
+      "bounding_box_norm": [
+        693,
+        736,
+        737,
+        803
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing crossed lines and a horizontal line."
+    },
+    {
+      "diagram_id": "p33_d14",
+      "bounding_box_norm": [
+        771,
+        738,
+        815,
+        805
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "A square containing a diagonal band/slanted region."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (a).",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (a).",
+      "associated_diagram_ids": [
+        "p33_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (a).",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (a).",
+      "associated_diagram_ids": [
+        "p33_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p33_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (c).",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (c).",
+      "associated_diagram_ids": [
+        "p33_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p33_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (a).",
+      "options": null,
+      "correct_answer": "(a)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (a).",
+      "associated_diagram_ids": [
+        "p33_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (d).",
+      "options": null,
+      "correct_answer": "(d)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (d).",
+      "associated_diagram_ids": [
+        "p33_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p33_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p33_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p33_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (c).",
+      "options": null,
+      "correct_answer": "(c)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (c).",
+      "associated_diagram_ids": [
+        "p33_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p33_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p33_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Practice Exercise",
+      "question_text": "The question figure is embedded in answer figure (b).",
+      "options": null,
+      "correct_answer": "(b)",
+      "solution_or_explanation": "The question figure is embedded in answer figure (b).",
+      "associated_diagram_ids": [
+        "p33_d14"
+      ],
+      "math_latex": []
+    }
+  ]
+}

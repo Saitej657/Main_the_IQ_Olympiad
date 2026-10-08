@@ -1,0 +1,364 @@
+{
+  "page_number": 49,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_49.png",
+  "page_type": "questions",
+  "raw_text": "Rashtriya Military School - Class 6 / 94\n\n6.\n4 3\nY\n144\n\n11 9\nY\n9801\n\n15 6\nY\n?\n\n(a) 2250\n(b) 8100\n(c) 11036\n(d) 1216\n\n7.\n8\n?\n30\n80\n90\n3\n\n(a) 15\n(b) 10\n(c) 20\n(d) 40\n\n8.\nF T\nP 22 31 K\nW 30 18 ?\nG M\n\n(a) F\n(b) C\n(c) I\n(d) E\n\n9.\nAZ BY\n? CX\n\n(a) DK\n(b) DW\n(c) DL\n(d) DE\n\n10.\n81 729\n9\n\n64 512\n8\n\n49 ?\n7\n\n(a) 444\n(b) 515\n(c) 343\n(d) 373\n\n11.\nP M Q\nF C F\nJ J ?\n\n(a) R\n(b) K\n(c) L\n(d) O\n\n12.\nT F\n130\n\nL B\n?\n\n(a) 118\n(b) 75\n(c) 205\n(d) 70\n\n13.\nA H L E\nE N T ?\n\n(a) U\n(b) V\n(c) W\n(d) O\n\nRMS PYQs\n14. What should replace '?' in the figure?\nRMS 2022\n5 8 4\nP U A D D O\n9 66 9 5 12 4 6 ? 9\nK R E B F ?\n3 1 1\n\n(a) 53 and Z\n(b) 51 and Y\n(c) 50 and Y\n(d) 52 and U\n\nRight Answers\n1 (b)\n2 (b)\n3 (c)\n4 (b)\n5 (a)\n6 (b)\n7 (d)\n8 (d)\n9 (b)\n10 (c)\n11 (b)\n12 (d)\n13 (d)\n14 (c)",
+  "math_latex": [
+    "(4 \\times 3)^2 = 144",
+    "(11 \\times 9)^2 = 9801",
+    "(15 \\times 6)^2 = 8100",
+    "9^3 = 729",
+    "8^3 = 512",
+    "7^3 = 343"
+  ],
+  "tables": [
+    {
+      "table_id": "table_q11",
+      "headers": [],
+      "rows": [
+        [
+          "P",
+          "M",
+          "Q"
+        ],
+        [
+          "F",
+          "C",
+          "F"
+        ],
+        [
+          "J",
+          "J",
+          "?"
+        ]
+      ],
+      "markdown": "| P | M | Q |\n| F | C | F |\n| J | J | ? |",
+      "caption": null
+    },
+    {
+      "table_id": "table_q13",
+      "headers": [],
+      "rows": [
+        [
+          "A",
+          "H",
+          "L",
+          "E"
+        ],
+        [
+          "E",
+          "N",
+          "T",
+          "?"
+        ]
+      ],
+      "markdown": "| A | H | L | E |\n| E | N | T | ? |",
+      "caption": null
+    },
+    {
+      "table_id": "table_right_answers",
+      "headers": [
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans",
+        "Q.No",
+        "Ans"
+      ],
+      "rows": [
+        [
+          "1",
+          "(b)",
+          "2",
+          "(b)",
+          "3",
+          "(c)",
+          "4",
+          "(b)",
+          "5",
+          "(a)"
+        ],
+        [
+          "6",
+          "(b)",
+          "7",
+          "(d)",
+          "8",
+          "(d)",
+          "9",
+          "(b)",
+          "10",
+          "(c)"
+        ],
+        [
+          "11",
+          "(b)",
+          "12",
+          "(d)",
+          "13",
+          "(d)",
+          "14",
+          "(c)"
+        ]
+      ],
+      "markdown": "| Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans | Q.No | Ans |\n|---|---|---|---|---|---|---|---|---|---|\n| 1 | (b) | 2 | (b) | 3 | (c) | 4 | (b) | 5 | (a) |\n| 6 | (b) | 7 | (d) | 8 | (d) | 9 | (b) | 10 | (c) |\n| 11 | (b) | 12 | (d) | 13 | (d) | 14 | (c) |",
+      "caption": "Right Answers"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p49_d_q6",
+      "bounding_box_norm": [
+        80,
+        203,
+        137,
+        437
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Three Y-shaped branches. First has numbers 4 and 3 at the top ends and 144 at the bottom. Second has 11 and 9 at top, 9801 at bottom. Third has 15 and 6 at top, and '?' at bottom."
+    },
+    {
+      "diagram_id": "p49_d_q7",
+      "bounding_box_norm": [
+        181,
+        219,
+        266,
+        362
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "geometry",
+      "visual_description": "A six-pointed star with numbers positioned around the triangular tips: top tip 8, right tip 30, bottom tip 3, left-bottom 80, bottom-right 90, and left tip '?'."
+    },
+    {
+      "diagram_id": "p49_d_q8",
+      "bounding_box_norm": [
+        296,
+        226,
+        404,
+        384
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "grid",
+      "visual_description": "A square divided by diagonals and horizontal/vertical lines into regions containing letters F, T, P, K, W, G, M and numbers 22, 31, 30, 18, and a question mark '?'."
+    },
+    {
+      "diagram_id": "p49_d_q9",
+      "bounding_box_norm": [
+        454,
+        256,
+        521,
+        354
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "geometry",
+      "visual_description": "A circle divided into 4 quadrants with letter pairs: top-left AZ, top-right BY, bottom-right CX, and bottom-left '?'."
+    },
+    {
+      "diagram_id": "p49_d_q10",
+      "bounding_box_norm": [
+        79,
+        650,
+        132,
+        861
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Three tree-like structure diagrams. Diagram 1 has 81, 729 at top and 9 at base. Diagram 2 has 64, 512 at top and 8 at base. Diagram 3 has 49, '?' at top and 7 at base."
+    },
+    {
+      "diagram_id": "p49_d_q12",
+      "bounding_box_norm": [
+        239,
+        663,
+        308,
+        867
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Two V-shaped branching diagrams with circles. First has T and F in top circles, leading down to 130. Second has L and B in top circles, leading down to '?'."
+    },
+    {
+      "diagram_id": "p49_d_q14",
+      "bounding_box_norm": [
+        448,
+        545,
+        538,
+        963
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "geometry",
+      "visual_description": "Three circles surrounded by numbers at top, bottom, left, right, and letters at the four ordinal positions (NW, NE, SE, SW). Circle 1: top 5, bottom 3, left 9, right 9, center 66; letters P, U, R, K. Circle 2: top 8, bottom 1, left 5, right 4, center 12; letters A, D, B, E. Circle 3: top 4, bottom 1, left 6, right 9, center '?'; letters D, O, '?', F."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "6",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the missing number in the given figure pattern.",
+      "options": {
+        "a": "2250",
+        "b": "8100",
+        "c": "11036",
+        "d": "1216"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p49_d_q6"
+      ],
+      "math_latex": [
+        "(4 \\times 3)^2 = 144",
+        "(11 \\times 9)^2 = 9801",
+        "(15 \\times 6)^2 = 8100"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the missing number '?' in the star diagram.",
+      "options": {
+        "a": "15",
+        "b": "10",
+        "c": "20",
+        "d": "40"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p49_d_q7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the missing character '?' in the given grid figure.",
+      "options": {
+        "a": "F",
+        "b": "C",
+        "c": "I",
+        "d": "E"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p49_d_q8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the missing letter pair '?' in the circle.",
+      "options": {
+        "a": "DK",
+        "b": "DW",
+        "c": "DL",
+        "d": "DE"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p49_d_q9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the missing number '?' in the given pattern.",
+      "options": {
+        "a": "444",
+        "b": "515",
+        "c": "343",
+        "d": "373"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p49_d_q10"
+      ],
+      "math_latex": [
+        "9^3 = 729",
+        "8^3 = 512",
+        "7^3 = 343"
+      ]
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the missing letter '?' in the matrix.",
+      "options": {
+        "a": "R",
+        "b": "K",
+        "c": "L",
+        "d": "O"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the missing number '?' in the given branching pattern.",
+      "options": {
+        "a": "118",
+        "b": "75",
+        "c": "205",
+        "d": "70"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p49_d_q12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Find the missing letter '?' in the table.",
+      "options": {
+        "a": "U",
+        "b": "V",
+        "c": "W",
+        "d": "O"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "General Intelligence",
+      "question_text": "What should replace '?' in the figure?",
+      "options": {
+        "a": "53 and Z",
+        "b": "51 and Y",
+        "c": "50 and Y",
+        "d": "52 and U"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p49_d_q14"
+      ],
+      "math_latex": []
+    }
+  ]
+}

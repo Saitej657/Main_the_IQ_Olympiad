@@ -1,0 +1,552 @@
+{
+  "page_number": 10,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_10.png",
+  "page_type": "questions",
+  "raw_text": "Practice Exercise\n\nDirections (Q. Nos. 1-78) In the following questions, one part of a geometrical figure (square/triangle/circle) is given on the left hand side that is question figure and the other one is among the four answer figures marked as (a), (b), (c) and (d) on the right hand side. Find the figure on the right hand side that completes the geometrical figure.\n\n1. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n2.\n(a) (b) (c) (d)\n\n3.\n(a) (b) (c) (d)\n\n4.\n(a) (b) (c) (d)\n\n5.\n(a) (b) (c) (d)\n\n6.\n(a) (b) (c) (d)\n\n7.\n(a) (b) (c) (d)\n\n8.\n(a) (b) (c) (d)\n\n9.\n(a) (b) (c) (d)\n\n10. Que. Fig. Ans. Fig.\n(a) (b) (c) (d)\n\n11.\n(a) (b) (c) (d)\n\n12.\n(a) (b) (c) (d)\n\n13.\n(a) (b) (c) (d)\n\n14.\n(a) (b) (c) (d)\n\n15.\n(a) (b) (c) (d)\n\n16.\n(a) (b) (c) (d)\n\n17.\n(a) (b) (c) (d)\n\n18.\n(a) (b) (c) (d)",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p10_d1",
+      "bounding_box_norm": [
+        180,
+        80,
+        260,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "1",
+      "diagram_type": "illustration",
+      "visual_description": "Geometrical figure completion puzzle: Circle with an inverted W-shaped notch at the top, and four answer choices (a, b, c, d) showing potential fitting pieces."
+    },
+    {
+      "diagram_id": "p10_d2",
+      "bounding_box_norm": [
+        270,
+        80,
+        340,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "2",
+      "diagram_type": "illustration",
+      "visual_description": "Square figure with a cutout on the bottom right side and four options (a, b, c, d) representing possible complementary shapes."
+    },
+    {
+      "diagram_id": "p10_d3",
+      "bounding_box_norm": [
+        340,
+        80,
+        400,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Circle completion figure with a side cutout and four option figures labeled (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d4",
+      "bounding_box_norm": [
+        410,
+        80,
+        470,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Square with an irregular curved inner edge notch, along with four option shapes (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p10_d5",
+      "bounding_box_norm": [
+        480,
+        80,
+        540,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "illustration",
+      "visual_description": "Incomplete circle with a rectangular/stepped indentation, paired with options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d6",
+      "bounding_box_norm": [
+        550,
+        80,
+        610,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "6",
+      "diagram_type": "illustration",
+      "visual_description": "Circle missing a triangular piece at the bottom, and four response options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p10_d7",
+      "bounding_box_norm": [
+        620,
+        80,
+        690,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Incomplete square/circle contour with a central cutout, alongside answer options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d8",
+      "bounding_box_norm": [
+        690,
+        80,
+        760,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Circle with a bottom arc notch, along with options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d9",
+      "bounding_box_norm": [
+        770,
+        80,
+        830,
+        460
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Square with a multi-notch stepped left side missing, paired with choices (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d10",
+      "bounding_box_norm": [
+        180,
+        520,
+        250,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Square missing its right circular boundary arc, with four options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p10_d11",
+      "bounding_box_norm": [
+        260,
+        520,
+        320,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Triangle missing a lower section, with choices (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d12",
+      "bounding_box_norm": [
+        330,
+        520,
+        400,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Triangle cut into horizontal strips missing a part, with choices (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d13",
+      "bounding_box_norm": [
+        400,
+        520,
+        470,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Incomplete triangle inside a frame, with four triangle options (a, b, c, d)."
+    },
+    {
+      "diagram_id": "p10_d14",
+      "bounding_box_norm": [
+        470,
+        520,
+        540,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Square frame missing a bottom triangular notch, along with choices (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d15",
+      "bounding_box_norm": [
+        550,
+        520,
+        615,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Circle missing a top indentation shape, with options (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d16",
+      "bounding_box_norm": [
+        620,
+        520,
+        680,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Square figure with a zigzag side edge notch, paired with choices (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d17",
+      "bounding_box_norm": [
+        690,
+        520,
+        755,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Square containing a triangular line drawing missing a corner piece, along with choices (a), (b), (c), (d)."
+    },
+    {
+      "diagram_id": "p10_d18",
+      "bounding_box_norm": [
+        760,
+        520,
+        820,
+        930
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Square containing an incomplete triangular shape, paired with answer figures (a), (b), (c), (d)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Inverted triangle shape",
+        "b": "W-like shape",
+        "c": "Arc with notch shape",
+        "d": "Single point notch shape"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d2"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d3"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d4"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d6"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "Find the figure on the right hand side that completes the geometrical figure.",
+      "options": {
+        "a": "Option (a)",
+        "b": "Option (b)",
+        "c": "Option (c)",
+        "d": "Option (d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p10_d18"
+      ],
+      "math_latex": []
+    }
+  ]
+}

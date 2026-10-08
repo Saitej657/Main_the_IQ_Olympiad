@@ -1,0 +1,174 @@
+{
+  "page_number": 47,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_47.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 15 Inserting the Missing Characters\n\nIn \"this chapter\", some numbers/letters are arranged in a table or in a geometrical figure on the basis of certain logical and mathematical calculation and one number/letter is left missing in the figure. It is required to analyse the pattern and find the missing character.\n\nDirections (Ex. Nos. 1-5) Find the missing term from the given alternatives.\n\nEx. 1\nK | L | M\nO | P | Q\nT | U | ?\n\n(a) Z (b) V (c) A (d) W\n\nSol. (b) Considering row-wise\nIn row I, K --(+1)--> L --(+1)--> M\nIn row II, O --(+1)--> P --(+1)--> Q\nSimilarly,\nIn row III, T --(+1)--> U --(+1)--> V\nHence, option (b) is correct.\n\nEx. 2\nM | P | S\nO | S | W\nQ | V | ?\n\n(a) A (b) Z (c) B (d) X\n\nSol. (a) The rule follow in this pattern is\nM (+2)-> O\nP (+3)-> S\nS (+4)-> W\n\nO  S  W\n+2 +3 +4\nQ  V  A\nHence, option (a) is correct answer.\n\nEx. 3\n[Figure 1: (39, 1, 13)]  [Figure 2: (4, 3, 4)]  [Figure 3: (8, 6, ?)]\n\n(a) 16 (b) 32\n(c) 61 (d) 14\n\nSol. (a) Here,\n(Top left number × Top right number) ÷ 3 = Bottom number\nIn figure I, (39 × 1) / 3 = 13\nIn figure II, (4 × 3) / 3 = 4\nSimilarly, In figure III, (8 × 6) / 3 = 16\nHence, option (a) is correct.\n\nEx. 4\n[Figure 1: Center 7, Top 10, Left 10, Right 20, Bottom 9]\n[Figure 2: Center 9, Top 8, Left 21, Right 25, Bottom 27]\n[Figure 3: Center ?, Top 36, Left 23, Right 27, Bottom 35]\n\n(a) 11 (b) 12\n(c) 13 (d) 14",
+  "math_latex": [
+    "\\text{Top left number} \\times \\text{Top right number} \\div 3 = \\text{Bottom number}",
+    "\\frac{39 \\times 1}{3} = 13",
+    "\\frac{4 \\times 3}{3} = 4",
+    "\\frac{8 \\times 6}{3} = 16"
+  ],
+  "tables": [
+    {
+      "table_id": "table_ex1",
+      "headers": [],
+      "rows": [
+        [
+          "K",
+          "L",
+          "M"
+        ],
+        [
+          "O",
+          "P",
+          "Q"
+        ],
+        [
+          "T",
+          "U",
+          "?"
+        ]
+      ],
+      "markdown": "| K | L | M |\n| O | P | Q |\n| T | U | ? |",
+      "caption": null
+    },
+    {
+      "table_id": "table_ex2",
+      "headers": [],
+      "rows": [
+        [
+          "M",
+          "P",
+          "S"
+        ],
+        [
+          "O",
+          "S",
+          "W"
+        ],
+        [
+          "Q",
+          "V",
+          "?"
+        ]
+      ],
+      "markdown": "| M | P | S |\n| O | S | W |\n| Q | V | ? |",
+      "caption": null
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "p47_d1",
+      "bounding_box_norm": [
+        288,
+        555,
+        368,
+        690
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Letter mapping diagram: O mapped to Q (+2), S mapped to V (+3), W mapped to A (+4)."
+    },
+    {
+      "diagram_id": "p47_d2",
+      "bounding_box_norm": [
+        378,
+        588,
+        470,
+        920
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 3",
+      "diagram_type": "illustration",
+      "visual_description": "Three figure sets with circles connected in inverted V-shapes. Set 1: top circles containing 39 and 1, bottom circle containing 13. Set 2: top circles containing 4 and 3, bottom circle containing 4. Set 3: top circles containing 8 and 6, bottom circle containing ?."
+    },
+    {
+      "diagram_id": "p47_d3",
+      "bounding_box_norm": [
+        645,
+        605,
+        725,
+        950
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "Ex. 4",
+      "diagram_type": "illustration",
+      "visual_description": "Three five-circle cross clusters. Cluster 1: central circle 7 surrounded by 10 (top), 10 (left), 20 (right), 9 (bottom). Cluster 2: central circle 9 surrounded by 8 (top), 21 (left), 25 (right), 27 (bottom). Cluster 3: central circle ? surrounded by 36 (top), 23 (left), 27 (right), 35 (bottom)."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "General Intelligence & Reasoning",
+      "question_text": "Find the missing term from the given alternatives:\nK  L  M\nO  P  Q\nT  U  ?",
+      "options": {
+        "a": "Z",
+        "b": "V",
+        "c": "A",
+        "d": "W"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "Sol. (b) Considering row-wise\nIn row I, K --(+1)--> L --(+1)--> M\nIn row II, O --(+1)--> P --(+1)--> Q\nSimilarly,\nIn row III, T --(+1)--> U --(+1)--> V\nHence, option (b) is correct.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "General Intelligence & Reasoning",
+      "question_text": "Find the missing term from the given alternatives:\nM  P  S\nO  S  W\nQ  V  ?",
+      "options": {
+        "a": "A",
+        "b": "Z",
+        "c": "B",
+        "d": "X"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (a) The rule follow in this pattern is\nM (+2)-> O, P (+3)-> S, S (+4)-> W\nO (+2)-> Q, S (+3)-> V, W (+4)-> A\nHence, option (a) is correct.",
+      "associated_diagram_ids": [
+        "p47_d1"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "General Intelligence & Reasoning",
+      "question_text": "Find the missing term from the given alternatives in the figure.",
+      "options": {
+        "a": "16",
+        "b": "32",
+        "c": "61",
+        "d": "14"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Sol. (a) Here,\n(Top left number × Top right number) ÷ 3 = Bottom number\nIn figure I, (39 × 1) / 3 = 13\nIn figure II, (4 × 3) / 3 = 4\nSimilarly, In figure III, (8 × 6) / 3 = 16\nHence, option (a) is correct.",
+      "associated_diagram_ids": [
+        "p47_d2"
+      ],
+      "math_latex": [
+        "\\text{Top left number} \\times \\text{Top right number} \\div 3 = \\text{Bottom number}",
+        "\\frac{39 \\times 1}{3} = 13",
+        "\\frac{4 \\times 3}{3} = 4",
+        "\\frac{8 \\times 6}{3} = 16"
+      ]
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "General Intelligence & Reasoning",
+      "question_text": "Find the missing term from the given alternatives in the figure.",
+      "options": {
+        "a": "11",
+        "b": "12",
+        "c": "13",
+        "d": "14"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p47_d3"
+      ],
+      "math_latex": []
+    }
+  ]
+}

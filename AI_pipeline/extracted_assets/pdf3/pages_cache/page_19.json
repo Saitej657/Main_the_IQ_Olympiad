@@ -1,0 +1,154 @@
+{
+  "page_number": 19,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf3\\page_19.png",
+  "page_type": "mixed",
+  "raw_text": "Direction Sense Test / 65\n\nSol. (a) The direction diagram of a man is as given below\nC --- 4 km --- D Ending point\n|               |\n4 km            |\n|               |\nB --- 4 km --- A Starting point\n\nCompass: N, S, E, W\n\nLet A be the starting and D be the ending point of man. It is clear from the diagram that, he is in North direction from his starting point.\n\nNote At 12 pm (noon), the sun is overhead. So the sun's rays fall vertically on objects and thus no shadow is formed.\n\nEx. 4 If South-West becomes North, then what will North-East be?\n(a) North\n(b) South-East\n(c) South\n(d) East\n\nSol. (c) The diagrammatic representation of direction is as shown below\nClearly, directions are moving 135° clockwise.\nHence, North-East will become South on moving 135° clockwise.\n\nConcept of Shadow\n\nShadow at the Time of Sunrise\nIn the morning, sunrises in the East, the shadow of any person or object falls in the West.\n\nShadow at the Time of Sunset\nIn the evening, when the sunsets in the West, the shadow of a person or an object falls in the East.\n\nEx. 3 At sunrise, Amit and Deepak are having a conversation standing in front of each other. The shadow of Deepak is formed towards the right hand of Amit. What direction is Deepak facing?\n(a) North-East\n(b) South\n(c) East\n(d) North\n\nSol. (d) According to the question, the direction diagram is drawn as\nClearly, Deepak is facing North.\n\nFinding Distance\nIn this type, candidate has to find out the final distance between the starting and final point or distance between two points/persons/objects.\n\nEx. 5 Laxman went 15 km to the West from his house, then turned left and walked 20 km. He then turned East and walked 25 km and finally turned left and covered 20 km. How far is he now from his house?\n(a) 15 km\n(b) 20 km\n(c) 25 km\n(d) 10 km\n\nSol. (d) According to the question, the direction diagram will be as follows,\nPQ = 15 km, QR = TS = 20 km, RS = 25 km\n∴ Required distance,\nPT = QT - QP = RS - QP = 25 - 15 = 10 km\n\nFinding Both Direction and Distance\nIn this type, candidates have to determine the distance and directions of persons/objects based on set of given instructions.",
+  "math_latex": [
+    "135^\\circ",
+    "PQ = 15\\text{ km}",
+    "QR = TS = 20\\text{ km}",
+    "RS = 25\\text{ km}",
+    "PT = QT - QP = RS - QP = 25 - 15 = 10\\text{ km}"
+  ],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p19_d1",
+      "bounding_box_norm": [
+        108,
+        145,
+        185,
+        439
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "geometry",
+      "visual_description": "Path diagram with vertices A (Starting point), B, C, D (Ending point) showing side lengths 4 km between A-B, B-C, C-D, forming 3 sides of a square, with a standard compass (N, S, E, W) to the right."
+    },
+    {
+      "diagram_id": "p19_d2",
+      "bounding_box_norm": [
+        207,
+        626,
+        297,
+        888
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "4",
+      "diagram_type": "illustration",
+      "visual_description": "Compass rotation diagram showing 135° clockwise shift of cardinal and intercardinal directions, labeling shifted positions like N-W to N, W to N-E, S-W to E, etc."
+    },
+    {
+      "diagram_id": "p19_d3",
+      "bounding_box_norm": [
+        326,
+        169,
+        396,
+        416
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Sunrise shadow illustration: Sun labeled 'Sunrise' on the right (East), a stick figure labeled 'Person', shadow cast to the left labeled 'West/Shadow', with compass indicating N, S, E, W."
+    },
+    {
+      "diagram_id": "p19_d4",
+      "bounding_box_norm": [
+        468,
+        137,
+        538,
+        452
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": null,
+      "diagram_type": "illustration",
+      "visual_description": "Sunset shadow illustration: Sun labeled 'Sunset' on the left (West), stick figure labeled 'Person', shadow cast to the right labeled 'East/Shadow', with compass indicating N, S, E, W."
+    },
+    {
+      "diagram_id": "p19_d5",
+      "bounding_box_norm": [
+        665,
+        108,
+        762,
+        465
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "3",
+      "diagram_type": "illustration",
+      "visual_description": "Diagram for Example 3 showing Amit and Deepak facing each other, labeling Amit's left/right, Deepak's left/right, Deepak's shadow pointing left (West), Sunrise on the right (East), and standard compass directions."
+    },
+    {
+      "diagram_id": "p19_d6",
+      "bounding_box_norm": [
+        550,
+        567,
+        642,
+        949
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "5",
+      "diagram_type": "geometry",
+      "visual_description": "Distance path diagram showing house at Q, movement 15 km West to P/House alignment, 20 km South to R, 25 km East to S, 20 km North to T (Finishing point). Shows dashed line PT with distance 10 km."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "4",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Ex. 4 If South-West becomes North, then what will North-East be?",
+      "options": {
+        "a": "North",
+        "b": "South-East",
+        "c": "South",
+        "d": "East"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Sol. (c) The diagrammatic representation of direction is as shown below\nClearly, directions are moving 135° clockwise.\nHence, North-East will become South on moving 135° clockwise.",
+      "associated_diagram_ids": [
+        "p19_d2"
+      ],
+      "math_latex": [
+        "135^\\circ"
+      ]
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Ex. 3 At sunrise, Amit and Deepak are having a conversation standing in front of each other. The shadow of Deepak is formed towards the right hand of Amit. What direction is Deepak facing?",
+      "options": {
+        "a": "North-East",
+        "b": "South",
+        "c": "East",
+        "d": "North"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Sol. (d) According to the question, the direction diagram is drawn as\nClearly, Deepak is facing North.",
+      "associated_diagram_ids": [
+        "p19_d5"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "General Intelligence",
+      "question_text": "Ex. 5 Laxman went 15 km to the West from his house, then turned left and walked 20 km. He then turned East and walked 25 km and finally turned left and covered 20 km. How far is he now from his house?",
+      "options": {
+        "a": "15 km",
+        "b": "20 km",
+        "c": "25 km",
+        "d": "10 km"
+      },
+      "correct_answer": "d",
+      "solution_or_explanation": "Sol. (d) According to the question, the direction diagram will be as follows,\nPQ = 15 km, QR = TS = 20 km, RS = 25 km\n∴ Required distance,\nPT = QT - QP = RS - QP = 25 - 15 = 10 km",
+      "associated_diagram_ids": [
+        "p19_d6"
+      ],
+      "math_latex": [
+        "PQ = 15\\text{ km}",
+        "QR = TS = 20\\text{ km}",
+        "RS = 25\\text{ km}",
+        "PT = QT - QP = RS - QP = 25 - 15 = 10\\text{ km}"
+      ]
+    }
+  ]
+}

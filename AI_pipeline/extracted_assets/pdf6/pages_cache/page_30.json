@@ -1,0 +1,492 @@
+{
+  "page_number": 30,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf6\\page_30.png",
+  "page_type": "questions",
+  "raw_text": "56\nJawahar Navodaya Vidyalaya (Class 6) Entrance Exam\n\n7. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2025 I\n\n8.\n(a) (b) (c) (d)\nJNV 2025 I\n\n9.\n(a) (b) (c) (d)\nJNV 2024 II\n\n10.\n(a) (b) (c) (d)\nJNV 2024 II\n\n11.\n(a) (b) (c) (d)\nJNV 2024 II\n\n12.\n(a) (b) (c) (d)\nJNV 2024 II\n\n13.\n(a) (b) (c) (d)\nJNV 2024 I\n\n14.\n(a) (b) (c) (d)\nJNV 2024 I\n\n15. Ques. Fig. Ans. Fig.\n(a) (b) (c) (d)\nJNV 2024 I\n\n16.\n(a) (b) (c) (d)\nJNV 2024 I\n\n17.\n(a) (b) (c) (d)\nJNV 2023\n\n18.\n(a) (b) (c) (d)\nJNV 2023\n\n19.\n(a) (b) (c) (d)\nJNV 2023\n\n20.\n(a) (b) (c) (d)\nJNV 2023\n\n21.\n(a) (b) (c) (d)\nJNV 2022\n\n22.\n(a) (b) (c) (d)\nJNV 2022",
+  "math_latex": [],
+  "tables": [],
+  "diagrams": [
+    {
+      "diagram_id": "p30_d7",
+      "bounding_box_norm": [
+        103,
+        110,
+        150,
+        488
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "7",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a triangle inside a square box. Answer figures (a), (b), (c), (d) show different geometric patterns containing triangles, squares, and lines."
+    },
+    {
+      "diagram_id": "p30_d8",
+      "bounding_box_norm": [
+        194,
+        110,
+        241,
+        488
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "8",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a vertical line figure with horizontal lines and a triangle. Options (a)-(d) show variations of stick figures and geometric symbols."
+    },
+    {
+      "diagram_id": "p30_d9",
+      "bounding_box_norm": [
+        283,
+        110,
+        332,
+        488
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "9",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a 3D wireframe box structure. Options (a)-(d) show similar 3D wireframe shapes with variations in line positions."
+    },
+    {
+      "diagram_id": "p30_d10",
+      "bounding_box_norm": [
+        378,
+        110,
+        427,
+        488
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "10",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure contains the letter 'W' inside a square box. Options (a)-(d) show shaded triangular and square grid patterns."
+    },
+    {
+      "diagram_id": "p30_d11",
+      "bounding_box_norm": [
+        471,
+        110,
+        520,
+        488
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "11",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a trapezoid shape inside a square box. Options (a)-(d) show trapezoids with different internal line configurations."
+    },
+    {
+      "diagram_id": "p30_d12",
+      "bounding_box_norm": [
+        561,
+        110,
+        608,
+        488
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "12",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an L-shaped staircase path inside a square box. Options (a)-(d) show divided square frames with diagonal lines."
+    },
+    {
+      "diagram_id": "p30_d13",
+      "bounding_box_norm": [
+        648,
+        110,
+        696,
+        488
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "13",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a zigzag line pattern. Options (a)-(d) show squares with different linear patterns and internal shapes."
+    },
+    {
+      "diagram_id": "p30_d14",
+      "bounding_box_norm": [
+        742,
+        110,
+        792,
+        488
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "14",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a line split like a Y inside a square box. Options (a)-(d) show cross-hatched and nested square patterns."
+    },
+    {
+      "diagram_id": "p30_d15",
+      "bounding_box_norm": [
+        103,
+        576,
+        150,
+        953
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "15",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a simple stick human figure. Options (a)-(d) show modified stick figures with different arm/leg configurations."
+    },
+    {
+      "diagram_id": "p30_d16",
+      "bounding_box_norm": [
+        193,
+        576,
+        241,
+        953
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "16",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows two angled parallel lines forming an open shape inside a square. Options (a)-(d) show geometric wireframe shapes inside squares."
+    },
+    {
+      "diagram_id": "p30_d17",
+      "bounding_box_norm": [
+        287,
+        576,
+        334,
+        953
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "17",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an 'X' shape with a top horizontal line inside a square box. Options (a)-(d) show stick figures with circular heads and square bodies."
+    },
+    {
+      "diagram_id": "p30_d18",
+      "bounding_box_norm": [
+        378,
+        576,
+        425,
+        953
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "18",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an 'L' shape. Options (a)-(d) show 'L', 'U', and double bracket shapes inside square boxes."
+    },
+    {
+      "diagram_id": "p30_d19",
+      "bounding_box_norm": [
+        468,
+        576,
+        517,
+        953
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "19",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows an inverted 'L' inside a square box. Options (a)-(d) show divided squares with vertical and horizontal lines."
+    },
+    {
+      "diagram_id": "p30_d20",
+      "bounding_box_norm": [
+        560,
+        576,
+        608,
+        953
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "20",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a digit '9' or 'P' style outline inside a square box. Options (a)-(d) show variations of the digit outline."
+    },
+    {
+      "diagram_id": "p30_d21",
+      "bounding_box_norm": [
+        653,
+        576,
+        700,
+        953
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "21",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a crossed ribbon/line shape inside a square box. Options (a)-(d) show squares divided by diagonal lines forming triangular regions."
+    },
+    {
+      "diagram_id": "p30_d22",
+      "bounding_box_norm": [
+        744,
+        576,
+        793,
+        953
+      ],
+      "cropped_image_path": null,
+      "associated_item_number": "22",
+      "diagram_type": "illustration",
+      "visual_description": "Question figure shows a simple angle '<' shape inside a square box. Options (a)-(d) show squares containing various triangular subdivisions."
+    }
+  ],
+  "items": [
+    {
+      "item_number": "7",
+      "section_or_subject": null,
+      "question_text": "7. Ques. Fig. Ans. Fig.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d7"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": null,
+      "question_text": "8.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d8"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": null,
+      "question_text": "9.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d9"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": null,
+      "question_text": "10.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d10"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": null,
+      "question_text": "11.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d11"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": null,
+      "question_text": "12.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d12"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": null,
+      "question_text": "13.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d13"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": null,
+      "question_text": "14.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d14"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": null,
+      "question_text": "15. Ques. Fig. Ans. Fig.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d15"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": null,
+      "question_text": "16.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d16"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": null,
+      "question_text": "17.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d17"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": null,
+      "question_text": "18.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d18"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": null,
+      "question_text": "19.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d19"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": null,
+      "question_text": "20.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d20"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": null,
+      "question_text": "21.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d21"
+      ],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": null,
+      "question_text": "22.",
+      "options": {
+        "(a)": "(a)",
+        "(b)": "(b)",
+        "(c)": "(c)",
+        "(d)": "(d)"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [
+        "p30_d22"
+      ],
+      "math_latex": []
+    }
+  ]
+}

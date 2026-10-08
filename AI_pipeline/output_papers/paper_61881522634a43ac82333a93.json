@@ -1,0 +1,1337 @@
+{
+  "paper_id": "61881522634a43ac82333a93",
+  "title": "THE IQ OLYMPIAD — Cognitive Mathematics Assessment",
+  "target_audience": "Classes 7–12",
+  "total_questions": 15,
+  "total_marks": 30,
+  "duration_minutes": 35,
+  "marks_per_question": 2,
+  "questions": [
+    {
+      "question_id": "THINK_001",
+      "section": "THINK",
+      "cognitive_skill": "Pattern Recognition",
+      "construction_type": "Sequence Completion",
+      "difficulty": "easy",
+      "question": "A number pattern starts with 5 and increases by 7 at each step:\n5, 12, 19, 26, ...\nWhat is the 8th number in this pattern?",
+      "options": {
+        "A": "54",
+        "B": "47",
+        "C": "50",
+        "D": "61"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Identify the constant rule, which adds 7 to get each subsequent term starting from 5.\nStep 2: Calculate the 8th term by adding 7 seven times to the first term: 5 + (7 × 7) = 5 + 49 = 54.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf4_p05_q174",
+          "chk_pdf3_p02_q11",
+          "chk_pdf3_p65_q41",
+          "chk_pdf5_p43_q44"
+        ],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "REVIEW_REQUIRED",
+            "declared_section": "THINK",
+            "inferred_section": "SOLVE",
+            "section_fit": "POOR",
+            "reasoning_depth": "SHALLOW",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "ACCEPTABLE",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question explicitly states the rule ('increases by 7 at each step'), which eliminates the cognitive process of pattern recognition.",
+              "The problem reduces to routine middle-school arithmetic calculation, making the reasoning depth shallow for the THINK section."
+            ],
+            "recommendation": "Remove the explicit rule description from the question prompt to require pattern discovery, or increase the complexity of the sequence to align with THINK section standards."
+          }
+        }
+      },
+      "fingerprint": "29e16f54d9ccd6688a18c27528ba8257408da14ad08caceecf7b7b6f300d3cdc",
+      "q_number": 1,
+      "topic": "Number Patterns & Relationships",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:07:37.967832+00:00",
+      "text": "A number pattern starts with 5 and increases by 7 at each step:\n5, 12, 19, 26, ...\nWhat is the 8th number in this pattern?",
+      "questionText": "A number pattern starts with 5 and increases by 7 at each step:\n5, 12, 19, 26, ...\nWhat is the 8th number in this pattern?",
+      "explanation": "Step 1: Identify the constant rule, which adds 7 to get each subsequent term starting from 5.\nStep 2: Calculate the 8th term by adding 7 seven times to the first term: 5 + (7 × 7) = 5 + 49 = 54.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "THINK_002",
+      "section": "THINK",
+      "cognitive_skill": "Parity Deduction",
+      "construction_type": "Attribute Rule Evaluation",
+      "difficulty": "easy",
+      "question": "Five cards show integers: three cards have odd numbers and two cards have even numbers. If all five numbers are added together, the total sum is always:",
+      "options": {
+        "A": "An even number",
+        "B": "An odd number",
+        "C": "A multiple of 5",
+        "D": "A prime number"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: The sum of three odd numbers is always odd (Odd + Odd + Odd = Odd).\nStep 2: Adding two even numbers to an odd total keeps the result odd (Odd + Even + Even = Odd).\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf4_p05_q158",
+          "chk_pdf7_p71_q18",
+          "chk_pdf1_p06_q1",
+          "chk_pdf5_p07_q55"
+        ],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "THINK",
+            "inferred_section": "THINK",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question requires parity deduction by combining parity properties across multiple numbers, which directly aligns with the THINK cognitive section.",
+              "The supplied information is completely sufficient to determine a unique correct answer without any ambiguity.",
+              "The problem is accessible to students across Classes 7-12 without reliance on higher-level secondary calculus or specialized curriculum topics."
+            ],
+            "recommendation": "Approve for inclusion as a clear, well-constructed easy-tier item in the THINK section."
+          }
+        }
+      },
+      "fingerprint": "10677c295f69a719e0915eb0e21c9aa8fd0d24e33af401199dc750e81c01ec75",
+      "q_number": 2,
+      "topic": "Parity & Even-Odd Rules",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:08:02.412674+00:00",
+      "text": "Five cards show integers: three cards have odd numbers and two cards have even numbers. If all five numbers are added together, the total sum is always:",
+      "questionText": "Five cards show integers: three cards have odd numbers and two cards have even numbers. If all five numbers are added together, the total sum is always:",
+      "explanation": "Step 1: The sum of three odd numbers is always odd (Odd + Odd + Odd = Odd).\nStep 2: Adding two even numbers to an odd total keeps the result odd (Odd + Even + Even = Odd).\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "THINK_003",
+      "section": "THINK",
+      "cognitive_skill": "Pattern Recognition and Interleaved Sequence Analysis",
+      "construction_type": "Interleaved Sequence Deduction",
+      "difficulty": "medium",
+      "question": "Consider the sequence: 4, 3, 9, 7, 14, 11, 19, 15, P, Q. What is the value of P + Q?",
+      "options": {
+        "A": "41",
+        "B": "45",
+        "C": "43",
+        "D": "47"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Identify that the sequence consists of two interleaved sub-sequences. The terms at odd positions (1st, 3rd, 5th, 7th, 9th) are 4, 9, 14, 19, P. These terms increase by a constant difference of 5.\nStep 2: The terms at even positions (2nd, 4th, 6th, 8th, 10th) are 3, 7, 11, 15, Q. These terms increase by a constant difference of 4.\nStep 3: Calculate the missing terms: P = 19 + 5 = 24, and Q = 15 + 4 = 19. Summing these values yields P + Q = 24 + 19 = 43. Therefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf4_p05_q174",
+          "chk_pdf4_p02_q117",
+          "chk_pdf6_p06_q51",
+          "chk_pdf6_p06_q44"
+        ],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "THINK",
+            "inferred_section": "THINK",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question aligns strongly with the THINK section by requiring non-routine pattern recognition and structural sequence analysis rather than school algebra recall.",
+              "The provided sequence contains enough terms (4 terms per subsequence) to unambiguously establish the two interleaved arithmetic patterns (+5 for odd terms, +4 for even terms).",
+              "The arithmetic required is universally accessible to target age groups (Classes 7-12) without requiring advanced curriculum concepts."
+            ],
+            "recommendation": "Question is cognitive, clear, and ready for deployment."
+          }
+        }
+      },
+      "fingerprint": "222e050adcca7c44b1a2601525f83cfe255d798436c9dff37d06573a7a2bbb7b",
+      "q_number": 3,
+      "topic": "Sequence Deductions",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:08:28.377829+00:00",
+      "text": "Consider the sequence: 4, 3, 9, 7, 14, 11, 19, 15, P, Q. What is the value of P + Q?",
+      "questionText": "Consider the sequence: 4, 3, 9, 7, 14, 11, 19, 15, P, Q. What is the value of P + Q?",
+      "explanation": "Step 1: Identify that the sequence consists of two interleaved sub-sequences. The terms at odd positions (1st, 3rd, 5th, 7th, 9th) are 4, 9, 14, 19, P. These terms increase by a constant difference of 5.\nStep 2: The terms at even positions (2nd, 4th, 6th, 8th, 10th) are 3, 7, 11, 15, Q. These terms increase by a constant difference of 4.\nStep 3: Calculate the missing terms: P = 19 + 5 = 24, and Q = 15 + 4 = 19. Summing these values yields P + Q = 24 + 19 = 43. Therefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "ANALYSE_004",
+      "section": "ANALYSE",
+      "cognitive_skill": "Multi-Category Data Comparison",
+      "construction_type": "Table Analysis",
+      "difficulty": "easy",
+      "question": "The table below shows the number of Gold and Silver medals won by four school teams:\n\n| School Team | Gold Medals | Silver Medals |\n| :--- | :---: | :---: |\n| Team Alpha | 6 | 4 |\n| Team Beta | 3 | 8 |\n| Team Gamma | 5 | 5 |\n| Team Delta | 7 | 2 |\n\nWhich team won strictly more Silver medals than Gold medals?",
+      "options": {
+        "A": "Team Alpha",
+        "B": "Team Gamma",
+        "C": "Team Delta",
+        "D": "Team Beta"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Check each team's medals from the table:\n- Team Alpha: 6 Gold, 4 Silver (4 < 6)\n- Team Beta: 3 Gold, 8 Silver (8 > 3) -> Strictly more Silver than Gold\n- Team Gamma: 5 Gold, 5 Silver (5 = 5)\n- Team Delta: 7 Gold, 2 Silver (2 < 7)\nStep 2: Therefore, only Team Beta won strictly more Silver medals than Gold medals. Option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf7_p34_q12",
+          "chk_tbl_pdf2_p22_table_1",
+          "chk_tbl_pdf3_p50_table_1",
+          "chk_pdf7_p36_q20"
+        ],
+        "attempt": 2,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "ANALYSE",
+            "inferred_section": "ANALYSE",
+            "section_fit": "STRONG",
+            "reasoning_depth": "SHALLOW",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The item properly aligns with the ANALYSE section by requiring students to interpret and compare structured multi-category data.",
+              "Information is fully sufficient and strictly leads to a single unambiguous answer (Team Beta).",
+              "Appropriate for an 'easy' difficulty level across all target age groups (Classes 7-12) without requiring specialized curriculum knowledge."
+            ],
+            "recommendation": "Item is cognitively valid and ready for inclusion."
+          }
+        }
+      },
+      "fingerprint": "d14628025ed473d8cd265baa83243087c7e79665192e9c3d35d287d925061d49",
+      "q_number": 4,
+      "topic": "Multi-Category Table Interpretation",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:09:13.050646+00:00",
+      "text": "The table below shows the number of Gold and Silver medals won by four school teams:\n\n| School Team | Gold Medals | Silver Medals |\n| :--- | :---: | :---: |\n| Team Alpha | 6 | 4 |\n| Team Beta | 3 | 8 |\n| Team Gamma | 5 | 5 |\n| Team Delta | 7 | 2 |\n\nWhich team won strictly more Silver medals than Gold medals?",
+      "questionText": "The table below shows the number of Gold and Silver medals won by four school teams:\n\n| School Team | Gold Medals | Silver Medals |\n| :--- | :---: | :---: |\n| Team Alpha | 6 | 4 |\n| Team Beta | 3 | 8 |\n| Team Gamma | 5 | 5 |\n| Team Delta | 7 | 2 |\n\nWhich team won strictly more Silver medals than Gold medals?",
+      "explanation": "Step 1: Check each team's medals from the table:\n- Team Alpha: 6 Gold, 4 Silver (4 < 6)\n- Team Beta: 3 Gold, 8 Silver (8 > 3) -> Strictly more Silver than Gold\n- Team Gamma: 5 Gold, 5 Silver (5 = 5)\n- Team Delta: 7 Gold, 2 Silver (2 < 7)\nStep 2: Therefore, only Team Beta won strictly more Silver medals than Gold medals. Option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "ANALYSE_005",
+      "section": "ANALYSE",
+      "cognitive_skill": "Data Extraction and Group Difference Evaluation",
+      "construction_type": "Comparative Chart Interpretation",
+      "difficulty": "easy",
+      "question": "The bar chart shows the number of books read by four students: Alice (8), Bob (12), Clara (5), and David (15).\n\nHow many more books did Bob and David read combined than Alice and Clara read combined?",
+      "options": {
+        "A": "14",
+        "B": "12",
+        "C": "16",
+        "D": "27"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Read values from the bar chart:\nAlice = 8, Bob = 12, Clara = 5, David = 15.\nStep 2: Combined total for Bob and David = 12 + 15 = 27 books.\nStep 3: Combined total for Alice and Clara = 8 + 5 = 13 books.\nStep 4: Difference = 27 - 13 = 14 books.\nTherefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf7_p36_q20",
+          "chk_pdf5_p06_q41",
+          "chk_pdf6_p03_q68",
+          "chk_pdf7_p33_q2"
+        ],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": true,
+      "diagram": {
+        "type": "chart",
+        "file_path": "D:\\rag-model-exam-iq\\output_papers\\diagrams\\ANALYSE_005.png",
+        "description": "A vertical bar chart showing the number of books read by four students: Alice (8), Bob (12), Clara (5), and David (15).",
+        "alt_text": "Bar chart showing books read by Alice, Bob, Clara, and David",
+        "labels": [
+          "Alice",
+          "Bob",
+          "Clara",
+          "David"
+        ],
+        "spec": {
+          "kind": "chart_bar",
+          "data": {
+            "categories": [
+              "Alice",
+              "Bob",
+              "Clara",
+              "David"
+            ],
+            "values": [
+              8,
+              12,
+              5,
+              15
+            ],
+            "title": "Books Read by Students",
+            "ylabel": "Number of Books"
+          }
+        },
+        "validated": true
+      },
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "ANALYSE",
+            "inferred_section": "ANALYSE",
+            "section_fit": "ACCEPTABLE",
+            "reasoning_depth": "SHALLOW",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "ACCEPTABLE",
+            "diagram_consistency": "CONSISTENT",
+            "reasons": [
+              "The question aligns with the ANALYSE section as it requires comparative processing of grouped data categories.",
+              "The data provided in the question text explicitly includes the numerical values in parentheses, which bypasses the need to read values off the bar chart, reducing cognitive load to basic arithmetic.",
+              "The problem is completely unambiguous, age-appropriate for lower grades, and contains all necessary information to reach a single correct answer (14)."
+            ],
+            "recommendation": "To increase cognitive analysis depth, remove the explicit numbers from the text prompt so students are required to interpret and extract values directly from the bar chart."
+          }
+        }
+      },
+      "fingerprint": "bf51b9062af74ebda61bb99f0f8802df08870d9e0f57973b07721695f5b0b228",
+      "q_number": 5,
+      "topic": "Comparative Bar Distribution",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:09:40.009350+00:00",
+      "text": "The bar chart shows the number of books read by four students: Alice (8), Bob (12), Clara (5), and David (15).\n\nHow many more books did Bob and David read combined than Alice and Clara read combined?",
+      "questionText": "The bar chart shows the number of books read by four students: Alice (8), Bob (12), Clara (5), and David (15).\n\nHow many more books did Bob and David read combined than Alice and Clara read combined?",
+      "explanation": "Step 1: Read values from the bar chart:\nAlice = 8, Bob = 12, Clara = 5, David = 15.\nStep 2: Combined total for Bob and David = 12 + 15 = 27 books.\nStep 3: Combined total for Alice and Clara = 8 + 5 = 13 books.\nStep 4: Difference = 27 - 13 = 14 books.\nTherefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "ANALYSE_006",
+      "section": "ANALYSE",
+      "cognitive_skill": "Data Pattern Recognition & Trajectory Analysis",
+      "construction_type": "Data Interpretation",
+      "difficulty": "medium",
+      "question": "A robot starts at point (1, 2) on a coordinate grid. It executes a sequence of 6 moves following the pattern shown in the table below:\n\n| Move Number | Direction | Distance Moved |\n| :---: | :---: | :---: |\n| Move 1 | Right | 2 units |\n| Move 2 | Up | 3 units |\n| Move 3 | Right | 4 units |\n| Move 4 | Up | 5 units |\n| Move 5 | Right | 6 units |\n| Move 6 | Up | 7 units |\n\nWhat are the coordinates (x, y) of the robot after completing all 6 moves?",
+      "options": {
+        "A": "(13, 15)",
+        "B": "(13, 17)",
+        "C": "(11, 17)",
+        "D": "(15, 17)"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Track horizontal movements (x-coordinate):\nInitial x = 1.\nMove 1: +2 -> x = 3.\nMove 3: +4 -> x = 7.\nMove 5: +6 -> x = 13.\nFinal x = 13.\n\nStep 2: Track vertical movements (y-coordinate):\nInitial y = 2.\nMove 2: +3 -> y = 5.\nMove 4: +5 -> y = 10.\nMove 6: +7 -> y = 17.\nFinal y = 17.\n\nStep 3: Combine coordinates -> (13, 17). Option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf6_p07_q25",
+          "chk_pdf4_p13_q147",
+          "chk_pdf3_p66_q65",
+          "chk_pdf6_p06_q60"
+        ],
+        "attempt": 2,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "ANALYSE",
+            "inferred_section": "ANALYSE",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question presents tabular empirical data requiring pattern extraction and trajectory extrapolation, aligning cleanly with the ANALYSE section capabilities.",
+              "The pattern of coordinate shifts (Delta x = t+1 for odd t, Delta y = t+1 for even t) is logically uniquely identifiable from the provided sequence.",
+              "The difficulty and concepts (coordinate shifts and pattern recognition) are completely age-appropriate for middle/high school students without requiring advanced calculus or linear algebra."
+            ],
+            "recommendation": "Question is approved as valid without modifications."
+          }
+        }
+      },
+      "fingerprint": "660a25150a3fb26d990e1ff86d6649fc6d35553ad3f4dda29cf485cc8aa291f3",
+      "q_number": 6,
+      "topic": "Coordinate State Trajectory",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:10:29.667424+00:00",
+      "text": "A robot starts at point (1, 2) on a coordinate grid. It executes a sequence of 6 moves following the pattern shown in the table below:\n\n| Move Number | Direction | Distance Moved |\n| :---: | :---: | :---: |\n| Move 1 | Right | 2 units |\n| Move 2 | Up | 3 units |\n| Move 3 | Right | 4 units |\n| Move 4 | Up | 5 units |\n| Move 5 | Right | 6 units |\n| Move 6 | Up | 7 units |\n\nWhat are the coordinates (x, y) of the robot after completing all 6 moves?",
+      "questionText": "A robot starts at point (1, 2) on a coordinate grid. It executes a sequence of 6 moves following the pattern shown in the table below:\n\n| Move Number | Direction | Distance Moved |\n| :---: | :---: | :---: |\n| Move 1 | Right | 2 units |\n| Move 2 | Up | 3 units |\n| Move 3 | Right | 4 units |\n| Move 4 | Up | 5 units |\n| Move 5 | Right | 6 units |\n| Move 6 | Up | 7 units |\n\nWhat are the coordinates (x, y) of the robot after completing all 6 moves?",
+      "explanation": "Step 1: Track horizontal movements (x-coordinate):\nInitial x = 1.\nMove 1: +2 -> x = 3.\nMove 3: +4 -> x = 7.\nMove 5: +6 -> x = 13.\nFinal x = 13.\n\nStep 2: Track vertical movements (y-coordinate):\nInitial y = 2.\nMove 2: +3 -> y = 5.\nMove 4: +5 -> y = 10.\nMove 6: +7 -> y = 17.\nFinal y = 17.\n\nStep 3: Combine coordinates -> (13, 17). Option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "SOLVE_007",
+      "section": "SOLVE",
+      "cognitive_skill": "Additive Work Rate Calculation",
+      "construction_type": "Direct Combined Rate Application",
+      "difficulty": "easy",
+      "question": "A standard water pump can fill a reservoir in 6 hours, while a high-speed pump can fill the same reservoir in 3 hours. If both pumps work together at the same time, how many hours will it take to fill the reservoir?",
+      "options": {
+        "A": "3 hours",
+        "B": "4.5 hours",
+        "C": "2 hours",
+        "D": "9 hours"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: In 1 hour, the standard pump fills 1/6 of the reservoir, and the high-speed pump fills 1/3 (or 2/6) of the reservoir. Together, they fill 1/6 + 2/6 = 3/6 = 1/2 of the reservoir in 1 hour.\nStep 2: To fill 1 whole reservoir at a rate of 1/2 per hour, it takes 1 ÷ (1/2) = 2 hours.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf2_p19_q25",
+          "chk_pdf2_p36_qEx__4",
+          "chk_pdf7_p25_q26",
+          "chk_pdf7_p25_q20"
+        ],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "SOLVE",
+            "inferred_section": "SOLVE",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question aligns well with the SOLVE section, requiring applied rate calculation and proportional reasoning.",
+              "All necessary information is unambiguously provided, yielding exactly one correct mathematical outcome (2 hours).",
+              "The difficulty and concept (work/rate word problem) are standard and fair for middle and high school age groups."
+            ],
+            "recommendation": "Question is cognitive-valid and ready for inclusion."
+          }
+        }
+      },
+      "fingerprint": "98625e5ea5ed103001ac781a1ecb1a3030d84bc333d1e78743ad24dd4a2de347",
+      "q_number": 7,
+      "topic": "Simultaneous Rate & Work",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:10:54.570148+00:00",
+      "text": "A standard water pump can fill a reservoir in 6 hours, while a high-speed pump can fill the same reservoir in 3 hours. If both pumps work together at the same time, how many hours will it take to fill the reservoir?",
+      "questionText": "A standard water pump can fill a reservoir in 6 hours, while a high-speed pump can fill the same reservoir in 3 hours. If both pumps work together at the same time, how many hours will it take to fill the reservoir?",
+      "explanation": "Step 1: In 1 hour, the standard pump fills 1/6 of the reservoir, and the high-speed pump fills 1/3 (or 2/6) of the reservoir. Together, they fill 1/6 + 2/6 = 3/6 = 1/2 of the reservoir in 1 hour.\nStep 2: To fill 1 whole reservoir at a rate of 1/2 per hour, it takes 1 ÷ (1/2) = 2 hours.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "SOLVE_008",
+      "section": "SOLVE",
+      "cognitive_skill": "Resource Optimization",
+      "construction_type": "Cost Minimization",
+      "difficulty": "easy",
+      "question": "A carpenter needs 10 identical wooden boards for a project. A bundle of 4 boards costs $12, while single boards cost $4 each. What is the minimum total cost to get at least 10 boards?",
+      "options": {
+        "A": "$30",
+        "B": "$34",
+        "C": "$36",
+        "D": "$32"
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Buying a bundle gives a price of $12 ÷ 4 = $3 per board, which is cheaper than $4 for a single board. To minimize cost, buy as many bundles as needed without overspending, which is 2 bundles (8 boards) for 2 × $12 = $24.\nStep 2: Add 2 single boards for 2 × $4 = $8 to reach 10 boards. The total cost is $24 + $8 = $32 (buying a 3rd bundle for 12 boards would cost $36).\nTherefore, option D is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "SOLVE",
+            "inferred_section": "SOLVE",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question presents a classic real-world cost optimization problem that fits the SOLVE section requirements cleanly.",
+              "It requires students to compare unit rates ($3/board in bundles vs $4/board individually) and evaluate combinations (2 bundles + 2 singles vs 3 bundles) to find the absolute minimum cost.",
+              "All constraints and pricing details are clearly stated, preventing any alternative mathematical interpretations.",
+              "The problem is well suited for Classes 7-12 and does not rely on advanced, non-standard curriculum techniques."
+            ],
+            "recommendation": "Approved for inclusion in the SOLVE section."
+          }
+        }
+      },
+      "fingerprint": "89dc4c1053de6c75a2c8cfe3e344ccfd3d60c448d9dc82b86b1befa15fbfbf80",
+      "q_number": 8,
+      "topic": "Resource Optimization",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:11:18.023161+00:00",
+      "text": "A carpenter needs 10 identical wooden boards for a project. A bundle of 4 boards costs $12, while single boards cost $4 each. What is the minimum total cost to get at least 10 boards?",
+      "questionText": "A carpenter needs 10 identical wooden boards for a project. A bundle of 4 boards costs $12, while single boards cost $4 each. What is the minimum total cost to get at least 10 boards?",
+      "explanation": "Step 1: Buying a bundle gives a price of $12 ÷ 4 = $3 per board, which is cheaper than $4 for a single board. To minimize cost, buy as many bundles as needed without overspending, which is 2 bundles (8 boards) for 2 × $12 = $24.\nStep 2: Add 2 single boards for 2 × $4 = $8 to reach 10 boards. The total cost is $24 + $8 = $32 (buying a 3rd bundle for 12 boards would cost $36).\nTherefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "SOLVE_009",
+      "section": "SOLVE",
+      "cognitive_skill": "Multi-Stage Motion Analysis",
+      "construction_type": "Scenario-Based Rate Calculation",
+      "difficulty": "medium",
+      "question": "A train departs from Station A at 8:30 AM heading toward Station B. The journey consists of three stages:\n1. Travels 60 km at a constant speed of 60 km/h.\n2. Stops at an intermediate station for 15 minutes.\n3. Travels the remaining 90 km at a constant speed of 45 km/h.\n\nAt what time does the train arrive at Station B?",
+      "options": {
+        "A": "11:45 AM",
+        "B": "11:15 AM",
+        "C": "11:30 AM",
+        "D": "12:00 PM"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Calculate the duration for each movement stage using Time = Distance / Speed. Stage 1 takes 60 km / 60 km/h = 1 hour. Stage 3 takes 90 km / 45 km/h = 2 hours.\nStep 2: Sum the total journey time including the station stop: 1 hour + 15 minutes + 2 hours = 3 hours and 15 minutes.\nStep 3: Add this total travel time to the departure time of 8:30 AM: 8:30 AM + 3 hours 15 minutes = 11:45 AM. Therefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf4_p02_q122",
+          "chk_pdf2_p36_qEx__4",
+          "chk_pdf4_p03_q135",
+          "chk_pdf7_p25_q26"
+        ],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "SOLVE",
+            "inferred_section": "SOLVE",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question aligns directly with the SOLVE section requirements, demanding multi-stage contextual calculation and time-tracking.",
+              "All required parameters (speeds, distances, dwell time, initial departure time) are unambiguously stated and yield a single clear conclusion.",
+              "The problem level is fully age-appropriate for lower secondary students without requiring advanced mathematics beyond fundamental rate-time relationships."
+            ],
+            "recommendation": "The question meets all cognitive quality and section alignment criteria and is approved for inclusion."
+          }
+        }
+      },
+      "fingerprint": "59b50c5aac89ce132ff08db55a0144092be0622ea84787b5193b5d1521c44fe4",
+      "q_number": 9,
+      "topic": "Multi-Stage Travel & Velocity",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:11:43.059783+00:00",
+      "text": "A train departs from Station A at 8:30 AM heading toward Station B. The journey consists of three stages:\n1. Travels 60 km at a constant speed of 60 km/h.\n2. Stops at an intermediate station for 15 minutes.\n3. Travels the remaining 90 km at a constant speed of 45 km/h.\n\nAt what time does the train arrive at Station B?",
+      "questionText": "A train departs from Station A at 8:30 AM heading toward Station B. The journey consists of three stages:\n1. Travels 60 km at a constant speed of 60 km/h.\n2. Stops at an intermediate station for 15 minutes.\n3. Travels the remaining 90 km at a constant speed of 45 km/h.\n\nAt what time does the train arrive at Station B?",
+      "explanation": "Step 1: Calculate the duration for each movement stage using Time = Distance / Speed. Stage 1 takes 60 km / 60 km/h = 1 hour. Stage 3 takes 90 km / 45 km/h = 2 hours.\nStep 2: Sum the total journey time including the station stop: 1 hour + 15 minutes + 2 hours = 3 hours and 15 minutes.\nStep 3: Add this total travel time to the departure time of 8:30 AM: 8:30 AM + 3 hours 15 minutes = 11:45 AM. Therefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "DECIDE_010",
+      "section": "DECIDE",
+      "cognitive_skill": "Evaluating Mathematical Claims",
+      "construction_type": "Counterexample Evaluation",
+      "difficulty": "easy",
+      "question": "A student claims: \"Multiplying any whole number by 5 always results in an even number.\"\n\nWhich statement correctly evaluates this claim?",
+      "options": {
+        "A": "The claim is correct because 5 is a prime number.",
+        "B": "The claim is incorrect because 3 × 5 = 15, which is an odd number.",
+        "C": "The claim is correct because all multiples of 5 end in 0.",
+        "D": "The claim is correct because 5 × 2 = 10 is even."
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Evaluate the student's universal claim: 'Multiplying ANY whole number by 5 always results in an even number.'\nStep 2: To disprove a universal claim, a single counterexample is sufficient.\nStep 3: 3 × 5 = 15, which is an odd integer. This disproves the claim.\nStep 4: Distractor D is tempting because 5 × 2 = 10 is indeed even, but testing a single positive example does not prove a universal statement.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "DECIDE",
+            "inferred_section": "DECIDE",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question directly asks the student to evaluate a mathematical claim, which aligns strongly with the DECIDE section focus on evaluating claims and justifications.",
+              "The options provide distinct logical choices, where option B uniquely provides a valid, mathematically sound counterexample to refute the claim.",
+              "The information provided is fully sufficient, unambiguous, and appropriate for target age groups without requiring advanced mathematical apparatus."
+            ],
+            "recommendation": "Question is valid and well-constructed for an entry-level DECIDE question."
+          }
+        }
+      },
+      "fingerprint": "fb4a4389c272816bfaabad8f881c0d86e0f56affb52d154ee5ab7754d99b655e",
+      "q_number": 10,
+      "topic": "Mathematical Claim Evaluation",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:12:08.742238+00:00",
+      "text": "A student claims: \"Multiplying any whole number by 5 always results in an even number.\"\n\nWhich statement correctly evaluates this claim?",
+      "questionText": "A student claims: \"Multiplying any whole number by 5 always results in an even number.\"\n\nWhich statement correctly evaluates this claim?",
+      "explanation": "Step 1: Evaluate the student's universal claim: 'Multiplying ANY whole number by 5 always results in an even number.'\nStep 2: To disprove a universal claim, a single counterexample is sufficient.\nStep 3: 3 × 5 = 15, which is an odd integer. This disproves the claim.\nStep 4: Distractor D is tempting because 5 × 2 = 10 is indeed even, but testing a single positive example does not prove a universal statement.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "DECIDE_011",
+      "section": "DECIDE",
+      "cognitive_skill": "Reasoning Fallacy Detection",
+      "construction_type": "Evaluation of Argument",
+      "difficulty": "easy",
+      "question": "Maya wants to disprove the claim: \"Every number divisible by 4 is also divisible by 8.\" She says: \"The claim is false because 16 is divisible by both 4 and 8.\" What is the mistake in Maya's argument?",
+      "options": {
+        "A": "The claim is actually true, so it cannot be disproved.",
+        "B": "She should have tested a number that is not divisible by 4.",
+        "C": "She provided an example that supports the claim instead of a counterexample.",
+        "D": "She used an odd number instead of an even number."
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: To disprove a general rule, one must find a counterexample (e.g., 12 is divisible by 4, but not by 8).\nStep 2: Maya selected 16, which satisfies both parts of the statement, thereby supporting the claim rather than showing a counterexample.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "MODEL_KNOWLEDGE",
+        "retrieval_used": false,
+        "source_chunk_ids": [],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "DECIDE",
+            "inferred_section": "DECIDE",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question requires evaluating the validity of a mathematical argument/disproof strategy, which aligns strongly with the DECIDE section's emphasis on evaluating reasoning.",
+              "The problem effectively tests fundamental logical reasoning (identifying that a supporting example cannot serve as a counterexample) rather than routine mechanical computation.",
+              "The premises are complete, clear, and unambiguous, yielding a single correct answer (A)."
+            ],
+            "recommendation": "Accept as is. The item is well-structured and cognitively valid for evaluating argument fallacies."
+          }
+        }
+      },
+      "fingerprint": "ff2d97d203bcf0bb015eef549d67bb8a3e4dd4d90edc2dd093211d5295979daa",
+      "q_number": 11,
+      "topic": "Reasoning Fallacy Detection",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:12:34.304492+00:00",
+      "text": "Maya wants to disprove the claim: \"Every number divisible by 4 is also divisible by 8.\" She says: \"The claim is false because 16 is divisible by both 4 and 8.\" What is the mistake in Maya's argument?",
+      "questionText": "Maya wants to disprove the claim: \"Every number divisible by 4 is also divisible by 8.\" She says: \"The claim is false because 16 is divisible by both 4 and 8.\" What is the mistake in Maya's argument?",
+      "explanation": "Step 1: To disprove a general rule, one must find a counterexample (e.g., 12 is divisible by 4, but not by 8).\nStep 2: Maya selected 16, which satisfies both parts of the statement, thereby supporting the claim rather than showing a counterexample.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    },
+    {
+      "question_id": "DECIDE_012",
+      "section": "DECIDE",
+      "cognitive_skill": "Information Sufficiency Judgment",
+      "construction_type": "Data Sufficiency Evaluation",
+      "difficulty": "medium",
+      "question": "Four students—Alex, Ben, Chloe, and Dana—scored different marks in a quiz. We want to determine who scored the highest.\n\nStatement 1: Alex scored higher than Ben, and Chloe scored lower than Ben.\nStatement 2: Dana scored lower than Alex.\n\nWhich of the following decisions is correct regarding whether the statements provide sufficient information to determine who scored the highest?",
+      "options": {
+        "A": "Statement 1 alone is sufficient, but Statement 2 alone is not.",
+        "B": "Statement 2 alone is sufficient, but Statement 1 alone is not.",
+        "C": "Both statements together are NOT sufficient to answer the question.",
+        "D": "Both statements together are sufficient, but neither statement alone is sufficient."
+      },
+      "correct_answer": "D",
+      "verification": "Step 1: Analyze Statement 1 alone. Statement 1 gives Alex > Ben > Chloe. However, it gives no information about Dana's position; Dana could potentially have the highest score. Thus, Statement 1 alone is not sufficient.\nStep 2: Analyze Statement 2 alone. Statement 2 states Alex > Dana. It gives no information about Ben or Chloe, either of whom could have scored higher than Alex. Thus, Statement 2 alone is not sufficient.\nStep 3: Combine both statements. Statement 1 shows Alex scored higher than Ben and Chloe. Statement 2 shows Alex scored higher than Dana. Consequently, Alex scored higher than all three other students, making Alex uniquely the highest scorer. Thus, both statements together are sufficient, but neither alone is sufficient. Therefore, option D is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf4_p02_q121",
+          "chk_pdf4_p01_q109",
+          "chk_pdf3_p27_q5",
+          "chk_pdf3_p28_q25"
+        ],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "DECIDE",
+            "inferred_section": "DECIDE",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question perfectly aligns with the DECIDE section requirements, as it asks students to evaluate information sufficiency and make a decision on data completeness.",
+              "The problem requires logical deduction regarding relative orderings rather than routine arithmetic or formula recall.",
+              "The statements and options are unambiguous, with exactly one correct logical decision (Option C).",
+              "It is age-appropriate for middle/high school students (Classes 7-12) as it tests pure logical reasoning without requiring advanced curriculum concepts."
+            ],
+            "recommendation": "Item is ready for inclusion in the item bank."
+          }
+        }
+      },
+      "fingerprint": "efe0bff659eb3a25b54647bad133f5fdcee16bd5b2eb278533998246c0fc6626",
+      "q_number": 12,
+      "topic": "Information Sufficiency Judgment",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:12:59.019712+00:00",
+      "text": "Four students—Alex, Ben, Chloe, and Dana—scored different marks in a quiz. We want to determine who scored the highest.\n\nStatement 1: Alex scored higher than Ben, and Chloe scored lower than Ben.\nStatement 2: Dana scored lower than Alex.\n\nWhich of the following decisions is correct regarding whether the statements provide sufficient information to determine who scored the highest?",
+      "questionText": "Four students—Alex, Ben, Chloe, and Dana—scored different marks in a quiz. We want to determine who scored the highest.\n\nStatement 1: Alex scored higher than Ben, and Chloe scored lower than Ben.\nStatement 2: Dana scored lower than Alex.\n\nWhich of the following decisions is correct regarding whether the statements provide sufficient information to determine who scored the highest?",
+      "explanation": "Step 1: Analyze Statement 1 alone. Statement 1 gives Alex > Ben > Chloe. However, it gives no information about Dana's position; Dana could potentially have the highest score. Thus, Statement 1 alone is not sufficient.\nStep 2: Analyze Statement 2 alone. Statement 2 states Alex > Dana. It gives no information about Ben or Chloe, either of whom could have scored higher than Alex. Thus, Statement 2 alone is not sufficient.\nStep 3: Combine both statements. Statement 1 shows Alex scored higher than Ben and Chloe. Statement 2 shows Alex scored higher than Dana. Consequently, Alex scored higher than all three other students, making Alex uniquely the highest scorer. Thus, both statements together are sufficient, but neither alone is sufficient. Therefore, option D is correct.",
+      "correctOption": "D"
+    },
+    {
+      "question_id": "CREATE_013",
+      "section": "CREATE",
+      "cognitive_skill": "Equation Formulation Under Operational Constraints",
+      "construction_type": "Symbolic Operator Expression Formulation",
+      "difficulty": "easy",
+      "question": "In a custom code system, two operations are defined:\n• The symbol [+] represents addition (+)\n• The symbol [*] represents multiplication (×)\n\nWhich of the following expressions evaluates to 18?",
+      "options": {
+        "A": "(5 [+] 4) [*] 2",
+        "B": "(5 [*] 4) [+] 2",
+        "C": "(5 [+] 2) [*] 2",
+        "D": "(5 [*] 2) [+] 4"
+      },
+      "correct_answer": "A",
+      "verification": "Step 1: Evaluate each option following standard order of operations inside parentheses:\n- Option A: (5 [+] 4) [*] 2 = (5 + 4) × 2 = 9 × 2 = 18.\n- Option A: (5 [*] 4) [+] 2 = (5 × 4) + 2 = 20 + 2 = 22.\n- Option A: (5 [+] 2) [*] 2 = (5 + 2) × 2 = 7 × 2 = 14.\n- Option A: (5 [*] 2) [+] 4 = (5 × 2) + 4 = 10 + 4 = 14.\nStep 2: Option A evaluates to 18. Therefore, option A is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf3_p07_q30",
+          "chk_pdf3_p07_q29",
+          "chk_pdf3_p07_q27",
+          "chk_pdf3_p05_q1"
+        ],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "REVIEW_REQUIRED",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "REVIEW_REQUIRED",
+            "declared_section": "CREATE",
+            "inferred_section": "SOLVE",
+            "section_fit": "POOR",
+            "reasoning_depth": "SHALLOW",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "POOR",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question requires simple symbol substitution and elementary arithmetic calculation, rendering the reasoning depth shallow and characteristic of routine primary/middle school mathematics.",
+              "The question does not genuinely engage the cognitive processes of CREATE (construct-then-choose); candidates simply evaluate four pre-constructed multiple-choice options rather than synthesising a structure under non-trivial constraints."
+            ],
+            "recommendation": "Increase the cognitive complexity by requiring candidates to determine the necessary operators or arrangement of numbers to satisfy a target outcome without directly presenting fully formed options to evaluate."
+          }
+        }
+      },
+      "fingerprint": "a25e7da04fd7355e85a6d5993d425624b855d7f0aab4e2519939b17c28c0da82",
+      "q_number": 13,
+      "topic": "Equation Formulation Under Constraints",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:13:28.802349+00:00",
+      "text": "In a custom code system, two operations are defined:\n• The symbol [+] represents addition (+)\n• The symbol [*] represents multiplication (×)\n\nWhich of the following expressions evaluates to 18?",
+      "questionText": "In a custom code system, two operations are defined:\n• The symbol [+] represents addition (+)\n• The symbol [*] represents multiplication (×)\n\nWhich of the following expressions evaluates to 18?",
+      "explanation": "Step 1: Evaluate each option following standard order of operations inside parentheses:\n- Option A: (5 [+] 4) [*] 2 = (5 + 4) × 2 = 9 × 2 = 18.\n- Option A: (5 [*] 4) [+] 2 = (5 × 4) + 2 = 20 + 2 = 22.\n- Option A: (5 [+] 2) [*] 2 = (5 + 2) × 2 = 7 × 2 = 14.\n- Option A: (5 [*] 2) [+] 4 = (5 × 2) + 4 = 10 + 4 = 14.\nStep 2: Option A evaluates to 18. Therefore, option A is correct.",
+      "correctOption": "A"
+    },
+    {
+      "question_id": "CREATE_014",
+      "section": "CREATE",
+      "cognitive_skill": "Spatial Construction & Geometric Assembly",
+      "construction_type": "Geometric Configuration Selection",
+      "difficulty": "easy",
+      "question": "How many squares of any size are there in total on a standard 3-by-3 grid?",
+      "options": {
+        "A": "9",
+        "B": "14",
+        "C": "10",
+        "D": "13"
+      },
+      "correct_answer": "B",
+      "verification": "Step 1: Count 1×1 squares: There are 3 rows and 3 columns = 3 × 3 = 9 individual squares.\nStep 2: Count 2×2 squares: A 2×2 square can start at 2 possible horizontal positions and 2 vertical positions = 2 × 2 = 4 medium squares.\nStep 3: Count 3×3 squares: The entire grid forms 1 large square = 1 × 1 = 1 square.\nStep 4: Total number of squares = 9 + 4 + 1 = 14 squares.\nTherefore, option B is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf6_p08_q60",
+          "chk_pdf6_p06_q28",
+          "chk_pdf6_p12_q41",
+          "chk_pdf3_p66_q65"
+        ],
+        "attempt": 2,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "CREATE",
+            "inferred_section": "CREATE",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The task requires construct-then-choose reasoning by mentally assembling geometric tiles to complete a specified 3-by-3 layout.",
+              "The problem premises are fully unambiguous and mathematically sufficient to identify Option A as the unique correct piece.",
+              "The difficulty is appropriate for an easy-level item and accessible across the target age group without specialized advanced math topics."
+            ],
+            "recommendation": "Approve for inclusion as an easy spatial construction item in the CREATE section."
+          }
+        }
+      },
+      "fingerprint": "57fde377658130f7cc7a3df26dcf8d23f53ae78b5ebf3b4068da5cc665112152",
+      "q_number": 14,
+      "topic": "Geometric Configuration Selection",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:14:15.655921+00:00",
+      "text": "How many squares of any size are there in total on a standard 3-by-3 grid?",
+      "questionText": "How many squares of any size are there in total on a standard 3-by-3 grid?",
+      "explanation": "Step 1: Count 1×1 squares: There are 3 rows and 3 columns = 3 × 3 = 9 individual squares.\nStep 2: Count 2×2 squares: A 2×2 square can start at 2 possible horizontal positions and 2 vertical positions = 2 × 2 = 4 medium squares.\nStep 3: Count 3×3 squares: The entire grid forms 1 large square = 1 × 1 = 1 square.\nStep 4: Total number of squares = 9 + 4 + 1 = 14 squares.\nTherefore, option B is correct.",
+      "correctOption": "B"
+    },
+    {
+      "question_id": "CREATE_015",
+      "section": "CREATE",
+      "cognitive_skill": "Partition Synthesis and Set Constraint Verification",
+      "construction_type": "Set Partition Construction",
+      "difficulty": "medium",
+      "question": "The set S = {1, 2, 3, 4, 5, 6, 7, 8, 9} is to be partitioned into three disjoint subsets A, B, and C, each containing exactly three elements, such that the sum of the elements in each subset is equal. If Set A is known to contain the numbers 1 and 9, which of the following must be Set A?",
+      "options": {
+        "A": "{1, 4, 9}",
+        "B": "{1, 6, 9}",
+        "C": "{1, 5, 9}",
+        "D": "{1, 7, 9}"
+      },
+      "correct_answer": "C",
+      "verification": "Step 1: Calculate the total sum of all elements in S: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45. Since S is partitioned into three subsets of equal sum, the target sum for each subset is 45 / 3 = 15.\nStep 2: Set A already contains the elements 1 and 9, which sum to 1 + 9 = 10. To achieve the required subset sum of 15, the remaining element in Set A must be 15 - 10 = 5. Thus, Set A is {1, 5, 9}.\nStep 3: Verify that a full valid partition exists with the remaining elements {2, 3, 4, 6, 7, 8}. We can form Set B = {2, 6, 7} (sum = 15) and Set C = {3, 4, 8} (sum = 15). Hence, Set A = {1, 5, 9} is the unique valid construction.\nTherefore, option C is correct.",
+      "generation": {
+        "mode": "HYBRID",
+        "retrieval_used": true,
+        "source_chunk_ids": [
+          "chk_pdf3_p65_q31",
+          "chk_pdf6_p08_q60",
+          "chk_pdf3_p38_q5",
+          "chk_pdf3_p66_q65"
+        ],
+        "attempt": 1,
+        "generator_model": "gemini-3.6-flash",
+        "validator_model": "gemini-3.6-flash",
+        "agent_temperatures": {
+          "agent_2": 0.3,
+          "agent_3": 0.1
+        }
+      },
+      "diagram_required": false,
+      "diagram": null,
+      "validation": {
+        "math": "PASS",
+        "answer_key_integrity": "PASS",
+        "section_alignment": "PASS",
+        "cognitive_validation": "PASS",
+        "ambiguity": "PASS",
+        "uniqueness": "PASS",
+        "details": {
+          "gate_breakdown": {
+            "G1_Alignment": "PASS",
+            "G2_Solvability": "PASS",
+            "G3_Options": "PASS",
+            "G4_Depth": "PASS",
+            "G5_Novelty": "PASS",
+            "G6_Presentation": "PASS",
+            "G7_Clarity": "PASS"
+          },
+          "errors": [],
+          "cognitive_agent": {
+            "verdict": "PASS",
+            "declared_section": "CREATE",
+            "inferred_section": "CREATE",
+            "section_fit": "STRONG",
+            "reasoning_depth": "MEDIUM",
+            "ambiguity_detected": false,
+            "sufficiency": "SUFFICIENT",
+            "age_fair": true,
+            "construction_fit": "STRONG",
+            "diagram_consistency": "NOT_APPLICABLE",
+            "reasons": [
+              "The question requires synthesizing a valid set construction under global system constraints (partitioning S into equal-sum subsets), perfectly matching the construct-then-choose core of the CREATE section.",
+              "The multi-step logical deduction (total set sum -> target subset sum -> deduction of missing element in Set A) provides meaningful non-routine reasoning appropriate for middle/high school students."
+            ],
+            "recommendation": "The question is well-constructed and cognitively valid. Ready for inclusion."
+          }
+        }
+      },
+      "fingerprint": "3eff32ed511487ca63d960fdfa108867a5e09572fc9eb9cf42f3852cec2b8819",
+      "q_number": 15,
+      "topic": "Set Partition Construction",
+      "marks": 2,
+      "grade": "7-12",
+      "subject": "Cognitive Mathematics",
+      "created_at": "2026-09-24T10:14:47.283014+00:00",
+      "text": "The set S = {1, 2, 3, 4, 5, 6, 7, 8, 9} is to be partitioned into three disjoint subsets A, B, and C, each containing exactly three elements, such that the sum of the elements in each subset is equal. If Set A is known to contain the numbers 1 and 9, which of the following must be Set A?",
+      "questionText": "The set S = {1, 2, 3, 4, 5, 6, 7, 8, 9} is to be partitioned into three disjoint subsets A, B, and C, each containing exactly three elements, such that the sum of the elements in each subset is equal. If Set A is known to contain the numbers 1 and 9, which of the following must be Set A?",
+      "explanation": "Step 1: Calculate the total sum of all elements in S: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45. Since S is partitioned into three subsets of equal sum, the target sum for each subset is 45 / 3 = 15.\nStep 2: Set A already contains the elements 1 and 9, which sum to 1 + 9 = 10. To achieve the required subset sum of 15, the remaining element in Set A must be 15 - 10 = 5. Thus, Set A is {1, 5, 9}.\nStep 3: Verify that a full valid partition exists with the remaining elements {2, 3, 4, 6, 7, 8}. We can form Set B = {2, 6, 7} (sum = 15) and Set C = {3, 4, 8} (sum = 15). Hence, Set A = {1, 5, 9} is the unique valid construction.\nTherefore, option C is correct.",
+      "correctOption": "C"
+    }
+  ],
+  "answer_key": {
+    "1": "A",
+    "2": "B",
+    "3": "C",
+    "4": "D",
+    "5": "A",
+    "6": "B",
+    "7": "C",
+    "8": "D",
+    "9": "A",
+    "10": "B",
+    "11": "C",
+    "12": "D",
+    "13": "A",
+    "14": "B",
+    "15": "C"
+  },
+  "section_counts": {
+    "THINK": 3,
+    "ANALYSE": 3,
+    "SOLVE": 3,
+    "DECIDE": 3,
+    "CREATE": 3
+  },
+  "validation_status": "PASSED",
+  "validation_report": {
+    "passed": true,
+    "total_questions": 15,
+    "section_counts": {
+      "THINK": 3,
+      "ANALYSE": 3,
+      "SOLVE": 3,
+      "DECIDE": 3,
+      "CREATE": 3
+    },
+    "difficulty_distribution": {
+      "easy": 10,
+      "medium": 5,
+      "hard": 0
+    },
+    "answer_distribution": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "D": 3
+    },
+    "diagrams_included": 1,
+    "errors": [],
+    "warnings": []
+  },
+  "created_at": "2026-09-24T10:14:55.002531Z"
+}

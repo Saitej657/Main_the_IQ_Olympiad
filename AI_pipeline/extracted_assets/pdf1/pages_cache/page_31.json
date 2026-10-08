@@ -1,0 +1,112 @@
+{
+  "page_number": 31,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_31.png",
+  "page_type": "mixed",
+  "raw_text": "Chapter 04 Simplification\n\nSimplification means reducing a mathematical expression step by step using the correct order of operations to get its simplest form or final value.\n\nExponent\nIf a real number 'a' is multiplied by itself m times, then this multiplication is written as a^m and is called m^th power of a. Here, a is the base and m is the power.\n\nImportant Laws of Exponent\n(i) a^m × a^n = a^(m+n)\n(ii) a^m / a^n = a^(m-n)\n(iii) (a^m)^n = a^(mn)\n(iv) a^(-m) = 1 / a^m\n(v) (ab)^m = a^m b^m\n(vi) (a/b)^m = a^m / b^m\n(vii) a^0 = 1\n\nEx. 1 The exponent of 5^3 is\n(a) 3 (b) 4 (c) 5 (d) 7\nSol. (a) Exponent of 5^3 = 3\n\nEx. 2 Simplify the expression 3^2 × 3^3\n(a) 3^5 (b) 3^6 (c) 3^8 (d) 3^10\nSol. (a) 3^2 × 3^3 = 3^(2+3) [∵ a^m × a^n = a^(m+n)] = 3^5\n\nEx. 3 Simplify the expression 150 - (19 + 11) ÷ 2 is\n(a) 136 (b) 135 (c) 146 (d) 150\nSol. (b) 150 - (19 + 11) ÷ 2 = 150 - (30) ÷ 2 = 150 - 15 = 135\n\nVBODMAS Rule\nTo simplify arithmetic expressions, which involve various operations, like brackets, of, division, multiplication, addition and subtraction, a particular sequence of the operation has to be followed.\nThe operations have to be carried out in the order, in which they appear in the word VBODMAS, where different letters of the word stand for following operations\nV = Vinculum Bracket\nB = Brackets '[{ ( - ) }]'\nO = Of 'of'\nD = Division '÷'\nM = Multiplication '×'\nA = Addition '+'\nS = Subtraction '-'\n\nOrder of removing the brackets\nFirst Bar brackets '—'\nSecond Small brackets (Circular brackets) '( )'\nThird Middle brackets (Curly brackets) '{ }'\nFourth Square brackets (Big brackets) '[ ]'\n\nEx. 4 The value of .........\n49 - [35 + {12 ÷ 3 of (6 + 7 - 12)}] is\n(a) -8 (b) -12 (c) 10 (d) 9\nSol. (c) Given, 49 - [35 + {12 ÷ 3 of (6 + \n7 - 12)}] (To solve '—')\n= 49 - [35 + {12 ÷ 3 of (6 - 5)}] (To solve '( )')\n= 49 - [35 + {12 ÷ 3 of 1}] (To solve 'of')\n= 49 - [35 + {12 ÷ 3}] (To solve '{ }')\n= 49 - [35 + 4] (To solve '[ ]')\n= 49 - 39 = 10",
+  "math_latex": [
+    "a^m",
+    "m^{\\text{th}}",
+    "a^m \\times a^n = a^{m+n}",
+    "\\frac{a^m}{a^n} = a^{m-n}",
+    "(a^m)^n = a^{mn}",
+    "a^{-m} = \\frac{1}{a^m}",
+    "(ab)^m = a^m b^m",
+    "\\left(\\frac{a}{b}\\right)^m = \\frac{a^m}{b^m}",
+    "a^0 = 1",
+    "5^3",
+    "3^2 \\times 3^3",
+    "3^5",
+    "3^6",
+    "3^8",
+    "3^{10}",
+    "150 - (19 + 11) \\div 2",
+    "49 - [35 + \\{12 \\div 3 \\text{ of } (6 + \\overline{7 - 12})\\}]",
+    "49 - [35 + \\{12 \\div 3 \\text{ of } (6 - 5)\\}]",
+    "49 - [35 + \\{12 \\div 3 \\text{ of } 1\\}]",
+    "49 - [35 + \\{12 \\div 3\\}]",
+    "49 - [35 + 4]",
+    "49 - 39 = 10"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "Ex. 1",
+      "section_or_subject": "Mathematics",
+      "question_text": "The exponent of $5^3$ is",
+      "options": {
+        "a": "3",
+        "b": "4",
+        "c": "5",
+        "d": "7"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "Exponent of $5^3 = 3$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5^3"
+      ]
+    },
+    {
+      "item_number": "Ex. 2",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression $3^2 \\times 3^3$",
+      "options": {
+        "a": "$3^5$",
+        "b": "$3^6$",
+        "c": "$3^8$",
+        "d": "$3^{10}$"
+      },
+      "correct_answer": "a",
+      "solution_or_explanation": "$3^2 \\times 3^3 = 3^{(2+3)} \\quad [\\because a^m \\times a^n = a^{m+n}] = 3^5$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "3^2 \\times 3^3",
+        "3^5",
+        "3^6",
+        "3^8",
+        "3^{10}",
+        "a^m \\times a^n = a^{m+n}"
+      ]
+    },
+    {
+      "item_number": "Ex. 3",
+      "section_or_subject": "Mathematics",
+      "question_text": "Simplify the expression $150 - (19 + 11) \\div 2$ is",
+      "options": {
+        "a": "136",
+        "b": "135",
+        "c": "146",
+        "d": "150"
+      },
+      "correct_answer": "b",
+      "solution_or_explanation": "$150 - (19 + 11) \\div 2 = 150 - (30) \\div 2 = 150 - 15 = 135$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "150 - (19 + 11) \\div 2"
+      ]
+    },
+    {
+      "item_number": "Ex. 4",
+      "section_or_subject": "Mathematics",
+      "question_text": "The value of $49 - [35 + \\{12 \\div 3 \\text{ of } (6 + \\overline{7 - 12})\\}]$ is",
+      "options": {
+        "a": "-8",
+        "b": "-12",
+        "c": "10",
+        "d": "9"
+      },
+      "correct_answer": "c",
+      "solution_or_explanation": "Given, $49 - [35 + \\{12 \\div 3 \\text{ of } (6 + \\overline{7 - 12})\\}]$ (To solve '—')\n$= 49 - [35 + \\{12 \\div 3 \\text{ of } (6 - 5)\\}]$ (To solve '( )')\n$= 49 - [35 + \\{12 \\div 3 \\text{ of } 1\\}]$ (To solve 'of')\n$= 49 - [35 + \\{12 \\div 3\\}]$ (To solve '{ }')\n$= 49 - [35 + 4]$ (To solve '[ ]')\n$= 49 - 39 = 10$",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "49 - [35 + \\{12 \\div 3 \\text{ of } (6 + \\overline{7 - 12})\\}]",
+        "49 - [35 + \\{12 \\div 3 \\text{ of } (6 - 5)\\}]",
+        "49 - [35 + \\{12 \\div 3 \\text{ of } 1\\}]",
+        "49 - [35 + \\{12 \\div 3\\}]",
+        "49 - [35 + 4]",
+        "49 - 39 = 10"
+      ]
+    }
+  ]
+}

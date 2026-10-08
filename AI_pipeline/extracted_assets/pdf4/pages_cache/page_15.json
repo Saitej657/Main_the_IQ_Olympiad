@@ -1,0 +1,291 @@
+{
+  "page_number": 15,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf4\\page_15.png",
+  "page_type": "solutions",
+  "raw_text": "Solved Paper 2025 / 21\n\n181. (a) Number of girls in class = 18\nNumber of boys in class = 12\n∴ Required ratio = 18 : 12 = 3 : 2\n\n182. (d) A polygon is a closed figure made only of straight line segments.\nA circle has no straight sides.\n∴ Circle is not a polygon.\n\n183. (d) Number of classrooms = 45\nNumber of students in each classroom = 35\nSo, total number of students in the school = 45 × 35 = 1575\n\n184. (d) Given,\nLength = 6 m, Width = 3 m, Height = 2 m\nAccording to the question,\nVolume of cuboid = Length × Width × Height\n(∵ water to be hold = Volume of cuboid)\n= 6 × 3 × 2 = 36 m³\n∴ It can hold 36 m³ water in it.\n\n185. (d) Given, speed of bike = 40 km/h\nDistance covered = 80 km\n∴ Time taken by bike = Distance / Speed = 80 / 40 = 2 h\n= 2 × 60 = 120 min\n\n186. (b) Radius of circle = 50 cm\nWe know,\nDiameter = 2 × Radius\n= 2 × 50 = 100 cm = 1 m\n\n187. (b) According to BODMAS rule,\n50 - 20 ÷ 5 × 2\n= 50 - 4 × 2 = 50 - 8 = 42\n\n188. (c) Total weight of a sack = 18 kg = 18000 gm\nWeight of one ₹ 5 coin = 9 gm\nSo, number of ₹ 5 coins = Total weight / Weight of one coin\n= 18000 / 9 = 2000\n\n189. (c) ? × 12 = 1500\n? = 1500 / 12 = 125\n\n190. (a) The largest 3-digit number is 999.\n\n191. (a) Let the total number of balls in the basket be x.\nNumber of red balls = 5% of x = 5x / 100\nNumber of white balls = x - 5x / 100 = 95x / 100\nAccording to the question,\n95x / 100 = 190\n⇒ x = (190 × 100) / 95\n⇒ x = 200\n∴ Total number of balls in the basket are 200.\n\n192. (d) We know that, 100 paise = ₹ 1\nSo, 725 paise = 725 / 100 rupees = ₹ 7.25\n\n193. (a) Given, length of rectangle = 8 cm\nBreadth of rectangle = 5 cm\nWe know,\n∴ Area of a rectangle = Length × Breadth\n= 8 × 5 = 40 cm²\n\n194. (d) Total slices of pizza = 8\nSlices eaten = 3\n∴ Fraction of pizza eaten = Slices eaten / Total slices = 3 / 8\n\n195. (a) Prime factorisation\n40 = 2 × 2 × 2 × 5\n550 = 2 × 5 × 5 × 11\nLCM is obtained by taking the highest powers of all prime factors.\n∴ Required LCM = 2³ × 5² × 11 = 8 × 25 × 11 = 2200\n\n196. (b) In Roman numerals 100 is represented by C.\n\n197. (c) Total number of books = 125\nNumber of boxes = 8\nAccording to the question,\nNumber of books in each box = 125 / 8 = 15 and the remainder is 5.\nTherefore, maximum books in each box is 15 and books left over is 5.\n\n198. (a) 1 + 1/5 + 1/3 = 6/5 + 1/3 = (18 + 5) / 15 = 23 / 15\n\n199. (d) A prime number has exactly two factors: 1 and itself.\nBy checking options,\n15 → factors are 1, 3, 5, 15\n1 → not a prime number\n9 → factors are 1, 3, 9\n2 → factors are 1 and 2\nHence, 2 is the prime number.\n\n200. (c) The successor of 999 = 999 + 1 = 1000",
+  "math_latex": [
+    "18 : 12 = 3 : 2",
+    "45 \\times 35 = 1575",
+    "\\text{Volume of cuboid} = \\text{Length} \\times \\text{Width} \\times \\text{Height}",
+    "6 \\times 3 \\times 2 = 36 \\text{ m}^3",
+    "\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{80}{40} = 2 \\text{ h} = 2 \\times 60 = 120 \\text{ min}",
+    "\\text{Diameter} = 2 \\times \\text{Radius} = 2 \\times 50 = 100 \\text{ cm} = 1 \\text{ m}",
+    "50 - 20 \\div 5 \\times 2 = 50 - 4 \\times 2 = 50 - 8 = 42",
+    "18 \\text{ kg} = 18000 \\text{ gm}",
+    "\\text{Number of coins} = \\frac{18000}{9} = 2000",
+    "? \\times 12 = 1500",
+    "? = \\frac{1500}{12} = 125",
+    "5\\% \\text{ of } x = \\frac{5x}{100}",
+    "x - \\frac{5x}{100} = \\frac{95x}{100}",
+    "\\frac{95x}{100} = 190 \\Rightarrow x = \\frac{190 \\times 100}{95} \\Rightarrow x = 200",
+    "725 \\text{ paise} = \\frac{725}{100} \\text{ rupees} = \\text{₹ } 7.25",
+    "\\text{Area of a rectangle} = \\text{Length} \\times \\text{Breadth} = 8 \\times 5 = 40 \\text{ cm}^2",
+    "\\text{Fraction of pizza eaten} = \\frac{\\text{Slices eaten}}{\\text{Total slices}} = \\frac{3}{8}",
+    "40 = 2 \\times 2 \\times 2 \\times 5",
+    "550 = 2 \\times 5 \\times 5 \\times 11",
+    "\\text{LCM} = 2^3 \\times 5^2 \\times 11 = 8 \\times 25 \\times 11 = 2200",
+    "\\frac{125}{8} = 15 \\text{ with remainder } 5",
+    "1 + \\frac{1}{5} + \\frac{1}{3} = \\frac{6}{5} + \\frac{1}{3} = \\frac{18 + 5}{15} = \\frac{23}{15}",
+    "999 + 1 = 1000"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "181",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) Number of girls in class = 18\nNumber of boys in class = 12\n∴ Required ratio= 18 : 12 = 3 : 2",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "18 : 12 = 3 : 2"
+      ]
+    },
+    {
+      "item_number": "182",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) A polygon is a closed figure made only of straight line segments.\nA circle has no straight sides.\n∴ Circle is not a polygon.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "183",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) Number of classrooms = 45\nNumber of students in each classroom = 35\nSo, total number of students in the school = 45 × 35 = 1575",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "45 \\times 35 = 1575"
+      ]
+    },
+    {
+      "item_number": "184",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) Given,\nLength = 6 m, Width = 3 m, Height = 2 m\nAccording to the question,\nVolume of cuboid = Length × Width × Height\n(∵ water to be hold = Volume of cuboid)\n= 6 × 3 × 2 = 36 m³\n∴ It can hold 36 m³ water in it.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Volume of cuboid} = \\text{Length} \\times \\text{Width} \\times \\text{Height}",
+        "6 \\times 3 \\times 2 = 36 \\text{ m}^3"
+      ]
+    },
+    {
+      "item_number": "185",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) Given, speed of bike = 40 km/h\nDistance covered = 80 km\n∴ Time taken by bike\n= Distance / Speed = 80 / 40 = 2 h\n= 2 × 60 = 120 min",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{\\text{Distance}}{\\text{Speed}} = \\frac{80}{40} = 2 \\text{ h}",
+        "2 \\times 60 = 120 \\text{ min}"
+      ]
+    },
+    {
+      "item_number": "186",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) Radius of circle = 50 cm\nWe know,\nDiameter = 2 × Radius\n= 2 × 50 = 100 cm = 1 m",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Diameter} = 2 \\times \\text{Radius}",
+        "= 2 \\times 50 = 100 \\text{ cm} = 1 \\text{ m}"
+      ]
+    },
+    {
+      "item_number": "187",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) According to BODMAS rule,\n50 - 20 ÷ 5 × 2\n= 50 - 4 × 2 = 50 - 8 = 42",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "50 - 20 \\div 5 \\times 2",
+        "= 50 - 4 \\times 2 = 50 - 8 = 42"
+      ]
+    },
+    {
+      "item_number": "188",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) Total weight of a sack\n= 18 kg = 18000 gm\nWeight of one ₹ 5 coin = 9 gm\nSo, number of ₹ 5 coins\n= Total weight / Weight of one coin\n= 18000 / 9 = 2000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "= 18 \\text{ kg} = 18000 \\text{ gm}",
+        "\\frac{\\text{Total weight}}{\\text{Weight of one coin}}",
+        "= \\frac{18000}{9} = 2000"
+      ]
+    },
+    {
+      "item_number": "189",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) ? × 12 = 1500\n? = 1500 / 12 = 125",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "? \\times 12 = 1500",
+        "? = \\frac{1500}{12} = 125"
+      ]
+    },
+    {
+      "item_number": "190",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) The largest 3-digit number is 999.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "191",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) Let the total number of balls in the basket be x.\nNumber of red balls = 5% of x\nx = 5x / 100\nNumber of white balls\n= x - 5x / 100 = 95x / 100\nAccording to the question,\n95x / 100 = 190\n⇒ x = (190 × 100) / 95\n⇒ x = 200\n∴ Total number of balls in the basket are 200.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "5\\% \\text{ of } x",
+        "x = \\frac{5x}{100}",
+        "= x - \\frac{5x}{100} = \\frac{95x}{100}",
+        "\\frac{95x}{100} = 190",
+        "x = \\frac{190 \\times 100}{95}",
+        "x = 200"
+      ]
+    },
+    {
+      "item_number": "192",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) We know that, 100 paise = ₹ 1\nSo, 725 paise = 725 / 100 rupees = ₹ 7.25",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "100 \\text{ paise} = \\text{₹ } 1",
+        "725 \\text{ paise} = \\frac{725}{100} \\text{ rupees} = \\text{₹ } 7.25"
+      ]
+    },
+    {
+      "item_number": "193",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) Given, length of rectangle\n= 8 cm\nBreadth of rectangle = 5 cm\nWe know,\n∴ Area of a rectangle\n= Length × Breadth\n= 8 × 5 = 40 cm²",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "= 8 \\text{ cm}",
+        "= 5 \\text{ cm}",
+        "\\text{Area of a rectangle}",
+        "= \\text{Length} \\times \\text{Breadth}",
+        "= 8 \\times 5 = 40 \\text{ cm}^2"
+      ]
+    },
+    {
+      "item_number": "194",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) Total slices of pizza = 8\nSlices eaten = 3\n∴ Fraction of pizza eaten\n= Slices eaten / Total slices = 3 / 8",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "= \\frac{\\text{Slices eaten}}{\\text{Total slices}} = \\frac{3}{8}"
+      ]
+    },
+    {
+      "item_number": "195",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) Prime factorisation\n40 = 2 × 2 × 2 × 5\n550 = 2 × 5 × 5 × 11\nLCM is obtained by taking the highest powers of all prime factors.\n∴ Required LCM\n2³ × 5² × 11 = 8 × 25 × 11 = 2200",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "40 = 2 \\times 2 \\times 2 \\times 5",
+        "550 = 2 \\times 5 \\times 5 \\times 11",
+        "2^3 \\times 5^2 \\times 11 = 8 \\times 25 \\times 11 = 2200"
+      ]
+    },
+    {
+      "item_number": "196",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) In Roman numerals 100 is represented by C.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "197",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) Total number of books = 125\nNumber of boxes = 8\nAccording to the question,\nNumber of books in each box\n= 125 / 8 = 15 and the remainder is 5.\nTherefore, maximum books in each box is 15 and books left over is 5.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "= \\frac{125}{8} = 15"
+      ]
+    },
+    {
+      "item_number": "198",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) 1 + 1/5 + 1/3 = 6/5 + 1/3 = (18 + 5) / 15 = 23 / 15",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "1 + \\frac{1}{5} + \\frac{1}{3} = \\frac{6}{5} + \\frac{1}{3} = \\frac{18 + 5}{15} = \\frac{23}{15}"
+      ]
+    },
+    {
+      "item_number": "199",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) A prime number has exactly two factors: 1 and itself.\nBy checking options,\n15 → factors are 1, 3, 5, 15\n1 → not a prime number\n9 → factors are 1, 3, 9\n2 → factors are 1 and 2\nHence, 2 is the prime number.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "15 \\rightarrow",
+        "1 \\rightarrow",
+        "9 \\rightarrow",
+        "2 \\rightarrow"
+      ]
+    },
+    {
+      "item_number": "200",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": null,
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) The successor of 999 = 999 + 1 = 1000",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "999 = 999 + 1 = 1000"
+      ]
+    }
+  ]
+}

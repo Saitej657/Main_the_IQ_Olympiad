@@ -1,0 +1,388 @@
+{
+  "page_number": 18,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf1\\page_18.png",
+  "page_type": "questions",
+  "raw_text": "Exam Style MCQs\n\n1. Find the HCF of 160, 165 and 305.\n(a) 4 (b) 5 (c) 3 (d) 6\n\n2. The HCF of 384, 432 and 1200 is\n(a) 36 (b) 24 (c) 48 (d) 64\n\n3. Find the lowest common multiple of 24, 36 and 40.\n(a) 120 (b) 240 (c) 360 (d) 480\n\n4. Find the LCM of 28, 35, 56 and 84.\n(a) 840 (b) 980 (c) 850 (d) 950\n\n5. Find the HCF of 3 kg and 400 gm.\n(a) 425 gm (b) 625 gm (c) 400 gm (d) 200 gm\n\n6. If P = 2^3 \\times 3^{10} \\times 5 and Q = 2^5 \\times 3 \\times 7, then HCF of P and Q is\n(a) 2 \\times 3 \\times 5 \\times 7 (b) 3 \\times 2^3 (c) 2^2 \\times 3^7 (d) 2^5 \\times 3^{10} \\times 5 \\times 7\n\n7. LCM of \\frac{2}{3}, \\frac{4}{9}, \\frac{5}{6} is\n(a) \\frac{20}{3} (b) \\frac{10}{3} (c) \\frac{20}{27} (d) \\frac{8}{27}\n\n8. HCF of the reciprocals of the fractions \\frac{3}{4}, \\frac{9}{10} and \\frac{15}{16} is\n(a) \\frac{3}{15} (b) \\frac{3}{80} (c) \\frac{1}{15} (d) \\frac{2}{45}\n\n9. Find the maximum number of students among whom 429 mangoes and 715 oranges can be equally distributed.\n(a) 23 (b) 69 (c) 129 (d) 143\n\n10. Find the greatest number that will divide 1375 and 4935 exactly.\n(a) 6 (b) 5 (c) 8 (d) 4\n\n11. Find the least number which is divided by 12, 15, 20 and 25 exactly.\n(a) 500 (b) 200 (c) 300 (d) 400\n\n12. Find the greatest possible length of a scale to measure exactly 6 m 25 cm, 9 m 50 cm and 12 m 25 cm.\n(a) 25 cm (b) 50 cm (c) 75 cm (d) 65 cm\n\n13. Which group shows all the numbers that are common factors of 24 and 30?\n(a) 2 \\times 3 \\times 7 (b) 2 \\times 3 (c) 2 \\times 3 \\times 5 (d) 2 \\times 3 \\times 4\n\n14. The HCF of two numbers is 38 and their LCM is 98154. If one of the number is 1558. Find the other number.\n(a) 2304 (b) 2401 (c) 2290 (d) 2394\n\n15. Find the LCM of 1.2, 0.24 and 6.\n(a) 6 (b) 8 (c) 0.07 (d) 0.6\n\n16. A largest number of three digits when divided by 2, 5, 9, 11 leaves remainder 1 in each case. The number is\n(a) 981 (b) 983 (c) 991 (d) 997\n\n17. At a telephone exchange, three phones ring at intervals of 20 sec, 24 sec and 30 sec. If they ring together at 11 : 25 am, when will they next ring together?\n(a) 11 : 29 am (b) 11 : 51 am (c) 11 : 27 am (d) 12 : 09 am\n\n18. The maximum number of students among whom 1001 pens and 910 pencils can be distributed in such a way that each student gets same number of pens and same number of pencils, is\n(a) 91 (b) 910 (c) 1001 (d) 1911\n\n19. Three bells ring simultaneously at 11 am. They ring at regular intervals of 20 min, 30 min and 40 min, respectively. The time when all the three bells ring together next is\n(a) 2 pm (b) 1 pm (c) 1 : 15 pm (d) 1 : 30 pm\n\nRMS PYQs\n\n20. What is the LCM of 20, 48 and 45?\n(a) 640 (b) 720 (c) 554 (d) 120\n\n21. The HCF of the two numbers is 45 and their LCM is 315. If one of the numbers is 175, find the other number.\n(a) 18 (b) 17 (c) 81 (d) 16\n\n22. Find the least number which when divided by 12, 16, 24 and 36 leaves a remainder of 6 in each case.\n(a) 150 (b) 144 (c) 141 (d) 153",
+  "math_latex": [
+    "P = 2^3 \\times 3^{10} \\times 5",
+    "Q = 2^5 \\times 3 \\times 7",
+    "2 \\times 3 \\times 5 \\times 7",
+    "3 \\times 2^3",
+    "2^2 \\times 3^7",
+    "2^5 \\times 3^{10} \\times 5 \\times 7",
+    "\\frac{2}{3}, \\frac{4}{9}, \\frac{5}{6}",
+    "\\frac{20}{3}",
+    "\\frac{10}{3}",
+    "\\frac{20}{27}",
+    "\\frac{8}{27}",
+    "\\frac{3}{4}, \\frac{9}{10}",
+    "\\frac{15}{16}",
+    "\\frac{3}{15}",
+    "\\frac{3}{80}",
+    "\\frac{1}{15}",
+    "\\frac{2}{45}",
+    "2 \\times 3 \\times 7",
+    "2 \\times 3",
+    "2 \\times 3 \\times 5",
+    "2 \\times 3 \\times 4"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": "1",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the HCF of 160, 165 and 305.",
+      "options": {
+        "a": "4",
+        "b": "5",
+        "c": "3",
+        "d": "6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "2",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "The HCF of 384, 432 and 1200 is",
+      "options": {
+        "a": "36",
+        "b": "24",
+        "c": "48",
+        "d": "64"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "3",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the lowest common multiple of 24, 36 and 40.",
+      "options": {
+        "a": "120",
+        "b": "240",
+        "c": "360",
+        "d": "480"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "4",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the LCM of 28, 35, 56 and 84.",
+      "options": {
+        "a": "840",
+        "b": "980",
+        "c": "850",
+        "d": "950"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "5",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the HCF of 3 kg and 400 gm.",
+      "options": {
+        "a": "425 gm",
+        "b": "625 gm",
+        "c": "400 gm",
+        "d": "200 gm"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "6",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "If $P = 2^3 \\times 3^{10} \\times 5$ and $Q = 2^5 \\times 3 \\times 7$, then HCF of $P$ and $Q$ is",
+      "options": {
+        "a": "$2 \\times 3 \\times 5 \\times 7$",
+        "b": "$3 \\times 2^3$",
+        "c": "$2^2 \\times 3^7$",
+        "d": "$2^5 \\times 3^{10} \\times 5 \\times 7$"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "P = 2^3 \\times 3^{10} \\times 5",
+        "Q = 2^5 \\times 3 \\times 7",
+        "2 \\times 3 \\times 5 \\times 7",
+        "3 \\times 2^3",
+        "2^2 \\times 3^7",
+        "2^5 \\times 3^{10} \\times 5 \\times 7"
+      ]
+    },
+    {
+      "item_number": "7",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "LCM of $\\frac{2}{3}, \\frac{4}{9}, \\frac{5}{6}$ is",
+      "options": {
+        "a": "\\frac{20}{3}",
+        "b": "\\frac{10}{3}",
+        "c": "\\frac{20}{27}",
+        "d": "\\frac{8}{27}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{2}{3}, \\frac{4}{9}, \\frac{5}{6}",
+        "\\frac{20}{3}",
+        "\\frac{10}{3}",
+        "\\frac{20}{27}",
+        "\\frac{8}{27}"
+      ]
+    },
+    {
+      "item_number": "8",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "HCF of the reciprocals of the fractions $\\frac{3}{4}, \\frac{9}{10}$ and $\\frac{15}{16}$ is",
+      "options": {
+        "a": "\\frac{3}{15}",
+        "b": "\\frac{3}{80}",
+        "c": "\\frac{1}{15}",
+        "d": "\\frac{2}{45}"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\frac{3}{4}, \\frac{9}{10}",
+        "\\frac{15}{16}",
+        "\\frac{3}{15}",
+        "\\frac{3}{80}",
+        "\\frac{1}{15}",
+        "\\frac{2}{45}"
+      ]
+    },
+    {
+      "item_number": "9",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the maximum number of students among whom 429 mangoes and 715 oranges can be equally distributed.",
+      "options": {
+        "a": "23",
+        "b": "69",
+        "c": "129",
+        "d": "143"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "10",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the greatest number that will divide 1375 and 4935 exactly.",
+      "options": {
+        "a": "6",
+        "b": "5",
+        "c": "8",
+        "d": "4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "11",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the least number which is divided by 12, 15, 20 and 25 exactly.",
+      "options": {
+        "a": "500",
+        "b": "200",
+        "c": "300",
+        "d": "400"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "12",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the greatest possible length of a scale to measure exactly 6 m 25 cm, 9 m 50 cm and 12 m 25 cm.",
+      "options": {
+        "a": "25 cm",
+        "b": "50 cm",
+        "c": "75 cm",
+        "d": "65 cm"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "13",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Which group shows all the numbers that are common factors of 24 and 30?",
+      "options": {
+        "a": "2 \\times 3 \\times 7",
+        "b": "2 \\times 3",
+        "c": "2 \\times 3 \\times 5",
+        "d": "2 \\times 3 \\times 4"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "2 \\times 3 \\times 7",
+        "2 \\times 3",
+        "2 \\times 3 \\times 5",
+        "2 \\times 3 \\times 4"
+      ]
+    },
+    {
+      "item_number": "14",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "The HCF of two numbers is 38 and their LCM is 98154. If one of the number is 1558. Find the other number.",
+      "options": {
+        "a": "2304",
+        "b": "2401",
+        "c": "2290",
+        "d": "2394"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "15",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Find the LCM of 1.2, 0.24 and 6.",
+      "options": {
+        "a": "6",
+        "b": "8",
+        "c": "0.07",
+        "d": "0.6"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "16",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "A largest number of three digits when divided by 2, 5, 9, 11 leaves remainder 1 in each case. The number is",
+      "options": {
+        "a": "981",
+        "b": "983",
+        "c": "991",
+        "d": "997"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "17",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "At a telephone exchange, three phones ring at intervals of 20 sec, 24 sec and 30 sec. If they ring together at 11 : 25 am, when will they next ring together?",
+      "options": {
+        "a": "11 : 29 am",
+        "b": "11 : 51 am",
+        "c": "11 : 27 am",
+        "d": "12 : 09 am"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "18",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "The maximum number of students among whom 1001 pens and 910 pencils can be distributed in such a way that each student gets same number of pens and same number of pencils, is",
+      "options": {
+        "a": "91",
+        "b": "910",
+        "c": "1001",
+        "d": "1911"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "19",
+      "section_or_subject": "Exam Style MCQs",
+      "question_text": "Three bells ring simultaneously at 11 am. They ring at regular intervals of 20 min, 30 min and 40 min, respectively. The time when all the three bells ring together next is",
+      "options": {
+        "a": "2 pm",
+        "b": "1 pm",
+        "c": "1 : 15 pm",
+        "d": "1 : 30 pm"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "20",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "What is the LCM of 20, 48 and 45?",
+      "options": {
+        "a": "640",
+        "b": "720",
+        "c": "554",
+        "d": "120"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "21",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "The HCF of the two numbers is 45 and their LCM is 315. If one of the numbers is 175, find the other number.",
+      "options": {
+        "a": "18",
+        "b": "17",
+        "c": "81",
+        "d": "16"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "22",
+      "section_or_subject": "RMS PYQs",
+      "question_text": "Find the least number which when divided by 12, 16, 24 and 36 leaves a remainder of 6 in each case.",
+      "options": {
+        "a": "150",
+        "b": "144",
+        "c": "141",
+        "d": "153"
+      },
+      "correct_answer": null,
+      "solution_or_explanation": null,
+      "associated_diagram_ids": [],
+      "math_latex": []
+    }
+  ]
+}

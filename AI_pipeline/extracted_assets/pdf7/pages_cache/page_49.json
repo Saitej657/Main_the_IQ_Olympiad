@@ -1,0 +1,115 @@
+{
+  "page_number": 49,
+  "page_image_path": "D:\\rag-model-exam-iq\\extracted_assets\\pdf7\\page_49.png",
+  "page_type": "solutions",
+  "raw_text": "LCM and HCF of Numbers 59\n\nNow, HCF of 30, 36 and 90,\n36) 90 (2\n    72\n    18) 36 (2\n        36\n        x\nAgain,\n18) 30 (1\n    18\n    12) 18 (1\n        12\n        6) 12 (2\n           12\n           x\nSo, HCF = 6\n∴ Required difference = 180 - 6 = 174\n\n28. (a)\n2 | 12, 15, 18\n3 | 6, 15, 9\n  | 2, 5, 3\n∴ LCM = 2 × 3 × 2 × 5 × 3 = 180 s or 3 min\nAfter 3 min the bells will ring together i.e. 8:35 + 3min = 8:38 am\n\n29. (c) LCM of 8, 12, 20 and 36.\n2 | 8, 12, 20, 36\n2 | 4, 6, 10, 18\n3 | 2, 3, 5, 9\n  | 2, 1, 5, 3\n∴ LCM = 2 × 2 × 3 × 2 × 5 × 3 = 360\n\n30. (a) The HCF of two co-prime number is always 1.\n31. (b) The LCM of 4, 5 and 6 = 60\nHence, after 60 min i.e., after 1 h.\nThey will ring together i.e., at 9 : 30 am.\n\n32. (d) LCM of 12, 24 and 30\n2 | 12, 24, 30\n2 | 6, 12, 15\n3 | 3, 6, 15\n  | 1, 2, 5\n∴ LCM = 2 × 2 × 3 × 2 × 5\n      = 120\n\n33. (b) LCM of 3, 5 and 9\n3 | 3, 5, 9\n  | 1, 5, 3\n∴ LCM = 3 × 5 × 3\n      = 45\n\n34. (a) HCF of 8, 18 and 24\n8) 18 (2\n   16\n    2) 8 (4\n       8\n       x\nAgain,\n2) 24 (12\n   2\n   4\n   4\n   x\n∴ Required HCF = 2",
+  "math_latex": [
+    "180 - 6 = 174",
+    "\\text{LCM} = 2 \\times 3 \\times 2 \\times 5 \\times 3 = 180\\text{ s or } 3\\text{ min}",
+    "8:35 + 3\\text{min} = 8:38\\text{ am}",
+    "\\text{LCM} = 2 \\times 2 \\times 3 \\times 2 \\times 5 \\times 3 = 360",
+    "\\text{LCM of } 4, 5 \\text{ and } 6 = 60",
+    "\\text{LCM} = 2 \\times 2 \\times 3 \\times 2 \\times 5 = 120",
+    "\\text{LCM} = 3 \\times 5 \\times 3 = 45",
+    "\\text{Required HCF} = 2"
+  ],
+  "tables": [],
+  "diagrams": [],
+  "items": [
+    {
+      "item_number": null,
+      "section_or_subject": "Mathematics",
+      "question_text": "Now, HCF of 30, 36 and 90...",
+      "options": {},
+      "correct_answer": null,
+      "solution_or_explanation": "Now, HCF of 30, 36 and 90,\n36) 90 (2\n    72\n    18) 36 (2\n        36\n        x\nAgain,\n18) 30 (1\n    18\n    12) 18 (1\n        12\n        6) 12 (2\n           12\n           x\nSo, HCF = 6\n∴ Required difference = 180 - 6 = 174",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "180 - 6 = 174"
+      ]
+    },
+    {
+      "item_number": "28",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "(a)\n2 | 12, 15, 18\n3 | 6, 15, 9\n  | 2, 5, 3\n∴ LCM = 2 × 3 × 2 × 5 × 3 = 180 s or 3 min\nAfter 3 min the bells will ring together i.e. 8:35 + 3min = 8:38 am",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = 2 \\times 3 \\times 2 \\times 5 \\times 3 = 180\\text{ s or } 3\\text{ min}",
+        "8:35 + 3\\text{min} = 8:38\\text{ am}"
+      ]
+    },
+    {
+      "item_number": "29",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "c",
+      "solution_or_explanation": "(c) LCM of 8, 12, 20 and 36.\n2 | 8, 12, 20, 36\n2 | 4, 6, 10, 18\n3 | 2, 3, 5, 9\n  | 2, 1, 5, 3\n∴ LCM = 2 × 2 × 3 × 2 × 5 × 3 = 360",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = 2 \\times 2 \\times 3 \\times 2 \\times 5 \\times 3 = 360"
+      ]
+    },
+    {
+      "item_number": "30",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) The HCF of two co-prime number is always 1.",
+      "associated_diagram_ids": [],
+      "math_latex": []
+    },
+    {
+      "item_number": "31",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) The LCM of 4, 5 and 6 = 60\nHence, after 60 min i.e., after 1 h.\nThey will ring together i.e., at 9 : 30 am.",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM of } 4, 5 \\text{ and } 6 = 60"
+      ]
+    },
+    {
+      "item_number": "32",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "d",
+      "solution_or_explanation": "(d) LCM of 12, 24 and 30\n2 | 12, 24, 30\n2 | 6, 12, 15\n3 | 3, 6, 15\n  | 1, 2, 5\n∴ LCM = 2 × 2 × 3 × 2 × 5 = 120",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = 2 \\times 2 \\times 3 \\times 2 \\times 5 = 120"
+      ]
+    },
+    {
+      "item_number": "33",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "b",
+      "solution_or_explanation": "(b) LCM of 3, 5 and 9\n3 | 3, 5, 9\n  | 1, 5, 3\n∴ LCM = 3 × 5 × 3 = 45",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{LCM} = 3 \\times 5 \\times 3 = 45"
+      ]
+    },
+    {
+      "item_number": "34",
+      "section_or_subject": "Mathematics",
+      "question_text": "",
+      "options": {},
+      "correct_answer": "a",
+      "solution_or_explanation": "(a) HCF of 8, 18 and 24\n8) 18 (2\n   16\n    2) 8 (4\n       8\n       x\nAgain,\n2) 24 (12\n   2\n   4\n   4\n   x\n∴ Required HCF = 2",
+      "associated_diagram_ids": [],
+      "math_latex": [
+        "\\text{Required HCF} = 2"
+      ]
+    }
+  ]
+}
