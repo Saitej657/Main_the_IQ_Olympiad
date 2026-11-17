@@ -32,8 +32,14 @@ coverage/
 __pycache__/
 *.py[cod]
 qdrant_storage/
+.generation_jobs/
 uploads/
 
 # Generated exam papers
 output_papers/
 **/output_papers/
+distributed_paper_*/
+client_review_paper_*/
+scratch/
+IQ_Olympiad_Question_Paper_*.pdf
+IQ_Olympiad_Answer_Key_*.pdf

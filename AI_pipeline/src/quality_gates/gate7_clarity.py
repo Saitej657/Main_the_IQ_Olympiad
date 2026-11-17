@@ -146,4 +146,13 @@ class Gate7ClarityValidator:
                 "Gate 7 [Ambiguity]: diagram_required is set but the stem does not refer to a figure/table."
             )
 
+        # 10. Production reliability (painted-cube category, exclusion clarity,
+        # claim↔option modality, recursive notation)
+        from src.quality_gates.production_reliability import validate_question_reliability
+
+        ok_rel, rel_errs = validate_question_reliability(question)
+        if not ok_rel:
+            for e in rel_errs:
+                errors.append(f"Gate 7 [Reliability]: {e}")
+
         return len(errors) == 0, errors

@@ -1,4 +1,5 @@
-from typing import Dict, Any, Tuple
+from typing import Any, Dict, Optional, Tuple
+
 from src.schemas.question import DiagramMetadata
 from src.diagrams.generator import DiagramGenerator
 
@@ -492,20 +493,29 @@ COGNITIVE_BANK = {
     ]
 }
 
-def get_deterministic_question_spec(section: str, q_number: int, attempt: int = 1) -> Dict[str, Any]:
-    """Returns a distinct, fully validated cognitive question spec for the given section and index."""
+def get_deterministic_question_spec(
+    section: str,
+    q_number: int,
+    attempt: int = 1,
+    force_difficulty: Optional[str] = None,
+) -> Dict[str, Any]:
+    """Returns a distinct, fully validated cognitive question spec for the given section and index.
+
+    force_difficulty: rebuild at this tier (used by quota repair). Without it, banks keep
+    the original plan difficulty and Easy→Medium repairs never land on Medium content.
+    """
     sec = section.upper()
     if sec == "THINK":
         from src.agents.part_a_blueprint import get_part_a_spec_for_index, reroll_part_a_index
         idx = (q_number - 1) % 10
-        if attempt > 1:
-            return reroll_part_a_index(idx, attempt)
+        if force_difficulty or attempt > 1:
+            return reroll_part_a_index(idx, max(attempt, 2), force_difficulty=force_difficulty)
         return get_part_a_spec_for_index(idx)
 
     if sec in ("ANALYSE", "SOLVE", "DECIDE", "CREATE"):
         from src.agents.section_banks import get_section_spec
         idx = (q_number - 1) % 10
-        return get_section_spec(sec, idx, attempt=attempt)
+        return get_section_spec(sec, idx, attempt=attempt, force_difficulty=force_difficulty)
 
     sec_list = COGNITIVE_BANK.get(sec, COGNITIVE_BANK["THINK"])
     idx = (q_number - 1) % len(sec_list)

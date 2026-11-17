@@ -11,6 +11,7 @@ from src.schemas.question import (
     CanonicalQuestion, DiagramMetadata, GenerationMetadata, ValidationSummary
 )
 from src.diagrams.generator import DiagramGenerator
+from src.diagrams.paths import scoped_question_id
 from src.agents.prompts.question_generator import (
     QUESTION_GENERATOR_SYSTEM_PROMPT, get_question_generator_user_prompt
 )
@@ -49,6 +50,24 @@ class QuestionGeneratorAgent:
         """
         Generates a single candidate question using RAG context or Model Knowledge.
         """
+        topic_l = (topic or "").lower()
+        # Visual Puzzle / Shape-Number topics must use deterministic blueprint so
+        # stem, diagram, and options stay locked together (no LLM freestyle mismatch).
+        force_deterministic_visual = (section or "").upper() == "THINK" and (
+            topic_l.startswith("visual puzzle")
+            or "shape-number" in topic_l
+            or "shape number" in topic_l
+        )
+        if force_deterministic_visual:
+            q = self._build_deterministic_question(
+                section, topic, q_number, difficulty, knowledge_context, attempt
+            )
+            if cognitive_skill:
+                q.cognitive_skill = cognitive_skill
+            if construction_type:
+                q.construction_type = construction_type
+            return q
+
         user_prompt = get_question_generator_user_prompt(
             section=section,
             topic=topic,
@@ -72,10 +91,23 @@ class QuestionGeneratorAgent:
                     )
                 )
                 data = json.loads(response.text)
-                return self._parse_and_build_question(
+                q = self._parse_and_build_question(
                     data, section, topic, q_number, difficulty, knowledge_context, attempt,
                     cognitive_skill=cognitive_skill, construction_type=construction_type,
                 )
+                # Reject LLM visuals whose stem/diagram/options disagree.
+                from src.quality_gates.think_visual_coherence import verify_question_think_visual
+
+                ok, reason = verify_question_think_visual(q)
+                if not ok:
+                    print(
+                        f"[Agent 2 Generator] THINK visual incoherence for Q{q_number}: {reason}. "
+                        f"Falling back to deterministic generation."
+                    )
+                    return self._build_deterministic_question(
+                        section, topic, q_number, difficulty, knowledge_context, attempt
+                    )
+                return q
             except Exception as e:
                 print(f"[Agent 2 Generator] Gemini generation call failed: {e}. Falling back to deterministic generation.")
 
@@ -94,7 +126,14 @@ class QuestionGeneratorAgent:
         cognitive_skill: str = "",
         construction_type: str = "",
     ) -> CanonicalQuestion:
-        q_id = data.get("question_id") or f"{section}_{q_number:03d}"
+        paper_id = (knowledge_context or {}).get("paper_id")
+        # Always paper-scope IDs so diagram PNGs never collide across papers.
+        q_id = scoped_question_id(
+            paper_id,
+            section,
+            q_number,
+            existing_id=data.get("question_id"),
+        )
         
         # Determine mode & provenance
         source_chunk_ids = []
@@ -142,11 +181,24 @@ class QuestionGeneratorAgent:
                 labels=d_raw.get("labels", []),
                 spec=d_raw.get("spec", {})
             )
-            # Programmatically render diagram to disk using faithful renderers
-            diag_meta = DiagramGenerator.generate_diagram(q_id, diag_meta)
-            if not diag_meta or not diag_meta.file_path:
+            options_preview = data.get("options", {})
+            from src.quality_gates.think_visual_coherence import verify_think_visual_coherence
+
+            ok_cohere, cohere_reason = verify_think_visual_coherence(
+                q_raw_text, options_preview, diag_meta, section=section
+            )
+            if not ok_cohere:
+                print(
+                    f"[Agent 2 Generator] Skipping incoherent diagram for {q_id}: {cohere_reason}"
+                )
                 diag_required = False
                 diag_meta = None
+            else:
+                # Programmatically render diagram to disk using faithful renderers
+                diag_meta = DiagramGenerator.generate_diagram(q_id, diag_meta)
+                if not diag_meta or not diag_meta.file_path:
+                    diag_required = False
+                    diag_meta = None
         else:
             diag_required = False
             diag_meta = None
@@ -196,14 +248,17 @@ class QuestionGeneratorAgent:
     ) -> CanonicalQuestion:
         from src.agents.deterministic_bank import get_deterministic_question_spec
         
-        q_id = f"{section}_{q_number:03d}"
-        # Prefer unique ids when a paper context is available via knowledge_context
-        if knowledge_context and knowledge_context.get("paper_id"):
-            q_id = f"{knowledge_context['paper_id']}_{section}_{q_number:03d}"
+        paper_id = (knowledge_context or {}).get("paper_id")
+        q_id = scoped_question_id(paper_id, section, q_number)
         source_chunk_ids = knowledge_context.get("source_chunk_ids", []) if knowledge_context else []
         retrieval_used = bool(source_chunk_ids)
         
-        spec = get_deterministic_question_spec(section, q_number, attempt=attempt)
+        spec = get_deterministic_question_spec(
+            section,
+            q_number,
+            attempt=attempt,
+            force_difficulty=difficulty,
+        )
         
         diag_required = False
         diag_meta = None

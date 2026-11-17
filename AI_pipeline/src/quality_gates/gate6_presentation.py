@@ -31,6 +31,14 @@ class Gate6PresentationValidator:
                 if not diag.description and not diag.spec:
                     errors.append("Gate 6 [Presentation]: Diagram lacks both visual description and geometric spec.")
 
+                # THINK: stem + diagram + options must describe the same puzzle
+                if (question.section or "").upper() == "THINK":
+                    from src.quality_gates.think_visual_coherence import verify_question_think_visual
+
+                    ok_cohere, reason = verify_question_think_visual(question)
+                    if not ok_cohere:
+                        errors.append(f"Gate 6 [Presentation]: THINK visual incoherence — {reason}")
+
         # 2. LaTeX Math Syntax Validation
         math_validator = MathValidator()
         # Extract potential LaTeX expressions from question and options

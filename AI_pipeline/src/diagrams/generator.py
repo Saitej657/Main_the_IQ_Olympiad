@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import matplotlib.patches as patches
 import numpy as np
 
-from src.config import DIAGRAMS_OUTPUT_DIR
+from src.diagrams.paths import diagram_output_path, is_short_colliding_stem, sanitize_diagram_stem
 from src.schemas.question import DiagramMetadata
 
 class DiagramGenerator:
@@ -21,7 +21,16 @@ class DiagramGenerator:
         question_id: str,
         diag_meta: DiagramMetadata
     ) -> Optional[DiagramMetadata]:
-        out_path = Path(DIAGRAMS_OUTPUT_DIR) / f"{question_id}.png"
+        stem = sanitize_diagram_stem(question_id)
+        if is_short_colliding_stem(stem):
+            # Legacy short names (THINK_001) overwrite across papers — refuse silently
+            # by suffixing a content hash of the description so files stay unique.
+            import hashlib
+            digest = hashlib.sha1(
+                f"{diag_meta.description}|{diag_meta.type}|{diag_meta.spec}".encode("utf-8", errors="ignore")
+            ).hexdigest()[:10]
+            stem = f"{stem}_{digest}"
+        out_path = diagram_output_path(stem)
         spec = diag_meta.spec or {}
         kind = str(spec.get("kind", diag_meta.type)).lower()
         desc = (diag_meta.description or "").lower()
@@ -60,7 +69,13 @@ class DiagramGenerator:
         elif kind in ("shape_number",):
             fig, ax = plt.subplots(figsize=(9.5, 3.6), dpi=300)
             cls._render_shape_number(ax, spec)
-        elif "triangle" in kind or "triangle" in desc:
+        elif kind in ("triangle", "geometry_triangle", "triangle_number"):
+            # Only render when explicit triangle data is present — never invent a
+            # default number puzzle that can disagree with stem/options.
+            tri_data = (spec.get("data") or {}).get("triangles") if isinstance(spec.get("data"), dict) else None
+            if not tri_data:
+                print(f"Error generating diagram for {question_id}: triangle kind missing data.triangles")
+                return None
             fig, ax = plt.subplots(figsize=(7, 2.5), dpi=300)
             cls._render_triangles(ax, spec, desc)
         elif "line" in kind or "trajectory" in desc or ("graph" in kind and "bar" not in kind and "bar" not in desc):
@@ -72,15 +87,23 @@ class DiagramGenerator:
         elif "bar" in kind or "chart" in kind or "bar" in desc:
             fig, ax = plt.subplots(figsize=(5.5, 3.5), dpi=300)
             cls._render_bar_chart(ax, spec, desc)
-        elif "tile" in kind or "quadrant" in desc or ("matrix" in desc and "tile" in desc):
+        elif kind in ("tile_matrix", "tile") or (
+            "tile" in kind and "matrix" in (kind + " " + desc)
+        ):
+            # Hardcoded tile matrix must be explicitly requested by kind, not by
+            # fuzzy description match to unrelated stems.
             fig, ax = plt.subplots(figsize=(5, 5), dpi=300)
             cls._render_tile_matrix(ax, spec, desc)
         elif "parallel" in kind and "angle" in desc:
             fig, ax = plt.subplots(figsize=(5, 3.5), dpi=300)
             cls._render_parallel_lines(ax, spec)
         else:
-            fig, ax = plt.subplots(figsize=(5.5, 3.5), dpi=300)
-            cls._render_bar_chart(ax, spec, desc)
+            # Unknown kinds must not silently become Alice/Bob bar charts.
+            print(
+                f"Error generating diagram for {question_id}: "
+                f"unsupported diagram kind '{kind}' (no silent fallback)."
+            )
+            return None
 
         try:
             plt.tight_layout()
@@ -140,7 +163,36 @@ class DiagramGenerator:
         ax.axis("off")
         data = spec.get("data", {}) if isinstance(spec.get("data"), dict) else {}
         style = data.get("style", "square_diagonals")
-        if style == "triangle_midpoints":
+        shape_type = str(data.get("shape_type", "")).lower()
+        h_div = int(data.get("horizontal_dividers") or 0)
+        v_div = int(data.get("vertical_dividers") or 0)
+
+        # Triangle ABC with horizontal parallels (+ optional median from apex)
+        if (
+            style in ("triangle_parallel_levels", "triangle_levels")
+            or shape_type == "triangle"
+            or (h_div > 0 and "triangle" in shape_type)
+        ):
+            A, B, C = (2.0, 3.5), (0.0, 0.0), (4.0, 0.0)
+            outer = patches.Polygon([A, B, C], closed=True, edgecolor="#1A365D", facecolor="#EBF8FF", lw=2)
+            ax.add_patch(outer)
+            levels = max(h_div, int(data.get("total_levels") or 0) - 1, 1)
+            for i in range(1, levels + 1):
+                t = i / (levels + 1)
+                # interpolate along AB and AC
+                left = (A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t)
+                right = (A[0] + (C[0] - A[0]) * t, A[1] + (C[1] - A[1]) * t)
+                ax.plot([left[0], right[0]], [left[1], right[1]], color="#2B6CB0", lw=1.8)
+            if v_div > 0:
+                mid_base = ((B[0] + C[0]) / 2, (B[1] + C[1]) / 2)
+                ax.plot([A[0], mid_base[0]], [A[1], mid_base[1]], color="#C53030", lw=1.8)
+            ax.text(A[0], A[1] + 0.2, "A", fontsize=10, ha="center", fontweight="bold")
+            ax.text(B[0] - 0.15, B[1] - 0.2, "B", fontsize=10, ha="right", fontweight="bold")
+            ax.text(C[0] + 0.15, C[1] - 0.2, "C", fontsize=10, ha="left", fontweight="bold")
+            ax.set_xlim(-0.5, 4.5)
+            ax.set_ylim(-0.5, 4.0)
+            ax.set_title("Count Triangles in Figure", fontsize=11, fontweight="bold")
+        elif style == "triangle_midpoints":
             A, B, C = (0.0, 0.0), (4.0, 0.0), (2.0, 3.464)
             M_ab = ((A[0] + B[0]) / 2, (A[1] + B[1]) / 2)
             M_bc = ((B[0] + C[0]) / 2, (B[1] + C[1]) / 2)
@@ -531,18 +583,15 @@ class DiagramGenerator:
     @staticmethod
     def _render_triangles(ax, spec: Dict[str, Any], desc: str):
         """
-        Renders four numbered triangles with vertex values and central values.
+        Renders numbered triangles with vertex values and central values.
+        Requires spec.data.triangles — no hardcoded default puzzle.
         """
         ax.set_aspect("equal")
         ax.axis("off")
 
-        # Triangle data from spec or default cognitive puzzle specification
-        triangles_data = spec.get("data", {}).get("triangles", [
-            {"vertices": [5, 7, 8], "center": 10},
-            {"vertices": [3, 9, 6], "center": 9},
-            {"vertices": [4, 8, 14], "center": 13},
-            {"vertices": [7, 11, "?"], "center": 15}
-        ])
+        triangles_data = (spec.get("data") or {}).get("triangles") or []
+        if not triangles_data:
+            raise ValueError("triangle diagram requires spec.data.triangles")
 
         n = len(triangles_data)
         spacing = 3.8
@@ -792,10 +841,57 @@ class DiagramGenerator:
     @staticmethod
     def _render_bar_chart(ax, spec: Dict[str, Any], desc: str = ""):
         data = spec.get("data", {}) if isinstance(spec.get("data"), dict) else {}
-        categories = spec.get("categories") or data.get("categories") or ["Alice", "Bob", "Clara", "David"]
-        values = spec.get("values") or data.get("values") or [8, 12, 5, 15]
-        ylabel = spec.get("ylabel") or data.get("ylabel") or "Count"
-        title = spec.get("title") or data.get("title") or (desc.title() if desc else "Data Distribution")
+        categories = spec.get("categories") or data.get("categories") or []
+        values = spec.get("values") or data.get("values") or []
+
+        # LLM / ANALYSE specs often use series: [{label, value}, ...]
+        series = spec.get("series") or data.get("series") or []
+        if (not categories or not values) and isinstance(series, list) and series:
+            if all(isinstance(item, dict) for item in series):
+                if any("values" in item for item in series):
+                    # Grouped multi-series payload — defer categories from first list
+                    categories = (
+                        categories
+                        or spec.get("categories")
+                        or data.get("categories")
+                        or [f"Item {i + 1}" for i in range(len(series[0].get("values") or []))]
+                    )
+                    # Fall through to grouped renderer-style single stack: use first series only
+                    # when this method is the simple bar chart path.
+                    if not values and series:
+                        values = list(series[0].get("values") or [])
+                else:
+                    categories = [
+                        str(item.get("label") or item.get("name") or f"Item {i + 1}")
+                        for i, item in enumerate(series)
+                    ]
+                    values = [
+                        float(item.get("value") or item.get("y") or 0)
+                        for item in series
+                    ]
+
+        # Never invent named people / unrelated samples — use neutral segment labels
+        # only when the question omitted chart data (still better than Alice/Bob).
+        if not categories or not values or len(categories) != len(values):
+            n = max(len(categories), len(values), 4)
+            if not categories:
+                categories = [f"Segment {i + 1}" for i in range(n)]
+            if not values:
+                values = [0] * len(categories)
+            if len(values) != len(categories):
+                values = (list(values) + [0] * len(categories))[: len(categories)]
+        ylabel = (
+            spec.get("ylabel")
+            or data.get("ylabel")
+            or data.get("y_axis")
+            or "Value"
+        )
+        # Prefer explicit chart title; avoid using long prose descriptions as titles
+        title = spec.get("title") or data.get("title") or ""
+        if not title:
+            title = "Bar Chart"
+        elif len(str(title)) > 80:
+            title = str(title)[:77] + "…"
         colors_list = ["#3182CE", "#38B2AC", "#DD6B20", "#805AD5", "#E53E3E"]
 
         bars = ax.bar(categories, values, color=colors_list[:len(categories)], width=0.45)
@@ -810,16 +906,31 @@ class DiagramGenerator:
             yval = bar.get_height()
             label_val = f"{int(yval)}" if isinstance(yval, (int, float)) and float(yval).is_integer() else f"{yval}"
             ax.text(bar.get_x() + bar.get_width()/2.0, yval + 0.5, label_val, ha="center", va="bottom", fontsize=9, fontweight="bold")
-        ax.set_ylim(0, max(values) * 1.25)
+        ymax = max(values) if values else 1
+        ax.set_ylim(0, max(ymax, 1) * 1.25)
 
     @classmethod
-    def verify_chart_matches_question(cls, question_text: str, diag_meta: DiagramMetadata) -> Tuple[bool, str]:
+    def verify_chart_matches_question(
+        cls,
+        question_text: str,
+        diag_meta: DiagramMetadata,
+        options: Any = None,
+        section: str = "",
+    ) -> Tuple[bool, str]:
         """
-        Automated check that compares chart title, labels, and spec against question text before PDF export.
-        Ensures figures are strictly co-located and semantically aligned with the question problem.
+        Automated check that compares chart/diagram metadata against question text
+        (and THINK options) before paper export.
         """
         if not diag_meta or not diag_meta.file_path:
             return True, ""
+
+        from src.quality_gates.think_visual_coherence import verify_think_visual_coherence
+
+        ok_think, reason_think = verify_think_visual_coherence(
+            question_text, options, diag_meta, section=section or "THINK"
+        )
+        if not ok_think:
+            return False, reason_think
         
         q_lower = (question_text or "").lower()
         desc_lower = (diag_meta.description or "").lower()

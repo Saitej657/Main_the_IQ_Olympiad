@@ -147,9 +147,26 @@ class PaperLevelValidator:
                     if not d_path.exists():
                         errors.append(f"Question {q.question_id} diagram file not found on disk: {d_path}")
                     else:
-                        is_match, mismatch_reason = DiagramGenerator.verify_chart_matches_question(q.question, q.diagram)
+                        is_match, mismatch_reason = DiagramGenerator.verify_chart_matches_question(
+                            q.question, q.diagram, options=q.options, section=q.section
+                        )
                         if not is_match:
                             errors.append(f"Question {q.question_id} chart semantic mismatch: {mismatch_reason}")
+
+        # 5a. THINK stem/diagram/options coherence (all diagram questions)
+        from src.quality_gates.think_visual_coherence import coherence_errors_for_paper
+        from src.quality_gates.production_reliability import (
+            coherence_errors_for_claim_dupes,
+            validate_question_reliability,
+        )
+
+        errors.extend(coherence_errors_for_paper(questions))
+        errors.extend(coherence_errors_for_claim_dupes(questions))
+        for q in questions:
+            ok_rel, rel_errs = validate_question_reliability(q)
+            if not ok_rel:
+                for e in rel_errs:
+                    errors.append(f"Question {q.q_number} ({q.question_id}) reliability: {e}")
 
         # 5b. Part A (THINK): exactly 3 distinct visual-pool diagram types
         VISUAL_POOL_KINDS = {

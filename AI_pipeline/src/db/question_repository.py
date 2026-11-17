@@ -57,10 +57,26 @@ class QuestionRepository:
             upsert=True,
         )
 
+        from src.diagrams.generator import DiagramGenerator
+        from src.diagrams.paths import scoped_question_id
+
         for q in paper.questions:
             # Guarantee unique question_id across papers (avoid THINK_001 collisions)
-            if not str(q.question_id).startswith(f"{paper.paper_id}_"):
-                q.question_id = f"{paper.paper_id}_{q.section}_{q.q_number:03d}"
+            scoped_id = scoped_question_id(
+                paper.paper_id, q.section, q.q_number, existing_id=q.question_id
+            )
+            q.question_id = scoped_id
+            # Rematerialize diagram under the scoped filename so PNGs never collide.
+            if q.diagram_required and q.diagram is not None:
+                try:
+                    refreshed = DiagramGenerator.generate_diagram(scoped_id, q.diagram)
+                    if refreshed and refreshed.file_path:
+                        q.diagram = refreshed
+                except Exception as exc:
+                    print(
+                        f"[QuestionRepository] Diagram rematerialize failed for "
+                        f"{scoped_id}: {exc}"
+                    )
             self.save_question(q, paper_id=paper.paper_id)
 
         return paper.paper_id

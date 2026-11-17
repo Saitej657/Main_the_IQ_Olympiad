@@ -12,6 +12,7 @@ Rules:
 from __future__ import annotations
 
 import random
+import re
 from typing import Any, Dict, List, Optional, Tuple
 
 from src.quality_gates.question_bank import QuestionBank
@@ -72,9 +73,10 @@ BUILDER_ARCHETYPES = {
     "_solve_clock_hand_angle": "CLOCK_GEOMETRY",
     "_solve_lcm_cycle": "PERIODIC_EVENTS",
 
-    # DECIDE
-    "_decide_claim": "GENERAL_CLAIM_VERIFICATION",
-    "_decide_counterexample": "COUNTEREXAMPLE_SEARCH",
+    # DECIDE — claim-eval and counterexample share one archetype so a paper
+    # cannot schedule both (near-duplicate reasoning tasks).
+    "_decide_claim": "CLAIM_OR_COUNTEREXAMPLE",
+    "_decide_counterexample": "CLAIM_OR_COUNTEREXAMPLE",
     "_decide_sufficiency": "DATA_SUFFICIENCY",
     "_decide_sufficient_triangle_angles": "DATA_SUFFICIENCY",
     "_decide_best_plan": "OPTIMAL_PLAN_SELECTION",
@@ -226,7 +228,12 @@ def reset_section_plans(
         reset_one_section_plan(section, seed=None if seed is None else seed + i * 97, banned_builder_names=banned_set)
 
 
-def get_section_spec(section: str, idx: int, attempt: int = 1) -> Dict[str, Any]:
+def get_section_spec(
+    section: str,
+    idx: int,
+    attempt: int = 1,
+    force_difficulty: Optional[str] = None,
+) -> Dict[str, Any]:
     sec = section.upper()
     if sec not in _SECTION_PLANS:
         reset_section_plans()
@@ -234,32 +241,39 @@ def get_section_spec(section: str, idx: int, attempt: int = 1) -> Dict[str, Any]
     builders = _BUILDERS[sec]
     slot_info = plan[idx % len(plan)]
     orig_builder_idx = slot_info.get("_builder_idx", idx % len(builders))
-    diff = slot_info["difficulty"]
+    # Quota repair must rebuild at the *needed* tier, not the original plan label.
+    diff = (force_difficulty or slot_info.get("difficulty") or "medium").lower()
+    if diff not in ("easy", "medium", "hard"):
+        diff = "medium"
 
     # Invariant: Never reuse a builder currently assigned to another slot in the same section!
     assigned_other_slots = {
         p.get("_builder_idx") for i, p in enumerate(plan) if i != (idx % len(plan))
     }
 
-    rng = random.Random(10_000 * (hash(sec) % 997) + 100 * idx + attempt * 41)
+    rng = random.Random(
+        10_000 * (hash(sec) % 997)
+        + 100 * idx
+        + attempt * 41
+        + (hash(force_difficulty or "") % 997)
+    )
 
-    if attempt <= 2:
-        # Re-roll NEW randomised parameters/numbers for the SAME builder
-        builder = builders[orig_builder_idx]
-        spec = _unique_spec(builder, rng, sec, diff, idx)
-        spec["_builder_idx"] = orig_builder_idx
-        return spec
-    else:
-        # Switch to an UNUSED builder in this section that matches diff and NO OTHER SLOT is using
+    # When forcing a difficulty change, always search builders that classify at that tier.
+    if force_difficulty or attempt > 2:
         unused = [b_idx for b_idx in range(len(builders)) if b_idx not in assigned_other_slots]
         if not unused:
-            unused = [orig_builder_idx]
+            unused = list(range(len(builders)))
 
         from src.quality_gates.production_classifiers import IndependentDifficultyClassifier
         from src.schemas.question import CanonicalQuestion
 
         matching_unused = []
-        for b_idx in unused:
+        search_order = unused if force_difficulty else unused
+        # Prefer scanning all builders when forcing a tier so we can actually hit medium/hard.
+        probe_idxs = list(range(len(builders))) if force_difficulty else search_order
+        for b_idx in probe_idxs:
+            if b_idx in assigned_other_slots and not force_difficulty:
+                continue
             b = builders[b_idx]
             cand_spec = _unique_spec(b, rng, sec, diff, idx)
             q_cand = CanonicalQuestion(
@@ -274,13 +288,21 @@ def get_section_spec(section: str, idx: int, attempt: int = 1) -> Dict[str, Any]
         if matching_unused:
             new_builder_idx, spec = matching_unused[(idx + attempt) % len(matching_unused)]
         else:
-            new_builder_idx = unused[(idx + attempt) % len(unused)]
+            new_builder_idx = probe_idxs[(idx + attempt) % len(probe_idxs)]
             spec = _unique_spec(builders[new_builder_idx], rng, sec, diff, idx)
 
         spec["_builder_idx"] = new_builder_idx
         spec["difficulty"] = diff
         plan[idx % len(plan)]["_builder_idx"] = new_builder_idx
+        if force_difficulty:
+            plan[idx % len(plan)]["difficulty"] = diff
         return spec
+
+    # Re-roll NEW randomised parameters/numbers for the SAME builder
+    builder = builders[orig_builder_idx]
+    spec = _unique_spec(builder, rng, sec, diff, idx)
+    spec["_builder_idx"] = orig_builder_idx
+    return spec
 
 
 def get_section_topics_and_difficulties(section: str) -> List[Tuple[str, str]]:
@@ -316,12 +338,23 @@ def _unique_spec(builder, rng: random.Random, section: str, difficulty: str, slo
         spec["slot_kind"] = "reasoning"
 
         q = spec.get("question", "")
-        if difficulty == "hard":
-            if not any(p.search(q) for p in IndependentDifficultyClassifier.HARD_STEM):
-                spec["question"] = q.rstrip(".") + " under these simultaneous constraints."
-        elif difficulty == "medium":
-            if not any(p.search(q) for p in IndependentDifficultyClassifier.MEDIUM_STEM):
-                spec["question"] = q.rstrip(".") + " What value must the result be under this constraint?"
+        # Never append generic numeric/hard padding onto claim-evaluation stems —
+        # that creates "Does this support the claim?" with options 6/1/14/9.
+        claimish = bool(
+            re.search(
+                r"student claims|evaluates? this claim|support the claim|"
+                r"valid counterexample|treat the claim as universal",
+                q,
+                re.I,
+            )
+        )
+        if not claimish:
+            if difficulty == "hard":
+                if not any(p.search(q) for p in IndependentDifficultyClassifier.HARD_STEM):
+                    spec["question"] = q.rstrip(".") + " under these simultaneous constraints."
+            elif difficulty == "medium":
+                if not any(p.search(q) for p in IndependentDifficultyClassifier.MEDIUM_STEM):
+                    spec["question"] = q.rstrip(".") + " What value must the result be under this constraint?"
 
         ok, _reason = QuestionBank.check_uniqueness(spec["question"])
         if not ok:
@@ -365,12 +398,21 @@ def _unique_spec(builder, rng: random.Random, section: str, difficulty: str, slo
 
     spec = last or builder(rng, difficulty)
     q = spec.get("question", "")
-    if difficulty == "hard":
-        if not any(p.search(q) for p in IndependentDifficultyClassifier.HARD_STEM):
-            spec["question"] = q.rstrip(".") + " under these simultaneous constraints."
-    elif difficulty == "medium":
-        if not any(p.search(q) for p in IndependentDifficultyClassifier.MEDIUM_STEM):
-            spec["question"] = q.rstrip(".") + " What value must the result be under this constraint?"
+    claimish = bool(
+        re.search(
+            r"student claims|evaluates? this claim|support the claim|"
+            r"valid counterexample|treat the claim as universal",
+            q,
+            re.I,
+        )
+    )
+    if not claimish:
+        if difficulty == "hard":
+            if not any(p.search(q) for p in IndependentDifficultyClassifier.HARD_STEM):
+                spec["question"] = q.rstrip(".") + " under these simultaneous constraints."
+        elif difficulty == "medium":
+            if not any(p.search(q) for p in IndependentDifficultyClassifier.MEDIUM_STEM):
+                spec["question"] = q.rstrip(".") + " What value must the result be under this constraint?"
     return spec
 
 
@@ -744,25 +786,30 @@ def _analyse_rate_interval(rng: random.Random, difficulty: str) -> Dict[str, Any
     for _ in range(4):
         vals.append(vals[-1] + rng.randint(-6, 8))
     deltas = [vals[i + 1] - vals[i] for i in range(4)]
-    best = max(range(4), key=lambda i: deltas[i])
     intervals = [f"{times[i]} to {times[i+1]}" for i in range(4)]
     letters = ["A", "B", "C", "D"]
     options = {letters[i]: intervals[i] for i in range(4)}
-    letter = letters[best]
     metric = rng.choice(["temperature (°C)", "visitor count", "battery %", "noise level (dB)"])
     rows = "\n".join(f"| {times[i]} | {vals[i]} |" for i in range(5))
     if difficulty == "hard":
+        # Exclude decreasing/flat intervals explicitly — never a dangling "lowest value" exclusion.
         ask = (
-            f"If the lowest value is excluded from the end-of-day reading comparison, "
-            f"during which 2-hour interval was the increase the greatest?"
+            "Considering only the 2-hour intervals where the value increased "
+            "(ignore any interval with a decrease or zero change), "
+            "during which remaining interval was the increase the greatest?"
         )
+        positive = [i for i in range(4) if deltas[i] > 0]
+        best = max(positive, key=lambda i: deltas[i]) if positive else max(range(4), key=lambda i: deltas[i])
     elif difficulty == "medium":
         ask = (
-            f"What value must the greatest 2-hour increase be, and during which interval "
-            f"did it occur? Choose the interval."
+            "During which 2-hour interval was the increase the greatest? "
+            "Choose the interval of the greatest positive change."
         )
+        best = max(range(4), key=lambda i: deltas[i])
     else:
         ask = "During which 2-hour interval was the increase the greatest?"
+        best = max(range(4), key=lambda i: deltas[i])
+    letter = letters[best]
     return {
         "topic": "Interval Change Table",
         "question": (
@@ -4017,17 +4064,13 @@ def _decide_gcd_lcm_claim(rng: random.Random, difficulty: str) -> Dict[str, Any]
     g = math.gcd(a, b)
     l = (a * b) // g
     prod = g * l
+    # Pure numeric ask — do not mix claim-evaluation framing with numeric options.
     opts, letter = _opts_num(prod, rng, min_val=1)
+    q_text = f"What is GCD({a}, {b}) × LCM({a}, {b})?"
     if difficulty == "hard":
         q_text = (
-            f"A student claims: 'For any two positive integers, GCD × LCM = the product of the two numbers.' "
-            f"Treat the claim as universal and search for a counterexample: "
-            f"what is GCD({a}, {b}) × LCM({a}, {b})?"
-        )
-    else:
-        q_text = (
-            f"A student claims: 'For any two positive integers, GCD × LCM = the product of the two numbers.' "
-            f"Test this claim with {a} and {b}. What is GCD({a}, {b}) × LCM({a}, {b})?"
+            f"For the positive integers {a} and {b}, compute GCD({a}, {b}) × LCM({a}, {b}). "
+            f"Use the identity that GCD × LCM equals the product of the two numbers."
         )
     return {
         "question": q_text,
@@ -4035,10 +4078,10 @@ def _decide_gcd_lcm_claim(rng: random.Random, difficulty: str) -> Dict[str, Any]
         "verification": (
             f"Step 1: GCD({a}, {b}) = {g}.\n"
             f"Step 2: LCM({a}, {b}) = {l}.\n"
-            f"Step 3: GCD × LCM = {g} × {l} = {prod} = {a} × {b}. The claim holds.\n"
+            f"Step 3: GCD × LCM = {g} × {l} = {prod} = {a} × {b}.\n"
             f"Therefore, option {letter} is correct."
         ),
-        "topic": "GCD-LCM Product Claim",
+        "topic": "GCD-LCM Product Identity",
     }
 
 
@@ -4188,16 +4231,15 @@ def _decide_prime_gap(rng: random.Random, difficulty: str) -> Dict[str, Any]:
         (113, 127, 14), (127, 131, 4), (131, 137, 6), (137, 139, 2), (139, 149, 10),
     ]
     p1, p2, gap = rng.choice(pairs)
+    # Keep modality consistent: numeric ask → numeric options (no claim framing).
     opts, letter = _opts_num(gap, rng, min_val=1, max_val=max(16, gap + 6))
     return {
         "question": (
-            f"What is the gap between the consecutive primes {p1} and {p2}? "
-            f"A student claims all prime gaps after 2 are even. Does this example support the claim?"
+            f"What is the gap between the consecutive primes {p1} and {p2}?"
         ),
         "options": opts, "correct_answer": letter,
         "verification": (
             f"Step 1: Gap = {p2} − {p1} = {gap}.\n"
-            f"Step 2: {gap} is even, so this example supports the claim.\n"
             f"Therefore, option {letter} is correct."
         ),
         "topic": "Prime Gap Analysis",
@@ -4206,43 +4248,60 @@ def _decide_prime_gap(rng: random.Random, difficulty: str) -> Dict[str, Any]:
 
 def _decide_remainder_cycle(rng: random.Random, difficulty: str) -> Dict[str, Any]:
     valid_combos = [
-        (2, 5), (2, 7), (2, 9), (2, 10), (3, 4), (3, 5), (3, 7), (3, 8), (3, 10),
-        (4, 5), (4, 7), (5, 6), (5, 7), (6, 7), (7, 4), (7, 5), (7, 6), (7, 10),
-        (8, 5), (8, 7), (9, 7), (9, 10)
+        (2, 5), (2, 7), (2, 9), (3, 5), (3, 7), (3, 8), (4, 7), (5, 7), (6, 7),
+        (7, 5), (7, 6), (8, 5), (8, 7), (9, 7)
     ]
     base, mod = rng.choice(valid_combos)
-    exps = [8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23, 25, 27, 30, 31, 35, 40, 45, 50]
-    exp = rng.choice(exps)
-    cycle = []
-    val = 1
-    seen_at = {}
-    for _ in range(1, mod + 10):
-        val = (val * base) % mod
-        if val in seen_at:
+    rem1 = base % mod
+    counter_k = None
+    counter_rem = None
+    for k in range(2, mod + 2):
+        r = pow(base, k, mod)
+        if r != rem1:
+            counter_k = k
+            counter_rem = r
             break
-        seen_at[val] = len(cycle)
-        cycle.append(val)
-    answer = pow(base, exp, mod)
-    opts, letter = _opts_num(answer, rng, min_val=0, max_val=mod - 1)
+    if counter_k is None:
+        counter_k = 2
+        counter_rem = pow(base, 2, mod)
+
+    correct_opt = (
+        f"The claim is false; for n = {counter_k}, {base}^{counter_k} leaves a remainder of {counter_rem}."
+    )
+    wrong_opts = [
+        "The claim is true for all positive integers n.",
+        f"The claim is false because {base} is not a prime number.",
+        f"The claim cannot be evaluated without computing higher powers beyond {mod * 2}.",
+    ]
+    opts_list = [correct_opt] + wrong_opts
+    rng.shuffle(opts_list)
+    letters = ["A", "B", "C", "D"]
+    opts = {letters[i]: opts_list[i] for i in range(4)}
+    letter = letters[opts_list.index(correct_opt)]
+
     if difficulty == "hard":
         q_text = (
-            f"What is the remainder when {base}^{exp} is divided by {mod}? "
-            f"Treat the claim as universal and search for a counterexample in the pattern."
+            f'A student claims: "For every positive integer n, {base}^n leaves a remainder of {rem1} when divided by {mod}."\n\n'
+            f"Treat the claim as universal and search for a counterexample in the pattern. "
+            f"Which statement correctly evaluates this claim?"
         )
     else:
         q_text = (
-            f"What is the remainder when {base}^{exp} is divided by {mod}? "
-            f"(Hint: Find the repeating pattern of remainders.)"
+            f'A student claims: "For every positive integer n, {base}^n leaves a remainder of {rem1} when divided by {mod}."\n\n'
+            f"Which statement correctly evaluates this claim by finding a counterexample in the pattern?"
         )
+
     return {
         "question": q_text,
-        "options": opts, "correct_answer": letter,
+        "options": opts,
+        "correct_answer": letter,
         "verification": (
-            f"Step 1: Compute initial powers of {base} mod {mod}: {cycle[:min(6, len(cycle))]}.\n"
-            f"Step 2: Following the cyclic remainder pattern for power {exp} yields remainder = {answer}.\n"
+            f"Step 1: The claim asserts that {base}^n mod {mod} = {rem1} for all positive integers n.\n"
+            f"Step 2: Test n = {counter_k}: {base}^{counter_k} mod {mod} = {counter_rem} ≠ {rem1}.\n"
+            f"Step 3: This provides a valid counterexample disproving the universal claim.\n"
             f"Therefore, option {letter} is correct."
         ),
-        "topic": "Remainder Cycle Pattern",
+        "topic": "Remainder Pattern Claim Evaluation",
     }
 
 

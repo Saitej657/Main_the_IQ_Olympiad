@@ -51,6 +51,7 @@ class ExamIQPipelineOrchestrator:
         cognitive_skill: str = "",
         construction_type: str = "",
         memory=None,
+        paper_id: Optional[str] = None,
     ) -> CanonicalQuestion:
         """
         Slot-first generation:
@@ -70,6 +71,9 @@ class ExamIQPipelineOrchestrator:
             exclude_chunk_ids=exclude_ids,
             exclude_concepts=exclude_concepts,
         )
+        if paper_id:
+            knowledge = dict(knowledge or {})
+            knowledge["paper_id"] = paper_id
         if memory:
             memory.record_from_knowledge(knowledge)
 
@@ -170,23 +174,55 @@ class ExamIQPipelineOrchestrator:
         construction_type: str = "",
         memory=None,
         max_drift_retries: int = 5,
+        paper_id: Optional[str] = None,
+        allow_fallback: bool = True,
+        strict: bool = False,
     ) -> CanonicalQuestion:
-        """Generate until predicted difficulty matches the slot target when possible."""
+        """Generate until predicted difficulty matches the slot target when possible.
+
+        strict=True (quota repair): never return a mismatch; keep searching deterministic
+        banks with force_difficulty so Easy→Medium repairs actually rebuild Medium stems.
+        """
         target = (difficulty or "medium").lower()
-        q = self.generate_single_validated_question(
-            section=section,
-            topic=topic,
-            q_number=q_number,
-            difficulty=target,
-            cognitive_skill=cognitive_skill,
-            construction_type=construction_type,
-            memory=memory,
-        )
-        if cognitive_skill:
-            q.cognitive_skill = cognitive_skill
-        if construction_type:
-            q.construction_type = construction_type
-        pred = self._apply_predicted_difficulty(q)
+        scoped_ctx = {"paper_id": paper_id} if paper_id else {}
+        q: Optional[CanonicalQuestion] = None
+        pred = ""
+
+        def _tag(cand: CanonicalQuestion) -> CanonicalQuestion:
+            if cognitive_skill:
+                cand.cognitive_skill = cognitive_skill
+            if construction_type:
+                cand.construction_type = construction_type
+            return cand
+
+        try:
+            q = _tag(
+                self.generate_single_validated_question(
+                    section=section,
+                    topic=topic,
+                    q_number=q_number,
+                    difficulty=target,
+                    cognitive_skill=cognitive_skill,
+                    construction_type=construction_type,
+                    memory=memory,
+                    paper_id=paper_id,
+                    allow_fallback=allow_fallback,
+                )
+            )
+            pred = self._apply_predicted_difficulty(q)
+        except Exception as exc:
+            if not strict:
+                raise
+            print(
+                f"  [Q{q_number:02d}] generation failed under strict quota repair "
+                f"({exc}); switching to forced deterministic rebuilds."
+            )
+            q = _tag(
+                self.setter_agent._build_deterministic_question(
+                    section, topic, q_number, target, scoped_ctx, attempt=5
+                )
+            )
+            pred = self._apply_predicted_difficulty(q)
 
         for drift_try in range(1, max_drift_retries + 1):
             if pred == target:
@@ -195,50 +231,61 @@ class ExamIQPipelineOrchestrator:
                 f"  [Q{q_number:02d}] difficulty drift: wanted {target}, got {pred}. "
                 f"Regenerating ({drift_try}/{max_drift_retries})..."
             )
-            q = self.generate_single_validated_question(
-                section=section,
-                topic=topic,
-                q_number=q_number,
-                difficulty=target,
-                cognitive_skill=cognitive_skill,
-                construction_type=construction_type,
-                memory=memory,
-            )
-            if cognitive_skill:
-                q.cognitive_skill = cognitive_skill
-            if construction_type:
-                q.construction_type = construction_type
-            pred = self._apply_predicted_difficulty(q)
+            try:
+                q = _tag(
+                    self.generate_single_validated_question(
+                        section=section,
+                        topic=topic,
+                        q_number=q_number,
+                        difficulty=target,
+                        cognitive_skill=cognitive_skill,
+                        construction_type=construction_type,
+                        memory=memory,
+                        paper_id=paper_id,
+                        allow_fallback=allow_fallback,
+                    )
+                )
+                pred = self._apply_predicted_difficulty(q)
+            except Exception:
+                # Fall through to forced deterministic search below.
+                break
 
         if pred != target:
-            # Deterministic bank often lands on the requested label more reliably.
-            for regen_att in range(4, 28):
-                cand = self.setter_agent._build_deterministic_question(
-                    section,
-                    topic,
-                    q_number,
-                    target,
-                    knowledge_context=None,
-                    attempt=regen_att,
+            # Deterministic bank with force_difficulty rebuilds at the needed tier.
+            max_att = 48 if strict else 28
+            for regen_att in range(4, max_att):
+                cand = _tag(
+                    self.setter_agent._build_deterministic_question(
+                        section,
+                        topic,
+                        q_number,
+                        target,
+                        knowledge_context=scoped_ctx,
+                        attempt=regen_att,
+                    )
                 )
-                if cognitive_skill:
-                    cand.cognitive_skill = cognitive_skill
-                if construction_type:
-                    cand.construction_type = construction_type
-                ok, _, _ = self.cognitive_gate_engine.evaluate_candidate(cand)
-                if not ok:
+                # Sync label to predicted before gate eval so Gate 4 depth matches.
+                pred_cand = self._apply_predicted_difficulty(cand)
+                if pred_cand != target:
                     continue
-                pred = self._apply_predicted_difficulty(cand)
-                if pred == target:
+                ok, _, _ = self.cognitive_gate_engine.evaluate_candidate(cand)
+                if ok:
                     return cand
-        return q
+                q = cand
+                pred = pred_cand
+        return q  # type: ignore[return-value]
 
     def _diagram_kind(self, question: CanonicalQuestion) -> str:
         if question.diagram and isinstance(question.diagram.spec, dict):
             return str(question.diagram.spec.get("kind", "")).lower()
         return ""
 
-    def _repair_difficulty_quotas(self, questions: List[CanonicalQuestion], memory) -> bool:
+    def _repair_difficulty_quotas(
+        self,
+        questions: List[CanonicalQuestion],
+        memory,
+        paper_id: Optional[str] = None,
+    ) -> bool:
         from src.agents.generation_slots import SECTION_DIFFICULTY_50
 
         if len(questions) != 50:
@@ -253,7 +300,9 @@ class ExamIQPipelineOrchestrator:
             if len(indices) != 10:
                 continue
 
-            for _ in range(14):
+            failed_pairs: set = set()  # (index, need) that already failed
+
+            for _ in range(20):
                 counts = {"easy": 0, "medium": 0, "hard": 0}
                 for i in indices:
                     d = (questions[i].difficulty or "medium").lower()
@@ -271,9 +320,31 @@ class ExamIQPipelineOrchestrator:
                     i
                     for i in indices
                     if (questions[i].difficulty or "").lower() == have
+                    and (i, need) not in failed_pairs
                 ]
                 if not cand_idxs:
-                    break
+                    # No unused excess slot for this deficit — try next deficit/excess pairing.
+                    progressed = False
+                    for alt_need in deficit:
+                        for alt_have in excess:
+                            alt_cands = [
+                                i
+                                for i in indices
+                                if (questions[i].difficulty or "").lower() == alt_have
+                                and (i, alt_need) not in failed_pairs
+                            ]
+                            if alt_cands:
+                                need, have, cand_idxs = alt_need, alt_have, alt_cands
+                                progressed = True
+                                break
+                        if progressed:
+                            break
+                    if not progressed:
+                        print(
+                            f"  [Quota Repair] {section}: no remaining candidates "
+                            f"(need {deficit}, excess {excess}); stopping section."
+                        )
+                        break
 
                 i = cand_idxs[-1]
                 q_old = questions[i]
@@ -281,33 +352,53 @@ class ExamIQPipelineOrchestrator:
                     f"  [Quota Repair] Q{q_old.q_number} {section}: "
                     f"{have} -> {need}"
                 )
-                new_q = self._generate_with_target_difficulty(
-                    section=section,
-                    topic=q_old.topic or f"{section} Cognitive Reasoning",
-                    q_number=q_old.q_number,
-                    difficulty=need,
-                    cognitive_skill=q_old.cognitive_skill or "",
-                    construction_type=q_old.construction_type or "",
-                    memory=memory,
-                    max_drift_retries=4,
-                )
+                try:
+                    new_q = self._generate_with_target_difficulty(
+                        section=section,
+                        topic=q_old.topic or f"{section} Cognitive Reasoning",
+                        q_number=q_old.q_number,
+                        difficulty=need,
+                        cognitive_skill=q_old.cognitive_skill or "",
+                        construction_type=q_old.construction_type or "",
+                        memory=memory,
+                        max_drift_retries=6,
+                        paper_id=paper_id,
+                        allow_fallback=False,
+                        strict=True,
+                    )
+                except Exception as exc:
+                    print(
+                        f"  [Quota Repair] Q{q_old.q_number} generation error: {exc}; "
+                        f"trying next candidate."
+                    )
+                    failed_pairs.add((i, need))
+                    continue
+
                 if (new_q.difficulty or "").lower() == need:
                     questions[i] = new_q
                     changed = True
                 else:
                     print(
                         f"  [Quota Repair] Could not force {need} for Q{q_old.q_number}; "
-                        f"got {new_q.difficulty}"
+                        f"got {new_q.difficulty} — trying next excess slot."
                     )
-                    break
+                    failed_pairs.add((i, need))
+                    # Do NOT break — other excess Easy items may convert successfully.
+                    continue
         return changed
 
-    def _repair_think_visuals(self, questions: List[CanonicalQuestion], memory) -> bool:
+    def _repair_think_visuals(
+        self,
+        questions: List[CanonicalQuestion],
+        memory,
+        paper_id: Optional[str] = None,
+    ) -> bool:
         """Ensure Part A has at least 3 distinct visual-pool diagram kinds."""
         import random
 
         from src.agents.part_a_blueprint import VISUAL_POOL, _build_visual_slot
         from src.diagrams.generator import DiagramGenerator
+        from src.diagrams.paths import scoped_question_id
         from src.schemas.question import DiagramMetadata, GenerationMetadata, ValidationSummary
 
         visual_kinds = {
@@ -377,7 +468,9 @@ class ExamIQPipelineOrchestrator:
                 print(f"  [Visual Repair] Failed to build visual slot: {exc}")
                 continue
 
-            q_id = q_old.question_id or f"THINK_{q_old.q_number:03d}"
+            q_id = scoped_question_id(
+                paper_id, "THINK", q_old.q_number, existing_id=q_old.question_id
+            )
             d_info = spec.get("diag") or {}
             kind = d_info.get("kind", vtype_to_kind.get(vtype, "dice_views"))
             data = d_info.get("data", {})
@@ -431,21 +524,70 @@ class ExamIQPipelineOrchestrator:
             )
             new_q.compute_fingerprint()
             pred = self._apply_predicted_difficulty(new_q)
-            # Keep section quota intact when possible.
+            # Keep section quota intact by re-rolling the SAME visual blueprint —
+            # never replace with an LLM freestyle item (that breaks stem/diagram/options).
             if pred != target_diff:
-                alt = self._generate_with_target_difficulty(
-                    section="THINK",
-                    topic=spec.get("topic", "Visual Puzzle"),
-                    q_number=q_old.q_number,
-                    difficulty=target_diff,
-                    cognitive_skill=new_q.cognitive_skill,
-                    construction_type=new_q.construction_type,
-                    memory=memory,
-                    max_drift_retries=3,
-                )
-                # Prefer the visual item if the quota-aligned regen lost the diagram.
-                if self._diagram_kind(alt) in visual_kinds and (alt.difficulty or "") == target_diff:
-                    new_q = alt
+                for _retry in range(6):
+                    try:
+                        alt_spec = _build_visual_slot(vtype, target_diff, rng)
+                    except Exception:
+                        break
+                    alt_diag = DiagramMetadata(
+                        type="pattern",
+                        description=(alt_spec.get("diag") or {}).get(
+                            "desc", f"Figure for question {q_old.q_number}"
+                        ),
+                        alt_text=f"Figure for question {q_old.q_number}",
+                        labels=(alt_spec.get("diag") or {}).get("categories", []),
+                        spec={
+                            "kind": (alt_spec.get("diag") or {}).get(
+                                "kind", vtype_to_kind.get(vtype, "dice_views")
+                            ),
+                            "data": (alt_spec.get("diag") or {}).get("data", {}),
+                            "title": (alt_spec.get("diag") or {}).get("title", ""),
+                            "ylabel": (alt_spec.get("diag") or {}).get("ylabel", ""),
+                            "categories": (alt_spec.get("diag") or {}).get("categories", []),
+                            "values": (alt_spec.get("diag") or {}).get("values", []),
+                        },
+                    )
+                    alt_diag = DiagramGenerator.generate_diagram(q_id, alt_diag)
+                    cand = CanonicalQuestion(
+                        question_id=q_id,
+                        section="THINK",
+                        cognitive_skill=q_old.cognitive_skill or "Visual Series Transform",
+                        construction_type=q_old.construction_type or "Visual Puzzle",
+                        difficulty=target_diff,
+                        question=alt_spec.get("question", ""),
+                        options=alt_spec.get("options", {}),
+                        correct_answer=alt_spec.get("correct_answer", "A"),
+                        verification=alt_spec.get("verification", ""),
+                        generation=GenerationMetadata(
+                            mode="MODEL_KNOWLEDGE",
+                            retrieval_used=False,
+                            source_chunk_ids=[],
+                            attempt=1,
+                            generator_model="visual_repair",
+                            agent_temperatures={},
+                        ),
+                        diagram_required=True,
+                        diagram=alt_diag,
+                        validation=ValidationSummary(
+                            answer_key_integrity="PASS",
+                            math="PASS",
+                            section_alignment="PASS",
+                            cognitive_validation="PASS",
+                            uniqueness="PASS",
+                            ambiguity="PASS",
+                        ),
+                        is_fallback=False,
+                        q_number=q_old.q_number,
+                        topic=alt_spec.get("topic", q_old.topic),
+                    )
+                    cand.compute_fingerprint()
+                    pred2 = self._apply_predicted_difficulty(cand)
+                    if pred2 == target_diff:
+                        new_q = cand
+                        break
             questions[i] = new_q
             present.add(self._diagram_kind(new_q) or vtype_to_kind.get(vtype, ""))
             changed = True
@@ -474,7 +616,12 @@ class ExamIQPipelineOrchestrator:
         from src.quality_gates.question_bank import QuestionBank
         import time as _time
 
+        import uuid as _uuid
+
         paper_seed = int(_time.time()) % 10_000_000
+        # Allocate paper_id once so every diagram PNG is uniquely scoped for this run.
+        paper_id = _uuid.uuid4().hex[:24]
+        print(f"[Assembly] paper_id={paper_id} (diagrams will use this prefix)")
         # Check historical paper info to eliminate cross-paper visual/family repeats
         last_info = QuestionBank.get_last_paper_info(lookback=3)
         banned_visuals = last_info.get("visuals", set())
@@ -549,6 +696,7 @@ class ExamIQPipelineOrchestrator:
                     cognitive_skill=slot.cognitive_skill,
                     construction_type=slot.construction_type,
                     memory=memory,
+                    paper_id=paper_id,
                 )
                 questions.append(q)
                 self.approved_pool.append(q)
@@ -599,9 +747,10 @@ class ExamIQPipelineOrchestrator:
 
                 # Regenerate using higher attempt count to force an unused builder
                 new_q = None
+                scoped_ctx = {"paper_id": paper_id}
                 for regen_att in range(r * 5 + 4, r * 5 + 20):
                     cand = self.setter_agent._build_deterministic_question(
-                        sec, q_old.topic, q_num, q_old.difficulty, knowledge_context=None, attempt=regen_att
+                        sec, q_old.topic, q_num, q_old.difficulty, knowledge_context=scoped_ctx, attempt=regen_att
                     )
                     cand.cognitive_skill = q_old.cognitive_skill
                     cand.construction_type = q_old.construction_type
@@ -635,6 +784,7 @@ class ExamIQPipelineOrchestrator:
         is_passed = False
         for repair_round in range(1, 7):
             paper = ExamPaperSchema(
+                paper_id=paper_id,
                 title=paper_title,
                 target_audience="Classes 7–12",
                 total_questions=len(questions),
@@ -667,9 +817,9 @@ class ExamIQPipelineOrchestrator:
             print(f"[Assembly Repair Round {repair_round}] Fixing paper-level quota/visual failures...")
             changed = False
             if needs_visual:
-                changed = self._repair_think_visuals(questions, memory) or changed
+                changed = self._repair_think_visuals(questions, memory, paper_id=paper_id) or changed
             if needs_quota:
-                changed = self._repair_difficulty_quotas(questions, memory) or changed
+                changed = self._repair_difficulty_quotas(questions, memory, paper_id=paper_id) or changed
             if not changed:
                 print("[Assembly Repair] No repair candidates left; stopping.")
                 break
@@ -682,6 +832,7 @@ class ExamIQPipelineOrchestrator:
             # Persist the failed draft so the long generation is not discarded silently.
             try:
                 draft = paper or ExamPaperSchema(
+                    paper_id=paper_id,
                     title=paper_title,
                     target_audience="Classes 7–12",
                     total_questions=len(questions),

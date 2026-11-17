@@ -94,6 +94,22 @@ class GeneratePaperResponse(BaseModel):
     message: str = "Paper generated successfully"
 
 
+class GenerationJobResponse(BaseModel):
+    """Async paper-generation job status (browser-safe short polls)."""
+
+    job_id: str
+    status: Literal["queued", "running", "completed", "failed"]
+    message: str = ""
+    paper_id: Optional[str] = None
+    title: Optional[str] = None
+    total_questions: Optional[int] = None
+    validation_status: Optional[str] = None
+    student_exam_url: Optional[str] = None
+    error: Optional[str] = None
+    created_at: Optional[datetime] = None
+    updated_at: Optional[datetime] = None
+
+
 class ExportQuestion(BaseModel):
     """Full question for NestJS import — includes answer key (internal only)."""
 

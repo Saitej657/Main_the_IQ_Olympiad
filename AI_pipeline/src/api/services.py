@@ -2,12 +2,17 @@
 
 from __future__ import annotations
 
+import os
 import threading
+import uuid
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, Optional
 
+from src.api.generation_jobs import load_job, mark_stale_running_jobs, save_job
 from src.api.schemas import (
     GeneratePaperRequest,
+    GenerationJobResponse,
     PaperSummary,
     StudentDiagram,
     StudentExamPaper,
@@ -102,17 +107,31 @@ class ExamService:
         self.store = store
         self._paper_generator = None
         self._evaluator = None
+        self._vector_store = None
         self._generation_lock = threading.Lock()
+        self._jobs_lock = threading.Lock()
+        self._jobs: Dict[str, dict] = {}
+        self._active_job_id: Optional[str] = None
+        mark_stale_running_jobs()
+
+    def _get_vector_store(self):
+        """Reuse one local Qdrant client for this process (avoids lock conflicts)."""
+        if self._vector_store is None:
+            from src.ingestion.vector_store import QdrantVectorStore
+
+            self._vector_store = QdrantVectorStore()
+        return self._vector_store
 
     def _get_generator(self, deterministic: bool = False):
-        from src.ingestion.vector_store import QdrantVectorStore
         from src.agents.agent1_setter import Agent1QuestionSetter
         from src.agents.agent2_paper import Agent2PaperGenerator
 
         # Rebuild setter when switching deterministic mode so api_key="" disables LLM
         api_key = "" if deterministic else None
-        vector_store = QdrantVectorStore()
-        setter = Agent1QuestionSetter(vector_store=vector_store, api_key=api_key)
+        setter = Agent1QuestionSetter(
+            vector_store=self._get_vector_store(),
+            api_key=api_key,
+        )
         return Agent2PaperGenerator(setter=setter)
 
     def _get_evaluator(self):
@@ -121,6 +140,183 @@ class ExamService:
 
             self._evaluator = Agent3ResultsEvaluator()
         return self._evaluator
+
+    def _now(self) -> datetime:
+        return datetime.now(timezone.utc)
+
+    def _parse_dt(self, value) -> Optional[datetime]:
+        if value is None:
+            return None
+        if isinstance(value, datetime):
+            return value
+        if isinstance(value, str):
+            try:
+                return datetime.fromisoformat(value.replace("Z", "+00:00"))
+            except ValueError:
+                return None
+        return None
+
+    def _job_response(self, job: dict) -> GenerationJobResponse:
+        return GenerationJobResponse(
+            job_id=job["job_id"],
+            status=job["status"],
+            message=job.get("message") or "",
+            paper_id=job.get("paper_id"),
+            title=job.get("title"),
+            total_questions=job.get("total_questions"),
+            validation_status=job.get("validation_status"),
+            student_exam_url=job.get("student_exam_url"),
+            error=job.get("error"),
+            created_at=self._parse_dt(job.get("created_at")),
+            updated_at=self._parse_dt(job.get("updated_at")),
+        )
+
+    def _hydrate_request(self, raw) -> Optional[GeneratePaperRequest]:
+        if raw is None:
+            return None
+        if isinstance(raw, GeneratePaperRequest):
+            return raw
+        if isinstance(raw, dict):
+            return GeneratePaperRequest(**raw)
+        return None
+
+    def get_generation_job(self, job_id: str) -> Optional[GenerationJobResponse]:
+        with self._jobs_lock:
+            job = self._jobs.get(job_id)
+            if job is not None:
+                return self._job_response(job)
+
+        disk = load_job(job_id)
+        if disk is None:
+            return None
+
+        # Stale running job from a previous API process cannot finish.
+        if disk.get("status") in {"queued", "running"} and disk.get("owner_pid") != os.getpid():
+            disk["status"] = "failed"
+            disk["message"] = (
+                "Paper generation was interrupted because the AI engine restarted. "
+                "Click Generate question paper again."
+            )
+            disk["error"] = disk["message"]
+            disk["updated_at"] = self._now().isoformat().replace("+00:00", "Z")
+            save_job(disk)
+
+        with self._jobs_lock:
+            # Keep request hydrated if present for potential resume (not used yet)
+            disk["request"] = self._hydrate_request(disk.get("request"))
+            self._jobs[job_id] = disk
+        return self._job_response(disk)
+
+    def start_generate(self, req: GeneratePaperRequest) -> GenerationJobResponse:
+        """Start paper generation in a background thread; return immediately."""
+        with self._jobs_lock:
+            if self._active_job_id:
+                active = self._jobs.get(self._active_job_id)
+                if active and active["status"] in {"queued", "running"}:
+                    return self._job_response(active)
+
+            job_id = uuid.uuid4().hex
+            now = self._now()
+            job = {
+                "job_id": job_id,
+                "status": "queued",
+                "message": "Paper generation queued",
+                "paper_id": None,
+                "title": req.title,
+                "total_questions": None,
+                "validation_status": None,
+                "student_exam_url": None,
+                "error": None,
+                "created_at": now,
+                "updated_at": now,
+                "owner_pid": os.getpid(),
+                "request": req,
+            }
+            self._jobs[job_id] = job
+            self._active_job_id = job_id
+            save_job(job)
+
+        thread = threading.Thread(
+            target=self._run_generate_job,
+            args=(job_id,),
+            name=f"paper-gen-{job_id[:8]}",
+            daemon=True,
+        )
+        thread.start()
+        return self._job_response(job)
+
+    def _update_job(self, job_id: str, **fields) -> None:
+        with self._jobs_lock:
+            job = self._jobs.get(job_id)
+            if not job:
+                disk = load_job(job_id)
+                if disk is None:
+                    return
+                disk["request"] = self._hydrate_request(disk.get("request"))
+                self._jobs[job_id] = disk
+                job = disk
+            job.update(fields)
+            job["updated_at"] = self._now()
+            job["owner_pid"] = os.getpid()
+            save_job(job)
+
+    def _run_generate_job(self, job_id: str) -> None:
+        with self._jobs_lock:
+            job = self._jobs.get(job_id)
+            if job is None:
+                disk = load_job(job_id)
+                if disk is not None:
+                    disk["request"] = self._hydrate_request(disk.get("request"))
+                    self._jobs[job_id] = disk
+                    job = disk
+            req: Optional[GeneratePaperRequest] = (
+                self._hydrate_request(job.get("request")) if job else None
+            )
+        if req is None:
+            self._update_job(
+                job_id,
+                status="failed",
+                message="Generation job is missing its request payload.",
+                error="Generation job is missing its request payload.",
+            )
+            return
+
+        self._update_job(
+            job_id,
+            status="running",
+            message="Generating question paper... this can take a while",
+        )
+        try:
+            paper = self.generate(req)
+            self._update_job(
+                job_id,
+                status="completed",
+                message="Paper generated successfully",
+                paper_id=paper.paper_id,
+                title=paper.title,
+                total_questions=len(paper.questions),
+                validation_status=paper.validation_status,
+                student_exam_url=f"/api/exams/{paper.paper_id}",
+                error=None,
+            )
+        except GenerationInProgress as exc:
+            self._update_job(
+                job_id,
+                status="failed",
+                message=str(exc),
+                error=str(exc),
+            )
+        except Exception as exc:
+            self._update_job(
+                job_id,
+                status="failed",
+                message="Paper generation failed",
+                error=f"Paper generation failed: {exc}",
+            )
+        finally:
+            with self._jobs_lock:
+                if self._active_job_id == job_id:
+                    self._active_job_id = None
 
     def generate(self, req: GeneratePaperRequest) -> ExamPaperSchema:
         acquired = self._generation_lock.acquire(blocking=False)

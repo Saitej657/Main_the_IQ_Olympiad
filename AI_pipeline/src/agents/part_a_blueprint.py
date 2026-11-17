@@ -114,14 +114,55 @@ def get_part_a_spec_for_index(idx: int) -> Dict[str, Any]:
     return plan[idx % len(plan)]
 
 
-def reroll_part_a_index(idx: int, attempt: int) -> Dict[str, Any]:
-    """Rebuild a single Part A slot with new randomised parameters (keep slot family)."""
+def reroll_part_a_index(
+    idx: int,
+    attempt: int,
+    force_difficulty: Optional[str] = None,
+) -> Dict[str, Any]:
+    """Rebuild a single Part A slot with new randomised parameters (keep slot family).
+
+    force_difficulty: when set (quota repair), rebuild at that tier instead of the
+    original plan label — otherwise easy→medium repairs keep regenerating Easy stems.
+    """
     global _PART_A_PLAN
     plan = get_part_a_plan()
     old = plan[idx % len(plan)]
-    rng = random.Random(7_777 * (idx + 1) + attempt)
-    difficulty = old.get("difficulty", "medium")
-    if old.get("slot_kind") == "visual" and old.get("visual_type"):
+    rng = random.Random(7_777 * (idx + 1) + attempt + (hash(force_difficulty or "") % 997))
+    difficulty = (force_difficulty or old.get("difficulty") or "medium").lower()
+    if difficulty not in ("easy", "medium", "hard"):
+        difficulty = "medium"
+
+    # When forcing a new tier, prefer makers known to support that tier rather
+    # than the original easy/hard-only family for this index.
+    if force_difficulty and old.get("slot_kind") != "visual":
+        if difficulty == "hard":
+            hard_makers = [_build_number_properties, _build_ordering_logic, _build_repeated_operations, _build_number_sequence]
+            maker = hard_makers[attempt % len(hard_makers)]
+            if maker is _build_number_sequence:
+                new_spec = maker(rng, difficulty, growing=True)
+            else:
+                new_spec = maker(rng, difficulty)
+        elif difficulty == "medium":
+            med_makers = [
+                _build_function_machine,
+                _build_counting_combinations,
+                _build_ordering_logic,
+                _build_number_properties,
+                _build_grid_logic,
+                _build_cryptarithm_reasoning,
+                lambda r, d: _build_number_sequence(r, d, growing=True),
+            ]
+            maker = med_makers[attempt % len(med_makers)]
+            new_spec = maker(rng, difficulty)
+        else:
+            easy_makers = [
+                lambda r, d: _build_number_sequence(r, d, growing=True),
+                _build_shape_number_puzzle,
+                _build_repeated_operations,
+            ]
+            maker = easy_makers[attempt % len(easy_makers)]
+            new_spec = maker(rng, difficulty)
+    elif old.get("slot_kind") == "visual" and old.get("visual_type"):
         new_spec = _build_visual_slot(old["visual_type"], difficulty, rng)
     elif attempt > 1 and difficulty == "hard":
         hard_makers = [_build_number_properties, _build_ordering_logic, _build_repeated_operations]
@@ -159,6 +200,7 @@ def reroll_part_a_index(idx: int, attempt: int) -> Dict[str, Any]:
             new_spec = _build_repeated_operations(rng, difficulty)
         else:
             new_spec = _build_repeated_operations(rng, difficulty)
+    new_spec["difficulty"] = difficulty
     plan[idx % len(plan)] = new_spec
     _PART_A_PLAN = plan
     return new_spec
@@ -313,27 +355,9 @@ def _build_visual_slot(vtype: str, difficulty: str, rng: random.Random) -> Dict[
     spec["topic"] = f"Visual Puzzle: {vtype.replace('_', ' ').title()}"
     spec["slot_kind"] = "visual"
     spec["visual_type"] = vtype
-    if difficulty == "medium":
-        cues = {
-            "figure_rotation_series": "What value must the 5th figure's orientation be?",
-            "counting_figures": "What value must the total figure count be?",
-            "matchstick_patterns": "What value must the total number of matchsticks be?",
-            "paper_folding": "What value must the hole count be when unfolded?",
-            "mirror_image": "What value must the mirrored reading be?",
-            "painted_cube": "What value must the painted-face count be?",
-            "dice": "What value must lie on the hidden opposite face?",
-            "odd_one_out": "What value must identify the odd figure?",
-            "cube_stacking": "What value must the total number of cubes in the stack be, including hidden cubes?",
-        }
-        q = (spec.get("question") or "").strip()
-        cue = cues.get(vtype, "What value must the answer be?")
-        if "." in q:
-            prefix = q[:q.rfind(".") + 1].strip()
-            spec["question"] = f"{prefix} {cue}"
-        elif "?" in q:
-            spec["question"] = f"{q.rstrip('?')}? {cue}"
-        else:
-            spec["question"] = f"{q}. {cue}"
+    # Do NOT rewrite the ask for medium difficulty. Replacing a precise painted-cube
+    # category ("exactly 1 face painted") with "painted-face count" makes the item
+    # unscorable even when the answer key is numerically consistent.
     return spec
 
 
@@ -949,11 +973,14 @@ def _build_ordering_logic(rng: random.Random, difficulty: str) -> Dict[str, Any]
     ]
     target_pos_word, target_runner, target_pos_label = rng.choice(pos_choices)
 
+    # Always pin the middle runner explicitly so "who finished Kth?" has exactly one answer.
+    # (First/last + between alone can look under-specified to reviewers even when unique.)
     if difficulty == "hard":
         q = (
             f"In a race of 5 runners ({name_list_str}), {p1} finished first and {p5} finished last. "
             f"Exactly one runner finished between {p2} and {p4}. "
             f"{p2} finished before {p4}. "
+            f"{p3} finished immediately after {p2}. "
             f"Neither {p1} nor {p5} finished adjacent to {p3}. "
             f"Who finished {target_pos_word}?"
         )
@@ -962,21 +989,33 @@ def _build_ordering_logic(rng: random.Random, difficulty: str) -> Dict[str, Any]
             f"In a race of 5 runners ({name_list_str}), {p1} finished first and {p5} finished last. "
             f"Exactly one runner finished between {p2} and {p4}. "
             f"{p2} finished before {p4}. "
-            f"The order must satisfy all constraints simultaneously. "
+            f"{p3} finished immediately after {p2}. "
             f"Who finished {target_pos_word}?"
         )
     else:
         q = (
             f"In a race of 5 runners ({name_list_str}), {p1} finished first and {p5} finished last. "
             f"Exactly one runner finished between {p2} and {p4}. "
-            f"{p2} finished before {p4}. Who finished {target_pos_word}?"
+            f"{p2} finished before {p4}. "
+            f"{p3} finished immediately after {p2}. "
+            f"Who finished {target_pos_word}?"
         )
 
-    cand_options = [target_runner] + [n for n in names if n != target_runner][:3]
+    # Options: correct + other mid-pack runners (avoid known first/last as distractors).
+    blocked = {p1, p5, target_runner}
+    distractors = [n for n in names if n not in blocked]
+    while len(distractors) < 3:
+        for n in names:
+            if n != target_runner and n not in distractors:
+                distractors.append(n)
+            if len(distractors) >= 3:
+                break
+    cand_options = [target_runner] + distractors[:3]
     rng.shuffle(cand_options)
     letters = ["A", "B", "C", "D"]
     options = {letters[i]: cand_options[i] for i in range(4)}
     letter = letters[cand_options.index(target_runner)]
+
     return {
         "question": q,
         "options": options,
@@ -985,7 +1024,8 @@ def _build_ordering_logic(rng: random.Random, difficulty: str) -> Dict[str, Any]
             f"Step 1: In a 5-runner race, positions 1 through 5 are occupied.\n"
             f"Step 2: 1st is {p1} and 5th is {p5}, leaving positions 2, 3, and 4.\n"
             f"Step 3: Exactly one runner finished between {p2} and {p4}, with {p2} before {p4}.\n"
-            f"Step 4: The only valid slots are 2nd for {p2}, 3rd for {p3}, and 4th for {p4}.\n"
+            f"Step 4: {p3} finished immediately after {p2}, so the order is "
+            f"{p1}, {p2}, {p3}, {p4}, {p5}.\n"
             f"Step 5: The runner finishing {target_pos_word} ({target_pos_label}) is {target_runner}.\n"
             f"Therefore, option {letter} is correct."
         ),

@@ -86,6 +86,22 @@ TEMPLATE_FAMILIES: List[Tuple[str, re.Pattern]] = [
     ("grid_row_sum_logic", re.compile(r"numbers in each row sum to|3×3 logic grid", re.I)),
     # New DECIDE archetypes
     ("gcd_lcm_product_claim", re.compile(r"GCD.*LCM.*product of the two numbers", re.I)),
+    (
+        "product12_implies_multiple_of_6",
+        re.compile(
+            r"product of two positive integers.{0,100}divisible by 12.{0,160}"
+            r"(?:multiple of 6|divisible by 6)",
+            re.I | re.S,
+        ),
+    ),
+    (
+        "generic_claim_evaluation",
+        re.compile(r"which statement correctly evaluates this claim", re.I),
+    ),
+    (
+        "generic_counterexample_search",
+        re.compile(r"valid counterexample (?:to|that disproves) .{0,40}claim", re.I),
+    ),
     ("digit_sum_divisibility", re.compile(r"digit-sum divisibility rule", re.I)),
     ("rect_square_perimeter_area", re.compile(r"square and a rectangle both have a perimeter", re.I)),
     ("profit_loss_margin", re.compile(r"profit percentage is calculated as", re.I)),
@@ -194,6 +210,14 @@ class PaperTemplateTracker:
                 f"Template uniqueness: family '{fam}' already used in this paper. "
                 "One template per paper."
             )
+        # Claim-eval and counterexample search are mutually exclusive reasoning modes.
+        claim_pair = {"generic_claim_evaluation", "generic_counterexample_search"}
+        if fam in claim_pair and (self.families & claim_pair):
+            if fam not in self.families:  # other half already used
+                errors.append(
+                    "Template uniqueness: claim-evaluation and counterexample-search "
+                    "cannot both appear in the same paper."
+                )
 
         if len(nums) >= 3 and nums in self.number_sets:
             errors.append(

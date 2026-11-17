@@ -18,6 +18,7 @@ from src.api.schemas import (
     ExportQuestion,
     GeneratePaperRequest,
     GeneratePaperResponse,
+    GenerationJobResponse,
     HealthResponse,
     PaperExportResponse,
     PaperSummary,
@@ -42,9 +43,18 @@ service = ExamService(store)
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
+    from src.api.generation_jobs import ensure_jobs_dir, mark_stale_running_jobs
+    from src.ingestion.vector_store import close_local_qdrant_clients
+
     DIAGRAMS_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     OUTPUT_PAPERS_DIR.mkdir(parents=True, exist_ok=True)
-    yield
+    ensure_jobs_dir()
+    mark_stale_running_jobs()
+    try:
+        yield
+    finally:
+        # Release local Qdrant file lock for the next worker (data is kept intact).
+        close_local_qdrant_clients()
 
 
 app = FastAPI(
@@ -132,15 +142,38 @@ def get_paper_summary(paper_id: str) -> PaperSummary:
 
 @app.post(
     "/api/papers/generate",
+    response_model=GenerationJobResponse,
+    dependencies=[Depends(require_engine_secret)],
+)
+def generate_paper(req: GeneratePaperRequest) -> GenerationJobResponse:
+    """
+    Start Agent 1 + quality gates + Agent 2 in the background.
+    Returns a job id immediately so callers can poll instead of holding
+    an HTTP connection open for the full generation (often 30–60+ minutes).
+    """
+    return service.start_generate(req)
+
+
+@app.get(
+    "/api/papers/generate/jobs/{job_id}",
+    response_model=GenerationJobResponse,
+    dependencies=[Depends(require_engine_secret)],
+)
+def get_generation_job(job_id: str) -> GenerationJobResponse:
+    """Poll async paper-generation job status."""
+    job = service.get_generation_job(job_id)
+    if job is None:
+        raise HTTPException(status_code=404, detail=f"Generation job '{job_id}' not found.")
+    return job
+
+
+@app.post(
+    "/api/papers/generate/sync",
     response_model=GeneratePaperResponse,
     dependencies=[Depends(require_engine_secret)],
 )
-def generate_paper(req: GeneratePaperRequest) -> GeneratePaperResponse:
-    """
-    Run Agent 1 + quality gates + Agent 2 to produce a new paper.
-    Persists JSON under output_papers/ and returns IDs for the student UI.
-    Protected for NestJS / internal callers (X-AI-Engine-Secret).
-    """
+def generate_paper_sync(req: GeneratePaperRequest) -> GeneratePaperResponse:
+    """Blocking generate (internal/debug only). Prefer async /api/papers/generate."""
     try:
         paper = service.generate(req)
     except GenerationInProgress as exc:

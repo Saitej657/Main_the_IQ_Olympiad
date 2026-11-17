@@ -16,16 +16,64 @@ _local_clients: dict[str, QdrantClient] = {}
 _local_client_lock = threading.Lock()
 
 
-def _open_local_client(path: str) -> QdrantClient:
-    """One local Qdrant client per storage folder. A second opener raises a lock error."""
+def _open_local_client(path: str, retries: int = 8, retry_delay_s: float = 0.75) -> QdrantClient:
+    """One local Qdrant client per storage folder (process-wide singleton).
+
+    Retries briefly if another process still holds the lock (common during
+    uvicorn --reload worker swap). Does not modify or delete storage files.
+    """
+    import time
+
     resolved = os.path.abspath(path)
     with _local_client_lock:
         existing = _local_clients.get(resolved)
         if existing is not None:
             return existing
-        client = QdrantClient(path=resolved)
-        _local_clients[resolved] = client
-        return client
+
+        last_error: Optional[Exception] = None
+        lock_file = os.path.join(resolved, ".lock")
+        for attempt in range(max(1, retries)):
+            try:
+                client = QdrantClient(path=resolved)
+                _local_clients[resolved] = client
+                return client
+            except Exception as exc:
+                last_error = exc
+                msg = str(exc).lower()
+                locked = (
+                    "already accessed" in msg
+                    or "lock" in msg
+                    or "resource temporarily unavailable" in msg
+                )
+                if not locked:
+                    break
+                # Dead uvicorn/--reload workers often leave a stale .lock marker.
+                # Removing only that marker does not delete collection data.
+                if attempt >= 2 and os.path.exists(lock_file):
+                    try:
+                        os.remove(lock_file)
+                    except OSError:
+                        pass
+                if attempt >= retries - 1:
+                    break
+                time.sleep(retry_delay_s * (attempt + 1))
+
+        raise RuntimeError(
+            f"Could not open local Qdrant storage at {resolved}. "
+            "Another AI engine / uvicorn process is still using it. "
+            "Stop duplicate servers on port 8000 and try again."
+        ) from last_error
+
+
+def close_local_qdrant_clients() -> None:
+    """Release local file locks without deleting any Qdrant data."""
+    with _local_client_lock:
+        for client in _local_clients.values():
+            try:
+                client.close()
+            except Exception:
+                pass
+        _local_clients.clear()
 
 
 class QdrantVectorStore:

@@ -135,12 +135,29 @@ def clean_math_and_markdown(text: str) -> str:
     text = re.sub(r'\bT\s*[/_]?\s*n\b', 'Tₙ', text)
     text = re.sub(r'\bT\s*[_]?\s*([0-9]+)\b', lambda m: 'T' + to_unicode_subscript(m.group(1)), text)
     text = re.sub(r'\ba_([0-9]+)\b', lambda m: 'a' + to_unicode_subscript(m.group(1)), text)
+    # Recursive forms: x_{n+1}, y_{n+1}, P_1, P_{n}
+    text = re.sub(
+        r'\b([A-Za-z])_\{([^{}]+)\}',
+        lambda m: m.group(1) + to_unicode_subscript(m.group(2)),
+        text,
+    )
+    text = re.sub(
+        r'\b([A-Za-z])_([0-9]+)\b',
+        lambda m: m.group(1) + to_unicode_subscript(m.group(2)),
+        text,
+    )
     text = re.sub(r'\b([TaS])_\(([^)]+)\)', lambda m: m.group(1) + '(' + to_unicode_subscript(m.group(2)) + ')', text)
     text = re.sub(r'\b([TaS])_\{([^}]+)\}', lambda m: m.group(1) + to_unicode_subscript(m.group(2)), text)
     text = re.sub(r'\blog_?([0-9]+)\b', lambda m: 'log' + to_unicode_subscript(m.group(1)), text)
     text = re.sub(r'_\{([^{}]+)\}', lambda m: to_unicode_subscript(m.group(1)), text)
     text = re.sub(r'_([0-9a-zA-Z\+\-]+)', lambda m: to_unicode_subscript(m.group(1)), text)
     text = re.sub(r'<sub\b[^>]*>(.*?)</sub>', lambda m: to_unicode_subscript(m.group(1)), text, flags=re.IGNORECASE)
+    # Nested fractions: keep peeling until stable
+    for _ in range(4):
+        nxt = re.sub(r'\\frac\{([^{}]+)\}\{([^{}]+)\}', r'(\1)/(\2)', text)
+        if nxt == text:
+            break
+        text = nxt
 
     # 7b. Convert grid/matrix dimensions: 2x2 -> 2 × 2, 3x3 -> 3 × 3
     text = re.sub(r'\b(\d+)\s*[xX]\s*(\d+)\b', r'\1 × \2', text)
@@ -191,9 +208,9 @@ def clean_math_and_markdown(text: str) -> str:
     text = text.replace("∪", " union ")
     text = text.replace("—", " - ")
 
-    # Strip out remaining raw LaTeX math dollar delimiters
+    # Strip out remaining raw LaTeX math dollar delimiters (protect currency like $100, $5)
     text = text.replace("$$", "")
-    text = text.replace("$", "")
+    text = re.sub(r'\$(?!\d)', '', text)
 
     # Format 2x2 grid matrices into clean stacked lines
     text = re.sub(r'\[\s*([a-zA-Z0-9\s]+)\s*\]\s*\[\s*([a-zA-Z0-9\s]+)\s*\]', r'<br/>&nbsp;&nbsp;&nbsp;&nbsp;<b>[ \1 ]</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;<b>[ \2 ]</b><br/>', text)
