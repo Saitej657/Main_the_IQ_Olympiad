@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.next/
+dist/
+build/
+out/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Turbo
+.turbo/
+
+# Testing
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE & Agent Rules
+.vscode/
+.idea/
+.agents/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Python build
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MongoDB local data
+mongodb-data/
+
+# Redis local data
+redis-data/
+
+# Qdrant local data
+qdrant_storage/
+
+# Uploads
+uploads/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# mongoDB
+.mongo-data/
+.mongo-logs/
+.mongo-restored/
+.mongo-backup/
+.mongo-backup-logs/
+.mongo-backup-restored/
+.mongo-backup-backup/
+.mongo-backup-backup-logs/
+.mongo-backup-backup-restored/
+.mongo-backup-backup-backup/
+.mongo-backup-backup-backup-logs/
+.mongo-backup-backup-backup-restored/

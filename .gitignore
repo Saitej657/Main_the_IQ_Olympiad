@@ -43,3 +43,7 @@ client_review_paper_*/
 scratch/
 IQ_Olympiad_Question_Paper_*.pdf
 IQ_Olympiad_Answer_Key_*.pdf
+
+# Nested repo backup from absorbing Frontend/The_IQ_Olympiad
+.frontend-nested-git-backup/
+

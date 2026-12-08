@@ -1,0 +1,21 @@
+{
+  "name": "the-iq-olympiad",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.24.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "type-check": "turbo type-check",
+    "clean": "turbo clean"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "pnpm": "^12.3.4"
+  }
+}
