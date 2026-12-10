@@ -222,3 +222,51 @@ export async function updateSchoolAdminPreferences(payload: {
     token: getSchoolAdminToken(),
   });
 }
+
+export interface SchoolAdminResultsResponse {
+  results: Array<{
+    id: string;
+    studentName: string;
+    className: string;
+    examName: string;
+    marksObtained: number;
+    totalMarks: number;
+    percentage: number;
+    avgScorePercentage?: number;
+    grade: string;
+    gradeBg: string;
+    resultStatus: "Pass" | "Fail";
+    publishedOn: string;
+    avatarBg: string;
+    avatarUrl?: string;
+  }>;
+  appearedStudents: Array<{
+    id: string;
+    studentName: string;
+    className: string;
+    examName: string;
+    registrationNo: string;
+    examDate: string;
+    attendanceStatus: "Present" | "Absent";
+    status: "Appeared" | "Absent";
+    avatarInitial: string;
+    avatarColor: string;
+    avatarUrl?: string;
+  }>;
+  summary: {
+    appearedCount: number;
+    qualifiedCount: number;
+    qualifiedPercentage: string;
+    avgScore: string;
+    meritStudentName: string;
+    meritStudentScore: string;
+  };
+}
+
+export async function getSchoolAdminResults(signal?: AbortSignal) {
+  return apiRequest<SchoolAdminResultsResponse>("/api/school-admin/results", {
+    method: "GET",
+    token: getSchoolAdminToken(),
+    signal,
+  });
+}

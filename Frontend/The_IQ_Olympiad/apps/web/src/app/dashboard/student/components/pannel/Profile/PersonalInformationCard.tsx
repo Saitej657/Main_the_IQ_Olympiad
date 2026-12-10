@@ -8,6 +8,7 @@ import type { StudentProfileData } from "./types";
 
 interface PersonalInformationCardProps {
   profile: StudentProfileData;
+  isEditing?: boolean;
   onChange?: (field: keyof StudentProfileData, value: string) => void;
   onSave?: (fieldLabel: string) => void;
   onPhotoUploaded?: () => void;
@@ -15,6 +16,7 @@ interface PersonalInformationCardProps {
 
 export function PersonalInformationCard({
   profile,
+  isEditing = false,
   onChange,
   onSave,
   onPhotoUploaded,
@@ -180,7 +182,7 @@ export function PersonalInformationCard({
             </span>
           </div>
 
-          {/* Right Inputs Column (Fixed / Non-editable) */}
+          {/* Right Inputs Column */}
           <div className="sm:col-span-8 space-y-2">
             {/* 1. Full Name */}
             <div>
@@ -189,9 +191,14 @@ export function PersonalInformationCard({
               </label>
               <input
                 type="text"
-                value={getStudentDisplayName(profile.fullName)}
-                readOnly
-                className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default select-all"
+                value={isEditing ? profile.fullName : getStudentDisplayName(profile.fullName)}
+                readOnly={!isEditing}
+                onChange={(e) => onChange?.("fullName", e.target.value)}
+                className={
+                  isEditing
+                    ? "w-full px-2.5 py-1.5 rounded-lg border border-violet-300 bg-white text-slate-900 font-bold text-xs outline-none focus:ring-2 focus:ring-violet-500/20"
+                    : "w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default select-all"
+                }
               />
             </div>
 
@@ -200,24 +207,39 @@ export function PersonalInformationCard({
               <label className="text-[10px] font-bold text-slate-600 block mb-0.5">
                 Class / Grade
               </label>
-              <input
-                type="text"
-                value={profile.className?.startsWith("Class") ? profile.className : profile.className || "Not provided"}
-                readOnly
-                className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default"
-              />
+              {isEditing ? (
+                <select
+                  value={profile.className || ""}
+                  onChange={(e) => onChange?.("className", e.target.value)}
+                  className="w-full px-2.5 py-1.5 rounded-lg border border-violet-300 bg-white text-slate-900 font-bold text-xs outline-none focus:ring-2 focus:ring-violet-500/20 cursor-pointer"
+                >
+                  <option value="">Select class</option>
+                  {["Class 7", "Class 8", "Class 9", "Class 10", "Class 11", "Class 12"].map((cls) => (
+                    <option key={cls} value={cls}>
+                      {cls}
+                    </option>
+                  ))}
+                </select>
+              ) : (
+                <input
+                  type="text"
+                  value={profile.className?.startsWith("Class") ? profile.className : profile.className || "Not provided"}
+                  readOnly
+                  className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default"
+                />
+              )}
             </div>
 
-            {/* 3. Email Address */}
+            {/* 3. Email Address (Always Read-Only) */}
             <div>
               <label className="text-[10px] font-bold text-slate-600 block mb-0.5">
-                Email Address
+                Email Address <span className="text-slate-400 font-normal">(Cannot be edited)</span>
               </label>
               <input
                 type="email"
                 value={profile.email}
                 readOnly
-                className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default select-all"
+                className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-100/80 text-slate-500 font-bold text-xs cursor-not-allowed select-all"
                 placeholder="student@example.com"
               />
             </div>
@@ -230,8 +252,13 @@ export function PersonalInformationCard({
               <input
                 type="tel"
                 value={profile.phone}
-                readOnly
-                className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default select-all"
+                readOnly={!isEditing}
+                onChange={(e) => onChange?.("phone", e.target.value)}
+                className={
+                  isEditing
+                    ? "w-full px-2.5 py-1.5 rounded-lg border border-violet-300 bg-white text-slate-900 font-bold text-xs outline-none focus:ring-2 focus:ring-violet-500/20"
+                    : "w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default select-all"
+                }
                 placeholder="+91"
               />
             </div>

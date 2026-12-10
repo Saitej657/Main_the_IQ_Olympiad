@@ -7,6 +7,10 @@ import { InjectModel } from '@nestjs/mongoose';
 import { Model, Types } from 'mongoose';
 
 import type { AuthUser } from '../common/decorators/current-user.decorator.js';
+import {
+  DemoExamResult,
+  type DemoExamResultDocument,
+} from '../questions/schemas/demo-exam-result.schema.js';
 import { SchoolMembershipsService } from '../school-memberships/school-memberships.service.js';
 import { School, type SchoolDocument } from '../schools/schemas/school.schema.js';
 import {
@@ -49,6 +53,8 @@ export class SchoolAdminService {
     private readonly schoolModel: Model<SchoolDocument>,
     @InjectModel(StudentProfile.name)
     private readonly studentProfileModel: Model<StudentProfileDocument>,
+    @InjectModel(DemoExamResult.name)
+    private readonly demoExamResultModel: Model<DemoExamResultDocument>,
     @InjectModel(SchoolAdminStudent.name)
     private readonly studentModel: Model<SchoolAdminStudentDocument>,
     @InjectModel(SchoolAdminExam.name)
@@ -229,6 +235,39 @@ export class SchoolAdminService {
         .exec(),
     ]);
 
+    const profileUserIds = profiles
+      .map((p: any) => p.userId?._id ?? p.userId)
+      .filter((id: unknown): id is Types.ObjectId => Boolean(id));
+
+    const latestResultByUserId = new Map<
+      string,
+      { totalScore: number; totalMarks: number; percentage: number; examTitle: string }
+    >();
+    if (profileUserIds.length > 0) {
+      const results = await this.demoExamResultModel
+        .find({ userId: { $in: profileUserIds } })
+        .sort({ submittedAt: -1 })
+        .select({ userId: 1, totalScore: 1, totalMarks: 1, examTitle: 1 })
+        .lean()
+        .exec();
+
+      for (const r of results) {
+        const uid = String(r.userId);
+        if (!latestResultByUserId.has(uid)) {
+          const totalMarks = r.totalMarks || 100;
+          const totalScore = r.totalScore || 0;
+          const percentage =
+            totalMarks > 0 ? Math.round((totalScore / totalMarks) * 100) : 0;
+          latestResultByUserId.set(uid, {
+            totalScore,
+            totalMarks,
+            percentage,
+            examTitle: r.examTitle || 'IQ Olympiad Exam',
+          });
+        }
+      }
+    }
+
     const mappedProfiles = profiles.map((p: any) => {
       const studentName = p.userId?.name || p.fullName || 'Student';
       const initials = studentName
@@ -237,6 +276,8 @@ export class SchoolAdminService {
         .join('')
         .slice(0, 2)
         .toUpperCase();
+      const uid = String(p.userId?._id ?? p.userId ?? '');
+      const latestResult = latestResultByUserId.get(uid);
 
       return {
         id: String(p._id),
@@ -265,11 +306,162 @@ export class SchoolAdminService {
         avatarBg: 'bg-[#E8F0FE] text-[#1A73E8]',
         initials: initials || 'ST',
         isRegistered: true,
+        score: latestResult ? latestResult.totalScore : null,
+        totalMarks: latestResult ? latestResult.totalMarks : null,
+        percentage: latestResult ? latestResult.percentage : null,
+        scoreDisplay: latestResult
+          ? `${latestResult.totalScore} / ${latestResult.totalMarks}`
+          : 'Not Attempted',
         createdAt: p.createdAt,
       };
     });
 
-    return [...students.map((s) => this.serializeStudent(s)), ...mappedProfiles];
+    return [
+      ...students.map((s) => ({
+        ...this.serializeStudent(s),
+        score: null,
+        totalMarks: null,
+        percentage: null,
+        scoreDisplay: 'Not Attempted',
+      })),
+      ...mappedProfiles,
+    ];
+  }
+
+  async getResults(user: AuthUser) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const profiles = await this.studentProfileModel
+      .find({ schoolId })
+      .populate('userId', 'name email phone')
+      .lean()
+      .exec();
+
+    const profileByUserId = new Map<string, any>();
+    const userIds: Types.ObjectId[] = [];
+    for (const p of profiles as any[]) {
+      const uid = p.userId?._id ?? p.userId;
+      if (uid) {
+        profileByUserId.set(String(uid), p);
+        userIds.push(new Types.ObjectId(String(uid)));
+      }
+    }
+
+    const examResults =
+      userIds.length > 0
+        ? await this.demoExamResultModel
+            .find({ userId: { $in: userIds } })
+            .sort({ submittedAt: -1 })
+            .lean()
+            .exec()
+        : [];
+
+    const gradeForPct = (pct: number): { grade: string; gradeBg: string } => {
+      if (pct >= 90) return { grade: 'A+', gradeBg: 'bg-emerald-100 text-emerald-700' };
+      if (pct >= 80) return { grade: 'A', gradeBg: 'bg-teal-100 text-teal-700' };
+      if (pct >= 70) return { grade: 'B+', gradeBg: 'bg-blue-100 text-blue-700' };
+      if (pct >= 60) return { grade: 'B', gradeBg: 'bg-indigo-100 text-indigo-700' };
+      if (pct >= 50) return { grade: 'C', gradeBg: 'bg-amber-100 text-amber-700' };
+      return { grade: 'F', gradeBg: 'bg-rose-100 text-rose-700' };
+    };
+
+    const results = examResults.map((r: any) => {
+      const profile = profileByUserId.get(String(r.userId));
+      const studentName = profile?.userId?.name || profile?.fullName || 'Student';
+      const className = profile?.studentClass
+        ? `Class ${profile.studentClass}`
+        : 'N/A';
+      const totalMarks = r.totalMarks || 100;
+      const marksObtained = r.totalScore || 0;
+      const percentage =
+        totalMarks > 0 ? Math.round((marksObtained / totalMarks) * 100) : 0;
+      const { grade, gradeBg } = gradeForPct(percentage);
+      const publishedOn = r.submittedAt
+        ? new Date(r.submittedAt).toLocaleDateString('en-IN', {
+            day: '2-digit',
+            month: 'short',
+            year: 'numeric',
+          })
+        : '-';
+
+      return {
+        id: String(r._id),
+        studentName,
+        className,
+        examName: r.examTitle || 'IQ Olympiad Exam',
+        marksObtained,
+        totalMarks,
+        percentage,
+        avgScorePercentage: percentage,
+        grade,
+        gradeBg,
+        resultStatus: percentage >= 40 ? ('Pass' as const) : ('Fail' as const),
+        publishedOn,
+        avatarBg: 'bg-purple-100 text-purple-700',
+      };
+    });
+
+    const appearedStudents = examResults.map((r: any) => {
+      const profile = profileByUserId.get(String(r.userId));
+      const studentName = profile?.userId?.name || profile?.fullName || 'Student';
+      const className = profile?.studentClass
+        ? `Class ${profile.studentClass}`
+        : 'N/A';
+      const examDate = r.submittedAt
+        ? new Date(r.submittedAt).toLocaleDateString('en-IN', {
+            day: '2-digit',
+            month: 'short',
+            year: 'numeric',
+          })
+        : '-';
+
+      return {
+        id: String(r._id),
+        studentName,
+        className,
+        examName: r.examTitle || 'IQ Olympiad Exam',
+        registrationNo:
+          profile?.registrationNumber ||
+          `STU-${String(r._id).slice(-6).toUpperCase()}`,
+        examDate,
+        attendanceStatus: 'Present' as const,
+        status: 'Appeared' as const,
+        avatarInitial: studentName.charAt(0).toUpperCase() || 'S',
+        avatarColor: 'bg-purple-100 text-purple-700',
+      };
+    });
+
+    const qualifiedCount = results.filter((r) => r.resultStatus === 'Pass').length;
+    const appearedCount = appearedStudents.length;
+    const qualifiedPct =
+      appearedCount > 0 ? Math.round((qualifiedCount / appearedCount) * 100) : 0;
+    const avgScorePct =
+      results.length > 0
+        ? Math.round(
+            results.reduce((sum, r) => sum + r.percentage, 0) / results.length,
+          )
+        : 0;
+
+    const topResult =
+      results.length > 0
+        ? [...results].sort((a, b) => b.marksObtained - a.marksObtained)[0]
+        : null;
+
+    return {
+      results,
+      appearedStudents,
+      summary: {
+        appearedCount,
+        qualifiedCount,
+        qualifiedPercentage: `${qualifiedPct}% Qualified`,
+        avgScore: `${avgScorePct}%`,
+        meritStudentName: topResult ? topResult.studentName : '-',
+        meritStudentScore: topResult
+          ? `${topResult.marksObtained}/${topResult.totalMarks} (${topResult.percentage}%)`
+          : 'No data',
+      },
+    };
   }
 
   async createStudent(user: AuthUser, dto: CreateSchoolStudentDto) {

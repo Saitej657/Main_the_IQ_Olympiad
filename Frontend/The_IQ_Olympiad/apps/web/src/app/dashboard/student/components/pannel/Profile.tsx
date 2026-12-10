@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useState, useSyncExternalStore } from "react";
+import { ApiError, patchStudentProfile, type StudentClass } from "@/lib/api";
+import { getAccessToken } from "@/lib/auth/token-storage";
 import { StudentPanelChrome } from "../Common/StudentPanelChrome";
 import { Sidebar } from "../Common/Sidebar";
 import { HeaderBar } from "../Common/HeaderBar";
@@ -78,6 +80,8 @@ function ProfilePanelBody({
   );
   const storedProfile = parseStoredProfileSnapshot(storedSnapshot);
   const [overrides, setOverrides] = useState<Partial<StudentProfileData>>({});
+  const [isEditingProfile, setIsEditingProfile] = useState(false);
+  const [isSavingProfile, setIsSavingProfile] = useState(false);
   const [isPasswordModalOpen, setIsPasswordModalOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
@@ -125,6 +129,75 @@ function ProfilePanelBody({
     setTimeout(() => setToastMessage(null), 3000);
   };
 
+  const toStudentClassEnum = (value?: string): StudentClass | undefined => {
+    if (!value) return undefined;
+    const match = value.match(/(\d+)/);
+    if (!match) return undefined;
+    const key = `CLASS_${match[1]}` as StudentClass;
+    const valid: StudentClass[] = [
+      "CLASS_7",
+      "CLASS_8",
+      "CLASS_9",
+      "CLASS_10",
+      "CLASS_11",
+      "CLASS_12",
+    ];
+    return valid.includes(key) ? key : undefined;
+  };
+
+  const handleSaveAllProfileFields = async () => {
+    const token = getAccessToken();
+    if (!token) {
+      handleSaveField("Please sign in again to save your profile.");
+      return;
+    }
+
+    setIsSavingProfile(true);
+    try {
+      const academicClass = toStudentClassEnum(mergedProfile.className);
+      const cleanSection = (mergedProfile.section || "")
+        .replace(/^Section\s+/i, "")
+        .trim()
+        .toUpperCase();
+      const cleanAadhar = (overrides.aadharNumber ?? "").replace(/\D/g, "");
+      if (cleanAadhar && cleanAadhar.length !== 12) {
+        handleSaveField("Aadhar number must be exactly 12 digits.");
+        setIsSavingProfile(false);
+        return;
+      }
+
+      await patchStudentProfile(token, {
+        ...(mergedProfile.fullName?.trim() ? { fullName: mergedProfile.fullName.trim() } : {}),
+        ...(academicClass ? { academicClass } : {}),
+        ...(cleanSection ? { section: cleanSection } : {}),
+        ...(mergedProfile.rollNumber && mergedProfile.rollNumber !== "Not assigned"
+          ? { rollNumber: mergedProfile.rollNumber.trim() }
+          : {}),
+        ...(mergedProfile.academicYear && /^\d{4}-\d{2}$/.test(mergedProfile.academicYear.trim())
+          ? { academicYear: mergedProfile.academicYear.trim() }
+          : {}),
+        ...(mergedProfile.dateOfBirth &&
+        /^\d{4}-\d{2}-\d{2}$/.test(mergedProfile.dateOfBirth.trim())
+          ? { dateOfBirth: mergedProfile.dateOfBirth.trim() }
+          : {}),
+        ...(cleanAadhar.length === 12 ? { aadharNumber: cleanAadhar } : {}),
+      });
+
+      setOverrides({});
+      setIsEditingProfile(false);
+      refetch();
+      handleSaveField("Profile information updated successfully!");
+    } catch (err) {
+      const message =
+        err instanceof ApiError
+          ? err.message
+          : "Unable to save profile changes. Please try again.";
+      handleSaveField(message);
+    } finally {
+      setIsSavingProfile(false);
+    }
+  };
+
   const handleChangeEmail = () => {
     setToastMessage(
       "Please contact the school admin to update your registered email address."
@@ -147,13 +220,48 @@ function ProfilePanelBody({
             </div>
           )}
 
-          <div>
-            <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight leading-tight">
-              Profile Information
-            </h1>
-            <p className="text-xs font-medium text-slate-500 mt-0.5">
-              View and manage your personal, academic, and identity information.
-            </p>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight leading-tight">
+                Profile Information
+              </h1>
+              <p className="text-xs font-medium text-slate-500 mt-0.5">
+                View and manage your personal, academic, and identity information.
+              </p>
+            </div>
+            <div className="flex items-center gap-2">
+              {isEditingProfile ? (
+                <>
+                  <button
+                    type="button"
+                    disabled={isSavingProfile}
+                    onClick={() => {
+                      setOverrides({});
+                      setIsEditingProfile(false);
+                    }}
+                    className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-60 cursor-pointer transition"
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="button"
+                    disabled={isSavingProfile}
+                    onClick={() => void handleSaveAllProfileFields()}
+                    className="rounded-xl bg-violet-600 px-4 py-2 text-xs font-extrabold text-white hover:bg-violet-700 disabled:opacity-60 cursor-pointer shadow-sm transition"
+                  >
+                    {isSavingProfile ? "Saving…" : "Save Changes"}
+                  </button>
+                </>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setIsEditingProfile(true)}
+                  className="rounded-xl bg-violet-600 px-4 py-2 text-xs font-extrabold text-white hover:bg-violet-700 cursor-pointer shadow-sm transition"
+                >
+                  Edit Profile
+                </button>
+              )}
+            </div>
           </div>
 
           <CompleteProfileCard />
@@ -161,6 +269,7 @@ function ProfilePanelBody({
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5 items-stretch">
             <PersonalInformationCard
               profile={mergedProfile}
+              isEditing={isEditingProfile}
               onChange={handleFieldChange}
               onSave={handleSaveField}
               onPhotoUploaded={refetch}
@@ -168,6 +277,7 @@ function ProfilePanelBody({
 
             <AcademicInformationCard
               profile={mergedProfile}
+              isEditing={isEditingProfile}
               onChange={handleFieldChange}
             />
           </div>
@@ -175,6 +285,7 @@ function ProfilePanelBody({
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-5 items-stretch">
             <IdentityInformationCard
               profile={mergedProfile}
+              isEditing={isEditingProfile}
               onChange={handleFieldChange}
             />
 

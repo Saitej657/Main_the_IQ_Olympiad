@@ -698,8 +698,16 @@ export class QuestionsService {
       })
       .exec();
     if (existing) {
-      // If previously submitted or missing server-side timer, start a fresh window.
-      if (existing.submittedAt || !existing.startedAt || !existing.expiresAt) {
+      // If previously submitted, missing server-side timer, or already expired, start a fresh window.
+      const isExpired =
+        existing.expiresAt instanceof Date &&
+        existing.expiresAt.getTime() <= now.getTime();
+      if (
+        existing.submittedAt ||
+        !existing.startedAt ||
+        !existing.expiresAt ||
+        isExpired
+      ) {
         const refreshed = await this.liveExamAttemptSnapshotModel
           .findOneAndUpdate(
             { _id: existing._id },

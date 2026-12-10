@@ -2,6 +2,10 @@ import { Module } from '@nestjs/common';
 import { MongooseModule } from '@nestjs/mongoose';
 
 import { SchoolMembershipsModule } from '../school-memberships/school-memberships.module.js';
+import {
+  DemoExamResult,
+  DemoExamResultSchema,
+} from '../questions/schemas/demo-exam-result.schema.js';
 import { School, SchoolSchema } from '../schools/schemas/school.schema.js';
 import {
   StudentProfile,
@@ -35,6 +39,7 @@ import {
     MongooseModule.forFeature([
       { name: School.name, schema: SchoolSchema },
       { name: StudentProfile.name, schema: StudentProfileSchema },
+      { name: DemoExamResult.name, schema: DemoExamResultSchema },
       { name: SchoolAdminStudent.name, schema: SchoolAdminStudentSchema },
       { name: SchoolAdminExam.name, schema: SchoolAdminExamSchema },
       {

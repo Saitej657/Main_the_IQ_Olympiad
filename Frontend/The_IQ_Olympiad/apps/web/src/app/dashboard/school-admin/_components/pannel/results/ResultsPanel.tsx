@@ -1,8 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ActiveCardType, ResultRecord, AppearedStudentRecord } from "./types";
 import { initialStudentResults, initialAppearedStudentsList } from "./mockData";
+import {
+  getSchoolAdminResults,
+  type SchoolAdminResultsResponse,
+} from "@/lib/api/services/school-admin.service";
 import { ResultStatsCards } from "./ResultStatsCards";
 import { ResultsTrendChart } from "./ResultsTrendChart";
 import { AppearedStudentsTrendChart } from "./AppearedStudentsTrendChart";
@@ -33,8 +37,32 @@ export function ResultsPanel() {
   const [selectedStatus, setSelectedStatus] = useState("All Status");
   const [currentPage, setCurrentPage] = useState(1);
 
-  const [resultsList] = useState<ResultRecord[]>(initialStudentResults);
-  const [appearedList] = useState<AppearedStudentRecord[]>(initialAppearedStudentsList);
+  const [resultsList, setResultsList] = useState<ResultRecord[]>(initialStudentResults);
+  const [appearedList, setAppearedList] = useState<AppearedStudentRecord[]>(initialAppearedStudentsList);
+  const [summary, setSummary] = useState<SchoolAdminResultsResponse["summary"]>({
+    appearedCount: 0,
+    qualifiedCount: 0,
+    qualifiedPercentage: "0% Qualified",
+    avgScore: "0%",
+    meritStudentName: "-",
+    meritStudentScore: "No data",
+  });
+
+  useEffect(() => {
+    const controller = new AbortController();
+    getSchoolAdminResults(controller.signal)
+      .then((data) => {
+        setResultsList(data.results ?? []);
+        setAppearedList(data.appearedStudents ?? []);
+        if (data.summary) {
+          setSummary(data.summary);
+        }
+      })
+      .catch(() => {
+        // Keep empty state on failure
+      });
+    return () => controller.abort();
+  }, []);
 
   const filteredResults = resultsList.filter((item) => {
     const matchesSearch =
@@ -126,12 +154,12 @@ export function ResultsPanel() {
       <ResultStatsCards
         activeCard={activeCard}
         setActiveCard={setActiveCard}
-        appearedStudentsCount={appearedList.length}
-        qualifiedStudentsCount={resultsList.filter((r) => r.resultStatus === "Pass").length}
-        qualifiedPercentage="0% Qualified"
-        avgStudentsScore="0%"
-        meritStudentName="-"
-        meritStudentScore="No data"
+        appearedStudentsCount={summary.appearedCount || appearedList.length}
+        qualifiedStudentsCount={summary.qualifiedCount || resultsList.filter((r) => r.resultStatus === "Pass").length}
+        qualifiedPercentage={summary.qualifiedPercentage}
+        avgStudentsScore={summary.avgScore}
+        meritStudentName={summary.meritStudentName}
+        meritStudentScore={summary.meritStudentScore}
       />
       {renderTopChartsRow()}
       <ResultsFilterBar

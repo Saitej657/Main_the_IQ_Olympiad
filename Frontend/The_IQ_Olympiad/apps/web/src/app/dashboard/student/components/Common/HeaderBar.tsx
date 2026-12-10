@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { ArrowLeft } from "lucide-react";
 import type { StudentProfile } from "../../types";
 import { BellIcon, UserIcon, SettingsIcon, LogoutIcon } from "./icons";
 import { clearAccessToken } from "@/lib/auth/token-storage";
@@ -25,6 +27,7 @@ interface NotificationItem {
 const INITIAL_NOTIFICATIONS: NotificationItem[] = [];
 
 export function HeaderBar({ student, onSelectTab }: HeaderBarProps) {
+  const router = useRouter();
   const [isOpen, setIsOpen] = useState(false);
   const [isProfileOpen, setIsProfileOpen] = useState(false);
   const [isLogoutModalOpen, setIsLogoutModalOpen] = useState(false);
@@ -125,18 +128,48 @@ export function HeaderBar({ student, onSelectTab }: HeaderBarProps) {
     }
   };
 
+  const handleBack = () => {
+    if (typeof window !== "undefined") {
+      const currentTab = localStorage.getItem("student_active_tab");
+      if (currentTab && currentTab !== "dashboard" && onSelectTab) {
+        onSelectTab("dashboard");
+        return;
+      }
+      if (window.history.length > 1) {
+        router.back();
+        return;
+      }
+    }
+    if (onSelectTab) {
+      onSelectTab("dashboard");
+    } else {
+      router.push("/dashboard/student");
+    }
+  };
+
   return (
     <header className="relative z-50 flex items-center justify-between gap-2 sm:gap-3 py-2.5 sm:py-3 px-3 sm:px-4 md:px-6 bg-[#F8FAFC] shrink-0 w-full max-w-full min-w-0 overflow-visible box-border">
-      {/* Welcome Title */}
-      <div className="min-w-0 flex-1 overflow-hidden">
-        <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500">Welcome back,</span>
-        <h1 className="text-sm sm:text-lg font-black text-slate-900 flex items-center gap-1 tracking-tight leading-tight min-w-0">
-          <span className="truncate">{studentName}</span>
-          <span className="animate-bounce inline-block text-sm shrink-0">👋</span>
-        </h1>
-        <p className="text-[10px] sm:text-[11px] font-semibold text-slate-400 mt-0.5 truncate">
-          {student.grade} • {student.school}
-        </p>
+      {/* Left: Back Button + Welcome Title */}
+      <div className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1 overflow-hidden">
+        <button
+          type="button"
+          onClick={handleBack}
+          title="Go Back"
+          aria-label="Go Back"
+          className="p-2 rounded-full bg-white border border-slate-200 text-slate-600 hover:text-violet-700 hover:border-violet-200 hover:bg-violet-50 active:scale-95 transition-all cursor-pointer shadow-xs shrink-0"
+        >
+          <ArrowLeft className="w-4 h-4 sm:w-5 sm:h-5" />
+        </button>
+        <div className="min-w-0 flex-1 overflow-hidden">
+          <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500">Welcome back,</span>
+          <h1 className="text-sm sm:text-lg font-black text-slate-900 flex items-center gap-1 tracking-tight leading-tight min-w-0">
+            <span className="truncate">{studentName}</span>
+            <span className="animate-bounce inline-block text-sm shrink-0">👋</span>
+          </h1>
+          <p className="text-[10px] sm:text-[11px] font-semibold text-slate-400 mt-0.5 truncate">
+            {student.grade} • {student.school}
+          </p>
+        </div>
       </div>
 
       {/* Right Controls */}

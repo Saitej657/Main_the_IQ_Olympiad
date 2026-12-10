@@ -149,14 +149,6 @@ export function UpcomingExamBanner({ exam, onViewDetails, onWriteExam }: Upcomin
                 <PenIcon className="w-3.5 h-3.5" />
                 <span>Write Exam</span>
               </button>
-              <button
-                type="button"
-                disabled
-                className="w-full bg-white text-slate-300 font-extrabold text-xs sm:text-sm py-2 px-3.5 rounded-xl border border-slate-200 flex items-center justify-center gap-1.5 cursor-not-allowed"
-              >
-                <EyeIcon className="w-3.5 h-3.5" />
-                <span>View Details</span>
-              </button>
             </div>
           </div>
         </div>
@@ -276,14 +268,6 @@ export function UpcomingExamBanner({ exam, onViewDetails, onWriteExam }: Upcomin
             >
               <PenIcon className="w-3.5 h-3.5 text-white" />
               <span>Write Exam</span>
-            </button>
-            <button
-              type="button"
-              onClick={onViewDetails}
-              className="w-full bg-white hover:bg-indigo-50/60 text-[#4F46E5] font-extrabold text-xs sm:text-sm py-2 px-3.5 rounded-xl border border-[#4F46E5] shadow-2xs flex items-center justify-center gap-1.5 transition-all cursor-pointer"
-            >
-              <EyeIcon className="w-3.5 h-3.5 text-[#4F46E5]" />
-              <span>View Details</span>
             </button>
           </div>
         </div>

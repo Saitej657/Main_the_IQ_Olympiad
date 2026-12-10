@@ -38,6 +38,11 @@ export class SchoolAdminController {
     return this.schoolAdminService.listStudents(user);
   }
 
+  @Get('results')
+  getResults(@CurrentUser() user: AuthUser) {
+    return this.schoolAdminService.getResults(user);
+  }
+
   @Post('students')
   createStudent(
     @CurrentUser() user: AuthUser,

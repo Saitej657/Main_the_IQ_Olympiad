@@ -255,12 +255,6 @@ export class StudentsService implements OnModuleInit {
       throw new NotFoundException('Student profile not found');
     }
 
-    if (this.computeProfileCompletion(profile).isComplete) {
-      throw new ForbiddenException(
-        'Profile details cannot be changed once completed',
-      );
-    }
-
     if (dto.schoolCode) {
       const school = await this.schoolModel
         .findOne({ code: dto.schoolCode.trim().toUpperCase() })

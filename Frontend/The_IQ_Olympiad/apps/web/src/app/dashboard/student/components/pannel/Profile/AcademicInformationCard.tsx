@@ -1,17 +1,25 @@
 "use client";
 
 import React from "react";
+import { getAcademicYearOptions } from "@/lib/academicYear";
 import type { StudentProfileData } from "./types";
 
 interface AcademicInformationCardProps {
   profile: StudentProfileData;
+  isEditing?: boolean;
   onChange?: (field: keyof StudentProfileData, value: string) => void;
   onSave?: (fieldLabel: string) => void;
 }
 
 export function AcademicInformationCard({
   profile,
+  isEditing = false,
+  onChange,
 }: AcademicInformationCardProps) {
+  const inputClass = isEditing
+    ? "w-full px-2.5 py-1.5 rounded-lg border border-violet-300 bg-white text-slate-900 font-bold text-xs outline-none focus:ring-2 focus:ring-violet-500/20"
+    : "w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default";
+
   return (
     <div className="bg-white rounded-2xl p-3.5 sm:p-4 border border-slate-200/80 shadow-2xs flex flex-col justify-between h-full">
       <div>
@@ -33,7 +41,7 @@ export function AcademicInformationCard({
           </div>
         </div>
 
-        {/* Form Fields Stack (Fixed / Non-editable) */}
+        {/* Form Fields Stack */}
         <div className="space-y-2">
           {/* 1. School Name */}
           <div>
@@ -42,9 +50,10 @@ export function AcademicInformationCard({
             </label>
             <input
               type="text"
-              value={profile.schoolName || "Not linked"}
-              readOnly
-              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default select-all"
+              value={isEditing ? profile.schoolName || "" : profile.schoolName || "Not linked"}
+              readOnly={!isEditing}
+              onChange={(e) => onChange?.("schoolName", e.target.value)}
+              className={inputClass}
               placeholder="School name"
             />
           </div>
@@ -54,12 +63,27 @@ export function AcademicInformationCard({
             <label className="text-[10px] font-bold text-slate-600 block mb-0.5">
               Academic Year
             </label>
-            <input
-              type="text"
-              value={profile.academicYear || "Not provided"}
-              readOnly
-              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default"
-            />
+            {isEditing ? (
+              <select
+                value={profile.academicYear || ""}
+                onChange={(e) => onChange?.("academicYear", e.target.value)}
+                className={`${inputClass} cursor-pointer`}
+              >
+                <option value="">Select academic year</option>
+                {getAcademicYearOptions(profile.academicYear).map((year) => (
+                  <option key={year} value={year}>
+                    {year}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <input
+                type="text"
+                value={profile.academicYear || "Not provided"}
+                readOnly
+                className={inputClass}
+              />
+            )}
           </div>
 
           {/* 3. Section */}
@@ -70,14 +94,18 @@ export function AcademicInformationCard({
             <input
               type="text"
               value={
-                profile.section
-                  ? profile.section.startsWith("Section")
-                    ? profile.section
-                    : `Section ${profile.section}`
-                  : "Not provided"
+                isEditing
+                  ? (profile.section || "").replace(/^Section\s+/i, "")
+                  : profile.section
+                    ? profile.section.startsWith("Section")
+                      ? profile.section
+                      : `Section ${profile.section}`
+                    : "Not provided"
               }
-              readOnly
-              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default"
+              readOnly={!isEditing}
+              onChange={(e) => onChange?.("section", e.target.value.toUpperCase())}
+              className={inputClass}
+              placeholder="e.g. A"
             />
           </div>
 
@@ -88,9 +116,11 @@ export function AcademicInformationCard({
             </label>
             <input
               type="text"
-              value={profile.rollNumber || "Not assigned"}
-              readOnly
-              className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50/70 text-slate-800 font-bold text-xs cursor-default"
+              value={isEditing ? profile.rollNumber || "" : profile.rollNumber || "Not assigned"}
+              readOnly={!isEditing}
+              onChange={(e) => onChange?.("rollNumber", e.target.value)}
+              className={inputClass}
+              placeholder="Enter roll number"
             />
           </div>
 

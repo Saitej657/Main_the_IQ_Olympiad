@@ -34,6 +34,7 @@ export function StudentTable({
               <th className="py-4.5 px-4">SECTION</th>
               <th className="py-4.5 px-4">PHONE</th>
               <th className="py-4.5 px-4">EMAIL</th>
+              <th className="py-4.5 px-4">SCORE</th>
               <th className="py-4.5 px-4">STATUS</th>
               <th className="py-4.5 px-6 text-right">ACTION</th>
             </tr>
@@ -57,6 +58,17 @@ export function StudentTable({
                 <td className="py-4.5 px-4 font-normal text-slate-600 text-sm sm:text-base">{student.section}</td>
                 <td className="py-4.5 px-4 font-normal text-slate-700 text-sm sm:text-base tabular-nums">{student.phone}</td>
                 <td className="py-4.5 px-4 font-normal text-slate-500 text-sm sm:text-base">{student.email}</td>
+                <td className="py-4.5 px-4">
+                  {student.score !== null && student.score !== undefined && student.totalMarks ? (
+                    <span className="inline-flex items-center px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-violet-100/80 text-violet-700 tabular-nums">
+                      {student.score} / {student.totalMarks}
+                    </span>
+                  ) : (
+                    <span className="text-xs sm:text-sm text-slate-400 font-medium">
+                      Not Attempted
+                    </span>
+                  )}
+                </td>
                 <td className="py-4.5 px-4">
                   <span className="inline-flex items-center px-3.5 py-1 rounded-full text-xs sm:text-sm font-medium bg-emerald-100/80 text-emerald-700">
                     {student.status}

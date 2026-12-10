@@ -43,6 +43,10 @@ export function StudentsPanel() {
           initials: String(row.initials ?? "ST"),
           avatarUrl: "",
           isRegistered: Boolean(row.isRegistered ?? true),
+          score: typeof row.score === "number" ? row.score : null,
+          totalMarks: typeof row.totalMarks === "number" ? row.totalMarks : null,
+          percentage: typeof row.percentage === "number" ? row.percentage : null,
+          scoreDisplay: String(row.scoreDisplay ?? "Not Attempted"),
         }));
         setTotalStudentsList(mapped);
         setRegisteredStudentsList(mapped.filter((s) => s.isRegistered));

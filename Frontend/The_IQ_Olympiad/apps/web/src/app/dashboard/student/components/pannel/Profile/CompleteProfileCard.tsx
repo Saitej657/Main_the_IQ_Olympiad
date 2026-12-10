@@ -74,6 +74,7 @@ export function CompleteProfileCard() {
   const [error, setError] = useState<string | null>(null);
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
   const [isSaving, setIsSaving] = useState(false);
+  const [isEditing, setIsEditing] = useState(false);
   const [schoolHint, setSchoolHint] = useState<string | null>(null);
   const [schoolSearch, setSchoolSearch] = useState("");
   const [schoolResults, setSchoolResults] = useState<SchoolByCodeResponse[]>([]);
@@ -240,6 +241,7 @@ export function CompleteProfileCard() {
           : {}),
       });
       setSuccessMessage("Profile saved successfully.");
+      setIsEditing(false);
       refetch();
     } catch (err) {
       setError(
@@ -254,9 +256,33 @@ export function CompleteProfileCard() {
     }
   };
 
-  if (isComplete) {
-    return null;
-  }
+  const handleCancelEdit = () => {
+    setError(null);
+    setSuccessMessage(null);
+    setShowSchoolResults(false);
+    if (data) {
+      setForm({
+        schoolCode: data.school?.code ?? "",
+        dateOfBirth: formatDateOfBirth(data.profile?.dateOfBirth),
+        academicClass: data.profile?.academicClass ?? "",
+        section: data.profile?.section ?? "",
+        rollNumber: data.profile?.rollNumber ?? "",
+        aadharNumber: "",
+        academicYear: data.profile?.academicYear ?? "",
+        guardianName: data.profile?.guardian?.name ?? "",
+        guardianPhone: data.profile?.guardian?.phone ?? "",
+        guardianEmail: data.profile?.guardian?.email ?? "",
+        guardianRelation: data.profile?.guardian?.relation ?? "",
+      });
+      setSchoolSearch(data.school?.name ?? "");
+      setSchoolHint(
+        data.school?.name
+          ? `Selected: ${data.school.name} (${data.school.code})`
+          : null
+      );
+    }
+    setIsEditing(false);
+  };
 
   const percentage = completion?.percentage ?? 0;
 
@@ -268,15 +294,30 @@ export function CompleteProfileCard() {
       <div className="flex items-start justify-between gap-3 mb-3">
         <div>
           <h3 className="text-xs sm:text-sm font-black text-slate-900 tracking-tight leading-none">
-            Complete your profile
+            {isComplete ? "Profile details" : "Complete your profile"}
           </h3>
           <p className="text-[10px] font-medium text-slate-400 mt-1">
             School, academic, and guardian details are saved to your student profile.
           </p>
         </div>
-        <span className="shrink-0 rounded-full px-2.5 py-1 text-[10px] font-black bg-violet-50 text-violet-700">
-          {percentage}% complete
-        </span>
+        <div className="flex items-center gap-2 shrink-0">
+          <span className="rounded-full px-2.5 py-1 text-[10px] font-black bg-violet-50 text-violet-700">
+            {percentage}% complete
+          </span>
+          {!isEditing ? (
+            <button
+              type="button"
+              onClick={() => {
+                setError(null);
+                setSuccessMessage(null);
+                setIsEditing(true);
+              }}
+              className="rounded-lg border border-violet-200 bg-violet-50 px-3 py-1 text-[10px] font-extrabold text-violet-700 hover:bg-violet-100 cursor-pointer transition"
+            >
+              Edit Profile
+            </button>
+          ) : null}
+        </div>
       </div>
 
       <div className="h-1.5 w-full rounded-full bg-slate-100 mb-4">
@@ -299,6 +340,7 @@ export function CompleteProfileCard() {
       ) : null}
 
       <form onSubmit={(event) => void handleSubmit(event)} className="space-y-3">
+        <fieldset disabled={!isEditing} className="space-y-3 disabled:opacity-80">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div ref={schoolSearchRef} className="relative">
             <label className="text-[10px] font-bold text-slate-600 block mb-0.5">
@@ -529,15 +571,27 @@ export function CompleteProfileCard() {
           </div>
         </div>
 
-        <div className="flex justify-end pt-1">
-          <button
-            type="submit"
-            disabled={isSaving}
-            className="rounded-xl bg-violet-600 px-4 py-2 text-[11px] font-extrabold text-white hover:bg-violet-700 disabled:opacity-60 cursor-pointer"
-          >
-            {isSaving ? "Saving…" : "Save profile"}
-          </button>
-        </div>
+        </fieldset>
+
+        {isEditing ? (
+          <div className="flex justify-end gap-2 pt-1">
+            <button
+              type="button"
+              onClick={handleCancelEdit}
+              disabled={isSaving}
+              className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-[11px] font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-60 cursor-pointer"
+            >
+              Cancel
+            </button>
+            <button
+              type="submit"
+              disabled={isSaving}
+              className="rounded-xl bg-violet-600 px-4 py-2 text-[11px] font-extrabold text-white hover:bg-violet-700 disabled:opacity-60 cursor-pointer"
+            >
+              {isSaving ? "Saving…" : "Save profile"}
+            </button>
+          </div>
+        ) : null}
       </form>
     </div>
   );

@@ -18,7 +18,15 @@ export const STUDENT_PROFILE: StudentProfile = {
 };
 
 /** No upcoming exam until API provides one. */
-export const UPCOMING_EXAM: UpcomingExam | null = null;
+export const UPCOMING_EXAM: UpcomingExam | null = {
+  id: "68d123abc",
+  title: "Cognitive Abilities Olympiad",
+  date: "Live Now",
+  time: "50 Mins • 100 Marks",
+  durationMinutes: 50,
+  totalQuestions: 50,
+  startTimeIso: new Date(Date.now() - 60_000).toISOString(),
+};
 
 export const DASHBOARD_STATS: StatItem[] = [
   {

@@ -12,6 +12,10 @@ export interface StudentRecord {
   initials: string;
   avatarUrl: string;
   isRegistered: boolean;
+  score?: number | null;
+  totalMarks?: number | null;
+  percentage?: number | null;
+  scoreDisplay?: string;
 }
 
 export type ActiveCardType = "total" | "registered";

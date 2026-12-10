@@ -176,6 +176,13 @@ export function ExamLiveWorkspace({
   const [fullscreenWarning, setFullscreenWarning] = useState(false);
   const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
 
+  // Tab-switch enforcement: 2 warnings allowed, 3rd switch terminates the exam
+  const MAX_TAB_SWITCH_WARNINGS = 2;
+  const [tabSwitchCount, setTabSwitchCount] = useState(0);
+  const [showTabSwitchWarning, setShowTabSwitchWarning] = useState(false);
+  const tabSwitchCountRef = useRef(0);
+  const lastTabSwitchAtRef = useRef(0);
+
   // Strict Proctoring Termination state
   const [isTerminated, setIsTerminated] = useState(false);
   const [terminationEvent, setTerminationEvent] = useState<TerminationEvent | null>(null);
@@ -185,15 +192,28 @@ export function ExamLiveWorkspace({
     try {
       if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
         await document.documentElement.requestFullscreen();
+      }
+      if (document.fullscreenElement) {
         setFullscreenWarning(false);
+      } else {
+        setFullscreenWarning(true);
       }
     } catch {
-      // ignore
+      // Browser blocked automatic fullscreen (requires user gesture) — block UI until user clicks
+      if (!document.fullscreenElement) {
+        setFullscreenWarning(true);
+      }
     }
   }, []);
 
   useEffect(() => {
-    ensureFullscreen();
+    if (isSubmitted || isTerminated) return;
+
+    // Browsers require a user gesture to enter fullscreen; if not already in fullscreen,
+    // show the blocking "Full Screen Required" overlay so the student enters via click.
+    if (!document.fullscreenElement) {
+      setFullscreenWarning(true);
+    }
 
     const handleFullscreenChange = () => {
       if (!document.fullscreenElement && !isSubmitted && !isTerminated) {
@@ -208,7 +228,60 @@ export function ExamLiveWorkspace({
     return () => {
       document.removeEventListener("fullscreenchange", handleFullscreenChange);
     };
-  }, [ensureFullscreen, isSubmitted, isTerminated]);
+  }, [isSubmitted, isTerminated]);
+
+  // Detect tab switch / window focus loss: 2 warnings, 3rd time terminates the exam
+  useEffect(() => {
+    if (isSubmitted || isTerminated) return;
+
+    const recordTabSwitchViolation = () => {
+      if (isSubmitted || isTerminated) return;
+      const now = Date.now();
+      // Deduplicate simultaneous visibilitychange + blur events from a single switch
+      if (now - lastTabSwitchAtRef.current < 1000) return;
+      lastTabSwitchAtRef.current = now;
+
+      const nextCount = tabSwitchCountRef.current + 1;
+      tabSwitchCountRef.current = nextCount;
+      setTabSwitchCount(nextCount);
+
+      if (nextCount > MAX_TAB_SWITCH_WARNINGS) {
+        setShowTabSwitchWarning(false);
+        setFullscreenWarning(false);
+        setIsTerminated(true);
+        setTerminationEvent({
+          reasonType: "TAB_SWITCHING",
+          reasonMessage:
+            "Exam terminated: You switched out of the exam tab 3 times.",
+          timestamp: now,
+          totalViolations: nextCount,
+          totalSeriousViolations: nextCount,
+          evidenceSnapshots: [],
+          incidentHistory: [],
+        });
+      } else {
+        setShowTabSwitchWarning(true);
+      }
+    };
+
+    const handleVisibilityChange = () => {
+      if (document.hidden) {
+        recordTabSwitchViolation();
+      }
+    };
+
+    const handleWindowBlur = () => {
+      recordTabSwitchViolation();
+    };
+
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+    window.addEventListener("blur", handleWindowBlur);
+
+    return () => {
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+      window.removeEventListener("blur", handleWindowBlur);
+    };
+  }, [isSubmitted, isTerminated]);
 
   // Handle termination from AI proctor
   // CAMERA-OFF BRANCH: kept for restore with InExamProctorWidget (currently unused).
@@ -553,8 +626,20 @@ export function ExamLiveWorkspace({
       const reviews = result.questionReviews ?? [];
 
       return (
-        <div className="min-h-screen bg-[#F8FAFC] text-slate-900 p-4 sm:p-6 font-sans antialiased">
-          <div className="mx-auto max-w-3xl space-y-5">
+        <div className="min-h-screen bg-[#F8FAFC] text-slate-900 font-sans antialiased">
+          <div className="sticky top-0 z-30 bg-[#F8FAFC]/90 backdrop-blur-md border-b border-slate-200/80 px-4 sm:px-6 py-3">
+            <div className="mx-auto max-w-3xl flex justify-end">
+              <button
+                type="button"
+                onClick={handleExitToDashboard}
+                className="py-2.5 px-5 rounded-xl bg-gradient-to-r from-violet-600 via-indigo-600 to-purple-600 text-white font-extrabold text-sm shadow-lg shadow-violet-600/25 hover:scale-[1.01] active:scale-[0.99] transition cursor-pointer"
+              >
+                ← Return to Dashboard
+              </button>
+            </div>
+          </div>
+
+          <div className="mx-auto max-w-3xl space-y-5 p-4 sm:p-6">
             <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 text-center space-y-5 shadow-xl">
               <div className="size-16 rounded-full bg-emerald-100 text-emerald-600 border border-emerald-200 flex items-center justify-center mx-auto text-2xl font-black shadow-sm">
                 ✓
@@ -658,14 +743,6 @@ export function ExamLiveWorkspace({
                 </div>
               </div>
             )}
-
-            <button
-              type="button"
-              onClick={handleExitToDashboard}
-              className="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-violet-600 via-indigo-600 to-purple-600 text-white font-extrabold text-base shadow-xl shadow-violet-600/25 hover:scale-[1.01] active:scale-[0.99] transition cursor-pointer"
-            >
-              Return to Dashboard
-            </button>
           </div>
         </div>
       );
@@ -731,6 +808,15 @@ export function ExamLiveWorkspace({
               </span>
             </div>
 
+            {tabSwitchCount > 0 && !isTerminated && (
+              <div className="hidden sm:flex items-center gap-1 px-2 py-1 rounded-lg bg-amber-50 border border-amber-300 text-amber-800 text-[10px] font-black">
+                <span>Warnings:</span>
+                <span className="tabular-nums">
+                  {Math.min(tabSwitchCount, MAX_TAB_SWITCH_WARNINGS)}/{MAX_TAB_SWITCH_WARNINGS}
+                </span>
+              </div>
+            )}
+
             {/* CAMERA-OFF BRANCH: in-exam camera/audio proctoring disabled so PCs
                 without webcam/mic are not terminated mid-exam. Uncomment to restore.
             <InExamProctorWidget
@@ -753,22 +839,77 @@ export function ExamLiveWorkspace({
         </div>
       </header>
 
-      {fullscreenWarning && !isTerminated && (
-        <div className="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-4">
+      {showTabSwitchWarning && !isTerminated && (
+        <div className="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4">
+          <div className="bg-white border-2 border-amber-500 rounded-2xl p-5 sm:p-6 max-w-sm w-full text-center space-y-3 shadow-2xl">
+            <div className="size-12 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mx-auto">
+              ⚠️
+            </div>
+            <p className="text-[11px] font-black uppercase tracking-wider text-amber-700">
+              {tabSwitchCount === 1
+                ? "Warning 1 of 2"
+                : "Final Warning (2 of 2)"}
+            </p>
+            <h3 className="text-base font-black text-slate-900">
+              Tab Switching Detected
+            </h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              {tabSwitchCount === 1
+                ? "Switching tabs or leaving the exam window is strictly prohibited. You have 1 warning remaining before your exam is automatically terminated."
+                : "This is your final warning. Switching out of the exam tab one more time will immediately terminate your exam."}
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                setShowTabSwitchWarning(false);
+                void ensureFullscreen();
+              }}
+              className="w-full py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-sm cursor-pointer transition"
+            >
+              I Understand, Return to Exam
+            </button>
+          </div>
+        </div>
+      )}
+
+      {fullscreenWarning && !isTerminated && !showTabSwitchWarning && (
+        <div className="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4">
           <div className="bg-white border-2 border-rose-500 rounded-2xl p-5 sm:p-6 max-w-sm w-full text-center space-y-3 shadow-2xl">
             <div className="size-12 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-2xl mx-auto">
               ⚠️
             </div>
             <h3 className="text-base font-black text-slate-900">Full Screen Required</h3>
             <p className="text-xs text-slate-600 leading-relaxed">
-              This exam must be completed in full screen mode.
+              This exam can only be taken in full screen mode. Click below to enter full screen and continue.
             </p>
             <button
               type="button"
               onClick={ensureFullscreen}
-              className="w-full py-2.5 rounded-xl bg-violet-600 text-white font-bold text-sm cursor-pointer"
+              className="w-full py-2.5 rounded-xl bg-violet-600 hover:bg-violet-700 text-white font-bold text-sm cursor-pointer transition"
             >
-              Resume Full Screen Exam
+              Enter Full Screen Exam
+            </button>
+          </div>
+        </div>
+      )}
+
+      {isTerminated && (
+        <div className="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4">
+          <div className="bg-white border-2 border-rose-600 rounded-2xl p-6 sm:p-7 max-w-md w-full text-center space-y-4 shadow-2xl">
+            <div className="size-14 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-3xl mx-auto">
+              ⛔
+            </div>
+            <h3 className="text-lg font-black text-slate-900">Exam Terminated</h3>
+            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              {terminationEvent?.reasonMessage ??
+                "Your exam has been terminated due to repeated tab switching violations."}
+            </p>
+            <button
+              type="button"
+              onClick={handleExitToDashboard}
+              className="w-full py-3 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-sm cursor-pointer transition"
+            >
+              Return to Dashboard
             </button>
           </div>
         </div>

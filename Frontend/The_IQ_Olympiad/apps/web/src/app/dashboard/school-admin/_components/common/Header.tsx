@@ -1,12 +1,10 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { ArrowLeft, Bell, Mail, ChevronDown, Menu, User, Plus } from "lucide-react";
+import { ArrowLeft, ChevronDown, Menu } from "lucide-react";
 import { getAcademicYearOptions, getCurrentAcademicYear } from "@/lib/academicYear";
 import { SchoolProfile } from "../../_types/dashboard";
-import { NotificationDropdown } from "./NotificationDropdown";
-import { MailDropdown } from "./MailDropdown";
 
 interface HeaderProps {
   profile: SchoolProfile;
@@ -18,25 +16,6 @@ export function Header({ profile, onToggleSidebar, onBack }: HeaderProps) {
   const pathname = usePathname();
   const router = useRouter();
   const [selectedYear, setSelectedYear] = useState(getCurrentAcademicYear());
-  const [showNotifications, setShowNotifications] = useState(false);
-  const [unreadCount, setUnreadCount] = useState(0);
-  const [showMail, setShowMail] = useState(false);
-  const [mailUnreadCount, setMailUnreadCount] = useState(0);
-  const notifRef = useRef<HTMLDivElement>(null);
-  const mailRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const handleClickOutside = (event: MouseEvent) => {
-      if (notifRef.current && !notifRef.current.contains(event.target as Node)) {
-        setShowNotifications(false);
-      }
-      if (mailRef.current && !mailRef.current.contains(event.target as Node)) {
-        setShowMail(false);
-      }
-    };
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
 
   const handleBack = () => {
     if (onBack) {
@@ -146,73 +125,11 @@ export function Header({ profile, onToggleSidebar, onBack }: HeaderProps) {
           <ChevronDown className="w-4 h-4 text-slate-500 absolute right-1 top-1/2 -translate-y-1/2 pointer-events-none" />
         </div>
 
-        {/* Notification Bell Button & Popover Dropdown */}
-        <div className="relative" ref={notifRef}>
-          <button
-            onClick={() => setShowNotifications(!showNotifications)}
-            className="relative p-2 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-full transition-colors border border-slate-200 cursor-pointer"
-            aria-label="View Notifications"
-          >
-            <Bell className="w-5 h-5" />
-            {unreadCount > 0 && (
-              <span className="absolute -top-1 -right-1 w-4 h-4 bg-red-500 text-white text-[10px] font-extrabold rounded-full flex items-center justify-center border-2 border-white tabular-nums">
-                {unreadCount}
-              </span>
-            )}
-          </button>
-
-          {showNotifications && (
-            <NotificationDropdown
-              onClose={() => setShowNotifications(false)}
-              unreadCount={unreadCount}
-              setUnreadCount={setUnreadCount}
-            />
-          )}
-        </div>
-
-        {/* Mail Icon Button & Dropdown */}
-        <div className="relative" ref={mailRef}>
-          <button
-            onClick={() => setShowMail(!showMail)}
-            className="relative p-2 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-full transition-colors border border-slate-200 cursor-pointer"
-            aria-label="View Mail Inbox"
-          >
-            <Mail className="w-5 h-5" />
-            {mailUnreadCount > 0 && (
-              <span className="absolute -top-1 -right-1 w-4 h-4 bg-red-500 text-white text-[10px] font-extrabold rounded-full flex items-center justify-center border-2 border-white tabular-nums">
-                {mailUnreadCount}
-              </span>
-            )}
-          </button>
-
-          {showMail && (
-            <MailDropdown
-              onClose={() => setShowMail(false)}
-              unreadCount={mailUnreadCount}
-              setUnreadCount={setMailUnreadCount}
-            />
-          )}
-        </div>
-
-        {/* Profile */}
-        <div className="flex items-center space-x-2 pl-2">
-          <div className="relative w-9 h-9 rounded-full bg-[#6B46C1] text-white flex items-center justify-center font-bold text-caption shadow-sm">
-            <User className="w-5 h-5" />
-            <span className="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-purple-700 text-white rounded-full flex items-center justify-center border border-white">
-              <Plus className="w-2.5 h-2.5 stroke-[3]" />
-            </span>
-          </div>
-          <div className="hidden sm:block text-left">
-            <div className="flex items-center space-x-1">
-              <p className="text-menu font-bold text-slate-900 leading-tight">
-                {profile.adminName}
-              </p>
-              <ChevronDown className="w-3.5 h-3.5 text-slate-400" />
-            </div>
-            <p className="text-[10px] text-slate-400 font-extrabold uppercase tracking-wider">
-              SCHOOL_ADMIN
-            </p>
-          </div>
+        {/* Role Indicator */}
+        <div className="px-3 py-1.5 rounded-full bg-purple-50 border border-purple-200/80">
+          <span className="text-xs font-extrabold text-purple-700 uppercase tracking-wider">
+            School Admin
+          </span>
         </div>
       </div>
     </header>

@@ -1,4 +1,4 @@
-import { ValidationPipe } from '@nestjs/common';
+import { Logger, ValidationPipe } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import type { NestExpressApplication } from '@nestjs/platform-express';
 import compression from 'compression';
@@ -33,6 +33,21 @@ async function bootstrap() {
 
   app.setGlobalPrefix('api');
   const isProduction = process.env.NODE_ENV === 'production';
+
+  if (!isProduction) {
+    const httpLogger = new Logger('HTTP');
+    app.use((req: Request, res: Response, next: NextFunction) => {
+      const start = Date.now();
+      res.on('finish', () => {
+        const ms = Date.now() - start;
+        httpLogger.log(
+          `${req.method} ${req.originalUrl} ${res.statusCode} ${ms}ms (${req.ip})`,
+        );
+      });
+      next();
+    });
+  }
+
   app.enableCors({
     origin: isProduction
       ? process.env.CORS_ORIGIN?.split(',').map((value) => value.trim()) ??
