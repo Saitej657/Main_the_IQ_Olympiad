@@ -4,7 +4,6 @@ import {
   CurrentUser,
   type AuthUser,
 } from '../common/decorators/current-user.decorator.js';
-import { RequiresParentalConsent } from '../consents/requires-parental-consent.guard.js';
 import { Roles } from '../common/decorators/roles.decorator.js';
 import { UserRole } from '../common/enums/user-role.enum.js';
 import {
@@ -20,7 +19,6 @@ export class MockTestAttemptsController {
   ) {}
 
   @Roles(UserRole.STUDENT)
-  @RequiresParentalConsent()
   @Post('mock-tests/:mockTestId/attempts')
   create(
     @CurrentUser() user: AuthUser,
@@ -45,7 +43,6 @@ export class MockTestAttemptsController {
   }
 
   @Roles(UserRole.STUDENT)
-  @RequiresParentalConsent()
   @Patch('mock-test-attempts/:id/start')
   start(@CurrentUser() user: AuthUser, @Param('id') id: string) {
     return this.mockTestAttemptsService.start(user, id);

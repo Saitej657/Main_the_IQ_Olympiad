@@ -2,12 +2,13 @@
 
 import React, { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
-import { ActiveCardType, ExamRegistrationRecord } from "./types";
+import { ActiveCardType, ExamRegistrationRecord, ClosedExamRecord } from "./types";
 import { initialExamRegistrations, initialClosedExamsList } from "./mockData";
 import { ExamRegistrationStats } from "./ExamRegistrationStats";
 import { ExamRegistrationFilters } from "./ExamRegistrationFilters";
 import { ExamRegistrationTable } from "./ExamRegistrationTable";
 import { ClosedExamsTable } from "./ClosedExamsTable";
+import { listSchoolAdminRegistrations } from "@/lib/api/services/school-admin.service";
 
 function ExamRegistrationContent() {
   const searchParams = useSearchParams();
@@ -30,8 +31,53 @@ function ExamRegistrationContent() {
   const [currentPage, setCurrentPage] = useState(1);
   const [itemsPerPage, setItemsPerPage] = useState(10);
 
-  const [registrationsList] = useState<ExamRegistrationRecord[]>(initialExamRegistrations);
-  const [closedExamsList] = useState(initialClosedExamsList);
+  const [registrationsList, setRegistrationsList] = useState<ExamRegistrationRecord[]>(
+    initialExamRegistrations
+  );
+  const [closedExamsList, setClosedExamsList] = useState<ClosedExamRecord[]>(
+    initialClosedExamsList
+  );
+
+  useEffect(() => {
+    const controller = new AbortController();
+    listSchoolAdminRegistrations(controller.signal)
+      .then((data) => {
+        setRegistrationsList(
+          data.registrations.map((r) => ({
+            id: String(r.id ?? ""),
+            studentId: String(r.studentId ?? ""),
+            studentName: String(r.studentName ?? ""),
+            className: String(r.className ?? ""),
+            examName: String(r.examName ?? ""),
+            schedule: String(r.schedule ?? ""),
+            registrationDate: String(r.registrationDate ?? ""),
+            status: (r.status as ExamRegistrationRecord["status"]) || "Registered",
+            avatarBg: String(r.avatarBg ?? "bg-blue-100 text-blue-700"),
+          }))
+        );
+        setClosedExamsList(
+          data.closedExams.map((e) => ({
+            id: String(e.id ?? ""),
+            badgeText: String(e.badgeText ?? "EX"),
+            badgeBg: String(e.badgeBg ?? "bg-[#6B46C1] text-white"),
+            examName: String(e.examName ?? ""),
+            subtitle: String(e.subtitle ?? ""),
+            code: String(e.code ?? ""),
+            classes: String(e.classes ?? ""),
+            category: String(e.category ?? ""),
+            categoryBg: String(e.categoryBg ?? "bg-purple-100/80 text-purple-700"),
+            registrationPeriod: String(e.registrationPeriod ?? ""),
+            closedOn: String(e.closedOn ?? ""),
+            totalRegistrations: Number(e.totalRegistrations ?? 0),
+            status: "Closed",
+          }))
+        );
+      })
+      .catch(() => {
+        // Keep empty state on failure
+      });
+    return () => controller.abort();
+  }, []);
 
   const filteredRegistrations = registrationsList.filter((item) => {
     const matchesSearch =
@@ -100,9 +146,9 @@ function ExamRegistrationContent() {
       <ExamRegistrationStats
         activeCard={activeCard}
         setActiveCard={setActiveCard}
-        totalRegistrationsCount={1621}
-        pendingCount={221}
-        closedCount={12}
+        totalRegistrationsCount={registrationsList.length}
+        pendingCount={registrationsList.filter((r) => r.status === "Pending").length}
+        closedCount={closedExamsList.length}
       />
 
       {/* Filter and Search Bar with Working Export */}
@@ -132,7 +178,7 @@ function ExamRegistrationContent() {
           registrations={filteredRegistrations}
           currentPage={currentPage}
           setCurrentPage={setCurrentPage}
-          totalRecordsCount={1621}
+          totalRecordsCount={filteredRegistrations.length}
           activeCard={activeCard}
         />
       )}

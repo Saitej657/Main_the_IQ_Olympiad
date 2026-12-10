@@ -12,48 +12,7 @@ export interface ParticipationByOlympiadRecord {
   participationRate: string;
 }
 
-export const participationRateByOlympiadData: ParticipationByOlympiadRecord[] = [
-  {
-    id: 1,
-    olympiadName: "IMO - Mathematics",
-    classNum: "Class 8",
-    registeredStudents: "2,456",
-    appearedStudents: "1,872",
-    participationRate: "76.41%",
-  },
-  {
-    id: 2,
-    olympiadName: "NSO - Science",
-    classNum: "Class 9",
-    registeredStudents: "7,210",
-    appearedStudents: "5,983",
-    participationRate: "82.95%",
-  },
-  {
-    id: 3,
-    olympiadName: "IEO - English",
-    classNum: "Class 6",
-    registeredStudents: "6,347",
-    appearedStudents: "5,126",
-    participationRate: "80.79%",
-  },
-  {
-    id: 4,
-    olympiadName: "Mock Test - 1",
-    classNum: "Class 10",
-    registeredStudents: "5,842",
-    appearedStudents: "4,707",
-    participationRate: "80.62%",
-  },
-  {
-    id: 5,
-    olympiadName: "Olympiad Practice Test",
-    classNum: "Class 7",
-    registeredStudents: "4,256",
-    appearedStudents: "3,412",
-    participationRate: "80.23%",
-  },
-];
+export const participationRateByOlympiadData: ParticipationByOlympiadRecord[] = [];
 
 export default function ReportsParticipationRateByOlympiadTable() {
   const [currentPage, setCurrentPage] = useState(1);

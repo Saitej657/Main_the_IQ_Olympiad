@@ -10,6 +10,11 @@ import { CreateOlympiadModal } from "./olympiads/CreateOlympiadModal";
 import { OlympiadDetailsModal } from "./olympiads/OlympiadDetailsModal";
 import { initialOlympiadsData } from "./olympiads/mockData";
 import { OlympiadItem } from "./olympiads/types";
+import {
+  createSuperAdminOlympiad,
+  listSuperAdminOlympiads,
+  updateSuperAdminOlympiadStatus,
+} from "@/lib/api/services/super-admin.service";
 
 interface OlympiadsPanelProps {
   initialFilter?: string;
@@ -30,19 +35,35 @@ export default function OlympiadsPanel({ initialFilter = "all" }: OlympiadsPanel
     }
   }, [initialFilter]);
 
+  React.useEffect(() => {
+    let active = true;
+    listSuperAdminOlympiads()
+      .then((data) => {
+        if (active) setOlympiadsList(data);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
   const ITEMS_PER_PAGE = 8;
 
   // Toggle active/inactive status
-  const handleToggleStatus = (id: string) => {
-    setOlympiadsList((prev) =>
-      prev.map((item) => {
-        if (item.id === id) {
-          const nextStatus = item.status === "Active" ? "Upcoming" : "Active";
-          return { ...item, status: nextStatus };
-        }
-        return item;
-      })
-    );
+  const handleToggleStatus = async (id: string) => {
+    const current = olympiadsList.find((item) => item.id === id);
+    if (!current) return;
+    const nextStatus = current.status === "Active" ? "Upcoming" : "Active";
+    try {
+      await updateSuperAdminOlympiadStatus(id, nextStatus);
+      setOlympiadsList((prev) =>
+        prev.map((item) =>
+          item.id === id ? { ...item, status: nextStatus } : item
+        )
+      );
+    } catch (err) {
+      console.error("Failed to update olympiad status:", err);
+    }
   };
 
   // Filter list by status & search query
@@ -69,7 +90,7 @@ export default function OlympiadsPanel({ initialFilter = "all" }: OlympiadsPanel
   );
 
   // Save new or updated Olympiad
-  const handleSaveOlympiad = (
+  const handleSaveOlympiad = async (
     data: Omit<OlympiadItem, "id" | "registrations">
   ) => {
     if (editingOlympiad) {
@@ -79,12 +100,12 @@ export default function OlympiadsPanel({ initialFilter = "all" }: OlympiadsPanel
         )
       );
     } else {
-      const newItem: OlympiadItem = {
-        ...data,
-        id: Date.now().toString(),
-        registrations: 0,
-      };
-      setOlympiadsList((prev) => [newItem, ...prev]);
+      try {
+        const saved = await createSuperAdminOlympiad(data);
+        setOlympiadsList((prev) => [saved, ...prev]);
+      } catch (err) {
+        console.error("Failed to create olympiad:", err);
+      }
     }
   };
 
@@ -118,6 +139,7 @@ export default function OlympiadsPanel({ initialFilter = "all" }: OlympiadsPanel
       {/* 2. Stat Cards Grid */}
       <OlympiadsStatCards
         selectedFilter={selectedFilter}
+        olympiads={olympiadsList}
         onSelectFilter={(filterId) => {
           setSelectedFilter((prev) => (prev === filterId ? "all" : filterId));
           setCurrentPage(1);

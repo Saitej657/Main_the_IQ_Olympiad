@@ -1,8 +1,12 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { statCards } from "./mockData";
+import {
+  getSuperAdminDashboard,
+  type SuperAdminDashboardStats,
+} from "@/lib/api/services/super-admin.service";
 
 interface StatCardsGridProps {
   selectedCard: string;
@@ -10,6 +14,38 @@ interface StatCardsGridProps {
 }
 
 export function StatCardsGrid({ selectedCard, onCardClick }: StatCardsGridProps) {
+  const [stats, setStats] = useState<SuperAdminDashboardStats | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    getSuperAdminDashboard()
+      .then((data) => {
+        if (active) setStats(data);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const getValue = (id: string, fallback: string) => {
+    if (!stats) return fallback;
+    switch (id) {
+      case "schools":
+        return String(stats.totalSchools);
+      case "students":
+        return String(stats.totalStudents);
+      case "practice":
+        return String(stats.practiceSeries);
+      case "active-exams":
+        return String(stats.activeExams);
+      case "upcoming-exams":
+        return String(stats.upcomingExams);
+      default:
+        return fallback;
+    }
+  };
+
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
       {statCards.map((card) => {
@@ -42,7 +78,7 @@ export function StatCardsGrid({ selectedCard, onCardClick }: StatCardsGridProps)
                   {card.title}
                 </p>
                 <h3 className="text-2xl sm:text-3xl font-black text-slate-900 mt-1 tracking-tight">
-                  {card.value}
+                  {getValue(card.id, card.value)}
                 </h3>
               </div>
             </div>

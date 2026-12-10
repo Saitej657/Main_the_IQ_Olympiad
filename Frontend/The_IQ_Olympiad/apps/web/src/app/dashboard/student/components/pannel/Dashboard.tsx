@@ -15,12 +15,11 @@ import {
   getCompletedExamResults,
   mapDemoExamResultToStored,
   mapStoredResultToExamResultItem,
-  saveCompletedExamResult,
+  replaceCompletedExamResults,
 } from "../../lib/examResultsStorage";
 import { StudentPanelChrome } from "../Common/StudentPanelChrome";
 import { Sidebar } from "../Common/Sidebar";
 import { HeaderBar } from "../Common/HeaderBar";
-import { ParentalConsentBanner } from "../Common/ParentalConsentBanner";
 import { UpcomingExamBanner } from "../Common/UpcomingExamBanner";
 import { StatsRow } from "../Common/StatsRow";
 import { RecentResults } from "../Common/RecentResults";
@@ -78,8 +77,8 @@ export default function StudentDashboard({ activeTab = "dashboard", onSelectTab 
             resultId: row.id,
           })
         );
-        mapped.forEach((row) => saveCompletedExamResult(row));
-        const merged = (mapped.length > 0 ? mapped : getCompletedExamResults())
+        replaceCompletedExamResults(mapped);
+        const sorted = mapped
           .slice()
           .sort(
             (a, b) =>
@@ -87,7 +86,7 @@ export default function StudentDashboard({ activeTab = "dashboard", onSelectTab 
               new Date(a.submittedAt).getTime()
           );
         setRecentResults(
-          merged.slice(0, RECENT_RESULTS_LIMIT).map(mapStoredResultToExamResultItem)
+          sorted.slice(0, RECENT_RESULTS_LIMIT).map(mapStoredResultToExamResultItem)
         );
       } catch (error) {
         if (!(error instanceof ApiError && error.statusCode === 403)) {
@@ -118,8 +117,6 @@ export default function StudentDashboard({ activeTab = "dashboard", onSelectTab 
 
         {/* Scrollable Dashboard Body */}
         <main className="flex-1 p-4 md:p-6 space-y-4 sm:space-y-5">
-          <ParentalConsentBanner onSelectTab={onSelectTab} />
-
           {profileCompletion && !profileCompletion.isComplete ? (
             <div className="rounded-2xl border border-violet-200 bg-white px-4 py-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-sm">
               <div>

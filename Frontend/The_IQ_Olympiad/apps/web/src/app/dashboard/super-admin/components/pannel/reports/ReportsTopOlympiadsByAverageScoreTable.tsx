@@ -14,58 +14,7 @@ export interface TopOlympiadScoreRecord {
   lowestScore: string;
 }
 
-export const topOlympiadsByAvgScoreData: TopOlympiadScoreRecord[] = [
-  {
-    id: 1,
-    olympiadName: "IMO - Mathematics",
-    classNum: "Class 8",
-    testsConducted: "2,256",
-    studentsAppeared: "8,963",
-    averageScore: "72.45%",
-    highestScore: "98.60%",
-    lowestScore: "18.20%",
-  },
-  {
-    id: 2,
-    olympiadName: "NSO - Science",
-    classNum: "Class 9",
-    testsConducted: "2,845",
-    studentsAppeared: "7,210",
-    averageScore: "68.32%",
-    highestScore: "97.10%",
-    lowestScore: "16.50%",
-  },
-  {
-    id: 3,
-    olympiadName: "IEO - English",
-    classNum: "Class 6",
-    testsConducted: "2,125",
-    studentsAppeared: "6,347",
-    averageScore: "66.19%",
-    highestScore: "94.80%",
-    lowestScore: "17.30%",
-  },
-  {
-    id: 4,
-    olympiadName: "Mock Test - 1",
-    classNum: "Class 10",
-    testsConducted: "1,956",
-    studentsAppeared: "5,842",
-    averageScore: "64.87%",
-    highestScore: "95.40%",
-    lowestScore: "15.70%",
-  },
-  {
-    id: 5,
-    olympiadName: "Olympiad Practice Test",
-    classNum: "Class 7",
-    testsConducted: "1,783",
-    studentsAppeared: "4,256",
-    averageScore: "60.31%",
-    highestScore: "93.20%",
-    lowestScore: "14.90%",
-  },
-];
+export const topOlympiadsByAvgScoreData: TopOlympiadScoreRecord[] = [];
 
 export default function ReportsTopOlympiadsByAverageScoreTable() {
   const [currentPage, setCurrentPage] = useState(1);

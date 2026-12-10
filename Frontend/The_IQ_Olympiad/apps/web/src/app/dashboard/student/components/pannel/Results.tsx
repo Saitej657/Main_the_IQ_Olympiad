@@ -23,7 +23,7 @@ import {
   getCompletedExamResults,
   mapDemoExamResultToStored,
   mapStoredResultToOlympiadResultRecord,
-  saveCompletedExamResult,
+  replaceCompletedExamResults,
   type StoredExamResult,
 } from "../../lib/examResultsStorage";
 
@@ -68,8 +68,8 @@ export default function ResultsPanel({
             resultId: row.id,
           })
         );
-        mapped.forEach((row) => saveCompletedExamResult(row));
-        setCompletedResults(mapped.length > 0 ? mapped : getCompletedExamResults());
+        replaceCompletedExamResults(mapped);
+        setCompletedResults(mapped);
       } catch (error) {
         // Super-admin token leftovers used to 403 here; keep local results instead.
         if (!(error instanceof ApiError && error.statusCode === 403)) {

@@ -32,6 +32,7 @@ import type {
   ListQuestionsQueryDto,
   QuestionGenerationDto,
   QuestionOptionDto,
+  SaveLiveExamAnswersDto,
   StoredDemoExamResultSummary,
   StudentQuestionResponse,
   SubmitDemoExamAnswersDto,
@@ -43,6 +44,18 @@ import {
   type DemoExamResultDocument,
 } from './schemas/demo-exam-result.schema.js';
 import {
+  LiveExamAttemptSnapshot,
+  type LiveExamAttemptSnapshotDocument,
+} from './schemas/live-exam-attempt-snapshot.schema.js';
+import {
+  PaperPoolState,
+  type PaperPoolStateDocument,
+} from './schemas/paper-pool-state.schema.js';
+import {
+  PaperSetAssignment,
+  type PaperSetAssignmentDocument,
+} from './schemas/paper-set-assignment.schema.js';
+import {
   QuestionVersion,
   type QuestionVersionDocument,
 } from './schemas/question-version.schema.js';
@@ -52,6 +65,11 @@ import {
   type QuestionGeneration,
   type QuestionOption,
 } from './schemas/question.schema.js';
+import {
+  buildJumbleSeed,
+  jumbleOptionIds,
+  jumbleQuestionIds,
+} from './utils/paper-distribution.js';
 import { selectedOptionsMatchCorrect } from './utils/selected-options-match.js';
 import { validateQuestionAnswers } from './validators/question-content.validator.js';
 
@@ -82,6 +100,21 @@ const EDITABLE_STATUSES: QuestionStatus[] = [
 
 @Injectable()
 export class QuestionsService {
+  private static readonly POOL_CACHE_TTL_MS = 30_000;
+  private static readonly QUESTION_CACHE_TTL_MS = 30_000;
+
+  private activePoolCache:
+    | {
+        expiresAt: number;
+        value: { poolId: string; papers: GeneratedExamPaperDocument[] };
+      }
+    | undefined;
+
+  private readonly questionDocCache = new Map<
+    string,
+    { expiresAt: number; doc: Record<string, unknown> }
+  >();
+
   constructor(
     @InjectModel(Question.name)
     private readonly questionModel: Model<QuestionDocument>,
@@ -91,8 +124,46 @@ export class QuestionsService {
     private readonly demoExamResultModel: Model<DemoExamResultDocument>,
     @InjectModel(GeneratedExamPaper.name)
     private readonly generatedExamPaperModel: Model<GeneratedExamPaperDocument>,
+    @InjectModel(LiveExamAttemptSnapshot.name)
+    private readonly liveExamAttemptSnapshotModel: Model<LiveExamAttemptSnapshotDocument>,
+    @InjectModel(PaperPoolState.name)
+    private readonly paperPoolStateModel: Model<PaperPoolStateDocument>,
+    @InjectModel(PaperSetAssignment.name)
+    private readonly paperSetAssignmentModel: Model<PaperSetAssignmentDocument>,
     private readonly studentsService: StudentsService,
   ) {}
+
+  /**
+   * Called when a super admin activates an N-set live pool.
+   * Resets the round-robin cursor so the next student gets set 1.
+   */
+  async activatePaperPoolRoundRobin(
+    poolId: string,
+    setCount: number,
+  ): Promise<PaperPoolStateDocument> {
+    if (!poolId.trim()) {
+      throw new BadRequestException('poolId is required');
+    }
+    if (setCount < 1 || setCount > 50) {
+      throw new BadRequestException('setCount must be between 1 and 50');
+    }
+
+    this.activePoolCache = undefined;
+    return this.paperPoolStateModel
+      .findOneAndUpdate(
+        { poolId },
+        {
+          $set: {
+            poolId,
+            setCount,
+            nextSetIndex: 1,
+            lastAssignedSetIndex: undefined,
+          },
+        },
+        { upsert: true, new: true, setDefaultsOnInsert: true },
+      )
+      .exec() as Promise<PaperPoolStateDocument>;
+  }
 
   async create(
     user: AuthUser,
@@ -229,22 +300,180 @@ export class QuestionsService {
   }
 
   /**
-   * The question paper a super admin distributed to the student exam.
+   * Assign the next round-robin paper set to a student (or return their
+   * existing sticky assignment for the active distributed pool).
+   * Called automatically on student account creation / login.
    */
-  async getLiveExamQuestions(): Promise<DemoExamQuestionsResponse> {
-    const { paper, questions } = await this.loadDistributedExamQuestions();
-    const marksPerQuestion = questions[0]?.marks ?? 2;
+  async assignRoundRobinSetForStudent(userId: string): Promise<{
+    poolId: string;
+    setIndex: number;
+    aiPaperId: string;
+    totalSets: number;
+  }> {
+    const pool = await this.loadActiveDistributedPool();
+    const assignment = await this.getOrAssignRoundRobinSet(
+      userId,
+      pool.poolId,
+      pool.papers,
+    );
+    return {
+      poolId: pool.poolId,
+      setIndex: assignment.setIndex,
+      aiPaperId: assignment.aiPaperId,
+      totalSets: pool.papers.length,
+    };
+  }
+
+  /**
+   * Update setCount on an existing auto-managed pool without resetting
+   * nextSetIndex (or initialize if missing).
+   */
+  async syncPaperPoolSetCount(
+    poolId: string,
+    setCount: number,
+  ): Promise<PaperPoolStateDocument> {
+    return this.ensurePaperPoolState(poolId, Math.max(1, Math.floor(setCount)));
+  }
+
+  /**
+   * Serve a live paper from the active multi-set pool.
+   * New students get the next set via atomic round-robin (1→2→…→N→1);
+   * returning students keep their sticky assignment for the pool.
+   */
+  async getLiveExamQuestions(
+    user: AuthUser,
+    examSessionId?: string,
+  ): Promise<DemoExamQuestionsResponse> {
+    const sessionId = examSessionId?.trim() || '';
+    const pool = await this.loadActiveDistributedPool();
+    const assignment = await this.getOrAssignRoundRobinSet(
+      user.userId,
+      pool.poolId,
+      pool.papers,
+    );
+
+    const paper = pool.papers.find((item) => item.setIndex === assignment.setIndex);
+    if (!paper?.questionIds?.length) {
+      throw new NotFoundException(
+        `Assigned paper set ${assignment.setIndex} is missing from the active pool.`,
+      );
+    }
+
+    const durationMinutes =
+      paper.durationMinutes && paper.durationMinutes > 0
+        ? paper.durationMinutes
+        : paper.questionIds.length;
+
+    const snapshot = await this.getOrCreateLiveSnapshot({
+      userId: user.userId,
+      poolId: pool.poolId,
+      examSessionId: sessionId,
+      aiPaperId: paper.aiPaperId,
+      setIndex: assignment.setIndex,
+      masterQuestionIds: paper.questionIds,
+      durationMinutes,
+    });
+
+    const questions = this.sortDemoQuestions(
+      await this.loadQuestionsByOrderedIds(paper.questionIds),
+    );
+    const studentQuestions = questions.map((question) => {
+      const base = this.toStudentQuestion(question);
+      return {
+        ...base,
+        options: [...base.options].sort((a, b) => a.id.localeCompare(b.id)),
+      };
+    });
+
+    const marksPerQuestion = studentQuestions[0]?.marks ?? 2;
+    const now = new Date();
 
     return {
       title: paper.title || 'The IQ Olympiad',
-      paperSet: 1,
-      totalPaperSets: 1,
-      totalQuestions: questions.length,
-      totalMarks: questions.reduce((sum, question) => sum + question.marks, 0),
+      paperSet: assignment.setIndex,
+      totalPaperSets: pool.papers.length,
+      totalQuestions: studentQuestions.length,
+      totalMarks: studentQuestions.reduce(
+        (sum, question) => sum + question.marks,
+        0,
+      ),
       marksPerQuestion,
-      durationMinutes: paper.durationMinutes,
+      durationMinutes,
       examSource: 'live',
-      questions: questions.map((question) => this.toStudentQuestion(question)),
+      poolId: pool.poolId,
+      attemptSnapshotId: snapshot._id.toString(),
+      startedAt: snapshot.startedAt?.toISOString(),
+      expiresAt: snapshot.expiresAt?.toISOString(),
+      serverNow: now.toISOString(),
+      savedAnswers: snapshot.savedAnswers ?? {},
+      questions: studentQuestions,
+    };
+  }
+
+  /**
+   * Autosave live exam answers server-side and enforce the server-side timer.
+   */
+  async saveLiveExamAnswers(
+    user: AuthUser,
+    dto: SaveLiveExamAnswersDto,
+  ): Promise<{ savedCount: number; expiresAt?: string; serverNow: string }> {
+    const snapshot = await this.liveExamAttemptSnapshotModel
+      .findById(dto.attemptSnapshotId)
+      .select({ userId: 1, submittedAt: 1, expiresAt: 1, questionOrder: 1 })
+      .lean()
+      .exec();
+
+    if (!snapshot || snapshot.userId.toString() !== user.userId) {
+      throw new NotFoundException('Live exam attempt not found.');
+    }
+
+    if (snapshot.submittedAt) {
+      throw new BadRequestException('This exam attempt has already been submitted.');
+    }
+
+    const now = new Date();
+    const graceMs = 60_000;
+    if (snapshot.expiresAt && now.getTime() > snapshot.expiresAt.getTime() + graceMs) {
+      throw new BadRequestException('Exam time window has expired.');
+    }
+
+    const allowedIds = new Set(snapshot.questionOrder ?? []);
+    const setOps: Record<string, string[]> = {};
+    const unsetOps: Record<string, ''> = {};
+
+    for (const answer of dto.answers ?? []) {
+      if (!allowedIds.has(answer.questionId)) {
+        throw new BadRequestException(
+          `Question ${answer.questionId} is not part of this exam attempt.`,
+        );
+      }
+      if (answer.selectedOptionIds.length === 0) {
+        unsetOps[`savedAnswers.${answer.questionId}`] = '';
+      } else {
+        setOps[`savedAnswers.${answer.questionId}`] = [
+          ...new Set(answer.selectedOptionIds),
+        ];
+      }
+    }
+
+    const updateDoc: Record<string, unknown> = {};
+    if (Object.keys(setOps).length > 0) {
+      updateDoc.$set = setOps;
+    }
+    if (Object.keys(unsetOps).length > 0) {
+      updateDoc.$unset = unsetOps;
+    }
+
+    if (Object.keys(updateDoc).length > 0) {
+      await this.liveExamAttemptSnapshotModel
+        .updateOne({ _id: snapshot._id, userId: snapshot.userId }, updateDoc)
+        .exec();
+    }
+
+    return {
+      savedCount: (dto.answers ?? []).length,
+      expiresAt: snapshot.expiresAt?.toISOString(),
+      serverNow: now.toISOString(),
     };
   }
 
@@ -303,56 +532,325 @@ export class QuestionsService {
     return this.sortDemoQuestions(paperQuestions);
   }
 
-  private async loadDistributedExamQuestions() {
-    const paper = await this.generatedExamPaperModel
-      .findOne({ status: GeneratedPaperStatus.DISTRIBUTED })
-      .sort({ distributedAt: -1 })
+  private async loadActiveDistributedPool() {
+    const now = Date.now();
+    if (this.activePoolCache && this.activePoolCache.expiresAt > now) {
+      return this.activePoolCache.value;
+    }
+
+    const papers = await this.generatedExamPaperModel
+      .find({ status: GeneratedPaperStatus.DISTRIBUTED })
+      .sort({ setIndex: 1, distributedAt: -1 })
       .exec();
 
-    if (!paper?.questionIds?.length) {
+    const withQuestions = papers.filter((paper) => paper.questionIds?.length);
+    if (withQuestions.length === 0) {
       throw new NotFoundException(
         'No question paper has been distributed for the exam yet.',
       );
     }
 
-    const ids = paper.questionIds.filter((id) => Types.ObjectId.isValid(id));
-    const questions = await this.questionModel
-      .find({
-        _id: { $in: ids.map((id) => new Types.ObjectId(id)) },
-        status: QuestionStatus.APPROVED,
-      })
-      .select({
-        questionText: 1,
-        cognitiveDomain: 1,
-        difficulty: 1,
-        questionType: 1,
-        marks: 1,
-        options: 1,
-        correctOptionIds: 1,
-        externalId: 1,
-        diagramUrl: 1,
-        diagramAltText: 1,
-        explanation: 1,
-      })
-      .lean()
+    const poolId =
+      withQuestions.find((paper) => paper.poolId)?.poolId ||
+      withQuestions[0].aiPaperId;
+
+    // Normalize legacy single-paper distributes that lack setIndex/poolId.
+    const normalized = withQuestions.map((paper, index) => {
+      if (!paper.poolId) {
+        paper.poolId = poolId;
+      }
+      if (!paper.setIndex || paper.setIndex < 1) {
+        paper.setIndex = index + 1;
+      }
+      return paper;
+    });
+
+    normalized.sort((a, b) => (a.setIndex ?? 0) - (b.setIndex ?? 0));
+
+    await this.ensurePaperPoolState(poolId, normalized.length);
+
+    const value = { poolId, papers: normalized };
+    this.activePoolCache = {
+      expiresAt: now + QuestionsService.POOL_CACHE_TTL_MS,
+      value,
+    };
+    return value;
+  }
+
+  private async ensurePaperPoolState(poolId: string, setCount: number) {
+    const existing = await this.paperPoolStateModel.findOne({ poolId }).exec();
+    if (existing) {
+      if (existing.setCount !== setCount) {
+        existing.setCount = setCount;
+        if (existing.nextSetIndex > setCount) {
+          existing.nextSetIndex = 1;
+        }
+        await existing.save();
+      }
+      return existing;
+    }
+    return this.activatePaperPoolRoundRobin(poolId, setCount);
+  }
+
+  /**
+   * Sticky assignment: reuse history for this student+pool, otherwise
+   * atomically hand out the next round-robin set and append the log.
+   */
+  private async getOrAssignRoundRobinSet(
+    userId: string,
+    poolId: string,
+    papers: GeneratedExamPaperDocument[],
+  ): Promise<PaperSetAssignmentDocument> {
+    const userObjectId = new Types.ObjectId(userId);
+    const existing = await this.paperSetAssignmentModel
+      .findOne({ userId: userObjectId, poolId })
       .exec();
+    if (existing) {
+      return existing;
+    }
 
-    const byId = new Map(
-      questions.map((question) => [question._id.toString(), question]),
-    );
-    const ordered = ids
-      .map((id) => byId.get(id))
-      .filter((question): question is (typeof questions)[number] =>
-        Boolean(question),
-      );
-
-    if (ordered.length === 0) {
+    const setCount = papers.length;
+    const claimed = await this.claimNextRoundRobinSet(poolId, setCount);
+    const paper =
+      papers.find((item) => item.setIndex === claimed) ?? papers[claimed - 1];
+    if (!paper) {
       throw new NotFoundException(
-        'The distributed question paper has no questions available for the exam.',
+        `No paper available for round-robin set ${claimed}`,
       );
     }
 
-    return { paper, questions: ordered };
+    try {
+      return await this.paperSetAssignmentModel.create({
+        userId: userObjectId,
+        poolId,
+        setIndex: claimed,
+        aiPaperId: paper.aiPaperId,
+        assignedAt: new Date(),
+        assignmentMethod: 'round_robin',
+      });
+    } catch (error) {
+      // Concurrent first-start: unique (userId, poolId) won by another request.
+      const raced = await this.paperSetAssignmentModel
+        .findOne({ userId: userObjectId, poolId })
+        .exec();
+      if (raced) {
+        return raced;
+      }
+      throw error;
+    }
+  }
+
+  /** Atomically returns the set index to assign, then advances 1→…→N→1. */
+  private async claimNextRoundRobinSet(
+    poolId: string,
+    setCount: number,
+  ): Promise<number> {
+    await this.ensurePaperPoolState(poolId, setCount);
+
+    const before = await this.paperPoolStateModel
+      .findOneAndUpdate(
+        { poolId },
+        [
+          {
+            $set: {
+              lastAssignedSetIndex: '$nextSetIndex',
+              nextSetIndex: {
+                $cond: [
+                  { $gte: ['$nextSetIndex', '$setCount'] },
+                  1,
+                  { $add: ['$nextSetIndex', 1] },
+                ],
+              },
+            },
+          },
+        ],
+        { returnDocument: 'before', updatePipeline: true },
+      )
+      .exec();
+
+    if (!before?.nextSetIndex) {
+      throw new ConflictException(
+        'Could not claim the next paper set from the active pool.',
+      );
+    }
+
+    return before.nextSetIndex;
+  }
+
+  private async getOrCreateLiveSnapshot(input: {
+    userId: string;
+    poolId: string;
+    examSessionId: string;
+    aiPaperId: string;
+    setIndex: number;
+    masterQuestionIds: string[];
+    durationMinutes: number;
+  }): Promise<LiveExamAttemptSnapshotDocument> {
+    const userObjectId = new Types.ObjectId(input.userId);
+    const now = new Date();
+    const durationMs = Math.max(1, input.durationMinutes) * 60_000;
+
+    const existing = await this.liveExamAttemptSnapshotModel
+      .findOne({
+        userId: userObjectId,
+        poolId: input.poolId,
+        examSessionId: input.examSessionId,
+      })
+      .exec();
+    if (existing) {
+      // If previously submitted or missing server-side timer, start a fresh window.
+      if (existing.submittedAt || !existing.startedAt || !existing.expiresAt) {
+        const refreshed = await this.liveExamAttemptSnapshotModel
+          .findOneAndUpdate(
+            { _id: existing._id },
+            {
+              $set: {
+                startedAt: now,
+                expiresAt: new Date(now.getTime() + durationMs),
+                savedAnswers: {},
+              },
+              $unset: { submittedAt: '' },
+            },
+            { new: true },
+          )
+          .exec();
+        if (refreshed) {
+          return refreshed;
+        }
+      }
+      return existing;
+    }
+
+    const seed = buildJumbleSeed(
+      input.userId,
+      input.poolId,
+      input.examSessionId || 'default',
+      input.aiPaperId,
+    );
+    const validIds = input.masterQuestionIds.filter((id) =>
+      Types.ObjectId.isValid(id),
+    );
+    const orderedQuestions = this.sortDemoQuestions(
+      await this.loadQuestionsByOrderedIds(validIds),
+    );
+    const questionOrder = orderedQuestions.map((question) =>
+      question._id.toString(),
+    );
+
+    const optionOrders: Record<string, string[]> = {};
+    for (const question of orderedQuestions) {
+      const questionId = question._id.toString();
+      optionOrders[questionId] = [...(question.options ?? [])]
+        .map((option) => option.id)
+        .sort((a, b) => a.localeCompare(b));
+    }
+
+    try {
+      return await this.liveExamAttemptSnapshotModel.create({
+        userId: userObjectId,
+        poolId: input.poolId,
+        examSessionId: input.examSessionId,
+        aiPaperId: input.aiPaperId,
+        setIndex: input.setIndex,
+        seed,
+        questionOrder,
+        optionOrders,
+        startedAt: now,
+        expiresAt: new Date(now.getTime() + durationMs),
+        savedAnswers: {},
+      });
+    } catch (error) {
+      const raced = await this.liveExamAttemptSnapshotModel
+        .findOne({
+          userId: userObjectId,
+          poolId: input.poolId,
+          examSessionId: input.examSessionId,
+        })
+        .exec();
+      if (raced) {
+        return raced;
+      }
+      throw error;
+    }
+  }
+
+  private async loadQuestionsByOrderedIds(orderedIds: string[]) {
+    const ids = orderedIds.filter((id) => Types.ObjectId.isValid(id));
+    const now = Date.now();
+    const missingIds: string[] = [];
+
+    for (const id of ids) {
+      const cached = this.questionDocCache.get(id);
+      if (!cached || cached.expiresAt <= now) {
+        missingIds.push(id);
+      }
+    }
+
+    if (missingIds.length > 0) {
+      const fetched = await this.questionModel
+        .find({
+          _id: { $in: missingIds.map((id) => new Types.ObjectId(id)) },
+          status: QuestionStatus.APPROVED,
+        })
+        .select({
+          questionText: 1,
+          cognitiveDomain: 1,
+          difficulty: 1,
+          questionType: 1,
+          marks: 1,
+          options: 1,
+          correctOptionIds: 1,
+          externalId: 1,
+          diagramUrl: 1,
+          diagramAltText: 1,
+          explanation: 1,
+        })
+        .lean()
+        .exec();
+
+      const expiresAt = now + QuestionsService.QUESTION_CACHE_TTL_MS;
+      for (const question of fetched) {
+        this.questionDocCache.set(question._id.toString(), {
+          expiresAt,
+          doc: question as unknown as Record<string, unknown>,
+        });
+      }
+    }
+
+    type LeanExamQuestion = {
+      _id: Types.ObjectId;
+      questionText: string;
+      cognitiveDomain: CognitiveDomain;
+      difficulty: Question['difficulty'];
+      questionType: QuestionType;
+      marks: number;
+      options: QuestionOption[];
+      correctOptionIds?: string[];
+      externalId?: string;
+      diagramUrl?: string;
+      diagramAltText?: string;
+      explanation?: string;
+    };
+
+    const ordered = ids
+      .map((id) => this.questionDocCache.get(id)?.doc as LeanExamQuestion | undefined)
+      .filter((question): question is LeanExamQuestion => Boolean(question));
+
+    if (ordered.length === 0) {
+      throw new NotFoundException(
+        'The assigned question paper has no questions available for the exam.',
+      );
+    }
+
+    return ordered;
+  }
+
+  /** @deprecated Prefer loadActiveDistributedPool + per-student assignment. */
+  private async loadDistributedExamQuestions() {
+    const { papers } = await this.loadActiveDistributedPool();
+    const paper = papers[0];
+    const questions = await this.loadQuestionsByOrderedIds(paper.questionIds);
+    return { paper, questions };
   }
 
   /**
@@ -384,10 +882,38 @@ export class QuestionsService {
     }
 
     const useLivePaper = dto.examSource === 'live';
-    const setNumber = dto.paperSet === 2 ? 2 : 1;
-    const sortedPaper = useLivePaper
-      ? (await this.loadDistributedExamQuestions()).questions
-      : await this.loadDemoPaperQuestions(setNumber);
+    let setNumber = dto.paperSet === 2 ? 2 : 1;
+    let poolId: string | undefined;
+    let aiPaperId: string | undefined;
+    let jumbleSeed: string | undefined;
+    let sortedPaper;
+
+    let liveSnapshotId: Types.ObjectId | undefined;
+    let serverSavedAnswers: Record<string, string[]> | undefined;
+
+    if (useLivePaper) {
+      const livePaper = await this.loadLivePaperForSubmit(user, dto);
+      sortedPaper = livePaper.questions;
+      setNumber = livePaper.setIndex;
+      poolId = livePaper.poolId;
+      aiPaperId = livePaper.aiPaperId;
+      jumbleSeed = livePaper.jumbleSeed;
+      liveSnapshotId = livePaper.snapshotId;
+      serverSavedAnswers = livePaper.savedAnswers;
+
+      // Enforce server-side deadline with 60s grace for network latency / auto-submit.
+      if (livePaper.expiresAt) {
+        const graceMs = 60_000;
+        if (Date.now() > livePaper.expiresAt.getTime() + graceMs) {
+          throw new BadRequestException(
+            'Exam time window has expired. Submissions are no longer accepted for this attempt.',
+          );
+        }
+      }
+    } else {
+      sortedPaper = await this.loadDemoPaperQuestions(setNumber);
+    }
+
     const paperById = new Map(
       sortedPaper.map((question) => [question._id.toString(), question]),
     );
@@ -411,9 +937,12 @@ export class QuestionsService {
       }
     }
 
-    const answerMap = new Map(
-      answers.map((answer) => [answer.questionId, answer.selectedOptionIds ?? []]),
+    const answerMap = new Map<string, string[]>(
+      Object.entries(serverSavedAnswers ?? {}),
     );
+    for (const answer of answers) {
+      answerMap.set(answer.questionId, answer.selectedOptionIds ?? []);
+    }
 
     let totalScore = 0;
     let totalMarks = 0;
@@ -528,6 +1057,9 @@ export class QuestionsService {
       examTitle: COGNITIVE_EXAM_TITLE,
       examSessionId: dto.examSessionId?.trim() || undefined,
       paperSet: setNumber,
+      poolId,
+      aiPaperId,
+      jumbleSeed,
       totalScore,
       totalMarks,
       attempted,
@@ -544,8 +1076,14 @@ export class QuestionsService {
       submittedAt,
     });
 
+    if (liveSnapshotId) {
+      await this.liveExamAttemptSnapshotModel
+        .updateOne({ _id: liveSnapshotId }, { $set: { submittedAt } })
+        .exec();
+    }
+
     return {
-      resultId: saved._id.toString(),
+      resultId: String(saved._id ?? saved.id),
       examTitle: COGNITIVE_EXAM_TITLE,
       examKey: COGNITIVE_EXAM_KEY,
       paperSet: setNumber,
@@ -558,6 +1096,94 @@ export class QuestionsService {
       sectionScores,
       questionReviews,
       submittedAt: submittedAt.toISOString(),
+    };
+  }
+
+  private async loadLivePaperForSubmit(
+    user: AuthUser,
+    dto: SubmitDemoExamAnswersDto,
+  ) {
+    const sessionId = dto.examSessionId?.trim() || '';
+
+    if (dto.attemptSnapshotId && Types.ObjectId.isValid(dto.attemptSnapshotId)) {
+      const snapshot = await this.liveExamAttemptSnapshotModel
+        .findById(dto.attemptSnapshotId)
+        .exec();
+      if (
+        snapshot &&
+        snapshot.userId.toString() === user.userId &&
+        snapshot.questionOrder?.length
+      ) {
+        const questions = this.sortDemoQuestions(
+          await this.loadQuestionsByOrderedIds(snapshot.questionOrder),
+        );
+        return {
+          questions,
+          setIndex: snapshot.setIndex,
+          poolId: snapshot.poolId,
+          aiPaperId: snapshot.aiPaperId,
+          jumbleSeed: snapshot.seed,
+          snapshotId: snapshot._id,
+          expiresAt: snapshot.expiresAt,
+          savedAnswers: snapshot.savedAnswers,
+        };
+      }
+    }
+
+    const pool = await this.loadActiveDistributedPool();
+    const assignment = await this.paperSetAssignmentModel
+      .findOne({
+        userId: new Types.ObjectId(user.userId),
+        poolId: pool.poolId,
+      })
+      .exec();
+
+    if (!assignment) {
+      throw new BadRequestException(
+        'No live paper assignment found for this student. Start the exam first.',
+      );
+    }
+
+    const snapshot = await this.liveExamAttemptSnapshotModel
+      .findOne({
+        userId: new Types.ObjectId(user.userId),
+        poolId: pool.poolId,
+        examSessionId: sessionId,
+      })
+      .exec();
+
+    if (snapshot?.questionOrder?.length) {
+      const questions = await this.loadQuestionsByOrderedIds(
+        snapshot.questionOrder,
+      );
+      return {
+        questions,
+        setIndex: snapshot.setIndex,
+        poolId: snapshot.poolId,
+        aiPaperId: snapshot.aiPaperId,
+        jumbleSeed: snapshot.seed,
+        snapshotId: snapshot._id,
+        expiresAt: snapshot.expiresAt,
+        savedAnswers: snapshot.savedAnswers,
+      };
+    }
+
+    const paper = pool.papers.find(
+      (item) => item.setIndex === assignment.setIndex,
+    );
+    if (!paper?.questionIds?.length) {
+      throw new NotFoundException(
+        `Assigned paper set ${assignment.setIndex} is missing from the active pool.`,
+      );
+    }
+
+    const questions = await this.loadQuestionsByOrderedIds(paper.questionIds);
+    return {
+      questions,
+      setIndex: assignment.setIndex,
+      poolId: pool.poolId,
+      aiPaperId: assignment.aiPaperId,
+      jumbleSeed: undefined,
     };
   }
 

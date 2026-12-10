@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { HelpSupportModal } from "./HelpSupportModal";
 import { LogoutConfirmModal } from "./LogoutConfirmModal";
+import { clearAccessToken } from "@/lib/auth/token-storage";
 
 interface SidebarProps {
   isOpen?: boolean;
@@ -243,6 +244,7 @@ export function Sidebar({ isOpen = true, onClose }: SidebarProps) {
         isOpen={isLogoutOpen}
         onClose={() => setIsLogoutOpen(false)}
         onConfirm={() => {
+          clearAccessToken("school-admin");
           setIsLogoutOpen(false);
           router.push("/");
         }}

@@ -1,7 +1,11 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { User, Edit3, Check, X, CheckCircle2, Camera } from "lucide-react";
+import {
+  getSuperAdminSettings,
+  updateSuperAdminSettings,
+} from "@/lib/api/services/super-admin.service";
 
 export interface SuperAdminProfile {
   name: string;
@@ -22,7 +26,7 @@ const AVATAR_COLORS = [
 export default function SettingsProfileCard() {
   const [profile, setProfile] = useState<SuperAdminProfile>({
     name: "Super Admin",
-    email: "superadmin@examiq.com",
+    email: "",
     avatarInitials: "SA",
     avatarColor: "#635BFF",
   });
@@ -30,6 +34,35 @@ export default function SettingsProfileCard() {
   const [isEditing, setIsEditing] = useState(false);
   const [draft, setDraft] = useState<SuperAdminProfile>(profile);
   const [saveSuccess, setSaveSuccess] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    getSuperAdminSettings()
+      .then((res) => {
+        if (!active) return;
+        const name = res.profile.name || "Super Admin";
+        const initials =
+          name
+            .trim()
+            .split(" ")
+            .map((part) => part[0])
+            .join("")
+            .toUpperCase()
+            .slice(0, 2) || "SA";
+        const loaded: SuperAdminProfile = {
+          name,
+          email: res.profile.email || "",
+          avatarInitials: initials,
+          avatarColor: "#635BFF",
+        };
+        setProfile(loaded);
+        setDraft(loaded);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const startEditing = () => {
     setDraft({ ...profile });
@@ -58,14 +91,22 @@ export default function SettingsProfileCard() {
     }));
   };
 
-  const handleSave = (e?: React.FormEvent) => {
+  const handleSave = async (e?: React.FormEvent) => {
     if (e) e.preventDefault();
-    setProfile(draft);
-    setSaveSuccess(true);
-    setTimeout(() => {
-      setSaveSuccess(false);
-      setIsEditing(false);
-    }, 600);
+    try {
+      await updateSuperAdminSettings({
+        name: draft.name,
+        email: draft.email,
+      });
+      setProfile(draft);
+      setSaveSuccess(true);
+      setTimeout(() => {
+        setSaveSuccess(false);
+        setIsEditing(false);
+      }, 600);
+    } catch (err) {
+      console.error("Failed to save profile settings:", err);
+    }
   };
 
   return (

@@ -115,9 +115,9 @@ export function ExamRegistrationTable({
       {/* TABLE PAGINATION FOOTER */}
       <div className="p-4.5 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm sm:text-base font-normal text-slate-500">
         <div>
-          Showing 1 to {registrations.length} of{" "}
+          Showing {registrations.length === 0 ? 0 : 1} to {registrations.length} of{" "}
           <span className="font-semibold text-purple-700">
-            {activeCard === "pending" ? "221" : totalRecordsCount.toLocaleString()}
+            {totalRecordsCount.toLocaleString()}
           </span>{" "}
           {activeCard === "pending" ? "pending registrations" : "registrations"}
         </div>

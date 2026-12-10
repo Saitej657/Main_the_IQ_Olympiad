@@ -18,38 +18,7 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 const performanceDataMap: Record<
   string,
   Record<string, { avgScore: string; passRate: string; studentCount: number }>
-> = {
-  "Class 7": {
-    math: { avgScore: "89.2%", passRate: "95%", studentCount: 162 },
-    science: { avgScore: "86.5%", passRate: "91%", studentCount: 162 },
-    english: { avgScore: "82.0%", passRate: "88%", studentCount: 162 },
-  },
-  "Class 8": {
-    math: { avgScore: "86.0%", passRate: "93%", studentCount: 175 },
-    science: { avgScore: "83.4%", passRate: "90%", studentCount: 175 },
-    english: { avgScore: "80.1%", passRate: "87%", studentCount: 175 },
-  },
-  "Class 9": {
-    math: { avgScore: "82.4%", passRate: "90%", studentCount: 190 },
-    science: { avgScore: "79.8%", passRate: "87%", studentCount: 190 },
-    english: { avgScore: "76.5%", passRate: "84%", studentCount: 190 },
-  },
-  "Class 10": {
-    math: { avgScore: "84.5%", passRate: "92%", studentCount: 184 },
-    science: { avgScore: "81.2%", passRate: "89%", studentCount: 184 },
-    english: { avgScore: "78.6%", passRate: "86%", studentCount: 184 },
-  },
-  "Class 11": {
-    math: { avgScore: "88.0%", passRate: "94%", studentCount: 150 },
-    science: { avgScore: "85.6%", passRate: "92%", studentCount: 150 },
-    english: { avgScore: "83.1%", passRate: "89%", studentCount: 150 },
-  },
-  "Class 12": {
-    math: { avgScore: "91.5%", passRate: "97%", studentCount: 142 },
-    science: { avgScore: "88.9%", passRate: "94%", studentCount: 142 },
-    english: { avgScore: "85.4%", passRate: "91%", studentCount: 142 },
-  },
-};
+> = {};
 
 export function ClassPerformance({ metrics }: ClassPerformanceProps) {
   const [selectedClass, setSelectedClass] = useState("Class 10");

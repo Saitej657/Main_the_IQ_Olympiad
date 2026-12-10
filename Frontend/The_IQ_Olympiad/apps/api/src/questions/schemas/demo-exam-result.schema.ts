@@ -140,8 +140,20 @@ export class DemoExamResult {
   @Prop({ trim: true, maxlength: 80 })
   examSessionId?: string;
 
-  @Prop({ required: true, min: 1, max: 2 })
+  /** Assigned master set index within the live pool (or demo set 1|2). */
+  @Prop({ required: true, min: 1, max: 50 })
   paperSet: number;
+
+  /** Active live pool id when examSource was live. */
+  @Prop({ trim: true, maxlength: 80, index: true })
+  poolId?: string;
+
+  /** Master AI paper id assigned to this attempt. */
+  @Prop({ trim: true, maxlength: 80 })
+  aiPaperId?: string;
+
+  @Prop({ trim: true, maxlength: 64 })
+  jumbleSeed?: string;
 
   @Prop({ required: true, min: 0 })
   totalScore: number;

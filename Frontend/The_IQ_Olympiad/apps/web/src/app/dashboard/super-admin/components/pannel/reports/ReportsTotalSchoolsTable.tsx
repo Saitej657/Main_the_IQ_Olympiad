@@ -60,7 +60,7 @@ export default function ReportsTotalSchoolsTable() {
 
       {/* Footer & Pagination matching screenshot */}
       <div className="p-4 border-t border-slate-100 bg-white flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-semibold text-slate-400">
-        <div>Showing 1 to 5 of 1,248 schools</div>
+        <div>Showing 0 of 0 schools</div>
 
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-1.5">

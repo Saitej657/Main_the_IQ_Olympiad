@@ -15,63 +15,7 @@ export interface TestConductedRecord {
   conductedOn: string;
 }
 
-export const topTestsConductedData: TestConductedRecord[] = [
-  {
-    id: 1,
-    testName: "IMO - Mathematics",
-    category: "IMO",
-    classNum: "Class 8",
-    studentsAppeared: "8,963",
-    attempts: "10,245",
-    participationRate: "89.72%",
-    averageScore: "72.45%",
-    conductedOn: "10 May 2026",
-  },
-  {
-    id: 2,
-    testName: "NSO - Science",
-    category: "NSO",
-    classNum: "Class 9",
-    studentsAppeared: "7,210",
-    attempts: "8,125",
-    participationRate: "85.21%",
-    averageScore: "68.32%",
-    conductedOn: "08 May 2026",
-  },
-  {
-    id: 3,
-    testName: "IEO - English",
-    category: "IEO",
-    classNum: "Class 6",
-    studentsAppeared: "6,347",
-    attempts: "7,125",
-    participationRate: "82.14%",
-    averageScore: "66.19%",
-    conductedOn: "05 May 2026",
-  },
-  {
-    id: 4,
-    testName: "Mock Test - 1",
-    category: "Mock Test",
-    classNum: "Class 10",
-    studentsAppeared: "5,842",
-    attempts: "6,980",
-    participationRate: "78.62%",
-    averageScore: "64.87%",
-    conductedOn: "02 May 2026",
-  },
-  {
-    id: 5,
-    testName: "Olympiad Practice Test",
-    category: "Practice Test",
-    classNum: "Class 7",
-    studentsAppeared: "4,256",
-    attempts: "5,105",
-    participationRate: "75.42%",
-    averageScore: "60.31%",
-    conductedOn: "01 May 2026",
-  },
-];
+export const topTestsConductedData: TestConductedRecord[] = [];
 
 export default function ReportsTopTestsConductedTable() {
   const [currentPage, setCurrentPage] = useState(1);

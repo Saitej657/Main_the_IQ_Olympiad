@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { ResultsStatCards } from "./results/ResultsStatCards";
 import { ResultsFilterBar } from "./results/ResultsFilterBar";
 import { ResultsRankSheetTable } from "./results/ResultsRankSheetTable";
@@ -17,15 +17,33 @@ import {
   publishedResultsData,
 } from "./results/mockData";
 import { ResultsFilterState } from "./results/types";
+import { getSuperAdminResults } from "@/lib/api/services/super-admin.service";
 
 export default function ResultsPanel() {
-  const [selectedCardId, setSelectedCardId] = useState<string>("");
-  const [rankSheetList] = useState(initialRankSheetData);
-  const [allStudentsList] = useState(allStudentsData);
-  const [registeredStudentsList] = useState(registeredStudentsData);
-  const [meritList] = useState(meritListData);
-  const [publishedResultsList] = useState(publishedResultsData);
+  const [selectedCardId, setSelectedCardId] = useState<string>("total");
+  const [rankSheetList, setRankSheetList] = useState(initialRankSheetData);
+  const [allStudentsList, setAllStudentsList] = useState(allStudentsData);
+  const [registeredStudentsList, setRegisteredStudentsList] = useState(registeredStudentsData);
+  const [meritList, setMeritList] = useState(meritListData);
+  const [publishedResultsList, setPublishedResultsList] = useState(publishedResultsData);
   const [currentPage, setCurrentPage] = useState(1);
+
+  useEffect(() => {
+    let active = true;
+    getSuperAdminResults()
+      .then((res) => {
+        if (!active) return;
+        setAllStudentsList(res.allStudents ?? []);
+        setRegisteredStudentsList(res.registeredStudents ?? []);
+        setRankSheetList(res.rankSheet ?? []);
+        setMeritList(res.meritList ?? []);
+        setPublishedResultsList(res.publishedResults ?? []);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const [filters, setFilters] = useState<ResultsFilterState>({
     olympiad: "All Olympiads",

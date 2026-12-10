@@ -17,12 +17,12 @@ interface ResultStatsCardsProps {
 export function ResultStatsCards({
   activeCard,
   setActiveCard,
-  appearedStudentsCount = 1624,
-  qualifiedStudentsCount = 1418,
-  qualifiedPercentage = "87.31% Qualified",
-  avgStudentsScore = "78.6%",
-  meritStudentName = "Aarav Sharma",
-  meritStudentScore = "99.2% in NSO",
+  appearedStudentsCount = 0,
+  qualifiedStudentsCount = 0,
+  qualifiedPercentage = "0% Qualified",
+  avgStudentsScore = "0%",
+  meritStudentName = "-",
+  meritStudentScore = "No data",
 }: ResultStatsCardsProps) {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">

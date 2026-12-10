@@ -26,6 +26,12 @@ export type DemoExamQuestionsResponse = {
   marksPerQuestion: number;
   durationMinutes?: number;
   examSource?: "demo" | "live";
+  poolId?: string;
+  attemptSnapshotId?: string;
+  startedAt?: string;
+  expiresAt?: string;
+  serverNow?: string;
+  savedAnswers?: Record<string, string[]>;
   questions: StudentQuestion[];
 };
 
@@ -43,6 +49,7 @@ export type DemoExamSubmitPayload = {
   paperSet?: number;
   examSessionId?: string;
   examSource?: "demo" | "live";
+  attemptSnapshotId?: string;
   answers: DemoExamAnswerPayload[];
 };
 
@@ -94,13 +101,35 @@ export type StoredDemoExamResultSummary = DemoExamResult & {
 
 export async function getLiveExamQuestions(
   token: string,
-  signal?: AbortSignal
+  signal?: AbortSignal,
+  examSessionId?: string
 ): Promise<DemoExamQuestionsResponse> {
-  return apiRequest<DemoExamQuestionsResponse>("/api/questions/live", {
+  const query = examSessionId
+    ? `?examSessionId=${encodeURIComponent(examSessionId)}`
+    : "";
+  return apiRequest<DemoExamQuestionsResponse>(`/api/questions/live${query}`, {
     method: "GET",
     token,
     signal,
   });
+}
+
+export async function saveLiveExamAnswers(
+  attemptSnapshotId: string,
+  answers: DemoExamAnswerPayload[],
+  token: string
+): Promise<{ savedCount: number; expiresAt?: string; serverNow: string }> {
+  return apiRequest<{ savedCount: number; expiresAt?: string; serverNow: string }>(
+    "/api/questions/live/answers",
+    {
+      method: "PATCH",
+      token,
+      body: {
+        attemptSnapshotId,
+        answers,
+      },
+    }
+  );
 }
 
 export async function getDemoExamQuestions(
@@ -126,10 +155,14 @@ export async function submitDemoExamAnswers(
     paperSet?: number;
     examSessionId?: string;
     examSource?: "demo" | "live";
+    attemptSnapshotId?: string;
     token?: string | null;
   } = {}
 ): Promise<DemoExamResult> {
-  const setNumber = options.paperSet === 2 ? 2 : 1;
+  const setNumber =
+    typeof options.paperSet === "number" && options.paperSet >= 1
+      ? options.paperSet
+      : 1;
   return apiRequest<DemoExamResult>("/api/questions/demo/submit", {
     method: "POST",
     token: options.token,
@@ -137,6 +170,7 @@ export async function submitDemoExamAnswers(
       paperSet: setNumber,
       examSessionId: options.examSessionId,
       examSource: options.examSource === "live" ? "live" : "demo",
+      attemptSnapshotId: options.attemptSnapshotId,
       answers,
     } satisfies DemoExamSubmitPayload,
     signal: options.signal,

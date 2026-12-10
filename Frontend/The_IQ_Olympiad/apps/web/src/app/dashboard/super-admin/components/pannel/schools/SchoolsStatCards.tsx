@@ -1,22 +1,49 @@
 "use client";
 
 import React from "react";
-import { schoolsStatCardsData } from "./mockData";
+import { schoolsStatCardsData, type SchoolRecord } from "./mockData";
 
 interface SchoolsStatCardsProps {
   selectedFilter: string;
   onSelectFilter: (filterId: string) => void;
+  schools?: SchoolRecord[];
 }
 
 export function SchoolsStatCards({
   selectedFilter,
   onSelectFilter,
+  schools = [],
 }: SchoolsStatCardsProps) {
+  const total = schools.length;
+  const activeCount = schools.filter((s) => s.status === "Active").length;
+  const inactiveCount = schools.filter((s) => s.status === "Inactive").length;
+  const pendingCount = schools.filter((s) => s.status === "Pending").length;
+
+  const pct = (n: number) =>
+    total > 0 ? `${((n / total) * 100).toFixed(1)}% of total` : "0% of total";
+
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
       {schoolsStatCardsData.map((card) => {
         const IconComponent = card.icon;
         const isSelected = selectedFilter === card.id;
+        const value =
+          card.id === "all"
+            ? String(total)
+            : card.id === "Active"
+            ? String(activeCount)
+            : card.id === "Inactive"
+            ? String(inactiveCount)
+            : String(pendingCount);
+        const subtitle =
+          card.id === "all"
+            ? card.subtitle
+            : card.id === "Active"
+            ? pct(activeCount)
+            : card.id === "Inactive"
+            ? pct(inactiveCount)
+            : pct(pendingCount);
+
         return (
           <div
             key={card.id}
@@ -32,10 +59,10 @@ export function SchoolsStatCards({
                 {card.title}
               </span>
               <div className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                {card.value}
+                {value}
               </div>
               <p className={`text-xs ${card.subtitleColor}`}>
-                {card.subtitle}
+                {subtitle}
               </p>
             </div>
             <div

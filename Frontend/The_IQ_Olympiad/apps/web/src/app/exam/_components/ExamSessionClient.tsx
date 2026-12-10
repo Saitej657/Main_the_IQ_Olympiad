@@ -9,7 +9,9 @@ import {
   getNextDemoPaperSet,
   type ExamDetails,
 } from "../_data/examQuestions";
-import { ExamProctoringView } from "./ExamProctoringView";
+// CAMERA-OFF BRANCH: pre-exam camera/audio verification disabled.
+// Uncomment the import below when restoring the proctoring gate.
+// import { ExamProctoringView } from "./ExamProctoringView";
 import { ExamLiveWorkspace } from "./ExamLiveWorkspace";
 
 interface ExamSessionClientProps {
@@ -21,10 +23,16 @@ export function ExamSessionClient({ examId }: ExamSessionClientProps) {
   const [exam, setExam] = useState<ExamDetails | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(true);
-  const [currentStep, setCurrentStep] = useState<"proctoring" | "live_exam">(
-    "proctoring"
-  );
-  const [cameraStream, setCameraStream] = useState<MediaStream | null>(null);
+
+  // CAMERA-OFF BRANCH: skip pre-exam camera/audio proctoring gate so students
+  // without webcam/mic can go straight to the live exam.
+  // Restore by uncommenting the step state + ExamProctoringView render below,
+  // and setting initial currentStep back to "proctoring".
+  // const [currentStep, setCurrentStep] = useState<"proctoring" | "live_exam">(
+  //   "proctoring"
+  // );
+  // const [cameraStream, setCameraStream] = useState<MediaStream | null>(null);
+  const cameraStream = null as MediaStream | null;
 
   useEffect(() => {
     const controller = new AbortController();
@@ -41,7 +49,11 @@ export function ExamSessionClient({ examId }: ExamSessionClientProps) {
 
         let payload = null;
         try {
-          payload = await getLiveExamQuestions(token, controller.signal);
+          payload = await getLiveExamQuestions(
+            token,
+            controller.signal,
+            examId,
+          );
         } catch (error) {
           if (controller.signal.aborted) {
             return;
@@ -85,10 +97,11 @@ export function ExamSessionClient({ examId }: ExamSessionClientProps) {
     return () => controller.abort();
   }, [examId]);
 
-  const handleProceedToLiveExam = (stream: MediaStream | null) => {
-    setCameraStream(stream);
-    setCurrentStep("live_exam");
-  };
+  // CAMERA-OFF BRANCH: unused while proctoring step is skipped.
+  // const handleProceedToLiveExam = (stream: MediaStream | null) => {
+  //   setCameraStream(stream);
+  //   setCurrentStep("live_exam");
+  // };
 
   const handleExitToDashboard = () => {
     try {
@@ -159,15 +172,18 @@ export function ExamSessionClient({ examId }: ExamSessionClientProps) {
     );
   }
 
-  if (currentStep === "proctoring") {
-    return (
-      <ExamProctoringView
-        exam={exam}
-        onProceedToLiveExam={handleProceedToLiveExam}
-        onExitExam={handleExitToDashboard}
-      />
-    );
-  }
+  // CAMERA-OFF BRANCH: pre-exam camera/audio verification UI is disabled.
+  // Uncomment this block (and restore currentStep / cameraStream / handler / import)
+  // to re-enable the camera + microphone passing test before the live exam.
+  // if (currentStep === "proctoring") {
+  //   return (
+  //     <ExamProctoringView
+  //       exam={exam}
+  //       onProceedToLiveExam={handleProceedToLiveExam}
+  //       onExitExam={handleExitToDashboard}
+  //     />
+  //   );
+  // }
 
   return (
     <ExamLiveWorkspace

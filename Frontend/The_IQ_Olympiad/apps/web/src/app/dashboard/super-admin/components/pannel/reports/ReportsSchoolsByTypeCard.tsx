@@ -53,7 +53,7 @@ export default function ReportsSchoolsByTypeCard() {
           {/* Center Text Overlay */}
           <div className="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none">
             <span className="text-xl font-black text-slate-900 tracking-tight">
-              1,248
+              0
             </span>
             <span className="text-[10px] font-semibold text-slate-400">
               Total Schools

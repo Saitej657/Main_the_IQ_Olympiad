@@ -5,10 +5,11 @@ import { ExamRecord } from "../exams/types";
 import { BasicInformationSection } from "./BasicInformationSection";
 import { ClassesSelectionSection } from "./ClassesSelectionSection";
 import { AdditionalInformationSection } from "./AdditionalInformationSection";
+import type { SchoolAdminExamPayload } from "@/lib/api/services/school-admin.service";
 
 interface AddExamFormProps {
   onCancel: () => void;
-  onSave: (newExam: ExamRecord) => void;
+  onSave: (newExam: ExamRecord, fullPayload?: SchoolAdminExamPayload) => void;
 }
 
 export function AddExamForm({ onCancel, onSave }: AddExamFormProps) {
@@ -53,21 +54,51 @@ export function AddExamForm({ onCancel, onSave }: AddExamFormProps) {
         ? "All Classes"
         : selectedClasses.length > 0
         ? selectedClasses.join(", ")
-        : "Classes VII, VIII, IX, X, XI, XII";
+        : "";
 
-    onSave({
-      id: `exam-${Date.now()}`,
+    const schedule =
+      formData.startTime && formData.endTime
+        ? `${formData.startTime} - ${formData.endTime}`
+        : "";
+
+    const fullPayload: SchoolAdminExamPayload = {
       examName: formData.examName.trim(),
       examCode: formData.examCode.trim().toUpperCase(),
+      subject: formData.subject,
       classes: formattedClasses,
-      examDate: formData.examDate || "18 Sep 2026",
-      schedule: formData.startTime && formData.endTime ? `${formData.startTime} - ${formData.endTime}` : "09:00 AM - 11:00 AM",
-      duration: formData.duration || "2 hrs",
-      registrationEnds: formData.regEndDate || "10 Sep 2026",
-      daysLeft: "15 days left",
+      classSelectionType,
+      selectedClasses,
+      examDate: formData.examDate,
+      duration: formData.duration,
+      startTime: formData.startTime,
+      endTime: formData.endTime,
+      schedule,
+      regStartDate: formData.regStartDate,
+      regEndDate: formData.regEndDate,
+      registrationEnds: formData.regEndDate,
+      maxParticipants: formData.maxParticipants,
+      examFee: formData.examFee,
+      lateFee: formData.lateFee,
+      instructions: formData.instructions,
+      examPattern: formData.examPattern,
       status: "Open",
-    });
-    onCancel();
+    };
+
+    onSave(
+      {
+        id: `exam-${Date.now()}`,
+        examName: fullPayload.examName,
+        examCode: fullPayload.examCode,
+        classes: formattedClasses || "-",
+        examDate: formData.examDate || "-",
+        schedule: schedule || "-",
+        duration: formData.duration || "-",
+        registrationEnds: formData.regEndDate || "-",
+        daysLeft: "Open",
+        status: "Open",
+      },
+      fullPayload
+    );
   };
 
   return (

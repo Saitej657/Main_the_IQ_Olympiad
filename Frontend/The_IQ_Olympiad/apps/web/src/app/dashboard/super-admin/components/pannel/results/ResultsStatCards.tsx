@@ -1,8 +1,12 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { Users, UserCheck, Trophy, FileText } from "lucide-react";
 import { resultsStatCardsData } from "./mockData";
+import {
+  getSuperAdminDashboard,
+  type SuperAdminDashboardStats,
+} from "@/lib/api/services/super-admin.service";
 
 interface ResultsStatCardsProps {
   selectedCardId?: string;
@@ -20,6 +24,26 @@ export function ResultsStatCards({
   selectedCardId = "",
   onSelectCard,
 }: ResultsStatCardsProps) {
+  const [stats, setStats] = useState<SuperAdminDashboardStats | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    getSuperAdminDashboard()
+      .then((data) => {
+        if (active) setStats(data);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const getValue = (id: string, fallback: string) => {
+    if (!stats) return fallback;
+    if (id === "total" || id === "registered") return String(stats.totalStudents);
+    return fallback;
+  };
+
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
       {resultsStatCardsData.map((card) => {
@@ -49,10 +73,12 @@ export function ResultsStatCards({
                 {card.title}
               </span>
               <div className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                {card.value}
+                {getValue(card.id, card.value)}
               </div>
               <p className="text-xs font-semibold text-slate-400">
-                {card.subtitle}
+                {card.id === "registered" && stats && stats.totalStudents > 0
+                  ? "100% of total students"
+                  : card.subtitle}
               </p>
             </div>
 

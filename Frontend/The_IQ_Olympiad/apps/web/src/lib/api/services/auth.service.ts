@@ -130,3 +130,16 @@ export async function getAuthMe(
     signal,
   });
 }
+
+export async function changePassword(
+  payload: { currentPassword: string; newPassword: string },
+  token: string,
+  signal?: AbortSignal
+): Promise<{ message: string }> {
+  return apiRequest<{ message: string }>("/api/auth/password/change", {
+    method: "POST",
+    body: payload,
+    token,
+    signal,
+  });
+}

@@ -70,6 +70,20 @@ export function saveCompletedExamResult(result: StoredExamResult): void {
   }
 }
 
+export function replaceCompletedExamResults(results: StoredExamResult[]): void {
+  if (typeof window === "undefined") return;
+
+  try {
+    if (results.length === 0) {
+      window.localStorage.removeItem(STORAGE_KEY_EXAM_RESULTS);
+    } else {
+      window.localStorage.setItem(STORAGE_KEY_EXAM_RESULTS, JSON.stringify(results));
+    }
+  } catch (err) {
+    console.error("Failed to sync completed exam results to localStorage", err);
+  }
+}
+
 export function getCompletedExamResults(): StoredExamResult[] {
   if (typeof window === "undefined") return [];
 

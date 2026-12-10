@@ -37,52 +37,8 @@ export function AvgScoreTrendChart() {
           <text x="5" y="84" className="text-[9px] fill-slate-400 font-medium">60</text>
           <text x="5" y="114" className="text-[9px] fill-slate-400 font-medium">40</text>
 
-          {/* Orange Gradient Fill */}
-          <defs>
-            <linearGradient id="orangeGradientAvg" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#F97316" stopOpacity="0.25" />
-              <stop offset="100%" stopColor="#F97316" stopOpacity="0.0" />
-            </linearGradient>
-          </defs>
-
-          <path
-            d="M 50 76 L 110 70 L 170 65 L 230 58 L 290 52 L 350 44 L 350 140 L 50 140 Z"
-            fill="url(#orangeGradientAvg)"
-          />
-
-          {/* Orange Line */}
-          <path
-            d="M 50 76 L 110 70 L 170 65 L 230 58 L 290 52 L 350 44"
-            fill="none"
-            stroke="#F97316"
-            strokeWidth="3"
-            strokeLinecap="round"
-          />
-
-          {/* Points with Value Labels */}
-          {/* Point 1: 62.4% */}
-          <circle cx="50" cy="76" r="4.5" fill="#FFFFFF" stroke="#F97316" strokeWidth="2.5" />
-          <text x="50" y="66" textAnchor="middle" className="text-[10px] fill-slate-900 font-bold">62.4%</text>
-
-          {/* Point 2: 65.1% */}
-          <circle cx="110" cy="70" r="4.5" fill="#FFFFFF" stroke="#F97316" strokeWidth="2.5" />
-          <text x="110" y="60" textAnchor="middle" className="text-[10px] fill-slate-900 font-bold">65.1%</text>
-
-          {/* Point 3: 67.8% */}
-          <circle cx="170" cy="65" r="4.5" fill="#FFFFFF" stroke="#F97316" strokeWidth="2.5" />
-          <text x="170" y="55" textAnchor="middle" className="text-[10px] fill-slate-900 font-bold">67.8%</text>
-
-          {/* Point 4: 71.2% */}
-          <circle cx="230" cy="58" r="4.5" fill="#FFFFFF" stroke="#F97316" strokeWidth="2.5" />
-          <text x="230" y="48" textAnchor="middle" className="text-[10px] fill-slate-900 font-bold">71.2%</text>
-
-          {/* Point 5: 74.5% */}
-          <circle cx="290" cy="52" r="4.5" fill="#FFFFFF" stroke="#F97316" strokeWidth="2.5" />
-          <text x="290" y="42" textAnchor="middle" className="text-[10px] fill-slate-900 font-bold">74.5%</text>
-
-          {/* Point 6: 78.6% */}
-          <circle cx="350" cy="44" r="5" fill="#F97316" stroke="#FFFFFF" strokeWidth="2" />
-          <text x="350" y="32" textAnchor="middle" className="text-[10px] fill-orange-700 font-extrabold">78.6%</text>
+          {/* Empty Chart State */}
+          <text x="215" y="85" textAnchor="middle" className="text-[11px] fill-slate-400 font-semibold">No data available</text>
         </svg>
       </div>
 

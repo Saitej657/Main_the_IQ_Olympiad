@@ -1,7 +1,11 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { FileText, Edit3, GraduationCap, Trophy, Globe, Award, Sparkles, Check, X, CheckCircle2 } from "lucide-react";
+import {
+  getSuperAdminSettings,
+  updateSuperAdminSettings,
+} from "@/lib/api/services/super-admin.service";
 
 export interface PlatformSettings {
   platformName: string;
@@ -22,8 +26,8 @@ const LOGO_OPTIONS = [
 export default function SettingsPlatformCard() {
   const [platform, setPlatform] = useState<PlatformSettings>({
     platformName: "The IQ Olympiad",
-    supportEmail: "support@examiq.com",
-    supportPhone: "+91 98765 43210",
+    supportEmail: "",
+    supportPhone: "",
     logoIcon: "GraduationCap",
     logoBgColor: "#6332ec",
   });
@@ -31,6 +35,27 @@ export default function SettingsPlatformCard() {
   const [isEditing, setIsEditing] = useState(false);
   const [draft, setDraft] = useState<PlatformSettings>(platform);
   const [saveSuccess, setSaveSuccess] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    getSuperAdminSettings()
+      .then((res) => {
+        if (!active) return;
+        const loaded: PlatformSettings = {
+          platformName: res.platform.platformName || "The IQ Olympiad",
+          supportEmail: res.platform.supportEmail || "",
+          supportPhone: res.platform.supportPhone || "",
+          logoIcon: (res.platform.logoIcon as PlatformSettings["logoIcon"]) || "GraduationCap",
+          logoBgColor: res.platform.logoBgColor || "#6332ec",
+        };
+        setPlatform(loaded);
+        setDraft(loaded);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const startEditing = () => {
     setDraft({ ...platform });
@@ -43,14 +68,25 @@ export default function SettingsPlatformCard() {
     setIsEditing(false);
   };
 
-  const handleSave = (e?: React.FormEvent) => {
+  const handleSave = async (e?: React.FormEvent) => {
     if (e) e.preventDefault();
-    setPlatform(draft);
-    setSaveSuccess(true);
-    setTimeout(() => {
-      setSaveSuccess(false);
-      setIsEditing(false);
-    }, 600);
+    try {
+      await updateSuperAdminSettings({
+        platformName: draft.platformName,
+        supportEmail: draft.supportEmail,
+        supportPhone: draft.supportPhone,
+        logoIcon: draft.logoIcon,
+        logoBgColor: draft.logoBgColor,
+      });
+      setPlatform(draft);
+      setSaveSuccess(true);
+      setTimeout(() => {
+        setSaveSuccess(false);
+        setIsEditing(false);
+      }, 600);
+    } catch (err) {
+      console.error("Failed to save platform settings:", err);
+    }
   };
 
   const renderIcon = (iconName: PlatformSettings["logoIcon"], className = "w-5 h-5") => {

@@ -20,9 +20,11 @@ import { OlympiadsModule } from './olympiads/olympiads.module.js';
 import { PaymentsModule } from './payments/payments.module.js';
 import { QuestionsModule } from './questions/questions.module.js';
 import { RegistrationsModule } from './registrations/registrations.module.js';
+import { SchoolAdminModule } from './school-admin/school-admin.module.js';
 import { SchoolMembershipsModule } from './school-memberships/school-memberships.module.js';
 import { SchoolsModule } from './schools/schools.module.js';
 import { StudentsModule } from './students/students.module.js';
+import { SuperAdminModule } from './super-admin/super-admin.module.js';
 import { UsersModule } from './users/users.module.js';
 
 @Module({
@@ -39,8 +41,20 @@ import { UsersModule } from './users/users.module.js';
       inject: [ConfigService],
       useFactory: (configService: ConfigService) => {
         const uri = configService.getOrThrow<string>('MONGODB_URI');
+        const maxPoolSize = Number.parseInt(
+          configService.get<string>('MONGODB_MAX_POOL_SIZE') ?? '100',
+          10,
+        );
+        const minPoolSize = Number.parseInt(
+          configService.get<string>('MONGODB_MIN_POOL_SIZE') ?? '10',
+          10,
+        );
         return {
           uri,
+          maxPoolSize: Number.isFinite(maxPoolSize) && maxPoolSize > 0 ? maxPoolSize : 100,
+          minPoolSize: Number.isFinite(minPoolSize) && minPoolSize >= 0 ? minPoolSize : 10,
+          serverSelectionTimeoutMS: 10_000,
+          socketTimeoutMS: 45_000,
           connectionFactory: (connection: { name: string }) => {
             new Logger('MongoDB').log(`Connected to database "${connection.name}"`);
             return connection;
@@ -53,6 +67,8 @@ import { UsersModule } from './users/users.module.js';
     AuthModule,
     UsersModule,
     SchoolsModule,
+    SchoolAdminModule,
+    SuperAdminModule,
     SchoolMembershipsModule,
     StudentsModule,
     ConsentsModule,

@@ -3,13 +3,7 @@
 import { ChevronDown } from "lucide-react";
 
 export function AvgScoreBySubjectChart() {
-  const subjects = [
-    { name: "Mathematics", score: "83.2%", percent: 83.2, barColor: "bg-purple-600", textColor: "text-purple-700" },
-    { name: "Science", score: "80.6%", percent: 80.6, barColor: "bg-emerald-500", textColor: "text-emerald-600" },
-    { name: "English", score: "76.8%", percent: 76.8, barColor: "bg-pink-500", textColor: "text-pink-600" },
-    { name: "Logical Reasoning", score: "74.2%", percent: 74.2, barColor: "bg-amber-500", textColor: "text-amber-600" },
-    { name: "Computer Science", score: "81.4%", percent: 81.4, barColor: "bg-cyan-500", textColor: "text-cyan-600" },
-  ];
+  const subjects: { name: string; score: string; percent: number; barColor: string; textColor: string }[] = [];
 
   return (
     <div className="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">

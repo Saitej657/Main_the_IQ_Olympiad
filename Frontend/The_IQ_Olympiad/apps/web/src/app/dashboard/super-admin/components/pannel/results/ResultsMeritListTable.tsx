@@ -14,6 +14,9 @@ export function ResultsMeritListTable({ students }: ResultsMeritListTableProps) 
   const filteredStudents = students.filter((s) =>
     selectedMedal === "All" ? true : s.medal === selectedMedal
   );
+  const goldCount = students.filter((s) => s.medal === "Gold").length;
+  const silverCount = students.filter((s) => s.medal === "Silver").length;
+  const bronzeCount = students.filter((s) => s.medal === "Bronze").length;
 
   const getRankBadge = (rank: number) => {
     if (rank === 1) {
@@ -70,7 +73,7 @@ export function ResultsMeritListTable({ students }: ResultsMeritListTableProps) 
       {/* Title & Medal Filter Pills Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <h3 className="text-lg font-extrabold text-slate-900 tracking-tight">
-          Merit List (1,256 Students)
+          Merit List ({students.length} Students)
         </h3>
 
         {/* Filter Pills */}
@@ -84,7 +87,7 @@ export function ResultsMeritListTable({ students }: ResultsMeritListTableProps) 
                 : "bg-slate-50 text-slate-600 border border-slate-200 hover:bg-slate-100"
             }`}
           >
-            All (1,256)
+            All ({students.length})
           </button>
           <button
             type="button"
@@ -95,7 +98,7 @@ export function ResultsMeritListTable({ students }: ResultsMeritListTableProps) 
                 : "bg-amber-50/70 text-amber-700 border border-amber-200 hover:bg-amber-100"
             }`}
           >
-            Gold (10)
+            Gold ({goldCount})
           </button>
           <button
             type="button"
@@ -106,7 +109,7 @@ export function ResultsMeritListTable({ students }: ResultsMeritListTableProps) 
                 : "bg-slate-100/70 text-slate-600 border border-slate-200 hover:bg-slate-200"
             }`}
           >
-            Silver (40)
+            Silver ({silverCount})
           </button>
           <button
             type="button"
@@ -117,7 +120,7 @@ export function ResultsMeritListTable({ students }: ResultsMeritListTableProps) 
                 : "bg-orange-50/80 text-amber-800 border border-amber-200 hover:bg-orange-100"
             }`}
           >
-            Bronze (50)
+            Bronze ({bronzeCount})
           </button>
         </div>
       </div>

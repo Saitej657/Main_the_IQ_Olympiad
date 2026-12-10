@@ -3,13 +3,7 @@
 import { ChevronDown } from "lucide-react";
 
 export function AppearedStudentsByExamChart() {
-  const examsData = [
-    { name: "National Science Olympiad (NSO)", count: 520, percent: 86 },
-    { name: "IMO Mathematics Olympiad", count: 430, percent: 71 },
-    { name: "Cyber Olympiad", count: 350, percent: 58 },
-    { name: "English Olympiad", count: 220, percent: 36 },
-    { name: "AI Olympiad", count: 104, percent: 17 },
-  ];
+  const examsData: { name: string; count: number; percent: number }[] = [];
 
   return (
     <div className="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">

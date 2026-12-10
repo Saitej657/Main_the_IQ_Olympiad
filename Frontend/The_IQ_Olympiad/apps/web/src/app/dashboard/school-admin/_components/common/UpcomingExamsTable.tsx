@@ -8,12 +8,7 @@ interface UpcomingExamsTableProps {
   exams: UpcomingExam[];
 }
 
-const fullExamsList: UpcomingExam[] = [
-  { id: "exam-1", name: "National Science Olympiad (NSO)", code: "NSO", examDate: "18 Aug 2026", duration: "2 hrs", registeredCount: 186, capacityCount: 214, status: "Open", registrationEndsDate: "10 Aug 2026" },
-  { id: "exam-2", name: "Mathematics Olympiad (IMO)", code: "IMO", examDate: "24 Aug 2026", duration: "1.5 hrs", registeredCount: 172, capacityCount: 200, status: "Open", registrationEndsDate: "16 Aug 2026" },
-  { id: "exam-3", name: "English Assessment Test", code: "EAT", examDate: "02 Sep 2026", duration: "1 hr", registeredCount: 145, capacityCount: 180, status: "Upcoming", registrationEndsDate: "25 Aug 2026" },
-  { id: "exam-4", name: "Cyber Olympiad Challenge", code: "COC", examDate: "15 Sep 2026", duration: "1.5 hrs", registeredCount: 120, capacityCount: 160, status: "Upcoming", registrationEndsDate: "08 Sep 2026" },
-];
+const fullExamsList: UpcomingExam[] = [];
 
 export function UpcomingExamsTable({ exams }: UpcomingExamsTableProps) {
   const [showAllModal, setShowAllModal] = useState(false);

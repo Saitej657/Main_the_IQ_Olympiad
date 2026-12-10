@@ -4,9 +4,8 @@ import { APP_GUARD } from '@nestjs/core';
 import { JwtModule } from '@nestjs/jwt';
 import { PassportModule } from '@nestjs/passport';
 
+import { AiEngineModule } from '../ai-engine/ai-engine.module.js';
 import { CommonModule } from '../common/common.module.js';
-import { ConsentsModule } from '../consents/consents.module.js';
-import { ParentalConsentGuard } from '../consents/requires-parental-consent.guard.js';
 import { SchoolMembershipsModule } from '../school-memberships/school-memberships.module.js';
 import { SchoolsModule } from '../schools/schools.module.js';
 import { StudentsModule } from '../students/students.module.js';
@@ -40,7 +39,7 @@ import { TokenService } from './token.service.js';
     SchoolsModule,
     SchoolMembershipsModule,
     StudentsModule,
-    ConsentsModule,
+    AiEngineModule,
   ],
   controllers: [AuthController],
   providers: [
@@ -55,11 +54,6 @@ import { TokenService } from './token.service.js';
     {
       provide: APP_GUARD,
       useClass: RolesGuard,
-    },
-    // Must run after JwtAuthGuard so `request.user` is populated.
-    {
-      provide: APP_GUARD,
-      useClass: ParentalConsentGuard,
     },
   ],
   exports: [AuthService, TokenService],

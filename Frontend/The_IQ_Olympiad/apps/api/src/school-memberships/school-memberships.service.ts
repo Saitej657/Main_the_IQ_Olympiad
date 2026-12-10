@@ -35,9 +35,12 @@ export class SchoolMembershipsService {
   async findActiveByUser(
     userId: string,
   ): Promise<SchoolMembershipDocument[]> {
+    const userIdFilter = Types.ObjectId.isValid(userId)
+      ? { $in: [userId, new Types.ObjectId(userId)] }
+      : userId;
     return this.membershipModel
       .find({
-        userId,
+        userId: userIdFilter,
         status: SchoolMembershipStatus.ACTIVE,
       })
       .exec();
@@ -47,10 +50,16 @@ export class SchoolMembershipsService {
     userId: string,
     schoolId: string,
   ): Promise<SchoolMembershipDocument | null> {
+    const userIdFilter = Types.ObjectId.isValid(userId)
+      ? { $in: [userId, new Types.ObjectId(userId)] }
+      : userId;
+    const schoolIdFilter = Types.ObjectId.isValid(schoolId)
+      ? { $in: [schoolId, new Types.ObjectId(schoolId)] }
+      : schoolId;
     return this.membershipModel
       .findOne({
-        userId,
-        schoolId,
+        userId: userIdFilter,
+        schoolId: schoolIdFilter,
         status: SchoolMembershipStatus.ACTIVE,
       })
       .exec();

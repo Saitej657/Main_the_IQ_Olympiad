@@ -188,7 +188,10 @@ type ExamQuestionTextProps = {
   className?: string;
 };
 
-export function ExamQuestionText({ text, className = "" }: ExamQuestionTextProps) {
+export const ExamQuestionText = React.memo(function ExamQuestionText({
+  text,
+  className = "",
+}: ExamQuestionTextProps) {
   const blocks = useMemo(() => parseQuestionBlocks(text || ""), [text]);
 
   return (
@@ -248,4 +251,4 @@ export function ExamQuestionText({ text, className = "" }: ExamQuestionTextProps
       })}
     </div>
   );
-}
+});

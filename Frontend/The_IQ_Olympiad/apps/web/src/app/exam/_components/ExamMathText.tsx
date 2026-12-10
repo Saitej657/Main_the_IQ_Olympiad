@@ -175,21 +175,32 @@ type ExamMathTextProps = {
   as?: "span" | "div" | "p";
 };
 
-export function ExamMathText({
+export const ExamMathText = React.memo(function ExamMathText({
   text,
   className = "",
   as: Tag = "span",
 }: ExamMathTextProps) {
-  const segments = useMemo(() => splitMathSegments(text || ""), [text]);
+  const renderedSegments = useMemo(() => {
+    const segments = splitMathSegments(text || "");
+    return segments.map((segment) => {
+      if (segment.type === "text") {
+        return { type: "text" as const, value: segment.value };
+      }
+      return {
+        type: "math" as const,
+        display: segment.display,
+        html: renderKatex(segment.value, segment.display),
+      };
+    });
+  }, [text]);
 
   return (
     <Tag className={className}>
-      {segments.map((segment, index) => {
+      {renderedSegments.map((segment, index) => {
         if (segment.type === "text") {
           return <React.Fragment key={index}>{segment.value}</React.Fragment>;
         }
 
-        const html = renderKatex(segment.value, segment.display);
         return (
           <span
             key={index}
@@ -198,10 +209,10 @@ export function ExamMathText({
                 ? "my-2 block overflow-x-auto text-center [&_.katex]:text-[1.05em]"
                 : "inline [&_.katex]:text-[1em]"
             }
-            dangerouslySetInnerHTML={{ __html: html }}
+            dangerouslySetInnerHTML={{ __html: segment.html }}
           />
         );
       })}
     </Tag>
   );
-}
+});

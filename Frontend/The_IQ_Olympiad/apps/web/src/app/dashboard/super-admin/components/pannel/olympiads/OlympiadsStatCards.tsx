@@ -3,10 +3,12 @@
 import React from "react";
 import { Trophy, Tv, Download, Award } from "lucide-react";
 import { statCardsData } from "./mockData";
+import type { OlympiadItem } from "./types";
 
 interface OlympiadsStatCardsProps {
   selectedFilter: string;
   onSelectFilter: (filterId: string) => void;
+  olympiads?: OlympiadItem[];
 }
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -19,12 +21,21 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 export function OlympiadsStatCards({
   selectedFilter,
   onSelectFilter,
+  olympiads = [],
 }: OlympiadsStatCardsProps) {
+  const counts: Record<string, number> = {
+    all: olympiads.length,
+    Active: olympiads.filter((o) => o.status === "Active").length,
+    Upcoming: olympiads.filter((o) => o.status === "Upcoming").length,
+    Completed: olympiads.filter((o) => o.status === "Completed").length,
+  };
+
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
       {statCardsData.map((card) => {
         const IconComponent = iconMap[card.id] || Trophy;
         const isSelected = selectedFilter === card.id;
+        const value = counts[card.id] ?? 0;
 
         return (
           <div
@@ -43,7 +54,7 @@ export function OlympiadsStatCards({
                   {card.title}
                 </span>
                 <div className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                  {card.value}
+                  {value}
                 </div>
                 <p className="text-xs font-semibold text-slate-400">
                   {card.subtitle}

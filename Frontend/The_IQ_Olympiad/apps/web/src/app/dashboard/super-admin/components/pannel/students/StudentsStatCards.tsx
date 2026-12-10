@@ -6,17 +6,39 @@ import { studentStatCardsData } from "./mockData";
 interface StudentsStatCardsProps {
   selectedCard: string | null;
   onSelectCard: (id: string) => void;
+  totalCount?: number;
+  activeCount?: number;
+  inactiveCount?: number;
 }
 
 export function StudentsStatCards({
   selectedCard,
   onSelectCard,
+  totalCount = 0,
+  activeCount = 0,
+  inactiveCount = 0,
 }: StudentsStatCardsProps) {
+  const activePct = totalCount > 0 ? `${((activeCount / totalCount) * 100).toFixed(1)}%` : "0%";
+  const inactivePct = totalCount > 0 ? `${((inactiveCount / totalCount) * 100).toFixed(1)}%` : "0%";
+
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
       {studentStatCardsData.map((card) => {
         const IconComponent = card.icon;
         const isSelected = selectedCard === card.id;
+        const value =
+          card.id === "total"
+            ? String(totalCount)
+            : card.id === "active"
+            ? String(activeCount)
+            : String(inactiveCount);
+        const percentage =
+          card.id === "active"
+            ? activePct
+            : card.id === "inactive"
+            ? inactivePct
+            : card.percentage;
+
         return (
           <div
             key={card.id}
@@ -33,7 +55,7 @@ export function StudentsStatCards({
                   {card.title}
                 </span>
                 <div className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                  {card.value}
+                  {value}
                 </div>
                 <span className="text-xs font-semibold text-slate-400 block">
                   {card.subtitle}
@@ -65,11 +87,11 @@ export function StudentsStatCards({
                 </svg>
               </div>
 
-              {card.percentage && (
+              {percentage && (
                 <span
                   className={`px-2.5 py-1 rounded-full text-xs ${card.percentageColor}`}
                 >
-                  {card.percentage}
+                  {percentage}
                 </span>
               )}
             </div>

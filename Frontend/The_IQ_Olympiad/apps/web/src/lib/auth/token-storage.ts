@@ -14,18 +14,64 @@ const REQUIRED_ROLE: Record<AuthScope, string> = {
   "school-admin": "SCHOOL_ADMIN",
 };
 
-function readJwtRoles(token: string): string[] {
+function readJwtPayload(token: string): { sub?: unknown; roles?: unknown } | null {
   try {
     const payloadPart = token.split(".")[1];
-    if (!payloadPart) return [];
+    if (!payloadPart) return null;
     const normalized = payloadPart.replace(/-/g, "+").replace(/_/g, "/");
     const json = globalThis.atob(normalized);
-    const payload = JSON.parse(json) as { roles?: unknown };
-    return Array.isArray(payload.roles)
-      ? payload.roles.map(String)
-      : [];
+    return JSON.parse(json) as { sub?: unknown; roles?: unknown };
   } catch {
-    return [];
+    return null;
+  }
+}
+
+function readJwtRoles(token: string): string[] {
+  const payload = readJwtPayload(token);
+  return Array.isArray(payload?.roles) ? payload.roles.map(String) : [];
+}
+
+function readJwtSubject(token: string): string | null {
+  const payload = readJwtPayload(token);
+  return typeof payload?.sub === "string" && payload.sub.length > 0
+    ? payload.sub
+    : null;
+}
+
+const STUDENT_SESSION_CACHE_KEYS = [
+  "iqo_completed_exam_results",
+  "student_custom_avatar",
+  "student_custom_name",
+  "student_active_tab",
+  "iq_demo_next_paper_set",
+] as const;
+
+/**
+ * Remove all student-specific client-side cached data so a newly registered
+ * or newly logged-in student never sees a previous student's details/results.
+ */
+export function clearStudentSessionCache(): void {
+  if (typeof window === "undefined") {
+    return;
+  }
+
+  for (const key of STUDENT_SESSION_CACHE_KEYS) {
+    window.localStorage.removeItem(key);
+  }
+
+  try {
+    const keysToRemove: string[] = [];
+    for (let i = 0; i < window.localStorage.length; i++) {
+      const key = window.localStorage.key(i);
+      if (key && key.startsWith("iqo_exam_progress:")) {
+        keysToRemove.push(key);
+      }
+    }
+    for (const key of keysToRemove) {
+      window.localStorage.removeItem(key);
+    }
+  } catch {
+    // Ignore storage iteration issues
   }
 }
 
@@ -73,6 +119,15 @@ export function setAccessToken(token: string, scope: AuthScope = "student"): voi
     );
   }
 
+  if (scope === "student") {
+    const previousToken = window.localStorage.getItem(SCOPE_KEYS.student);
+    const previousSub = previousToken ? readJwtSubject(previousToken) : null;
+    const nextSub = readJwtSubject(token);
+    if (!previousSub || previousSub !== nextSub) {
+      clearStudentSessionCache();
+    }
+  }
+
   window.localStorage.setItem(SCOPE_KEYS[scope], token);
 
   if (scope === "student") {
@@ -95,6 +150,7 @@ export function clearAccessToken(scope?: AuthScope): void {
     window.localStorage.removeItem(SCOPE_KEYS[scope]);
     if (scope === "student") {
       window.localStorage.removeItem(LEGACY_KEY);
+      clearStudentSessionCache();
     }
     return;
   }
@@ -103,4 +159,5 @@ export function clearAccessToken(scope?: AuthScope): void {
   for (const key of Object.values(SCOPE_KEYS)) {
     window.localStorage.removeItem(key);
   }
+  clearStudentSessionCache();
 }

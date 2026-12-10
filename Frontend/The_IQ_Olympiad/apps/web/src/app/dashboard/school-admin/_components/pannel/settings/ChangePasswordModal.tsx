@@ -2,6 +2,8 @@
 
 import React, { useState } from "react";
 import { Lock, Eye, EyeOff, X, CheckCircle2, ShieldCheck } from "lucide-react";
+import { changePassword } from "@/lib/api/services/auth.service";
+import { getAccessToken } from "@/lib/auth/token-storage";
 
 interface ChangePasswordModalProps {
   isOpen: boolean;
@@ -19,10 +21,11 @@ export function ChangePasswordModal({ isOpen, onClose }: ChangePasswordModalProp
 
   const [errorMsg, setErrorMsg] = useState("");
   const [successMsg, setSuccessMsg] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
 
   if (!isOpen) return null;
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMsg("");
 
@@ -30,8 +33,8 @@ export function ChangePasswordModal({ isOpen, onClose }: ChangePasswordModalProp
       setErrorMsg("Please enter your current password.");
       return;
     }
-    if (newPassword.length < 6) {
-      setErrorMsg("New password must be at least 6 characters long.");
+    if (newPassword.length < 8) {
+      setErrorMsg("New password must be at least 8 characters long.");
       return;
     }
     if (newPassword !== confirmPassword) {
@@ -39,14 +42,30 @@ export function ChangePasswordModal({ isOpen, onClose }: ChangePasswordModalProp
       return;
     }
 
-    setSuccessMsg(true);
-    setTimeout(() => {
-      setSuccessMsg(false);
-      setCurrentPassword("");
-      setNewPassword("");
-      setConfirmPassword("");
-      onClose();
-    }, 1200);
+    const token = getAccessToken("school-admin");
+    if (!token) {
+      setErrorMsg("You must be signed in to change your password.");
+      return;
+    }
+
+    setSubmitting(true);
+    try {
+      await changePassword({ currentPassword, newPassword }, token);
+      setSuccessMsg(true);
+      setTimeout(() => {
+        setSuccessMsg(false);
+        setCurrentPassword("");
+        setNewPassword("");
+        setConfirmPassword("");
+        onClose();
+      }, 1200);
+    } catch (err) {
+      setErrorMsg(
+        err instanceof Error ? err.message : "Failed to update password."
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (

@@ -1,13 +1,18 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import {
   DEFAULT_SCHOOL_PROFILE,
   DEFAULT_NOTIFICATIONS,
   DEFAULT_SECURITY_ITEMS,
   DEFAULT_RECENT_ACTIVITIES,
 } from "./mockData";
-import { NotificationPreference, SecuritySettingItem, SchoolProfileData } from "./types";
+import {
+  ActivityItem,
+  NotificationPreference,
+  SecuritySettingItem,
+  SchoolProfileData,
+} from "./types";
 import { SchoolProfileCard } from "./SchoolProfileCard";
 import { NotificationsCard } from "./NotificationsCard";
 import { SecurityCard } from "./SecurityCard";
@@ -17,6 +22,11 @@ import { TwoFactorModal } from "./TwoFactorModal";
 import { LoginHistoryModal } from "./LoginHistoryModal";
 import { RecentActivityModal } from "./RecentActivityModal";
 import { EditSchoolProfileModal } from "./EditSchoolProfileModal";
+import {
+  getSchoolAdminSettings,
+  updateSchoolAdminPreferences,
+  updateSchoolAdminProfile,
+} from "@/lib/api/services/school-admin.service";
 
 export function SettingsPanel() {
   const [profile, setProfile] = useState<SchoolProfileData>(DEFAULT_SCHOOL_PROFILE);
@@ -24,6 +34,7 @@ export function SettingsPanel() {
     useState<NotificationPreference[]>(DEFAULT_NOTIFICATIONS);
   const [securityItems, setSecurityItems] =
     useState<SecuritySettingItem[]>(DEFAULT_SECURITY_ITEMS);
+  const [activities, setActivities] = useState<ActivityItem[]>(DEFAULT_RECENT_ACTIVITIES);
 
   const [isEditProfileOpen, setIsEditProfileOpen] = useState(false);
   const [isPasswordModalOpen, setIsPasswordModalOpen] = useState(false);
@@ -31,12 +42,60 @@ export function SettingsPanel() {
   const [isLoginHistoryOpen, setIsLoginHistoryOpen] = useState(false);
   const [isRecentActivityOpen, setIsRecentActivityOpen] = useState(false);
 
+  useEffect(() => {
+    const controller = new AbortController();
+    getSchoolAdminSettings(controller.signal)
+      .then((data) => {
+        if (data.profile) {
+          setProfile(data.profile);
+        }
+        if (Array.isArray(data.notifications) && data.notifications.length > 0) {
+          setNotifications(data.notifications);
+        }
+        setSecurityItems((prev) =>
+          prev.map((item) =>
+            item.id === "2fa"
+              ? {
+                  ...item,
+                  statusBadge: data.twoFactorEnabled ? "Enabled" : "Disabled",
+                  badgeType: data.twoFactorEnabled ? "emerald" : "blue",
+                }
+              : item
+          )
+        );
+        if (Array.isArray(data.activities)) {
+          setActivities(
+            data.activities.map((a) => ({
+              id: a.id,
+              title: a.title,
+              description: a.description,
+              timestamp: a.createdAt
+                ? new Date(a.createdAt).toLocaleString("en-GB")
+                : "Just now",
+              iconType: a.iconType || "check",
+            }))
+          );
+        }
+      })
+      .catch(() => {
+        // Keep defaults if request fails
+      });
+    return () => controller.abort();
+  }, []);
+
   const is2FAEnabled = securityItems.find((i) => i.id === "2fa")?.statusBadge === "Enabled";
 
-  const handleToggleNotification = (id: string) => {
-    setNotifications((prev) =>
-      prev.map((item) => (item.id === id ? { ...item, enabled: !item.enabled } : item))
+  const handleToggleNotification = async (id: string) => {
+    const updated = notifications.map((item) =>
+      item.id === id ? { ...item, enabled: !item.enabled } : item
     );
+    setNotifications(updated);
+    try {
+      await updateSchoolAdminPreferences({ notifications: updated });
+    } catch {
+      // Revert if save fails
+      setNotifications(notifications);
+    }
   };
 
   const handleSecurityAction = (id: string) => {
@@ -49,7 +108,7 @@ export function SettingsPanel() {
     }
   };
 
-  const handleToggle2FAState = (enabled: boolean) => {
+  const handleToggle2FAState = async (enabled: boolean) => {
     setSecurityItems((prev) =>
       prev.map((item) => {
         if (item.id === "2fa") {
@@ -62,6 +121,21 @@ export function SettingsPanel() {
         return item;
       })
     );
+    try {
+      await updateSchoolAdminPreferences({ twoFactorEnabled: enabled });
+    } catch {
+      // Ignore error
+    }
+  };
+
+  const handleSaveProfile = async (updated: SchoolProfileData) => {
+    try {
+      const saved = await updateSchoolAdminProfile(updated);
+      setProfile(saved);
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : "Failed to save profile";
+      alert(msg);
+    }
   };
 
   return (
@@ -87,7 +161,7 @@ export function SettingsPanel() {
 
       {/* Recent Account Activity Full Width Section */}
       <RecentActivityCard
-        activities={DEFAULT_RECENT_ACTIVITIES}
+        activities={activities}
         onViewAll={() => setIsRecentActivityOpen(true)}
       />
 
@@ -96,7 +170,7 @@ export function SettingsPanel() {
         isOpen={isEditProfileOpen}
         profile={profile}
         onClose={() => setIsEditProfileOpen(false)}
-        onSave={(updated) => setProfile(updated)}
+        onSave={handleSaveProfile}
       />
 
       {/* Change Password Modal */}
@@ -123,7 +197,7 @@ export function SettingsPanel() {
       <RecentActivityModal
         isOpen={isRecentActivityOpen}
         onClose={() => setIsRecentActivityOpen(false)}
-        activities={DEFAULT_RECENT_ACTIVITIES}
+        activities={activities}
       />
 
       {/* Footer copyright */}

@@ -132,7 +132,7 @@ export function Sidebar({ activeTab = "dashboard", onSelectTab }: SidebarProps) 
           className={`flex items-center ${
             isCollapsed ? "justify-center p-2" : "gap-3 px-3 py-2"
           } rounded-2xl bg-white/10 border border-white/15`}
-          title={isCollapsed ? "Super Admin (superadmin@examiq.com)" : undefined}
+          title={isCollapsed ? "Super Admin" : undefined}
         >
           <div className="w-9 h-9 rounded-full bg-white/20 border border-white/30 flex items-center justify-center text-white shrink-0 shadow-xs">
             <User className="w-5 h-5" />
@@ -143,7 +143,7 @@ export function Sidebar({ activeTab = "dashboard", onSelectTab }: SidebarProps) 
                 Super Admin
               </h4>
               <p className="text-[11px] text-purple-200/80 font-medium truncate">
-                superadmin@examiq.com
+                superadmin
               </p>
             </div>
           )}

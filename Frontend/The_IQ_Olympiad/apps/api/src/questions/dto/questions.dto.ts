@@ -231,8 +231,20 @@ export class DemoExamQueryDto {
   paperSet?: number;
 }
 
+export class LiveExamQueryDto {
+  /** Client exam session / route id — freezes jumble for reconnects. */
+  @IsOptional()
+  @IsString()
+  @MaxLength(80)
+  examSessionId?: string;
+}
+
 export type DemoExamQuestionsResponse = {
   title: string;
+  /**
+   * Internal assigned set index for submit/analytics.
+   * Live UI must not display this to students.
+   */
   paperSet: number;
   totalPaperSets: number;
   totalQuestions: number;
@@ -240,6 +252,18 @@ export type DemoExamQuestionsResponse = {
   marksPerQuestion: number;
   durationMinutes?: number;
   examSource?: 'demo' | 'live';
+  /** Active live pool id (live exams only). */
+  poolId?: string;
+  /** Opaque attempt snapshot id (live exams only). */
+  attemptSnapshotId?: string;
+  /** Server-side attempt start ISO timestamp (live exams only). */
+  startedAt?: string;
+  /** Server-side attempt deadline ISO timestamp (live exams only). */
+  expiresAt?: string;
+  /** Current server ISO timestamp for clock-skew-safe countdowns. */
+  serverNow?: string;
+  /** Server-side autosaved answers keyed by questionId (live exams only). */
+  savedAnswers?: Record<string, string[]>;
   questions: StudentQuestionResponse[];
 };
 
@@ -253,12 +277,22 @@ export class DemoExamAnswerDto {
   selectedOptionIds: string[];
 }
 
+export class SaveLiveExamAnswersDto {
+  @IsMongoId()
+  attemptSnapshotId: string;
+
+  @IsArray()
+  @ValidateNested({ each: true })
+  @Type(() => DemoExamAnswerDto)
+  answers: DemoExamAnswerDto[];
+}
+
 export class SubmitDemoExamAnswersDto {
   @IsOptional()
   @Type(() => Number)
   @IsInt()
   @Min(1)
-  @Max(2)
+  @Max(50)
   paperSet?: number;
 
   /** Client exam session id (route param), stored with the result. */
@@ -271,6 +305,12 @@ export class SubmitDemoExamAnswersDto {
   @IsOptional()
   @IsIn(['demo', 'live'])
   examSource?: 'demo' | 'live';
+
+  /** Live attempt snapshot id returned by GET /questions/live. */
+  @IsOptional()
+  @IsString()
+  @MaxLength(40)
+  attemptSnapshotId?: string;
 
   @IsArray()
   @ValidateNested({ each: true })

@@ -10,6 +10,7 @@ import { UserRole } from '../common/enums/user-role.enum.js';
 import { AiEngineService } from './ai-engine.service.js';
 import {
   DistributePaperDto,
+  DistributePaperPoolDto,
   GenerateAndImportDto,
   GeneratePaperDto,
   ImportPaperDto,
@@ -78,7 +79,7 @@ export class AiEngineController {
   }
 
   /**
-   * Copy the stored paper's questions into the student exam.
+   * Copy one stored paper into the student exam (single-set pool).
    */
   @Roles(UserRole.SUPER_ADMIN)
   @Post('distribute')
@@ -87,6 +88,19 @@ export class AiEngineController {
     @Body() dto: DistributePaperDto,
   ) {
     return this.aiEngineService.distributeQuestionPaper(user, dto);
+  }
+
+  /**
+   * Activate N master papers as one live multi-set pool (recommended: 5).
+   * Students are assigned across sets server-side with per-attempt jumbling.
+   */
+  @Roles(UserRole.SUPER_ADMIN)
+  @Post('distribute-pool')
+  distributePool(
+    @CurrentUser() user: AuthUser,
+    @Body() dto: DistributePaperPoolDto,
+  ) {
+    return this.aiEngineService.distributePaperPool(user, dto);
   }
 
   /**

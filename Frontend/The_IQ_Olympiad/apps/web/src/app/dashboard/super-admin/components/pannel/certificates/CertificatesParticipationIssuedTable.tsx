@@ -30,7 +30,7 @@ export default function CertificatesParticipationIssuedTable({
       {/* Table Header */}
       <div className="p-5 border-b border-slate-100">
         <h3 className="text-lg font-bold text-slate-900 tracking-tight">
-          Participation Certificates Issued (12,845)
+          Participation Certificates Issued (0)
         </h3>
         <p className="text-xs font-semibold text-slate-400 mt-0.5">
           Showing students who have been issued participation certificates.
@@ -103,7 +103,7 @@ export default function CertificatesParticipationIssuedTable({
 
       {/* Footer & Pagination */}
       <div className="p-4 border-t border-slate-100 bg-white flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-semibold text-slate-400">
-        <div>Showing 1 to 10 of 12,845 participation certificates issued</div>
+        <div>Showing 0 of 0 participation certificates issued</div>
         <div className="flex items-center gap-1.5">
           <button
             type="button"

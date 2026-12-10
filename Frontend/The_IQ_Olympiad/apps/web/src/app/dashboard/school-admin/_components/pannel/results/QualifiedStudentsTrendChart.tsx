@@ -36,46 +36,8 @@ export function QualifiedStudentsTrendChart() {
           <text x="5" y="114" className="text-[11px] fill-slate-500 font-bold font-sans">450</text>
           <text x="5" y="144" className="text-[11px] fill-slate-500 font-bold font-sans">0</text>
 
-          {/* Emerald Gradient Fill under path */}
-          <defs>
-            <linearGradient id="emeraldGradientQualified" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#10B981" stopOpacity="0.3" />
-              <stop offset="100%" stopColor="#10B981" stopOpacity="0.0" />
-            </linearGradient>
-          </defs>
-
-          <path
-            d="M 50 120 L 110 95 L 170 78 L 230 82 L 290 55 L 350 28 L 350 140 L 50 140 Z"
-            fill="url(#emeraldGradientQualified)"
-          />
-
-          {/* Smooth Curved Green Line */}
-          <path
-            d="M 50 120 L 110 95 L 170 78 L 230 82 L 290 55 L 350 28"
-            fill="none"
-            stroke="#10B981"
-            strokeWidth="3.5"
-            strokeLinecap="round"
-          />
-
-          {/* Data Points with Data Labels */}
-          <circle cx="50" cy="120" r="4.5" fill="#10B981" />
-          <text x="50" y="110" textAnchor="middle" className="text-[11px] fill-slate-900 font-black font-sans">710</text>
-
-          <circle cx="110" cy="95" r="4.5" fill="#10B981" />
-          <text x="110" y="85" textAnchor="middle" className="text-[11px] fill-slate-900 font-black font-sans">920</text>
-
-          <circle cx="170" cy="78" r="4.5" fill="#10B981" />
-          <text x="170" y="68" textAnchor="middle" className="text-[11px] fill-slate-900 font-black font-sans">1,060</text>
-
-          <circle cx="230" cy="82" r="4.5" fill="#10B981" />
-          <text x="230" y="72" textAnchor="middle" className="text-[11px] fill-slate-900 font-black font-sans">1,030</text>
-
-          <circle cx="290" cy="55" r="4.5" fill="#10B981" />
-          <text x="290" y="45" textAnchor="middle" className="text-[11px] fill-slate-900 font-black font-sans">1,240</text>
-
-          <circle cx="350" cy="28" r="5.5" fill="#047857" stroke="#FFFFFF" strokeWidth="2" />
-          <text x="350" y="18" textAnchor="middle" className="text-[11px] fill-emerald-800 font-black font-sans">1,418</text>
+          {/* Empty Chart State */}
+          <text x="215" y="85" textAnchor="middle" className="text-[11px] fill-slate-400 font-semibold font-sans">No data available</text>
         </svg>
       </div>
 

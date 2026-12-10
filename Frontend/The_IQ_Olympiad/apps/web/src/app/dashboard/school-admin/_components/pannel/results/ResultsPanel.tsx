@@ -107,18 +107,18 @@ export function ResultsPanel() {
 
   const renderDataTable = () => {
     if (activeCard === "appeared") {
-      return <AppearedStudentsTable appearedStudents={filteredAppearedList} currentPage={currentPage} setCurrentPage={setCurrentPage} totalRecordsCount={1624} />;
+      return <AppearedStudentsTable appearedStudents={filteredAppearedList} currentPage={currentPage} setCurrentPage={setCurrentPage} totalRecordsCount={filteredAppearedList.length} />;
     }
     if (activeCard === "qualified") {
-      return <QualifiedStudentsTable qualifiedStudents={filteredResults} currentPage={currentPage} setCurrentPage={setCurrentPage} totalRecordsCount={1418} />;
+      return <QualifiedStudentsTable qualifiedStudents={filteredResults} currentPage={currentPage} setCurrentPage={setCurrentPage} totalRecordsCount={filteredResults.length} />;
     }
     if (activeCard === "avg_score") {
-      return <AvgScoreTable results={filteredResults} currentPage={currentPage} setCurrentPage={setCurrentPage} totalRecordsCount={1624} />;
+      return <AvgScoreTable results={filteredResults} currentPage={currentPage} setCurrentPage={setCurrentPage} totalRecordsCount={filteredResults.length} />;
     }
     if (activeCard === "merit") {
-      return <MeritStudentsTable results={filteredResults} currentPage={currentPage} setCurrentPage={setCurrentPage} totalRecordsCount={1418} />;
+      return <MeritStudentsTable results={filteredResults} currentPage={currentPage} setCurrentPage={setCurrentPage} totalRecordsCount={filteredResults.length} />;
     }
-    return <ResultsTable results={filteredResults} currentPage={currentPage} setCurrentPage={setCurrentPage} totalRecordsCount={1624} />;
+    return <ResultsTable results={filteredResults} currentPage={currentPage} setCurrentPage={setCurrentPage} totalRecordsCount={filteredResults.length} />;
   };
 
   return (
@@ -126,12 +126,12 @@ export function ResultsPanel() {
       <ResultStatsCards
         activeCard={activeCard}
         setActiveCard={setActiveCard}
-        appearedStudentsCount={1624}
-        qualifiedStudentsCount={1418}
-        qualifiedPercentage="87.31% Qualified"
-        avgStudentsScore="78.6%"
-        meritStudentName="Aarav Sharma"
-        meritStudentScore="99.2% in NSO"
+        appearedStudentsCount={appearedList.length}
+        qualifiedStudentsCount={resultsList.filter((r) => r.resultStatus === "Pass").length}
+        qualifiedPercentage="0% Qualified"
+        avgStudentsScore="0%"
+        meritStudentName="-"
+        meritStudentScore="No data"
       />
       {renderTopChartsRow()}
       <ResultsFilterBar

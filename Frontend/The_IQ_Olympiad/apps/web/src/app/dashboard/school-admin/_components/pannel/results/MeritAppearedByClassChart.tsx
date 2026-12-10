@@ -3,13 +3,7 @@
 import { ChevronDown } from "lucide-react";
 
 export function MeritAppearedByClassChart() {
-  const classData = [
-    { className: "Class VI", count: 220, percent: "13.5%", barPercent: 44 },
-    { className: "Class VII", count: 310, percent: "19.1%", barPercent: 62 },
-    { className: "Class VIII", count: 390, percent: "24.0%", barPercent: 78 },
-    { className: "Class IX", count: 360, percent: "22.1%", barPercent: 72 },
-    { className: "Class X", count: 344, percent: "21.2%", barPercent: 68.8 },
-  ];
+  const classData: { className: string; count: number; percent: string; barPercent: number }[] = [];
 
   return (
     <div className="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">

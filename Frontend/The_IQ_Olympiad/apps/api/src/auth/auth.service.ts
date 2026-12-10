@@ -2,9 +2,12 @@ import {
   BadRequestException,
   ForbiddenException,
   Injectable,
+  Logger,
+  Optional,
   UnauthorizedException,
 } from '@nestjs/common';
 
+import { AiEngineService } from '../ai-engine/ai-engine.service.js';
 import { PasswordService } from '../common/services/password.service.js';
 import { UserRole } from '../common/enums/user-role.enum.js';
 import { SchoolMembershipsService } from '../school-memberships/school-memberships.service.js';
@@ -38,6 +41,8 @@ type AuthUserView = {
 
 @Injectable()
 export class AuthService {
+  private readonly logger = new Logger(AuthService.name);
+
   constructor(
     private readonly usersService: UsersService,
     private readonly schoolsService: SchoolsService,
@@ -46,7 +51,23 @@ export class AuthService {
     private readonly passwordService: PasswordService,
     private readonly otpService: OtpService,
     private readonly tokenService: TokenService,
+    @Optional() private readonly aiEngineService?: AiEngineService,
   ) {}
+
+  private async autoAssignStudentPaper(userId: string): Promise<void> {
+    if (!this.aiEngineService) {
+      return;
+    }
+    try {
+      await this.aiEngineService.autoAssignPaperForStudent(userId);
+    } catch (error) {
+      this.logger.warn(
+        `Auto round-robin paper assignment skipped for student ${userId}: ${
+          error instanceof Error ? error.message : String(error)
+        }`,
+      );
+    }
+  }
 
   async getSuperAdminStatus() {
     const count = await this.usersService.countByRole(UserRole.SUPER_ADMIN);
@@ -58,10 +79,12 @@ export class AuthService {
 
   async registerSuperAdmin(dto: RegisterSuperAdminDto) {
     const status = await this.getSuperAdminStatus();
-    return this.createSuperAdminAccount(
-      dto,
-      status.bootstrapAvailable ? 'bootstrap' : 'signup',
-    );
+    if (!status.bootstrapAvailable) {
+      throw new ForbiddenException(
+        'Public Super Admin registration is closed. Ask an existing Super Admin for an invite.',
+      );
+    }
+    return this.createSuperAdminAccount(dto, 'bootstrap');
   }
 
   async inviteSuperAdmin(dto: RegisterSuperAdminDto) {
@@ -94,6 +117,8 @@ export class AuthService {
         userId: user._id,
         fullName: dto.fullName,
       });
+
+      await this.autoAssignStudentPaper(user.id);
 
       return {
         user: this.toUserView(user),
@@ -279,6 +304,9 @@ export class AuthService {
 
     await this.usersService.markPhoneVerified(user.id);
     await this.usersService.markLogin(user.id);
+    if (user.roles.includes(UserRole.STUDENT)) {
+      await this.autoAssignStudentPaper(user.id);
+    }
     const tokens = await this.tokenService.issueTokens(user);
 
     return {

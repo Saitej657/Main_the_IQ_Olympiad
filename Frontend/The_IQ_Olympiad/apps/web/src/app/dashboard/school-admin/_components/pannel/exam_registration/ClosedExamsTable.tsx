@@ -90,7 +90,7 @@ export function ClosedExamsTable({
       {/* FOOTER PAGINATION */}
       <div className="p-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-secondary text-slate-500">
         <div>
-          Showing 1 to {closedExams.length} of <span className="font-bold text-purple-700">12</span> closed registrations
+          Showing {closedExams.length === 0 ? 0 : 1} to {closedExams.length} of <span className="font-bold text-purple-700">{closedExams.length}</span> closed registrations
         </div>
 
         <div className="flex items-center space-x-3">

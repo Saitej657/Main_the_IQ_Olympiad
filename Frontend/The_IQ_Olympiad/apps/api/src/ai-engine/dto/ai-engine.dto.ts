@@ -1,4 +1,7 @@
 import {
+  ArrayMaxSize,
+  ArrayMinSize,
+  IsArray,
   IsBoolean,
   IsInt,
   IsOptional,
@@ -93,6 +96,24 @@ export class DistributePaperDto {
   @MinLength(1)
   @MaxLength(80)
   paperId?: string;
+}
+
+/** Activate N master papers as one live pool (production multi-set distribution). */
+export class DistributePaperPoolDto {
+  @IsArray()
+  @ArrayMinSize(1)
+  @ArrayMaxSize(20)
+  @IsString({ each: true })
+  @MinLength(1, { each: true })
+  @MaxLength(80, { each: true })
+  paperIds: string[];
+
+  /** Optional stable pool id. Generated when omitted. */
+  @IsOptional()
+  @IsString()
+  @MinLength(1)
+  @MaxLength(80)
+  poolId?: string;
 }
 
 export type AiPaperSummary = {
@@ -202,6 +223,8 @@ export type StoredPaperView = {
   validationStatus?: string;
   status: 'generated' | 'distributed';
   questionCount: number;
+  poolId?: string | null;
+  setIndex?: number | null;
   generatedAt?: string | null;
   distributedAt?: string | null;
   createdAt?: string | null;
@@ -226,9 +249,21 @@ export type DistributePaperResult = StoredPaperView & {
   skippedCount: number;
 };
 
+export type DistributePaperPoolResult = {
+  poolId: string;
+  setCount: number;
+  papers: StoredPaperView[];
+  importedCount: number;
+  skippedCount: number;
+  message: string;
+};
+
 export type CurrentPapersResult = {
   latest: StoredPaperView | null;
+  /** First / primary distributed paper (backward compatible). */
   distributed: StoredPaperView | null;
+  /** Full active multi-set pool currently released to students. */
+  distributedPool: StoredPaperView[];
   recent: StoredPaperView[];
 };
 

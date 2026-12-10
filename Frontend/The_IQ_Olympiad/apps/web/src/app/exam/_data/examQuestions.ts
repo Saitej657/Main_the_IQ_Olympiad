@@ -70,6 +70,12 @@ export type ExamDetails = {
   paperSet: number;
   totalPaperSets: number;
   examSource?: "demo" | "live";
+  poolId?: string;
+  attemptSnapshotId?: string;
+  startedAt?: string;
+  expiresAt?: string;
+  serverNow?: string;
+  savedAnswers?: Record<string, string[]>;
   questions: ExamQuestion[];
 };
 
@@ -185,6 +191,12 @@ export function buildDemoExamDetails(
     totalPaperSets?: number;
     durationMinutes?: number;
     examSource?: "demo" | "live";
+    poolId?: string;
+    attemptSnapshotId?: string;
+    startedAt?: string;
+    expiresAt?: string;
+    serverNow?: string;
+    savedAnswers?: Record<string, string[]>;
     questions: Array<{
       id: string;
       questionText: string;
@@ -198,6 +210,11 @@ export function buildDemoExamDetails(
     }>;
   }
 ): ExamDetails {
+  const paperSet =
+    typeof payload.paperSet === "number" && payload.paperSet >= 1
+      ? payload.paperSet
+      : 1;
+
   return {
     id: examId,
     title: payload.title || "The IQ Olympiad",
@@ -207,9 +224,15 @@ export function buildDemoExamDetails(
       payload.durationMinutes ?? Math.max(payload.questions.length, 1),
     totalMarks: payload.totalMarks,
     passingMarks: Math.floor(payload.totalMarks / 2),
-    paperSet: payload.paperSet === 2 ? 2 : 1,
+    paperSet,
     totalPaperSets: payload.totalPaperSets ?? 2,
     examSource: payload.examSource === "live" ? "live" : "demo",
+    poolId: payload.poolId,
+    attemptSnapshotId: payload.attemptSnapshotId,
+    startedAt: payload.startedAt,
+    expiresAt: payload.expiresAt,
+    serverNow: payload.serverNow,
+    savedAnswers: payload.savedAnswers,
     questions: payload.questions.map((question) => ({
       id: question.id,
       subject: getExamPartLabelFromDomain(question.cognitiveDomain),

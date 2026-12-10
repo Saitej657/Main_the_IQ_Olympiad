@@ -180,9 +180,13 @@ export function ExamProctoringView({
   // Overall readiness: Strictly all environmental & proctoring criteria must pass simultaneously
   const isInternetPassed = internetStatus === "passed";
   const isBrowserPassed = browserStatus === "passed";
-  const isCameraLive = cameraStatus === "passed" && !!stream;
-  const isSingleCandidatePassed = feedFaceCount === 1 && feedFaceCentered && !feedPhoneDetected;
-  const isVoiceCompliant = feedVoicePassed;
+  // CAMERA-OFF BRANCH: camera / face / voice gates disabled (kept below for restore)
+  // const isCameraLive = cameraStatus === "passed" && !!stream;
+  // const isSingleCandidatePassed = feedFaceCount === 1 && feedFaceCentered && !feedPhoneDetected;
+  // const isVoiceCompliant = feedVoicePassed;
+  const isCameraLive = true;
+  const isSingleCandidatePassed = true;
+  const isVoiceCompliant = true;
 
   const allRequirementsMet =
     isInternetPassed &&

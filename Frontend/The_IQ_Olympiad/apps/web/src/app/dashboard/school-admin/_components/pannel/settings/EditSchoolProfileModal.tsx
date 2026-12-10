@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Building2, X, Save, CheckCircle2 } from "lucide-react";
 import { SchoolProfileData } from "./types";
 
@@ -19,6 +19,12 @@ export function EditSchoolProfileModal({
 }: EditSchoolProfileModalProps) {
   const [formData, setFormData] = useState<SchoolProfileData>({ ...profile });
   const [successMsg, setSuccessMsg] = useState(false);
+
+  useEffect(() => {
+    if (isOpen) {
+      setFormData({ ...profile });
+    }
+  }, [isOpen, profile]);
 
   if (!isOpen) return null;
 

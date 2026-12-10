@@ -8,16 +8,7 @@ interface RecentActivityProps {
   activities: ActivityItem[];
 }
 
-const fullActivityLogs: ActivityItem[] = [
-  { id: "act-1", title: "New student registered - Aarav Sharma (Class 10-A)", timestamp: "10 min ago", type: "student", iconBgColor: "bg-purple-100", iconColor: "text-[#6332ec]" },
-  { id: "act-2", title: "Registration approved for National Science Olympiad (NSO)", timestamp: "35 min ago", type: "approval", iconBgColor: "bg-emerald-100", iconColor: "text-emerald-600" },
-  { id: "act-3", title: "Mathematics Olympiad created for Class 8 to 12", timestamp: "1 hr ago", type: "creation", iconBgColor: "bg-purple-100", iconColor: "text-[#6332ec]" },
-  { id: "act-4", title: "Results published for Science Pre-Test Assessment", timestamp: "2 hrs ago", type: "results", iconBgColor: "bg-emerald-100", iconColor: "text-emerald-600" },
-  { id: "act-5", title: "Student profile updated - Priya Patel (Class 9-B)", timestamp: "3 hrs ago", type: "update", iconBgColor: "bg-purple-100", iconColor: "text-[#6332ec]" },
-  { id: "act-6", title: "Bulk registration uploaded (45 students)", timestamp: "5 hrs ago", type: "student", iconBgColor: "bg-purple-100", iconColor: "text-[#6332ec]" },
-  { id: "act-7", title: "Security password changed by Admin", timestamp: "1 day ago", type: "update", iconBgColor: "bg-amber-100", iconColor: "text-amber-600" },
-  { id: "act-8", title: "English Olympiad Exam Schedule Updated", timestamp: "2 days ago", type: "creation", iconBgColor: "bg-purple-100", iconColor: "text-[#6332ec]" },
-];
+const fullActivityLogs: ActivityItem[] = [];
 
 export function RecentActivity({ activities }: RecentActivityProps) {
   const [showModal, setShowModal] = useState(false);

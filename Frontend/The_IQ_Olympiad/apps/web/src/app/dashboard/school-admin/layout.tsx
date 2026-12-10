@@ -1,12 +1,33 @@
 "use client";
 
-import { useState, ReactNode } from "react";
+import { useState, useEffect, ReactNode } from "react";
 import { Sidebar } from "./_components/common/Sidebar";
 import { Header } from "./_components/common/Header";
 import { mockSchoolProfile } from "./_data/mockData";
+import { SchoolProfile } from "./_types/dashboard";
+import { getSchoolAdminDashboard } from "@/lib/api/services/school-admin.service";
 
 export default function SchoolAdminLayout({ children }: { children: ReactNode }) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [profile, setProfile] = useState<SchoolProfile>(mockSchoolProfile);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    getSchoolAdminDashboard(controller.signal)
+      .then((data) => {
+        if (data?.school?.schoolName) {
+          setProfile((prev) => ({
+            ...prev,
+            name: data.school.schoolName,
+            adminName: data.school.principalName || prev.adminName,
+          }));
+        }
+      })
+      .catch(() => {
+        // Keep default header if unauthenticated or request aborted
+      });
+    return () => controller.abort();
+  }, []);
 
   return (
     <div className="h-screen bg-[#F7F8FC] flex text-slate-900 font-sans overflow-hidden">
@@ -17,7 +38,7 @@ export default function SchoolAdminLayout({ children }: { children: ReactNode })
       <div className="flex-1 flex flex-col min-w-0 h-screen overflow-hidden">
         {/* Top Header */}
         <Header
-          profile={mockSchoolProfile}
+          profile={profile}
           onToggleSidebar={() => setSidebarOpen((prev) => !prev)}
         />
 

@@ -12,13 +12,7 @@ interface NotificationItem {
   type: "registration" | "alert" | "result" | "system";
 }
 
-const INITIAL_NOTIFICATIONS: NotificationItem[] = [
-  { id: "notif-1", title: "New Student Registrations", message: "12 new students registered for National Science Olympiad (NSO 2026).", time: "10 mins ago", read: false, type: "registration" },
-  { id: "notif-2", title: "Registration Deadline Warning", message: "Cyber Olympiad (ICO 2026) registration closes in 2 days.", time: "1 hour ago", read: false, type: "alert" },
-  { id: "notif-3", title: "Olympiad Results Published", message: "Math Olympiad (IMO 2026) results are ready for download.", time: "3 hours ago", read: false, type: "result" },
-  { id: "notif-4", title: "Payment Receipt Generated", message: "Bulk registration receipt #INV-2026-891 issued successfully.", time: "Yesterday", read: false, type: "system" },
-  { id: "notif-5", title: "Portal Maintenance Notice", message: "Scheduled server upgrade planned for Saturday 11:00 PM.", time: "2 days ago", read: false, type: "system" },
-];
+const INITIAL_NOTIFICATIONS: NotificationItem[] = [];
 
 interface NotificationDropdownProps {
   onClose: () => void;

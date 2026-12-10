@@ -21,7 +21,7 @@ import { MeritStudentDetailsCard } from "./MeritStudentDetailsCard";
 
 export function ReportsPanel() {
   const [selectedMetricId, setSelectedMetricId] = useState<StatMetric["id"]>("merit");
-  const [selectedStudent, setSelectedStudent] = useState<MeritStudentItem>(MERIT_STUDENTS_LIST[0]);
+  const [selectedStudent, setSelectedStudent] = useState<MeritStudentItem | undefined>(MERIT_STUDENTS_LIST[0]);
   const [meritPage, setMeritPage] = useState(1);
   const [filters, setFilters] = useState<ReportFilterState>({ olympiad: "all", class: "all", section: "all", dateRange: "01 Apr 2025 - 31 May 2025", search: "" });
 
@@ -45,6 +45,7 @@ export function ReportsPanel() {
       "Marks Obtained": `${s.marksObtained} / ${s.totalMarks}`,
       "Published On": s.publishedOn,
     }));
+    if (exportData.length === 0) return;
     const headers = Object.keys(exportData[0]);
     const csvLines = [headers.join(","), ...exportData.map((row) => headers.map((h) => `"${String(row[h as keyof typeof row]).replace(/"/g, '""')}"`).join(","))];
     const blob = new Blob([csvLines.join("\n")], { type: "text/csv;charset=utf-8;" });
@@ -67,14 +68,14 @@ export function ReportsPanel() {
         <div className="space-y-4">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
             <div className="lg:col-span-8">
-              <TopMeritStudentsTable students={filteredMeritStudents} selectedStudentId={selectedStudent.id} onSelectStudent={(student) => setSelectedStudent(student)} />
+              <TopMeritStudentsTable students={filteredMeritStudents} selectedStudentId={selectedStudent?.id} onSelectStudent={(student) => setSelectedStudent(student)} />
             </div>
             <div className="lg:col-span-4">
               <MeritStudentDetailsCard student={selectedStudent} />
             </div>
           </div>
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-3 border-t border-slate-200/80 text-xs font-medium text-slate-500 px-2">
-            <p className="text-slate-400">Showing 1 to 10 of <span className="font-black text-slate-900">1,418</span> merit students</p>
+            <p className="text-slate-400">Showing {filteredMeritStudents.length === 0 ? 0 : 1} to {filteredMeritStudents.length} of <span className="font-black text-slate-900">{filteredMeritStudents.length}</span> merit students</p>
             <div className="flex items-center gap-1.5">
               <button disabled={meritPage === 1} onClick={() => setMeritPage((p) => Math.max(1, p - 1))} className="w-8 h-8 rounded-xl border border-slate-200 flex items-center justify-center text-slate-400 hover:bg-slate-50 transition cursor-pointer"><ChevronLeft className="w-4 h-4" /></button>
               {[1, 2, 3].map((page) => (

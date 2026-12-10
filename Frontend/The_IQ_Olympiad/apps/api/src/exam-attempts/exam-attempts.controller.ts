@@ -4,7 +4,6 @@ import {
   CurrentUser,
   type AuthUser,
 } from '../common/decorators/current-user.decorator.js';
-import { RequiresParentalConsent } from '../consents/requires-parental-consent.guard.js';
 import { Roles } from '../common/decorators/roles.decorator.js';
 import { UserRole } from '../common/enums/user-role.enum.js';
 import {
@@ -18,7 +17,6 @@ export class ExamAttemptsController {
   constructor(private readonly examAttemptsService: ExamAttemptsService) {}
 
   @Roles(UserRole.STUDENT)
-  @RequiresParentalConsent()
   @Post('exams/:examId/attempts')
   create(@CurrentUser() user: AuthUser, @Param('examId') examId: string) {
     return this.examAttemptsService.create(user, examId);
@@ -40,7 +38,6 @@ export class ExamAttemptsController {
   }
 
   @Roles(UserRole.STUDENT)
-  @RequiresParentalConsent()
   @Patch('exam-attempts/:id/start')
   start(@CurrentUser() user: AuthUser, @Param('id') id: string) {
     return this.examAttemptsService.start(user, id);

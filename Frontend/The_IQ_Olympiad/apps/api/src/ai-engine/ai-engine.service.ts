@@ -1,14 +1,17 @@
+import { randomUUID } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { basename, resolve } from 'node:path';
 
 import {
+  BadRequestException,
   Injectable,
   InternalServerErrorException,
   Logger,
   NotFoundException,
+  type OnModuleInit,
 } from '@nestjs/common';
-import { InjectModel } from '@nestjs/mongoose';
-import { Model } from 'mongoose';
+import { InjectConnection, InjectModel } from '@nestjs/mongoose';
+import type { Connection, Model } from 'mongoose';
 
 import type { AuthUser } from '../common/decorators/current-user.decorator.js';
 import { CognitiveDomain } from '../common/enums/cognitive-domain.enum.js';
@@ -27,6 +30,8 @@ import type {
   AiPaperExport,
   CurrentPapersResult,
   DistributePaperDto,
+  DistributePaperPoolDto,
+  DistributePaperPoolResult,
   DistributePaperResult,
   GenerateAndImportDto,
   GenerateAndImportResult,
@@ -43,9 +48,19 @@ import {
   type GeneratedExamPaperDocument,
 } from './schemas/generated-exam-paper.schema.js';
 
+const AUTO_POOL_ID = 'auto_pool_active';
+const MAX_AUTO_POOL_SETS = 20;
+
+const SYSTEM_AUTO_USER: AuthUser = {
+  userId: 'system',
+  email: 'system@iqolympiad.local',
+  roles: [],
+};
+
 @Injectable()
-export class AiEngineService {
+export class AiEngineService implements OnModuleInit {
   private readonly logger = new Logger(AiEngineService.name);
+  private autoDistributeInFlight: Promise<boolean> | null = null;
 
   constructor(
     private readonly client: AiEngineClient,
@@ -53,7 +68,20 @@ export class AiEngineService {
     private readonly mockTestsService: MockTestsService,
     @InjectModel(GeneratedExamPaper.name)
     private readonly generatedExamPaperModel: Model<GeneratedExamPaperDocument>,
+    @InjectConnection()
+    private readonly connection: Connection,
   ) {}
+
+  onModuleInit(): void {
+    // Best-effort auto-activation on startup if no distributed pool is active yet.
+    void this.ensureActiveDistributedPool().catch((error) => {
+      this.logger.warn(
+        `Startup auto-distribution skipped: ${
+          error instanceof Error ? error.message : String(error)
+        }`,
+      );
+    });
+  }
 
   getStatus() {
     return {
@@ -80,25 +108,28 @@ export class AiEngineService {
   async getCurrentPapers(): Promise<CurrentPapersResult> {
     await this.syncRecentPapersFromDisk();
 
-    const [latest, distributed, recent] = await Promise.all([
+    const [latest, distributedPool, recent] = await Promise.all([
       this.generatedExamPaperModel
         .findOne()
         .sort({ generatedAt: -1, createdAt: -1 })
         .exec(),
       this.generatedExamPaperModel
-        .findOne({ status: GeneratedPaperStatus.DISTRIBUTED })
-        .sort({ distributedAt: -1 })
+        .find({ status: GeneratedPaperStatus.DISTRIBUTED })
+        .sort({ setIndex: 1, distributedAt: -1 })
         .exec(),
       this.generatedExamPaperModel
         .find()
         .sort({ generatedAt: -1, createdAt: -1 })
-        .limit(5)
+        .limit(10)
         .exec(),
     ]);
 
+    const poolViews = distributedPool.map((p) => this.toStoredPaperView(p));
+
     return {
       latest: latest ? this.toStoredPaperView(latest) : null,
-      distributed: distributed ? this.toStoredPaperView(distributed) : null,
+      distributed: poolViews[0] ?? null,
+      distributedPool: poolViews,
       recent: recent.map((p) => this.toStoredPaperView(p)),
     };
   }
@@ -222,8 +253,8 @@ export class AiEngineService {
   }
 
   /**
-   * Import the stored paper into the product question bank and publish it
-   * as the live student exam.
+   * Import one stored paper and publish it as a single-set live pool
+   * (backward-compatible distribute).
    */
   async distributeQuestionPaper(
     user: AuthUser,
@@ -244,36 +275,321 @@ export class AiEngineService {
       );
     }
 
-    const imported = await this.importPaper(user, record.aiPaperId, {
-      createMockTest: false,
-      publishMockTest: false,
+    const pool = await this.distributePaperPool(user, {
+      paperIds: [record.aiPaperId],
     });
+    const paper = pool.papers[0];
+
+    return {
+      ...paper,
+      importedCount: pool.importedCount,
+      skippedCount: pool.skippedCount,
+      message: 'Question paper distributed to the student exam',
+    };
+  }
+
+  /**
+   * Import and activate N master papers as one live multi-set pool.
+   * Students are assigned across sets server-side; jumbling happens at serve time.
+   */
+  async distributePaperPool(
+    user: AuthUser,
+    dto: DistributePaperPoolDto,
+  ): Promise<DistributePaperPoolResult> {
+    const uniqueIds = [...new Set((dto.paperIds ?? []).map((id) => id.trim()).filter(Boolean))];
+    if (uniqueIds.length === 0) {
+      throw new BadRequestException('Provide at least one paperId to distribute.');
+    }
+    if (uniqueIds.length > 20) {
+      throw new BadRequestException('A live pool may contain at most 20 paper sets.');
+    }
+
+    const records: GeneratedExamPaperDocument[] = [];
+    for (const paperId of uniqueIds) {
+      const record = await this.generatedExamPaperModel
+        .findOne({ aiPaperId: paperId })
+        .exec();
+      if (!record) {
+        throw new NotFoundException(
+          `Stored paper ${paperId} was not found. Generate it before distributing.`,
+        );
+      }
+      records.push(record);
+    }
+
+    let importedCount = 0;
+    let skippedCount = 0;
+    const importedByPaperId = new Map<string, string[]>();
+
+    for (const record of records) {
+      const imported = await this.importPaper(user, record.aiPaperId, {
+        createMockTest: false,
+        publishMockTest: false,
+      });
+      importedCount += imported.importedCount;
+      skippedCount += imported.skippedCount;
+      importedByPaperId.set(record.aiPaperId, imported.questionIds);
+    }
+
+    const poolId = dto.poolId?.trim() || `pool_${randomUUID().replace(/-/g, '').slice(0, 16)}`;
+    const distributedAt = new Date();
 
     await this.generatedExamPaperModel.updateMany(
+      { status: GeneratedPaperStatus.DISTRIBUTED },
       {
-        status: GeneratedPaperStatus.DISTRIBUTED,
-        aiPaperId: { $ne: record.aiPaperId },
-      },
-      {
-        $set: { status: GeneratedPaperStatus.GENERATED },
+        $set: {
+          status: GeneratedPaperStatus.GENERATED,
+          poolId: null,
+          setIndex: null,
+        },
       },
     );
 
-    record.status = GeneratedPaperStatus.DISTRIBUTED;
-    record.questionIds = imported.questionIds;
-    record.distributedAt = new Date();
-    await record.save();
+    const activated: GeneratedExamPaperDocument[] = [];
+    for (let index = 0; index < records.length; index += 1) {
+      const record = records[index];
+      record.status = GeneratedPaperStatus.DISTRIBUTED;
+      record.poolId = poolId;
+      record.setIndex = index + 1;
+      record.questionIds = importedByPaperId.get(record.aiPaperId) ?? [];
+      record.distributedAt = distributedAt;
+      await record.save();
+      activated.push(record);
+    }
+
+    await this.questionsService.activatePaperPoolRoundRobin(
+      poolId,
+      activated.length,
+    );
 
     this.logger.log(
-      `Distributed AI paper ${record.aiPaperId} (${imported.questionIds.length} questions) to the student exam`,
+      `Distributed paper pool ${poolId} with ${activated.length} sets ` +
+        `(${importedCount} imported, ${skippedCount} skipped); round-robin reset to set 1`,
     );
 
     return {
-      ...this.toStoredPaperView(record),
-      importedCount: imported.importedCount,
-      skippedCount: imported.skippedCount,
-      message: 'Question paper distributed to the student exam',
+      poolId,
+      setCount: activated.length,
+      papers: activated.map((paper) => this.toStoredPaperView(paper)),
+      importedCount,
+      skippedCount,
+      message: `Activated ${activated.length}-set paper pool for the student exam`,
     };
+  }
+
+  /**
+   * Ensure an active distributed paper pool exists without requiring a manual
+   * Super Admin distribute click.
+   *
+   * - If a Super Admin manually distributed a pool (poolId !== AUTO_POOL_ID),
+   *   that manual pool is respected and left untouched.
+   * - Otherwise, all valid paper sets stored in MongoDB `ai_papers` (sorted
+   *   oldest -> newest so set-1, set-2, set-3... stay in order) are
+   *   automatically imported and activated as one round-robin pool.
+   */
+  async ensureActiveDistributedPool(): Promise<boolean> {
+    if (this.autoDistributeInFlight) {
+      return this.autoDistributeInFlight;
+    }
+
+    this.autoDistributeInFlight = this.runEnsureActiveDistributedPool().finally(
+      () => {
+        this.autoDistributeInFlight = null;
+      },
+    );
+    return this.autoDistributeInFlight;
+  }
+
+  /**
+   * Called automatically on student account creation / login.
+   * Ensures a live pool is active and assigns the student their sticky
+   * round-robin set (1 -> 2 -> ... -> N -> 1).
+   */
+  async autoAssignPaperForStudent(userId: string): Promise<{
+    poolId: string;
+    setIndex: number;
+    aiPaperId: string;
+    totalSets: number;
+  } | null> {
+    const ready = await this.ensureActiveDistributedPool();
+    if (!ready) {
+      return null;
+    }
+    const assigned =
+      await this.questionsService.assignRoundRobinSetForStudent(userId);
+    this.logger.log(
+      `Auto-assigned paper set ${assigned.setIndex}/${assigned.totalSets} ` +
+        `(${assigned.aiPaperId}) to student ${userId} (pool ${assigned.poolId})`,
+    );
+    return assigned;
+  }
+
+  private async runEnsureActiveDistributedPool(): Promise<boolean> {
+    const activeDistributed = await this.generatedExamPaperModel
+      .find({ status: GeneratedPaperStatus.DISTRIBUTED })
+      .sort({ setIndex: 1 })
+      .exec();
+
+    const activeWithQuestions = activeDistributed.filter(
+      (paper) => paper.questionIds?.length,
+    );
+
+    const isManualPool =
+      activeWithQuestions.length > 0 &&
+      activeWithQuestions.some(
+        (paper) => paper.poolId && paper.poolId !== AUTO_POOL_ID,
+      );
+
+    // Respect explicit Super Admin manual distribution.
+    if (isManualPool) {
+      return true;
+    }
+
+    const dbPapers = await this.loadValidAiPapersFromDb();
+    if (dbPapers.length === 0) {
+      return activeWithQuestions.length > 0;
+    }
+
+    // If auto pool already matches the exact stored DB paper sets, nothing to do.
+    const activeIds = new Set(activeWithQuestions.map((p) => p.aiPaperId));
+    const dbIds = dbPapers.map((p) => p.paper_id);
+    if (
+      activeWithQuestions.length === dbIds.length &&
+      dbIds.every((id) => activeIds.has(id))
+    ) {
+      return true;
+    }
+
+    const isExpandingExistingAutoPool = activeWithQuestions.length > 0;
+    const distributedAt = new Date();
+    const activated: GeneratedExamPaperDocument[] = [];
+    let importedTotal = 0;
+
+    for (let index = 0; index < dbPapers.length; index += 1) {
+      const src = dbPapers[index];
+      const existing = await this.generatedExamPaperModel
+        .findOne({ aiPaperId: src.paper_id })
+        .exec();
+
+      let questionIds = existing?.questionIds ?? [];
+      if (questionIds.length === 0) {
+        const imported = await this.importPaper(SYSTEM_AUTO_USER, src.paper_id, {
+          createMockTest: false,
+          publishMockTest: false,
+        });
+        questionIds = imported.questionIds;
+        importedTotal += imported.importedCount;
+      }
+
+      if (questionIds.length === 0) {
+        continue;
+      }
+
+      const saved = await this.generatedExamPaperModel
+        .findOneAndUpdate(
+          { aiPaperId: src.paper_id },
+          {
+            $set: {
+              title: src.title || `Set ${index + 1}`,
+              totalQuestions: src.total_questions || questionIds.length,
+              totalMarks: src.total_marks || questionIds.length * 2,
+              durationMinutes: src.duration_minutes || 90,
+              sectionCounts: src.section_counts || {},
+              validationStatus: src.validation_status || 'PASSED',
+              generatedAt: src.created_at ? new Date(src.created_at) : new Date(),
+              status: GeneratedPaperStatus.DISTRIBUTED,
+              poolId: AUTO_POOL_ID,
+              setIndex: activated.length + 1,
+              questionIds,
+              distributedAt: existing?.distributedAt ?? distributedAt,
+            },
+          },
+          { upsert: true, returnDocument: 'after' },
+        )
+        .exec();
+
+      if (saved) {
+        activated.push(saved);
+      }
+    }
+
+    if (activated.length === 0) {
+      return false;
+    }
+
+    if (isExpandingExistingAutoPool) {
+      await this.questionsService.syncPaperPoolSetCount(
+        AUTO_POOL_ID,
+        activated.length,
+      );
+    } else {
+      await this.questionsService.activatePaperPoolRoundRobin(
+        AUTO_POOL_ID,
+        activated.length,
+      );
+    }
+
+    this.logger.log(
+      `Auto-distributed ${activated.length} paper sets into ${AUTO_POOL_ID} ` +
+        `(${importedTotal} newly imported questions): ` +
+        activated.map((p) => `Set ${p.setIndex}=${p.title}`).join(', '),
+    );
+    return true;
+  }
+
+  private async loadValidAiPapersFromDb(): Promise<
+    Array<{
+      paper_id: string;
+      title?: string;
+      total_questions?: number;
+      total_marks?: number;
+      duration_minutes?: number;
+      section_counts?: Record<string, number>;
+      validation_status?: string;
+      created_at?: Date | string;
+    }>
+  > {
+    const db = this.connection.db;
+    if (!db) {
+      return [];
+    }
+    const collectionName =
+      process.env.MONGODB_AI_PAPERS_COLLECTION?.trim() || 'ai_papers';
+    const docs = await db
+      .collection(collectionName)
+      .find(
+        {
+          paper_id: { $type: 'string', $ne: '' },
+          validation_status: { $ne: 'FAILED' },
+          total_questions: { $gt: 0 },
+        },
+        {
+          projection: {
+            paper_id: 1,
+            title: 1,
+            total_questions: 1,
+            total_marks: 1,
+            duration_minutes: 1,
+            section_counts: 1,
+            validation_status: 1,
+            created_at: 1,
+          },
+        },
+      )
+      .sort({ created_at: 1, _id: 1 })
+      .limit(MAX_AUTO_POOL_SETS)
+      .toArray();
+
+    return docs as unknown as Array<{
+      paper_id: string;
+      title?: string;
+      total_questions?: number;
+      total_marks?: number;
+      duration_minutes?: number;
+      section_counts?: Record<string, number>;
+      validation_status?: string;
+      created_at?: Date | string;
+    }>;
   }
 
   private toStoredPaperView(
@@ -294,6 +610,8 @@ export class AiEngineService {
       validationStatus: paper.validationStatus,
       status: paper.status,
       questionCount: paper.questionIds?.length ?? 0,
+      poolId: paper.poolId ?? null,
+      setIndex: paper.setIndex ?? null,
       generatedAt: generatedDate
         ? new Date(generatedDate).toISOString()
         : null,

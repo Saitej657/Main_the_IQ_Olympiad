@@ -19,9 +19,9 @@ export function Header({ profile, onToggleSidebar, onBack }: HeaderProps) {
   const router = useRouter();
   const [selectedYear, setSelectedYear] = useState(getCurrentAcademicYear());
   const [showNotifications, setShowNotifications] = useState(false);
-  const [unreadCount, setUnreadCount] = useState(5);
+  const [unreadCount, setUnreadCount] = useState(0);
   const [showMail, setShowMail] = useState(false);
-  const [mailUnreadCount, setMailUnreadCount] = useState(3);
+  const [mailUnreadCount, setMailUnreadCount] = useState(0);
   const notifRef = useRef<HTMLDivElement>(null);
   const mailRef = useRef<HTMLDivElement>(null);
 

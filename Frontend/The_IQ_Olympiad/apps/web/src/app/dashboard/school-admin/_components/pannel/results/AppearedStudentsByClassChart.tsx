@@ -3,13 +3,7 @@
 import { ChevronDown } from "lucide-react";
 
 export function AppearedStudentsByClassChart() {
-  const classData = [
-    { className: "IX", count: 520, percent: 86 },
-    { className: "VIII", count: 420, percent: 70 },
-    { className: "VII", count: 340, percent: 56 },
-    { className: "X", count: 300, percent: 50 },
-    { className: "VI", count: 184, percent: 30 },
-  ];
+  const classData: { className: string; count: number; percent: number }[] = [];
 
   return (
     <div className="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">

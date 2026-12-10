@@ -5,31 +5,33 @@ import { ChevronLeft, ChevronRight, ChevronDown } from "lucide-react";
 
 interface StudentsPaginationProps {
   selectedCard: string | null;
+  totalCount?: number;
 }
 
-export function StudentsPagination({ selectedCard }: StudentsPaginationProps) {
+export function StudentsPagination({
+  selectedCard,
+  totalCount = 0,
+}: StudentsPaginationProps) {
   const isActiveView = selectedCard === "active";
   const isTotalView = selectedCard === "total";
-  const isFilteredView = Boolean(selectedCard);
 
-  const getShowingText = () => {
-    if (isActiveView) return "Showing 1 to 10 of 1,156 active students";
-    if (isTotalView) return "Showing 1 to 7 of 1,248 registered students";
-    if (selectedCard === "inactive") return "Showing 1 to 10 of 92 inactive students";
-    return "Showing 1 to 7 of 7 schools";
-  };
+  const label = isActiveView
+    ? "active students"
+    : isTotalView
+    ? "registered students"
+    : selectedCard === "inactive"
+    ? "inactive students"
+    : "schools";
 
-  const getPagesCount = () => {
-    if (isActiveView) return 116;
-    if (isTotalView) return 178;
-    if (selectedCard === "inactive") return 10;
-    return 1;
-  };
+  const showingText =
+    totalCount === 0
+      ? `Showing 0 of 0 ${label}`
+      : `Showing 1 to ${totalCount} of ${totalCount} ${label}`;
 
   return (
     <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
       <p className="text-xs sm:text-sm font-bold text-[#3B1EAE]">
-        {getShowingText()}
+        {showingText}
       </p>
 
       <div className="flex items-center gap-2">
@@ -48,30 +50,8 @@ export function StudentsPagination({ selectedCard }: StudentsPaginationProps) {
         </button>
         <button
           type="button"
-          className="w-8 h-8 rounded-lg border border-slate-200 text-slate-700 text-xs sm:text-sm font-bold flex items-center justify-center hover:bg-slate-50"
-        >
-          2
-        </button>
-        <button
-          type="button"
-          className="w-8 h-8 rounded-lg border border-slate-200 text-slate-700 text-xs sm:text-sm font-bold flex items-center justify-center hover:bg-slate-50"
-        >
-          3
-        </button>
-        {isFilteredView && (
-          <>
-            <span className="text-slate-400 font-bold text-xs">...</span>
-            <button
-              type="button"
-              className="w-8 h-8 rounded-lg border border-slate-200 text-slate-700 text-xs sm:text-sm font-bold flex items-center justify-center hover:bg-slate-50"
-            >
-              {getPagesCount()}
-            </button>
-          </>
-        )}
-        <button
-          type="button"
-          className="w-8 h-8 rounded-lg border border-slate-200 text-slate-600 flex items-center justify-center hover:bg-slate-50"
+          className="w-8 h-8 rounded-lg border border-slate-200 text-slate-400 flex items-center justify-center hover:bg-slate-50 disabled:opacity-50 cursor-not-allowed"
+          disabled
         >
           <ChevronRight className="w-4 h-4" />
         </button>

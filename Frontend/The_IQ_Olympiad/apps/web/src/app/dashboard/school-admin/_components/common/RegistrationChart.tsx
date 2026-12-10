@@ -21,14 +21,7 @@ export function RegistrationChart({ data }: RegistrationChartProps) {
   const rejectedOffset = registeredStroke + pendingStroke;
   const rejectedStroke = (data.rejectedPercentage / 100) * circumference;
 
-  const classBreakdown = [
-    { grade: "Class 7", total: 316, registered: 280, pending: 32, rejected: 4 },
-    { grade: "Class 8", total: 335, registered: 295, pending: 35, rejected: 5 },
-    { grade: "Class 9", total: 356, registered: 310, pending: 40, rejected: 6 },
-    { grade: "Class 10", total: 369, registered: 320, pending: 42, rejected: 7 },
-    { grade: "Class 11", total: 252, registered: 210, pending: 36, rejected: 6 },
-    { grade: "Class 12", total: 214, registered: 206, pending: 36, rejected: 6 },
-  ];
+  const classBreakdown: { grade: string; total: number; registered: number; pending: number; rejected: number }[] = [];
 
   return (
     <>
@@ -88,10 +81,10 @@ export function RegistrationChart({ data }: RegistrationChartProps) {
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-              <div className="bg-purple-50 p-3.5 rounded-2xl"><p className="text-xs font-extrabold text-purple-700">Total Students</p><p className="text-xl font-black text-purple-900 mt-1">1,842</p></div>
-              <div className="bg-emerald-50 p-3.5 rounded-2xl"><p className="text-xs font-extrabold text-emerald-700">Registered</p><p className="text-xl font-black text-emerald-900 mt-1">1,621 (88%)</p></div>
-              <div className="bg-amber-50 p-3.5 rounded-2xl"><p className="text-xs font-extrabold text-amber-700">Pending</p><p className="text-xl font-black text-amber-900 mt-1">221 (12%)</p></div>
-              <div className="bg-red-50 p-3.5 rounded-2xl"><p className="text-xs font-extrabold text-red-700">Rejected</p><p className="text-xl font-black text-red-900 mt-1">34 (2%)</p></div>
+              <div className="bg-purple-50 p-3.5 rounded-2xl"><p className="text-xs font-extrabold text-purple-700">Total Students</p><p className="text-xl font-black text-purple-900 mt-1">{data.totalStudents.toLocaleString()}</p></div>
+              <div className="bg-emerald-50 p-3.5 rounded-2xl"><p className="text-xs font-extrabold text-emerald-700">Registered</p><p className="text-xl font-black text-emerald-900 mt-1">{data.registeredCount.toLocaleString()} ({data.registeredPercentage}%)</p></div>
+              <div className="bg-amber-50 p-3.5 rounded-2xl"><p className="text-xs font-extrabold text-amber-700">Pending</p><p className="text-xl font-black text-amber-900 mt-1">{data.pendingCount} ({data.pendingPercentage}%)</p></div>
+              <div className="bg-red-50 p-3.5 rounded-2xl"><p className="text-xs font-extrabold text-red-700">Rejected</p><p className="text-xl font-black text-red-900 mt-1">{data.rejectedCount} ({data.rejectedPercentage}%)</p></div>
             </div>
 
             <div>

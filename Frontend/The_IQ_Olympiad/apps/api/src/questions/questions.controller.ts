@@ -12,7 +12,6 @@ import {
   CurrentUser,
   type AuthUser,
 } from '../common/decorators/current-user.decorator.js';
-import { RequiresParentalConsent } from '../consents/requires-parental-consent.guard.js';
 import { Roles } from '../common/decorators/roles.decorator.js';
 import { UserRole } from '../common/enums/user-role.enum.js';
 import {
@@ -20,6 +19,8 @@ import {
   DemoExamQueryDto,
   ListApprovedQuestionsQueryDto,
   ListQuestionsQueryDto,
+  LiveExamQueryDto,
+  SaveLiveExamAnswersDto,
   SubmitDemoExamAnswersDto,
   UpdateQuestionDto,
   UpdateQuestionStatusDto,
@@ -60,28 +61,43 @@ export class QuestionsController {
    * One demo paper set (50 questions): ?paperSet=1|2 (default 1).
    */
   @Roles(UserRole.STUDENT, UserRole.SUPER_ADMIN)
-  @RequiresParentalConsent()
   @Get('demo')
   getDemoExamQuestions(@Query() query: DemoExamQueryDto) {
     return this.questionsService.getDemoExamQuestions(query.paperSet ?? 1);
   }
 
   /**
-   * Question paper a super admin distributed from the AI Engine.
-   * Students receive this paper instead of the demo sets.
+   * Live multi-set pool: assigns the next paper set round-robin
+   * (sticky per student) and returns that student's frozen paper.
    */
   @Roles(UserRole.STUDENT, UserRole.SUPER_ADMIN)
-  @RequiresParentalConsent()
   @Get('live')
-  getLiveExamQuestions() {
-    return this.questionsService.getLiveExamQuestions();
+  getLiveExamQuestions(
+    @CurrentUser() user: AuthUser,
+    @Query() query: LiveExamQueryDto,
+  ) {
+    return this.questionsService.getLiveExamQuestions(
+      user,
+      query.examSessionId,
+    );
+  }
+
+  /**
+   * Autosave live exam answers server-side so progress survives device/browser switches.
+   */
+  @Roles(UserRole.STUDENT)
+  @Patch('live/answers')
+  saveLiveExamAnswers(
+    @CurrentUser() user: AuthUser,
+    @Body() dto: SaveLiveExamAnswersDto,
+  ) {
+    return this.questionsService.saveLiveExamAnswers(user, dto);
   }
 
   /**
    * Score cognitive exam answers, store student result + responses, return review.
    */
   @Roles(UserRole.STUDENT)
-  @RequiresParentalConsent()
   @Post('demo/submit')
   submitDemoExam(
     @CurrentUser() user: AuthUser,

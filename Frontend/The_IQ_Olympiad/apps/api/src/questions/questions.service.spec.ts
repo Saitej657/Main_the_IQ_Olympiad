@@ -78,6 +78,7 @@ describe('QuestionsService', () => {
   const demoExamResultModel = {
     create: vi.fn().mockImplementation(async (doc: Record<string, unknown>) => ({
       id: '64b64c4f2f1c2a3b4c5d6eb9',
+      _id: '64b64c4f2f1c2a3b4c5d6eb9',
       ...doc,
     })),
     find: vi.fn(),
@@ -112,6 +113,7 @@ describe('QuestionsService', () => {
     demoExamResultModel.create.mockImplementation(
       async (doc: Record<string, unknown>) => ({
         id: '64b64c4f2f1c2a3b4c5d6eb9',
+        _id: '64b64c4f2f1c2a3b4c5d6eb9',
         ...doc,
       }),
     );
@@ -121,6 +123,9 @@ describe('QuestionsService', () => {
       questionVersionModel as never,
       demoExamResultModel as never,
       { findOne: vi.fn() } as never,
+      { findOne: vi.fn(), create: vi.fn() } as never,
+      { findOne: vi.fn(), findOneAndUpdate: vi.fn() } as never,
+      { findOne: vi.fn(), create: vi.fn() } as never,
       studentsService as never,
     );
   });
@@ -320,6 +325,8 @@ describe('QuestionsService', () => {
           { id: 'B', text: '4' },
         ],
         marks: 2,
+        diagramUrl: null,
+        diagramAltText: null,
       });
       expect(result[0]).not.toHaveProperty('correctOptionIds');
       expect(result[0]).not.toHaveProperty('explanation');

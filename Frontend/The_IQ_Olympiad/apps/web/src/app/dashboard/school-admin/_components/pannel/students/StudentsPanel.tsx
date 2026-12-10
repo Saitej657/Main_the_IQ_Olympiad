@@ -1,12 +1,17 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { StudentRecord, ActiveCardType } from "./types";
 import { initialTotalStudentsList, initialRegisteredStudentsList } from "./mockData";
 import { StudentStatsCards } from "./StudentStatsCards";
 import { StudentFilterBar } from "./StudentFilterBar";
 import { StudentTable } from "./StudentTable";
 import { AddStudentForm } from "./AddStudentForm";
+import { StudentFormData } from "../add_student/types";
+import {
+  createSchoolAdminStudent,
+  listSchoolAdminStudents,
+} from "@/lib/api/services/school-admin.service";
 
 export function StudentsPanel() {
   const [isAddingStudent, setIsAddingStudent] = useState(false);
@@ -20,26 +25,89 @@ export function StudentsPanel() {
   const [totalStudentsList, setTotalStudentsList] = useState<StudentRecord[]>(initialTotalStudentsList);
   const [registeredStudentsList, setRegisteredStudentsList] = useState<StudentRecord[]>(initialRegisteredStudentsList);
 
-  const handleSaveStudent = (formData: any) => {
-    const newStudent: StudentRecord = {
-      id: Date.now().toString(),
-      name: formData.studentName || "New Student",
-      admissionNo: formData.admissionNo || `GVPS/2025/${Math.floor(1000 + Math.random() * 9000)}`,
-      rollNumber: formData.rollNumber || "15",
-      className: formData.className || "IX",
-      section: formData.section || "A",
-      phone: formData.phone || "9876543299",
-      email: formData.email || "new.student@gvps.edu.in",
-      status: "Active",
-      avatarBg: "bg-[#E8F0FE] text-[#1A73E8]",
-      initials: formData.studentName ? formData.studentName.slice(0, 2).toUpperCase() : "NS",
-      avatarUrl: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150",
-      isRegistered: true,
-    };
+  useEffect(() => {
+    const controller = new AbortController();
+    listSchoolAdminStudents(controller.signal)
+      .then((rows) => {
+        const mapped: StudentRecord[] = rows.map((row) => ({
+          id: String(row.id ?? ""),
+          name: String(row.name ?? row.studentName ?? ""),
+          admissionNo: String(row.admissionNo ?? ""),
+          rollNumber: String(row.rollNumber ?? ""),
+          className: String(row.className ?? ""),
+          section: String(row.section ?? ""),
+          phone: String(row.phone ?? ""),
+          email: String(row.email ?? ""),
+          status: (row.status as StudentRecord["status"]) || "Active",
+          avatarBg: String(row.avatarBg ?? "bg-[#E8F0FE] text-[#1A73E8]"),
+          initials: String(row.initials ?? "ST"),
+          avatarUrl: "",
+          isRegistered: Boolean(row.isRegistered ?? true),
+        }));
+        setTotalStudentsList(mapped);
+        setRegisteredStudentsList(mapped.filter((s) => s.isRegistered));
+      })
+      .catch(() => {
+        // Keep empty state on failure
+      });
+    return () => controller.abort();
+  }, []);
 
-    setTotalStudentsList((prev) => [newStudent, ...prev]);
-    setRegisteredStudentsList((prev) => [newStudent, ...prev]);
-    setIsAddingStudent(false);
+  const handleSaveStudent = async (formData: StudentFormData) => {
+    try {
+      const saved = await createSchoolAdminStudent({
+        studentName: formData.studentName.trim() || "New Student",
+        gender: formData.gender,
+        dob: formData.dob,
+        admissionNo: formData.admissionNo,
+        rollNumber: formData.rollNumber,
+        bloodGroup: formData.bloodGroup,
+        aadharNumber: formData.aadharNumber,
+        phone: formData.phone,
+        email: formData.email,
+        className: formData.className,
+        section: formData.section,
+        academicYear: formData.academicYear,
+        guardianName: formData.guardianName,
+        relationship: formData.relationship,
+        guardianPhone: formData.guardianPhone,
+        guardianEmail: formData.guardianEmail,
+        address: formData.address,
+        previousSchool: formData.previousSchool,
+        transportRequired: formData.transportRequired,
+        medicalCondition: formData.medicalCondition,
+        status: "Active",
+        isRegistered: true,
+      });
+
+      const newStudent: StudentRecord = {
+        id: String(saved.id ?? Date.now().toString()),
+        name: String(saved.name ?? formData.studentName),
+        admissionNo: String(saved.admissionNo ?? formData.admissionNo),
+        rollNumber: String(saved.rollNumber ?? formData.rollNumber),
+        className: String(saved.className ?? formData.className),
+        section: String(saved.section ?? formData.section),
+        phone: String(saved.phone ?? formData.phone),
+        email: String(saved.email ?? formData.email),
+        status: "Active",
+        avatarBg: String(saved.avatarBg ?? "bg-[#E8F0FE] text-[#1A73E8]"),
+        initials: String(
+          saved.initials ??
+            (formData.studentName ? formData.studentName.slice(0, 2).toUpperCase() : "ST")
+        ),
+        avatarUrl: "",
+        isRegistered: Boolean(saved.isRegistered ?? true),
+      };
+
+      setTotalStudentsList((prev) => [newStudent, ...prev]);
+      if (newStudent.isRegistered) {
+        setRegisteredStudentsList((prev) => [newStudent, ...prev]);
+      }
+      setIsAddingStudent(false);
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : "Failed to save student";
+      alert(msg);
+    }
   };
 
   if (isAddingStudent) {

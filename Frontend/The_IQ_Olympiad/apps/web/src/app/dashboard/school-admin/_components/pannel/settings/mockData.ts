@@ -1,13 +1,13 @@
 import { SchoolProfileData, NotificationPreference, SecuritySettingItem, ActivityItem } from "./types";
 
 export const DEFAULT_SCHOOL_PROFILE: SchoolProfileData = {
-  schoolName: "Green Valley Public School",
-  schoolCode: "GVPS001",
-  principalName: "Dr. Ramesh Kumar",
-  address: "123 Green Valley Road, Bangalore...",
-  email: "admin@gvps.edu.in",
-  phone: "+91 98765 43210",
-  website: "www.gvps.edu.in",
+  schoolName: "",
+  schoolCode: "",
+  principalName: "",
+  address: "",
+  email: "",
+  phone: "",
+  website: "",
 };
 
 export const DEFAULT_NOTIFICATIONS: NotificationPreference[] = [
@@ -64,16 +64,12 @@ export const DEFAULT_SECURITY_ITEMS: SecuritySettingItem[] = [
     id: "2fa",
     title: "Two-Factor Authentication",
     description: "Add an extra layer of security to your account.",
-    statusBadge: "Enabled",
-    badgeType: "emerald",
     iconType: "shield",
   },
   {
     id: "sessions",
     title: "Active Sessions",
     description: "Manage devices and sessions currently signed in.",
-    statusBadge: "3 Active",
-    badgeType: "blue",
     iconType: "device",
   },
   {
@@ -84,33 +80,4 @@ export const DEFAULT_SECURITY_ITEMS: SecuritySettingItem[] = [
   },
 ];
 
-export const DEFAULT_RECENT_ACTIVITIES: ActivityItem[] = [
-  {
-    id: "1",
-    title: "Profile Updated",
-    description: "School profile information was updated.",
-    timestamp: "2 hours ago",
-    iconType: "check",
-  },
-  {
-    id: "2",
-    title: "Notification Preferences Updated",
-    description: "Notification settings were modified.",
-    timestamp: "1 day ago",
-    iconType: "bell",
-  },
-  {
-    id: "3",
-    title: "Password Changed",
-    description: "Account password was successfully changed.",
-    timestamp: "2 days ago",
-    iconType: "lock",
-  },
-  {
-    id: "4",
-    title: "New Login Detected",
-    description: "New login from Chrome on Windows.",
-    timestamp: "3 days ago",
-    iconType: "login",
-  },
-];
+export const DEFAULT_RECENT_ACTIVITIES: ActivityItem[] = [];

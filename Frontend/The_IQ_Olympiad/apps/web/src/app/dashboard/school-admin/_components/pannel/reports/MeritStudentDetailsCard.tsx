@@ -9,18 +9,22 @@ interface MeritStudentDetailsCardProps {
 }
 
 export const MeritStudentDetailsCard: React.FC<MeritStudentDetailsCardProps> = ({
-  student = {
-    id: "merit-1",
-    rank: 1,
-    studentName: "Aarav Sharma",
-    class: "IX",
-    examName: "National Science Olympiad (NSO)",
-    scorePercentage: 98.33,
-    marksObtained: 59,
-    totalMarks: 60,
-    publishedOn: "16 May 2025",
-  },
+  student,
 }) => {
+  if (!student) {
+    return (
+      <div className="bg-white rounded-3xl p-6 border border-slate-100/90 shadow-2xs space-y-5 h-full flex flex-col justify-between">
+        <div>
+          <h3 className="text-lg sm:text-xl font-black text-slate-900 tracking-tight">
+            Merit Student Details
+          </h3>
+        </div>
+        <div className="bg-slate-50/70 rounded-3xl p-8 border border-slate-100 flex flex-col items-center justify-center text-center my-auto">
+          <p className="text-sm font-semibold text-slate-400">No merit student data available</p>
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="bg-white rounded-3xl p-6 border border-slate-100/90 shadow-2xs space-y-5 h-full flex flex-col justify-between">
       {/* Title */}

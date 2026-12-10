@@ -14,6 +14,9 @@ export type GeneratedExamPaperDocument = HydratedDocument<GeneratedExamPaper>;
  * Product record of an AI question paper.
  * Generation stores the paper id and metadata.
  * Distribute copies its questions into the student exam.
+ *
+ * Multiple papers may share one poolId and status=distributed so students
+ * are assigned across a small fixed set (default 5) instead of one global paper.
  */
 @Schema({
   timestamps: true,
@@ -49,6 +52,17 @@ export class GeneratedExamPaper {
     index: true,
   })
   status: GeneratedPaperStatus;
+
+  /**
+   * Shared id for the active multi-set distribution pool.
+   * All currently distributed papers for one exam event share this value.
+   */
+  @Prop({ trim: true, maxlength: 80, index: true })
+  poolId?: string;
+
+  /** 1-based index of this master paper inside its pool (1..N). */
+  @Prop({ type: Number, min: 1, max: 50, index: true })
+  setIndex?: number;
 
   /** Product question ids, in exam order. Filled when the paper is distributed. */
   @Prop({ type: [String], default: [] })

@@ -35,52 +35,8 @@ export function AppearedStudentsTrendChart() {
           <text x="5" y="114" className="text-[9px] fill-slate-400 font-medium">500</text>
           <text x="5" y="144" className="text-[9px] fill-slate-400 font-medium">0</text>
 
-          {/* Purple Gradient Fill */}
-          <defs>
-            <linearGradient id="purpleGradientAppeared" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#6B46C1" stopOpacity="0.25" />
-              <stop offset="100%" stopColor="#6B46C1" stopOpacity="0.0" />
-            </linearGradient>
-          </defs>
-
-          <path
-            d="M 50 128 L 110 110 L 170 92 L 230 85 L 290 68 L 350 48 L 350 140 L 50 140 Z"
-            fill="url(#purpleGradientAppeared)"
-          />
-
-          {/* Purple Line */}
-          <path
-            d="M 50 128 L 110 110 L 170 92 L 230 85 L 290 68 L 350 48"
-            fill="none"
-            stroke="#6B46C1"
-            strokeWidth="3"
-            strokeLinecap="round"
-          />
-
-          {/* Hollow Data Circles with Value Labels */}
-          {/* Point 1: 520 */}
-          <circle cx="50" cy="128" r="4.5" fill="#FFFFFF" stroke="#6B46C1" strokeWidth="2.5" />
-          <text x="50" y="118" textAnchor="middle" className="text-[10px] fill-slate-900 font-bold">520</text>
-
-          {/* Point 2: 780 */}
-          <circle cx="110" cy="110" r="4.5" fill="#FFFFFF" stroke="#6B46C1" strokeWidth="2.5" />
-          <text x="110" y="100" textAnchor="middle" className="text-[10px] fill-slate-900 font-bold">780</text>
-
-          {/* Point 3: 970 */}
-          <circle cx="170" cy="92" r="4.5" fill="#FFFFFF" stroke="#6B46C1" strokeWidth="2.5" />
-          <text x="170" y="82" textAnchor="middle" className="text-[10px] fill-slate-900 font-bold">970</text>
-
-          {/* Point 4: 1,040 */}
-          <circle cx="230" cy="85" r="4.5" fill="#FFFFFF" stroke="#6B46C1" strokeWidth="2.5" />
-          <text x="230" y="75" textAnchor="middle" className="text-[10px] fill-slate-900 font-bold">1,040</text>
-
-          {/* Point 5: 1,250 */}
-          <circle cx="290" cy="68" r="4.5" fill="#FFFFFF" stroke="#6B46C1" strokeWidth="2.5" />
-          <text x="290" y="58" textAnchor="middle" className="text-[10px] fill-slate-900 font-bold">1,250</text>
-
-          {/* Point 6: 1,418 */}
-          <circle cx="350" cy="48" r="5" fill="#6B46C1" stroke="#FFFFFF" strokeWidth="2" />
-          <text x="350" y="38" textAnchor="middle" className="text-[10px] fill-purple-700 font-extrabold">1,418</text>
+          {/* Empty Chart State */}
+          <text x="215" y="85" textAnchor="middle" className="text-[11px] fill-slate-400 font-semibold">No data available</text>
         </svg>
       </div>
 

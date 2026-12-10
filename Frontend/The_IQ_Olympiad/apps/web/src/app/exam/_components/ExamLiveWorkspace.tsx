@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import {
   ApiError,
+  saveLiveExamAnswers,
   submitDemoExamAnswers,
   type DemoExamQuestionReview,
   type DemoExamResult,
@@ -19,7 +20,9 @@ import {
   resolveExamDiagramUrl,
   type ExamDetails,
 } from "../_data/examQuestions";
-import { InExamProctorWidget } from "../cam-monitoring";
+// CAMERA-OFF BRANCH: in-exam camera/audio proctoring disabled.
+// Uncomment these imports when restoring InExamProctorWidget below.
+// import { InExamProctorWidget } from "../cam-monitoring";
 import type { TerminationEvent } from "../cam-monitoring/types";
 import { ExamQuestionText } from "./ExamQuestionText";
 import { ExamMathText } from "./ExamMathText";
@@ -38,16 +41,140 @@ export function ExamLiveWorkspace({
   const TOTAL_QUESTIONS = exam.questions.length; // 50
   const SECONDS_PER_QUESTION = 60; // 1 minute per question
   const OVERALL_TOTAL_SECONDS = TOTAL_QUESTIONS * SECONDS_PER_QUESTION; // 50 * 60 = 3000s
+  const progressStorageKey = `iqo_exam_progress:${exam.id}:${exam.attemptSnapshotId ?? exam.paperSet}`;
 
-  const [currentQIndex, setCurrentQIndex] = useState(0);
-  const [questionTimeLeft, setQuestionTimeLeft] = useState(SECONDS_PER_QUESTION);
-  const [overallSecondsRemaining, setOverallSecondsRemaining] = useState(OVERALL_TOTAL_SECONDS);
-  const [selectedAnswers, setSelectedAnswers] = useState<Record<string, string>>({});
+  const restoredProgress = useRef<{
+    selectedAnswers: Record<string, string>;
+    currentQIndex: number;
+    examStartedAt: number;
+    questionStartedAt: number;
+  } | null>(null);
+
+  if (restoredProgress.current === null && typeof window !== "undefined") {
+    const navEntry = window.performance?.getEntriesByType?.("navigation")?.[0] as
+      | PerformanceNavigationTiming
+      | undefined;
+    const isPageReload = navEntry?.type === "reload";
+
+    if (isPageReload) {
+      try {
+        const raw = window.localStorage.getItem(progressStorageKey);
+        if (raw) {
+          const parsed = JSON.parse(raw) as Partial<{
+            selectedAnswers: Record<string, string>;
+            currentQIndex: number;
+            examStartedAt: number;
+            questionStartedAt: number;
+          }>;
+          const now = Date.now();
+          const examStartedAt =
+            typeof parsed.examStartedAt === "number" && parsed.examStartedAt > 0
+              ? parsed.examStartedAt
+              : now;
+          const currentQIndex =
+            typeof parsed.currentQIndex === "number" &&
+            parsed.currentQIndex >= 0 &&
+            parsed.currentQIndex < TOTAL_QUESTIONS
+              ? parsed.currentQIndex
+              : 0;
+          const questionStartedAt =
+            typeof parsed.questionStartedAt === "number" &&
+            parsed.questionStartedAt > 0
+              ? parsed.questionStartedAt
+              : now;
+          restoredProgress.current = {
+            selectedAnswers:
+              parsed.selectedAnswers && typeof parsed.selectedAnswers === "object"
+                ? parsed.selectedAnswers
+                : {},
+            currentQIndex,
+            examStartedAt,
+            questionStartedAt,
+          };
+        }
+      } catch {
+        // ignore corrupted storage
+      }
+    } else {
+      // Fresh entry (e.g., returned via Back button and clicked Start Exam again):
+      // always start cleanly from Part A, Question 1.
+      try {
+        window.localStorage.removeItem(progressStorageKey);
+      } catch {
+        // ignore
+      }
+    }
+
+    if (restoredProgress.current === null) {
+      const now = Date.now();
+      restoredProgress.current = {
+        selectedAnswers: {},
+        currentQIndex: 0,
+        examStartedAt: now,
+        questionStartedAt: now,
+      };
+    }
+  }
+
+  const initialProgress = restoredProgress.current ?? {
+    selectedAnswers: {},
+    currentQIndex: 0,
+    examStartedAt: Date.now(),
+    questionStartedAt: Date.now(),
+  };
+
+  // Hydrate server-side saved answers (cross-device / cross-browser recovery).
+  const serverSavedMap: Record<string, string> = {};
+  if (exam.savedAnswers) {
+    for (const [qId, opts] of Object.entries(exam.savedAnswers)) {
+      if (Array.isArray(opts) && opts[0]) {
+        serverSavedMap[qId] = opts[0];
+      }
+    }
+  }
+  const mergedInitialAnswers: Record<string, string> = {
+    ...serverSavedMap,
+    ...initialProgress.selectedAnswers,
+  };
+
+  // Compute clock-skew-safe overall remaining seconds from server expiresAt when available.
+  const serverRemainingSeconds = (() => {
+    if (!exam.expiresAt) return null;
+    const expiresMs = Date.parse(exam.expiresAt);
+    const serverNowMs = exam.serverNow ? Date.parse(exam.serverNow) : Date.now();
+    if (!Number.isFinite(expiresMs) || !Number.isFinite(serverNowMs)) return null;
+    return Math.max(0, Math.floor((expiresMs - serverNowMs) / 1000));
+  })();
+
+  const effectiveOverallTotalSeconds =
+    serverRemainingSeconds !== null ? serverRemainingSeconds : OVERALL_TOTAL_SECONDS;
+
+  const [currentQIndex, setCurrentQIndex] = useState(initialProgress.currentQIndex);
+  const [questionTimeLeft, setQuestionTimeLeft] = useState(() =>
+    Math.max(
+      0,
+      SECONDS_PER_QUESTION -
+        Math.floor((Date.now() - initialProgress.questionStartedAt) / 1000),
+    ),
+  );
+  const [overallSecondsRemaining, setOverallSecondsRemaining] = useState(() =>
+    serverRemainingSeconds !== null
+      ? serverRemainingSeconds
+      : Math.max(
+          0,
+          OVERALL_TOTAL_SECONDS -
+            Math.floor((Date.now() - initialProgress.examStartedAt) / 1000),
+        ),
+  );
+  const [selectedAnswers, setSelectedAnswers] = useState<Record<string, string>>(
+    mergedInitialAnswers,
+  );
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmittingResult, setIsSubmittingResult] = useState(false);
   const [result, setResult] = useState<DemoExamResult | null>(null);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [fullscreenWarning, setFullscreenWarning] = useState(false);
+  const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
 
   // Strict Proctoring Termination state
   const [isTerminated, setIsTerminated] = useState(false);
@@ -84,72 +211,158 @@ export function ExamLiveWorkspace({
   }, [ensureFullscreen, isSubmitted, isTerminated]);
 
   // Handle termination from AI proctor
+  // CAMERA-OFF BRANCH: kept for restore with InExamProctorWidget (currently unused).
   const handleExamTerminated = useCallback((event: TerminationEvent) => {
     console.warn("[Live Exam] Exam terminated due to proctoring violation limit:", event);
     setIsTerminated(true);
     setTerminationEvent(event);
   }, []);
 
-  const questionStartTimeRef = useRef(Date.now());
+  const questionStartTimeRef = useRef(initialProgress.questionStartedAt);
   const isTransitioningRef = useRef(false);
-  const examStartTimeRef = useRef(Date.now());
+  const examStartTimeRef = useRef(initialProgress.examStartedAt);
+  const lastTrackedQIndexRef = useRef(initialProgress.currentQIndex);
 
-  // Strictly advance one question after another every 60 seconds (1 minute per question)
+  // Autosave progress to localStorage so refresh/disconnect never wipes answers or resets timer.
+  useEffect(() => {
+    if (isSubmitted || typeof window === "undefined") return;
+    try {
+      window.localStorage.setItem(
+        progressStorageKey,
+        JSON.stringify({
+          selectedAnswers,
+          currentQIndex,
+          examStartedAt: examStartTimeRef.current,
+          questionStartedAt: questionStartTimeRef.current,
+        }),
+      );
+    } catch {
+      // ignore storage quota errors
+    }
+  }, [progressStorageKey, selectedAnswers, currentQIndex, isSubmitted]);
+
+  // Single 1-second timer driving both per-question countdown and overall exam deadline
+  // (avoids 4x/sec re-renders across 2,000 concurrent browsers).
+  const serverTimerAnchorRef = useRef(Date.now());
   useEffect(() => {
     if (isSubmitted || isTerminated) return;
 
-    // Reset timestamp and transition guard for the current question
-    questionStartTimeRef.current = Date.now();
+    // Only reset question start timestamp when moving to a new question (preserve on refresh).
+    if (lastTrackedQIndexRef.current !== currentQIndex) {
+      questionStartTimeRef.current = Date.now();
+      lastTrackedQIndexRef.current = currentQIndex;
+    }
     isTransitioningRef.current = false;
-    setQuestionTimeLeft(SECONDS_PER_QUESTION);
 
-    const interval = setInterval(() => {
-      const elapsedSeconds = Math.floor((Date.now() - questionStartTimeRef.current) / 1000);
-      const remainingSeconds = Math.max(0, SECONDS_PER_QUESTION - elapsedSeconds);
-      setQuestionTimeLeft(remainingSeconds);
+    const tick = () => {
+      const now = Date.now();
 
-      if (remainingSeconds <= 0 && !isTransitioningRef.current) {
+      const qElapsed = Math.floor((now - questionStartTimeRef.current) / 1000);
+      const qRemaining = Math.max(0, SECONDS_PER_QUESTION - qElapsed);
+      setQuestionTimeLeft((prev) => (prev === qRemaining ? prev : qRemaining));
+
+      const overallRemaining =
+        serverRemainingSeconds !== null
+          ? Math.max(
+              0,
+              effectiveOverallTotalSeconds -
+                Math.floor((now - serverTimerAnchorRef.current) / 1000),
+            )
+          : Math.max(
+              0,
+              OVERALL_TOTAL_SECONDS -
+                Math.floor((now - examStartTimeRef.current) / 1000),
+            );
+      setOverallSecondsRemaining((prev) =>
+        prev === overallRemaining ? prev : overallRemaining,
+      );
+
+      if (overallRemaining <= 0) {
+        setIsSubmitted(true);
+        return;
+      }
+
+      if (qRemaining <= 0 && !isTransitioningRef.current) {
         isTransitioningRef.current = true;
-        clearInterval(interval);
-
-        // Advance strictly to the very next question (Q1 -> Q2 -> Q3) or submit if last question
         setCurrentQIndex((prevIndex) => {
           if (prevIndex < TOTAL_QUESTIONS - 1) {
             return prevIndex + 1;
-          } else {
-            setIsSubmitted(true);
-            return prevIndex;
           }
+          setIsSubmitted(true);
+          return prevIndex;
         });
       }
-    }, 250);
+    };
 
+    const interval = setInterval(tick, 1000);
     return () => clearInterval(interval);
-  }, [currentQIndex, isSubmitted, isTerminated, TOTAL_QUESTIONS, SECONDS_PER_QUESTION]);
-
-  // Overall Exam Countdown Timer (Drift-free, timestamp synchronized)
-  useEffect(() => {
-    if (isSubmitted || isTerminated) return;
-
-    const overallTimer = setInterval(() => {
-      const elapsedSeconds = Math.floor((Date.now() - examStartTimeRef.current) / 1000);
-      const remainingSeconds = Math.max(0, OVERALL_TOTAL_SECONDS - elapsedSeconds);
-      setOverallSecondsRemaining(remainingSeconds);
-
-      if (remainingSeconds <= 0) {
-        setIsSubmitted(true);
-        clearInterval(overallTimer);
-      }
-    }, 1000);
-
-    return () => clearInterval(overallTimer);
-  }, [isSubmitted, isTerminated, OVERALL_TOTAL_SECONDS]);
+  }, [
+    currentQIndex,
+    isSubmitted,
+    isTerminated,
+    TOTAL_QUESTIONS,
+    SECONDS_PER_QUESTION,
+    OVERALL_TOTAL_SECONDS,
+    serverRemainingSeconds,
+    effectiveOverallTotalSeconds,
+  ]);
 
   const selectedAnswersRef = useRef(selectedAnswers);
   selectedAnswersRef.current = selectedAnswers;
   const hasRequestedSubmitRef = useRef(false);
 
   const currentQ = exam.questions[currentQIndex];
+
+  // Debounced & batched server autosave (reduces API/DB write load for 2,000+ concurrent students).
+  const pendingSyncRef = useRef<Map<string, string[]>>(new Map());
+  const syncTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const flushPendingAnswersToServer = useCallback(() => {
+    if (syncTimerRef.current) {
+      clearTimeout(syncTimerRef.current);
+      syncTimerRef.current = null;
+    }
+    if (
+      exam.examSource !== "live" ||
+      !exam.attemptSnapshotId ||
+      pendingSyncRef.current.size === 0
+    ) {
+      return;
+    }
+    const token = getAccessToken();
+    if (!token) return;
+
+    const batch = Array.from(pendingSyncRef.current.entries()).map(
+      ([questionId, selectedOptionIds]) => ({ questionId, selectedOptionIds }),
+    );
+    pendingSyncRef.current.clear();
+
+    void saveLiveExamAnswers(exam.attemptSnapshotId, batch, token).catch(() => {
+      // Non-blocking: localStorage + final submit still carry all answers.
+    });
+  }, [exam.attemptSnapshotId, exam.examSource]);
+
+  const queueAnswerForServer = useCallback(
+    (questionId: string, selectedOptionIds: string[]) => {
+      if (exam.examSource !== "live" || !exam.attemptSnapshotId) return;
+      pendingSyncRef.current.set(questionId, selectedOptionIds);
+      if (syncTimerRef.current) {
+        clearTimeout(syncTimerRef.current);
+      }
+      syncTimerRef.current = setTimeout(() => {
+        flushPendingAnswersToServer();
+      }, 2000);
+    },
+    [exam.attemptSnapshotId, exam.examSource, flushPendingAnswersToServer],
+  );
+
+  useEffect(() => {
+    return () => {
+      if (syncTimerRef.current) {
+        clearTimeout(syncTimerRef.current);
+      }
+    };
+  }, []);
 
   // Selecting an option: stays on the question so student can change or clear response during the 1 minute
   const handleSelectOption = (optionId: string) => {
@@ -158,6 +371,7 @@ export function ExamLiveWorkspace({
       ...prev,
       [currentQ.id]: optionId,
     }));
+    queueAnswerForServer(currentQ.id, [optionId]);
   };
 
   // Clear Response for current question
@@ -168,6 +382,24 @@ export function ExamLiveWorkspace({
       delete copy[currentQ.id];
       return copy;
     });
+    queueAnswerForServer(currentQ.id, []);
+  };
+
+  // Advance manually to the next question
+  const handleNextQuestion = () => {
+    if (isSubmitted || isTerminated) return;
+    flushPendingAnswersToServer();
+    if (currentQIndex < TOTAL_QUESTIONS - 1) {
+      setCurrentQIndex((prev) => Math.min(TOTAL_QUESTIONS - 1, prev + 1));
+      setQuestionTimeLeft(SECONDS_PER_QUESTION);
+    }
+  };
+
+  // Confirm and trigger final submission
+  const handleConfirmSubmit = () => {
+    flushPendingAnswersToServer();
+    setShowSubmitConfirm(false);
+    setIsSubmitted(true);
   };
 
   const formatTimer = (totalSecs: number) => {
@@ -192,12 +424,42 @@ export function ExamLiveWorkspace({
       if (!token) {
         throw new Error("Please log in as a student to submit and save exam results.");
       }
-      const payload = await submitDemoExamAnswers(answers, {
-        paperSet: exam.paperSet,
-        examSessionId: exam.id,
-        examSource: exam.examSource === "live" ? "live" : "demo",
-        token,
-      });
+
+      // Retry transient/429/5xx errors with jittered backoff to smooth 2000-user submit spikes.
+      let payload: DemoExamResult | null = null;
+      let lastError: unknown = null;
+      for (let attempt = 0; attempt < 3; attempt++) {
+        try {
+          payload = await submitDemoExamAnswers(answers, {
+            paperSet: exam.paperSet,
+            examSessionId: exam.id,
+            examSource: exam.examSource === "live" ? "live" : "demo",
+            attemptSnapshotId: exam.attemptSnapshotId,
+            token,
+          });
+          break;
+        } catch (err) {
+          lastError = err;
+          const retryable =
+            !(err instanceof ApiError) ||
+            err.statusCode === 429 ||
+            err.statusCode >= 500;
+          if (!retryable || attempt === 2) {
+            throw err;
+          }
+          const delayMs = (attempt + 1) * 800 + Math.floor(Math.random() * 700);
+          await new Promise((resolve) => setTimeout(resolve, delayMs));
+        }
+      }
+      if (!payload) {
+        throw lastError ?? new Error("Failed to submit exam answers.");
+      }
+
+      try {
+        window.localStorage.removeItem(progressStorageKey);
+      } catch {
+        // ignore
+      }
       setResult(payload);
       saveCompletedExamResult(mapDemoExamResultToStored(payload, exam.id));
       if (exam.examSource !== "live") {
@@ -215,7 +477,7 @@ export function ExamLiveWorkspace({
     } finally {
       setIsSubmittingResult(false);
     }
-  }, [exam.examSource, exam.id, exam.paperSet]);
+  }, [exam.attemptSnapshotId, exam.examSource, exam.id, exam.paperSet]);
 
   useEffect(() => {
     if (!isSubmitted || hasRequestedSubmitRef.current) {
@@ -469,12 +731,15 @@ export function ExamLiveWorkspace({
               </span>
             </div>
 
+            {/* CAMERA-OFF BRANCH: in-exam camera/audio proctoring disabled so PCs
+                without webcam/mic are not terminated mid-exam. Uncomment to restore.
             <InExamProctorWidget
               stream={cameraStream}
               onExamTerminated={handleExamTerminated}
               onReturnToDashboard={handleExitToDashboard}
               className="shadow-sm"
             />
+            */}
           </div>
         </div>
 
@@ -611,15 +876,68 @@ export function ExamLiveWorkspace({
               >
                 Clear Response
               </button>
-              <p className="text-[10px] text-slate-400 font-medium">
-                Auto-saved • Advances every 1 min
-              </p>
+
+              <div className="flex items-center gap-2">
+                {currentQIndex < TOTAL_QUESTIONS - 1 && (
+                  <button
+                    type="button"
+                    onClick={handleNextQuestion}
+                    className="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-extrabold transition cursor-pointer shadow-sm"
+                  >
+                    Next →
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setShowSubmitConfirm(true)}
+                  className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition cursor-pointer shadow-sm"
+                >
+                  Submit Exam
+                </button>
+              </div>
             </div>
+
+            <p className="text-[10px] text-slate-400 font-medium text-right">
+              Auto-saved • Advances every 1 min
+            </p>
           </div>
         ) : (
           <div className="text-center py-12 text-slate-400 text-sm">Loading question...</div>
         )}
       </main>
+
+      {showSubmitConfirm && !isSubmitted && !isTerminated && (
+        <div className="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+          <div className="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 max-w-sm w-full text-center space-y-4 shadow-2xl">
+            <h3 className="text-base font-black text-slate-900">Submit Exam?</h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              You have answered{" "}
+              <span className="font-bold text-slate-900">
+                {Object.keys(selectedAnswers).length}
+              </span>{" "}
+              out of{" "}
+              <span className="font-bold text-slate-900">{TOTAL_QUESTIONS}</span>{" "}
+              questions. Once submitted, you cannot change your answers.
+            </p>
+            <div className="flex gap-2.5">
+              <button
+                type="button"
+                onClick={() => setShowSubmitConfirm(false)}
+                className="flex-1 py-2.5 rounded-xl border border-slate-200 text-slate-700 font-bold text-xs cursor-pointer hover:bg-slate-50"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                onClick={handleConfirmSubmit}
+                className="flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs cursor-pointer"
+              >
+                Confirm Submit
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

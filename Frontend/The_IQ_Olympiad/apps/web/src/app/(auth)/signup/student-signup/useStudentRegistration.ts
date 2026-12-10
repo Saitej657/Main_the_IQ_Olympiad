@@ -4,6 +4,7 @@ import { useCallback, useRef, useState, type Dispatch, type SetStateAction } fro
 import { useRouter } from "next/navigation";
 
 import { ApiError, registerStudent } from "@/lib/api";
+import { clearAccessToken } from "@/lib/auth/token-storage";
 
 import {
   buildRegisterStudentPayload,
@@ -66,6 +67,8 @@ export function useStudentRegistration(): UseStudentRegistrationResult {
       try {
         const payload = buildRegisterStudentPayload(values);
         await registerStudent(payload, controller.signal);
+        // Wipe any prior student's token & cached profile/results before logging in as the new student
+        clearAccessToken("student");
         setSuccessMessage("Account created successfully. Redirecting to login…");
         router.push("/login?role=student&registered=1");
       } catch (error) {

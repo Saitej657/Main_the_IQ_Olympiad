@@ -16,15 +16,21 @@ export function MeritStudentsTable({
   results,
   currentPage,
   setCurrentPage,
-  totalRecordsCount = 1418,
+  totalRecordsCount = 0,
 }: MeritStudentsTableProps) {
-  const meritList = [
-    { rank: 1, medalBg: "bg-amber-100 text-amber-800 border-amber-300", medal: "🥇 Gold Medalist", ...results[0] },
-    { rank: 2, medalBg: "bg-slate-100 text-slate-700 border-slate-300", medal: "🥈 Silver Medalist", ...results[1] },
-    { rank: 3, medalBg: "bg-amber-700/10 text-amber-900 border-amber-400", medal: "🥉 Bronze Medalist", ...results[2] },
-    { rank: 4, medalBg: "bg-purple-50 text-purple-700 border-purple-200", medal: "⭐ Merit Certificate", ...results[3] },
-    { rank: 5, medalBg: "bg-purple-50 text-purple-700 border-purple-200", medal: "⭐ Merit Certificate", ...results[4] },
+  const medalConfig = [
+    { medalBg: "bg-amber-100 text-amber-800 border-amber-300", medal: "🥇 Gold Medalist" },
+    { medalBg: "bg-slate-100 text-slate-700 border-slate-300", medal: "🥈 Silver Medalist" },
+    { medalBg: "bg-amber-700/10 text-amber-900 border-amber-400", medal: "🥉 Bronze Medalist" },
+    { medalBg: "bg-purple-50 text-purple-700 border-purple-200", medal: "⭐ Merit Certificate" },
+    { medalBg: "bg-purple-50 text-purple-700 border-purple-200", medal: "⭐ Merit Certificate" },
   ];
+
+  const meritList = results.slice(0, 5).map((result, index) => ({
+    rank: index + 1,
+    ...(medalConfig[index] || medalConfig[4]),
+    ...result,
+  }));
 
   return (
     <div className="bg-white rounded-3xl border border-slate-200/80 shadow-2xs overflow-hidden font-sans">
@@ -53,7 +59,13 @@ export function MeritStudentsTable({
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100 text-xs sm:text-sm font-semibold text-slate-700">
-            {meritList.map((item) => (
+            {meritList.length === 0 ? (
+              <tr>
+                <td colSpan={10} className="py-10 text-center text-slate-400 font-semibold">
+                  No merit student records found
+                </td>
+              </tr>
+            ) : meritList.map((item) => (
               <tr key={item.id || item.rank} className="hover:bg-slate-50/70 transition-colors">
                 <td className="py-3.5 px-6">
                   <span className={`inline-flex items-center justify-center w-7 h-7 rounded-full font-black text-xs border ${

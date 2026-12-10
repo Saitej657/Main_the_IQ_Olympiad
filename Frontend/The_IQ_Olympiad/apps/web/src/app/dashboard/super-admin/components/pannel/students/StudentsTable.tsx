@@ -12,12 +12,8 @@ import {
   Shield,
   Diamond,
 } from "lucide-react";
-import {
-  studentSchoolsListData,
-  activeStudentsListData,
-  inactiveStudentsListData,
-  RegisteredStudentDetail,
-} from "./mockData";
+import type { RegisteredStudentDetail } from "./mockData";
+import type { SuperAdminSchool } from "@/lib/api/services/super-admin.service";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   "1": Building2,
@@ -31,14 +27,27 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 
 interface StudentsTableProps {
   selectedCard: string | null;
+  activeStudents?: RegisteredStudentDetail[];
+  inactiveStudents?: RegisteredStudentDetail[];
+  schools?: SuperAdminSchool[];
 }
 
-export function StudentsTable({ selectedCard }: StudentsTableProps) {
+export function StudentsTable({
+  selectedCard,
+  activeStudents = [],
+  inactiveStudents = [],
+  schools = [],
+}: StudentsTableProps) {
   let studentList: RegisteredStudentDetail[] | null = null;
-  if (selectedCard === "active" || selectedCard === "total") {
-    studentList = activeStudentsListData;
+  if (selectedCard === "total") {
+    studentList = [...activeStudents, ...inactiveStudents].map((s, idx) => ({
+      ...s,
+      sNo: idx + 1,
+    }));
+  } else if (selectedCard === "active") {
+    studentList = activeStudents.map((s, idx) => ({ ...s, sNo: idx + 1 }));
   } else if (selectedCard === "inactive") {
-    studentList = inactiveStudentsListData;
+    studentList = inactiveStudents.map((s, idx) => ({ ...s, sNo: idx + 1 }));
   }
 
   if (studentList) {
@@ -94,36 +103,44 @@ export function StudentsTable({ selectedCard }: StudentsTableProps) {
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100 text-xs sm:text-sm font-semibold text-slate-700">
-            {studentList.map((stu) => (
-              <tr key={stu.id} className="hover:bg-slate-50/80 transition-colors">
-                <td className="py-4 px-3 font-bold text-slate-900">{stu.sNo}</td>
-                <td className="py-4 px-3">
-                  <div className="flex items-center gap-3">
-                    <div
-                      className={`w-8 h-8 rounded-full ${stu.avatarBg} flex items-center justify-center shrink-0 text-xs font-bold`}
-                    >
-                      {stu.initials}
-                    </div>
-                    <span className="font-extrabold text-slate-900">{stu.name}</span>
-                  </div>
-                </td>
-                <td className="py-4 px-3 font-bold text-slate-800">{stu.regId}</td>
-                <td className="py-4 px-3 font-bold text-slate-800">{stu.rollNo}</td>
-                <td className="py-4 px-3 font-bold text-slate-800">{stu.className}</td>
-                <td className="py-4 px-3 font-bold text-slate-800">{stu.schoolName}</td>
-                <td className="py-4 px-3 font-bold text-slate-800">{stu.olympiad}</td>
-                <td className="py-4 px-3 font-bold text-slate-800">{stu.registeredOn}</td>
-                <td className="py-4 px-3 text-center">
-                  <button
-                    type="button"
-                    className="w-8 h-8 rounded-xl border border-purple-200 bg-white text-[#3B1EAE] inline-flex items-center justify-center hover:bg-purple-50 transition-colors cursor-pointer"
-                    title="View Student"
-                  >
-                    <Diamond className="w-4 h-4 stroke-[2]" />
-                  </button>
+            {studentList.length === 0 ? (
+              <tr>
+                <td colSpan={9} className="py-10 text-center text-slate-400 font-medium">
+                  No students found.
                 </td>
               </tr>
-            ))}
+            ) : (
+              studentList.map((stu) => (
+                <tr key={stu.id} className="hover:bg-slate-50/80 transition-colors">
+                  <td className="py-4 px-3 font-bold text-slate-900">{stu.sNo}</td>
+                  <td className="py-4 px-3">
+                    <div className="flex items-center gap-3">
+                      <div
+                        className={`w-8 h-8 rounded-full ${stu.avatarBg} flex items-center justify-center shrink-0 text-xs font-bold`}
+                      >
+                        {stu.initials}
+                      </div>
+                      <span className="font-extrabold text-slate-900">{stu.name}</span>
+                    </div>
+                  </td>
+                  <td className="py-4 px-3 font-bold text-slate-800">{stu.regId}</td>
+                  <td className="py-4 px-3 font-bold text-slate-800">{stu.rollNo}</td>
+                  <td className="py-4 px-3 font-bold text-slate-800">{stu.className}</td>
+                  <td className="py-4 px-3 font-bold text-slate-800">{stu.schoolName}</td>
+                  <td className="py-4 px-3 font-bold text-slate-800">{stu.olympiad}</td>
+                  <td className="py-4 px-3 font-bold text-slate-800">{stu.registeredOn}</td>
+                  <td className="py-4 px-3 text-center">
+                    <button
+                      type="button"
+                      className="w-8 h-8 rounded-xl border border-purple-200 bg-white text-[#3B1EAE] inline-flex items-center justify-center hover:bg-purple-50 transition-colors cursor-pointer"
+                      title="View Student"
+                    >
+                      <Diamond className="w-4 h-4 stroke-[2]" />
+                    </button>
+                  </td>
+                </tr>
+              ))
+            )}
           </tbody>
         </table>
       </div>
@@ -174,36 +191,44 @@ export function StudentsTable({ selectedCard }: StudentsTableProps) {
           </tr>
         </thead>
         <tbody className="divide-y divide-slate-100 text-xs sm:text-sm font-semibold text-slate-700">
-          {studentSchoolsListData.map((school) => {
-            const Icon = iconMap[school.id] || Building2;
-            return (
-              <tr key={school.id} className="hover:bg-slate-50/80 transition-colors">
-                <td className="py-4 px-4 font-bold text-slate-900">{school.sNo}</td>
-                <td className="py-4 px-4">
-                  <div className="flex items-center gap-3">
-                    <div
-                      className={`w-9 h-9 rounded-full ${school.avatarBg} flex items-center justify-center shrink-0 font-bold`}
-                    >
-                      <Icon className="w-4 h-4" />
+          {schools.length === 0 ? (
+            <tr>
+              <td colSpan={6} className="py-10 text-center text-slate-400 font-medium">
+                No schools found.
+              </td>
+            </tr>
+          ) : (
+            schools.map((school, idx) => {
+              const Icon = iconMap[school.id] || Building2;
+              return (
+                <tr key={school.id} className="hover:bg-slate-50/80 transition-colors">
+                  <td className="py-4 px-4 font-bold text-slate-900">{idx + 1}</td>
+                  <td className="py-4 px-4">
+                    <div className="flex items-center gap-3">
+                      <div
+                        className={`w-9 h-9 rounded-full ${school.avatarBg} flex items-center justify-center shrink-0 font-bold`}
+                      >
+                        <Icon className="w-4 h-4" />
+                      </div>
+                      <span className="font-extrabold text-slate-900">{school.name}</span>
                     </div>
-                    <span className="font-extrabold text-slate-900">{school.name}</span>
-                  </div>
-                </td>
-                <td className="py-4 px-4 font-bold text-slate-900">{school.code}</td>
-                <td className="py-4 px-4 font-bold text-slate-900">{school.branch}</td>
-                <td className="py-4 px-4 font-bold text-slate-900">{school.location}</td>
-                <td className="py-4 px-4 text-center">
-                  <button
-                    type="button"
-                    className="w-8 h-8 rounded-xl border border-purple-200 bg-white text-[#3B1EAE] inline-flex items-center justify-center hover:bg-purple-50 transition-colors cursor-pointer"
-                    title="View Students"
-                  >
-                    <ChevronRight className="w-4 h-4 stroke-[2.5]" />
-                  </button>
-                </td>
-              </tr>
-            );
-          })}
+                  </td>
+                  <td className="py-4 px-4 font-bold text-slate-900">{school.code}</td>
+                  <td className="py-4 px-4 font-bold text-slate-900">{school.branch}</td>
+                  <td className="py-4 px-4 font-bold text-slate-900">{school.location}</td>
+                  <td className="py-4 px-4 text-center">
+                    <button
+                      type="button"
+                      className="w-8 h-8 rounded-xl border border-purple-200 bg-white text-[#3B1EAE] inline-flex items-center justify-center hover:bg-purple-50 transition-colors cursor-pointer"
+                      title="View Students"
+                    >
+                      <ChevronRight className="w-4 h-4 stroke-[2.5]" />
+                    </button>
+                  </td>
+                </tr>
+              );
+            })
+          )}
         </tbody>
       </table>
     </div>

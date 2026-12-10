@@ -15,63 +15,7 @@ export interface StudentViewSchoolRecord {
   topOlympiad: string;
 }
 
-export const studentViewTopSchoolsData: StudentViewSchoolRecord[] = [
-  {
-    rank: 1,
-    schoolName: "Delhi Public School",
-    city: "New Delhi",
-    state: "Delhi",
-    totalStudents: "2,456",
-    testsConducted: "628",
-    participationRate: "92.45%",
-    averageScore: "87.64%",
-    topOlympiad: "IMO - Mathematics",
-  },
-  {
-    rank: 2,
-    schoolName: "St. Xavier's School",
-    city: "Mumbai",
-    state: "Maharashtra",
-    totalStudents: "1,872",
-    testsConducted: "512",
-    participationRate: "89.72%",
-    averageScore: "85.21%",
-    topOlympiad: "NSO - Science",
-  },
-  {
-    rank: 3,
-    schoolName: "Ryan International School",
-    city: "Bengaluru",
-    state: "Karnataka",
-    totalStudents: "1,456",
-    testsConducted: "421",
-    participationRate: "88.14%",
-    averageScore: "83.19%",
-    topOlympiad: "IEO - English",
-  },
-  {
-    rank: 4,
-    schoolName: "Kendriya Vidyalaya No. 1",
-    city: "Pune",
-    state: "Maharashtra",
-    totalStudents: "1,234",
-    testsConducted: "389",
-    participationRate: "86.22%",
-    averageScore: "81.33%",
-    topOlympiad: "IMO - Mathematics",
-  },
-  {
-    rank: 5,
-    schoolName: "DAV Public School",
-    city: "Chandigarh",
-    state: "Chandigarh",
-    totalStudents: "1,123",
-    testsConducted: "351",
-    participationRate: "84.95%",
-    averageScore: "79.80%",
-    topOlympiad: "NSO - Science",
-  },
-];
+export const studentViewTopSchoolsData: StudentViewSchoolRecord[] = [];
 
 export default function ReportsStudentsTopPerformingSchoolsTable() {
   const [currentPage, setCurrentPage] = useState(1);
@@ -132,7 +76,7 @@ export default function ReportsStudentsTopPerformingSchoolsTable() {
 
       {/* Footer & Pagination */}
       <div className="p-4 border-t border-slate-100 bg-white flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-semibold text-slate-400">
-        <div>Showing 1 to 5 of 35,217 students</div>
+        <div>Showing 0 of 0 students</div>
 
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-1.5">

@@ -12,7 +12,7 @@ export function ResultsAllStudentsTable({ students }: ResultsAllStudentsTablePro
     <div className="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 shadow-2xs space-y-4">
       {/* Title */}
       <h3 className="text-lg font-extrabold text-slate-900 tracking-tight">
-        All Students (35,217)
+        All Students ({students.length})
       </h3>
 
       {/* Table Shell */}

@@ -1,23 +1,56 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { SchoolsHeader } from "./schools/SchoolsHeader";
 import { SchoolsStatCards } from "./schools/SchoolsStatCards";
 import { SchoolsFilterBar } from "./schools/SchoolsFilterBar";
 import { SchoolsTable } from "./schools/SchoolsTable";
 import { SchoolsPagination } from "./schools/SchoolsPagination";
 import { AddSchoolForm } from "./schools/AddSchoolForm";
-import { allSchoolsListData } from "./schools/mockData";
+import type { SchoolRecord } from "./schools/mockData";
+import {
+  createSuperAdminSchool,
+  listSuperAdminSchools,
+} from "@/lib/api/services/super-admin.service";
 
 export default function SchoolsPanel() {
   const [isAddingSchool, setIsAddingSchool] = useState<boolean>(false);
-  const [schoolsList, setSchoolsList] = useState(allSchoolsListData);
-  const [selectedFilter, setSelectedFilter] = useState<string>("Active");
+  const [schoolsList, setSchoolsList] = useState<SchoolRecord[]>([]);
+  const [selectedFilter, setSelectedFilter] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
 
-  const handleSaveSchool = (newSchool: any) => {
-    setSchoolsList((prev) => [newSchool, ...prev]);
-    setIsAddingSchool(false);
+  useEffect(() => {
+    let active = true;
+    listSuperAdminSchools()
+      .then((data) => {
+        if (active) setSchoolsList(data);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const handleSaveSchool = async (newSchool: any) => {
+    try {
+      const saved = await createSuperAdminSchool({
+        name: newSchool.name,
+        code: newSchool.code,
+        branch: newSchool.branch,
+        email: newSchool.email,
+        phone: newSchool.phone,
+        admin: newSchool.admin,
+        location: newSchool.location,
+        status: newSchool.status || "Active",
+      });
+      setSchoolsList((prev) => [
+        saved,
+        ...prev.map((s, i) => ({ ...s, num: i + 2 })),
+      ]);
+      setIsAddingSchool(false);
+    } catch (err) {
+      console.error("Failed to save school:", err);
+    }
   };
 
   const filteredSchools = schoolsList.filter((school) => {
@@ -50,6 +83,7 @@ export default function SchoolsPanel() {
       <SchoolsStatCards
         selectedFilter={selectedFilter}
         onSelectFilter={(id) => setSelectedFilter(id)}
+        schools={schoolsList}
       />
       <SchoolsFilterBar
         searchQuery={searchQuery}
@@ -63,7 +97,7 @@ export default function SchoolsPanel() {
       <SchoolsTable schools={filteredSchools} />
       <SchoolsPagination
         count={filteredSchools.length}
-        total={filteredSchools.length}
+        total={schoolsList.length}
         filterLabel={selectedFilter}
       />
     </div>

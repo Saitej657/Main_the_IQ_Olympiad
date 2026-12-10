@@ -1,0 +1,711 @@
+import {
+  ForbiddenException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+import { InjectModel } from '@nestjs/mongoose';
+import { Model, Types } from 'mongoose';
+
+import type { AuthUser } from '../common/decorators/current-user.decorator.js';
+import { SchoolMembershipsService } from '../school-memberships/school-memberships.service.js';
+import { School, type SchoolDocument } from '../schools/schemas/school.schema.js';
+import {
+  StudentProfile,
+  type StudentProfileDocument,
+} from '../students/schemas/student-profile.schema.js';
+import type {
+  CreateSchoolExamDto,
+  CreateSchoolExamRegistrationDto,
+  CreateSchoolStudentDto,
+  UpdateSchoolExamRegistrationStatusDto,
+  UpdateSchoolPreferencesDto,
+  UpdateSchoolProfileSettingsDto,
+} from './dto/school-admin.dto.js';
+import {
+  SchoolAdminActivity,
+  type SchoolAdminActivityDocument,
+} from './schemas/school-activity.schema.js';
+import {
+  SchoolAdminExamRegistration,
+  type SchoolAdminExamRegistrationDocument,
+} from './schemas/school-exam-registration.schema.js';
+import {
+  SchoolAdminExam,
+  type SchoolAdminExamDocument,
+} from './schemas/school-exam.schema.js';
+import {
+  SchoolAdminSettings,
+  type SchoolAdminSettingsDocument,
+} from './schemas/school-settings.schema.js';
+import {
+  SchoolAdminStudent,
+  type SchoolAdminStudentDocument,
+} from './schemas/school-student.schema.js';
+
+@Injectable()
+export class SchoolAdminService {
+  constructor(
+    @InjectModel(School.name)
+    private readonly schoolModel: Model<SchoolDocument>,
+    @InjectModel(StudentProfile.name)
+    private readonly studentProfileModel: Model<StudentProfileDocument>,
+    @InjectModel(SchoolAdminStudent.name)
+    private readonly studentModel: Model<SchoolAdminStudentDocument>,
+    @InjectModel(SchoolAdminExam.name)
+    private readonly examModel: Model<SchoolAdminExamDocument>,
+    @InjectModel(SchoolAdminExamRegistration.name)
+    private readonly registrationModel: Model<SchoolAdminExamRegistrationDocument>,
+    @InjectModel(SchoolAdminSettings.name)
+    private readonly settingsModel: Model<SchoolAdminSettingsDocument>,
+    @InjectModel(SchoolAdminActivity.name)
+    private readonly activityModel: Model<SchoolAdminActivityDocument>,
+    private readonly schoolMembershipsService: SchoolMembershipsService,
+  ) {}
+
+  private async resolveSchool(user: AuthUser): Promise<SchoolDocument> {
+    const memberships =
+      await this.schoolMembershipsService.findActiveByUser(user.userId);
+    if (!memberships.length) {
+      throw new ForbiddenException('No active school membership found');
+    }
+
+    for (const membership of memberships) {
+      const school = await this.schoolModel.findById(membership.schoolId).exec();
+      if (school) {
+        return school;
+      }
+    }
+
+    throw new NotFoundException('School not found for this administrator');
+  }
+
+  private async logActivity(
+    schoolId: Types.ObjectId,
+    title: string,
+    description: string,
+    type: string,
+    iconType: string,
+  ): Promise<void> {
+    await this.activityModel.create({
+      schoolId,
+      title,
+      description,
+      type,
+      iconType,
+    });
+  }
+
+  private formatAddress(school: SchoolDocument, addressText?: string): string {
+    if (addressText && addressText.trim()) {
+      return addressText.trim();
+    }
+    const parts = [
+      school.address?.line1,
+      school.address?.line2,
+      school.address?.city,
+      school.address?.state,
+      school.address?.pincode,
+      school.address?.country,
+    ].filter((p) => Boolean(p && p.trim()));
+    return parts.join(', ');
+  }
+
+  async getDashboard(user: AuthUser) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const [
+      schoolAdminStudentsCount,
+      schoolAdminRegisteredCount,
+      profileStudentsCount,
+      pendingRegistrations,
+      rejectedRegistrations,
+      exams,
+      activities,
+      settings,
+    ] = await Promise.all([
+      this.studentModel.countDocuments({ schoolId }).exec(),
+      this.studentModel.countDocuments({ schoolId, isRegistered: true }).exec(),
+      this.studentProfileModel.countDocuments({ schoolId }).exec(),
+      this.registrationModel
+        .countDocuments({ schoolId, status: 'Pending' })
+        .exec(),
+      this.registrationModel
+        .countDocuments({ schoolId, status: 'Cancelled' })
+        .exec(),
+      this.examModel.find({ schoolId }).sort({ createdAt: -1 }).exec(),
+      this.activityModel
+        .find({ schoolId })
+        .sort({ createdAt: -1 })
+        .limit(20)
+        .exec(),
+      this.settingsModel.findOne({ schoolId }).exec(),
+    ]);
+
+    const totalStudents = schoolAdminStudentsCount + profileStudentsCount;
+    const registeredStudents = schoolAdminRegisteredCount + profileStudentsCount;
+
+    const upcomingExams = exams.filter(
+      (e) => e.status === 'Open' || e.status === 'Upcoming',
+    );
+    const completedExamsCount = exams.filter(
+      (e) => e.status === 'Completed',
+    ).length;
+
+    const registeredPercentage =
+      totalStudents > 0
+        ? Math.round((registeredStudents / totalStudents) * 100)
+        : 0;
+    const pendingPercentage =
+      totalStudents > 0
+        ? Math.round((pendingRegistrations / totalStudents) * 100)
+        : 0;
+    const rejectedPercentage =
+      totalStudents > 0
+        ? Math.round((rejectedRegistrations / totalStudents) * 100)
+        : 0;
+
+    return {
+      school: {
+        id: school.id,
+        schoolName: school.name,
+        schoolCode: school.code,
+        email: school.email,
+        phone: school.phone ?? '',
+        principalName: settings?.principalName ?? '',
+        website: settings?.website ?? '',
+        address: this.formatAddress(school, settings?.addressText),
+        branch: school.branch ?? '',
+      },
+      stats: {
+        totalStudents,
+        registeredStudents,
+        registeredPercentage,
+        pendingRegistrations,
+        upcomingExamsCount: upcomingExams.length,
+        completedExamsCount,
+      },
+      registrationStatus: {
+        totalStudents,
+        registeredCount: registeredStudents,
+        registeredPercentage,
+        pendingCount: pendingRegistrations,
+        pendingPercentage,
+        rejectedCount: rejectedRegistrations,
+        rejectedPercentage,
+      },
+      upcomingExams: upcomingExams.map((exam) => ({
+        id: exam.id,
+        name: exam.examName,
+        code: exam.examCode,
+        examDate: exam.examDate || '-',
+        duration: exam.duration || '-',
+        registeredCount: 0,
+        capacityCount: Number.parseInt(exam.maxParticipants || '0', 10) || 0,
+        status: exam.status === 'Upcoming' ? 'Upcoming' : 'Open',
+        registrationEndsDate: exam.registrationEnds || exam.regEndDate || '-',
+      })),
+      activities: activities.map((act) => ({
+        id: act.id,
+        title: act.title,
+        description: act.description,
+        type: act.type,
+        iconType: act.iconType,
+        createdAt: (act as unknown as { createdAt?: Date }).createdAt,
+      })),
+    };
+  }
+
+  async listStudents(user: AuthUser) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+    const [students, profiles] = await Promise.all([
+      this.studentModel.find({ schoolId }).sort({ createdAt: -1 }).exec(),
+      this.studentProfileModel
+        .find({ schoolId })
+        .populate('userId', 'name email phone')
+        .sort({ createdAt: -1 })
+        .lean()
+        .exec(),
+    ]);
+
+    const mappedProfiles = profiles.map((p: any) => {
+      const studentName = p.userId?.name || p.fullName || 'Student';
+      const initials = studentName
+        .split(/\s+/)
+        .map((part: string) => part[0] ?? '')
+        .join('')
+        .slice(0, 2)
+        .toUpperCase();
+
+      return {
+        id: String(p._id),
+        name: studentName,
+        studentName,
+        gender: p.gender || '',
+        dob: p.dateOfBirth ? new Date(p.dateOfBirth).toISOString().slice(0, 10) : '',
+        admissionNo: p.registrationNumber || `STU-${String(p._id).slice(-6).toUpperCase()}`,
+        rollNumber: p.rollNumber || '-',
+        bloodGroup: '',
+        aadharNumber: '',
+        phone: p.userId?.phone || p.parentPhone || '',
+        email: p.userId?.email || '',
+        className: p.studentClass ? `Class ${p.studentClass}` : '',
+        section: p.section || '',
+        academicYear: '',
+        guardianName: p.parentName || '',
+        relationship: 'Parent',
+        guardianPhone: p.parentPhone || '',
+        guardianEmail: p.parentEmail || '',
+        address: '',
+        previousSchool: '',
+        transportRequired: '',
+        medicalCondition: '',
+        status: 'Active',
+        avatarBg: 'bg-[#E8F0FE] text-[#1A73E8]',
+        initials: initials || 'ST',
+        isRegistered: true,
+        createdAt: p.createdAt,
+      };
+    });
+
+    return [...students.map((s) => this.serializeStudent(s)), ...mappedProfiles];
+  }
+
+  async createStudent(user: AuthUser, dto: CreateSchoolStudentDto) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const student = await this.studentModel.create({
+      schoolId,
+      studentName: dto.studentName.trim(),
+      gender: dto.gender?.trim() ?? '',
+      dob: dto.dob?.trim() ?? '',
+      admissionNo: dto.admissionNo?.trim() ?? '',
+      rollNumber: dto.rollNumber?.trim() ?? '',
+      bloodGroup: dto.bloodGroup?.trim() ?? '',
+      aadharNumber: dto.aadharNumber?.trim() ?? '',
+      phone: dto.phone?.trim() ?? '',
+      email: dto.email?.trim().toLowerCase() ?? '',
+      className: dto.className?.trim() ?? '',
+      section: dto.section?.trim() ?? '',
+      academicYear: dto.academicYear?.trim() ?? '',
+      guardianName: dto.guardianName?.trim() ?? '',
+      relationship: dto.relationship?.trim() ?? '',
+      guardianPhone: dto.guardianPhone?.trim() ?? '',
+      guardianEmail: dto.guardianEmail?.trim().toLowerCase() ?? '',
+      address: dto.address?.trim() ?? '',
+      previousSchool: dto.previousSchool?.trim() ?? '',
+      transportRequired: dto.transportRequired?.trim() ?? '',
+      medicalCondition: dto.medicalCondition?.trim() ?? '',
+      status: dto.status?.trim() || 'Active',
+      isRegistered: dto.isRegistered ?? true,
+    });
+
+    await this.logActivity(
+      schoolId,
+      `New student added - ${student.studentName}`,
+      `Student ${student.studentName} (Class ${student.className || '-'}${student.section ? `-${student.section}` : ''}) was added.`,
+      'student',
+      'check',
+    );
+
+    return this.serializeStudent(student);
+  }
+
+  async listExams(user: AuthUser) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+    const exams = await this.examModel
+      .find({ schoolId })
+      .sort({ createdAt: -1 })
+      .exec();
+
+    return exams.map((e) => this.serializeExam(e));
+  }
+
+  async createExam(user: AuthUser, dto: CreateSchoolExamDto) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const schedule =
+      dto.schedule?.trim() ||
+      (dto.startTime && dto.endTime
+        ? `${dto.startTime.trim()} - ${dto.endTime.trim()}`
+        : '');
+
+    const exam = await this.examModel.create({
+      schoolId,
+      examName: dto.examName.trim(),
+      examCode: dto.examCode.trim().toUpperCase(),
+      subject: dto.subject?.trim() ?? '',
+      classes: dto.classes?.trim() ?? '',
+      classSelectionType: dto.classSelectionType?.trim() ?? 'custom',
+      selectedClasses: dto.selectedClasses ?? [],
+      examDate: dto.examDate?.trim() ?? '',
+      duration: dto.duration?.trim() ?? '',
+      startTime: dto.startTime?.trim() ?? '',
+      endTime: dto.endTime?.trim() ?? '',
+      schedule,
+      regStartDate: dto.regStartDate?.trim() ?? '',
+      regEndDate: dto.regEndDate?.trim() ?? '',
+      registrationEnds: dto.registrationEnds?.trim() || dto.regEndDate?.trim() || '',
+      maxParticipants: dto.maxParticipants?.trim() ?? '',
+      examFee: dto.examFee?.trim() ?? '',
+      lateFee: dto.lateFee?.trim() ?? '',
+      instructions: dto.instructions?.trim() ?? '',
+      examPattern: dto.examPattern?.trim() ?? '',
+      status: dto.status?.trim() || 'Open',
+    });
+
+    await this.logActivity(
+      schoolId,
+      `Exam created - ${exam.examName}`,
+      `Exam ${exam.examName} (${exam.examCode}) was created.`,
+      'creation',
+      'check',
+    );
+
+    return this.serializeExam(exam);
+  }
+
+  async listRegistrations(user: AuthUser) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const [registrations, closedExams] = await Promise.all([
+      this.registrationModel
+        .find({ schoolId })
+        .sort({ createdAt: -1 })
+        .exec(),
+      this.examModel
+        .find({ schoolId, status: 'Closed' })
+        .sort({ createdAt: -1 })
+        .exec(),
+    ]);
+
+    return {
+      registrations: registrations.map((r) => ({
+        id: r.id,
+        studentId: r.studentId,
+        studentName: r.studentName,
+        className: r.className,
+        examName: r.examName,
+        schedule: r.schedule,
+        registrationDate: r.registrationDate,
+        status: r.status,
+        avatarBg: 'bg-blue-100 text-blue-700',
+      })),
+      closedExams: closedExams.map((e) => ({
+        id: e.id,
+        badgeText: e.examCode.slice(0, 4).toUpperCase(),
+        badgeBg: 'bg-[#6B46C1] text-white',
+        examName: e.examName,
+        subtitle: e.subject || e.examPattern || 'School Examination',
+        code: e.examCode,
+        classes: e.classes || '-',
+        category: e.subject || 'General',
+        categoryBg: 'bg-purple-100/80 text-purple-700',
+        registrationPeriod:
+          e.regStartDate && e.regEndDate
+            ? `${e.regStartDate} - ${e.regEndDate}`
+            : e.registrationEnds || '-',
+        closedOn: e.registrationEnds || e.regEndDate || '-',
+        totalRegistrations: 0,
+        status: 'Closed',
+      })),
+    };
+  }
+
+  async createRegistration(
+    user: AuthUser,
+    dto: CreateSchoolExamRegistrationDto,
+  ) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const reg = await this.registrationModel.create({
+      schoolId,
+      studentRecordId:
+        dto.studentRecordId && Types.ObjectId.isValid(dto.studentRecordId)
+          ? new Types.ObjectId(dto.studentRecordId)
+          : undefined,
+      studentId: dto.studentId?.trim() ?? '',
+      studentName: dto.studentName.trim(),
+      className: dto.className?.trim() ?? '',
+      examRecordId:
+        dto.examRecordId && Types.ObjectId.isValid(dto.examRecordId)
+          ? new Types.ObjectId(dto.examRecordId)
+          : undefined,
+      examName: dto.examName.trim(),
+      schedule: dto.schedule?.trim() ?? '',
+      registrationDate:
+        dto.registrationDate?.trim() || new Date().toLocaleDateString('en-GB'),
+      status: dto.status?.trim() || 'Registered',
+    });
+
+    await this.logActivity(
+      schoolId,
+      `Exam registration added - ${reg.studentName}`,
+      `${reg.studentName} registered for ${reg.examName}.`,
+      'approval',
+      'check',
+    );
+
+    return {
+      id: reg.id,
+      studentId: reg.studentId,
+      studentName: reg.studentName,
+      className: reg.className,
+      examName: reg.examName,
+      schedule: reg.schedule,
+      registrationDate: reg.registrationDate,
+      status: reg.status,
+      avatarBg: 'bg-blue-100 text-blue-700',
+    };
+  }
+
+  async updateRegistrationStatus(
+    user: AuthUser,
+    registrationId: string,
+    dto: UpdateSchoolExamRegistrationStatusDto,
+  ) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    if (!Types.ObjectId.isValid(registrationId)) {
+      throw new NotFoundException('Registration not found');
+    }
+
+    const updated = await this.registrationModel
+      .findOneAndUpdate(
+        { _id: registrationId, schoolId },
+        { status: dto.status.trim() },
+        { new: true },
+      )
+      .exec();
+
+    if (!updated) {
+      throw new NotFoundException('Registration not found');
+    }
+
+    return {
+      id: updated.id,
+      status: updated.status,
+    };
+  }
+
+  async getSettings(user: AuthUser) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const [settings, activities] = await Promise.all([
+      this.settingsModel.findOne({ schoolId }).exec(),
+      this.activityModel
+        .find({ schoolId })
+        .sort({ createdAt: -1 })
+        .limit(20)
+        .exec(),
+    ]);
+
+    return {
+      profile: {
+        schoolName: school.name,
+        schoolCode: school.code,
+        principalName: settings?.principalName ?? '',
+        address: this.formatAddress(school, settings?.addressText),
+        email: school.email,
+        phone: school.phone ?? '',
+        website: settings?.website ?? '',
+      },
+      notifications: settings?.notifications ?? [],
+      twoFactorEnabled: settings?.twoFactorEnabled ?? false,
+      activities: activities.map((act) => ({
+        id: act.id,
+        title: act.title,
+        description: act.description,
+        iconType: act.iconType,
+        createdAt: (act as unknown as { createdAt?: Date }).createdAt,
+      })),
+    };
+  }
+
+  async updateProfileSettings(
+    user: AuthUser,
+    dto: UpdateSchoolProfileSettingsDto,
+  ) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    if (dto.schoolName?.trim()) {
+      school.name = dto.schoolName.trim();
+    }
+    if (dto.email?.trim()) {
+      school.email = dto.email.trim().toLowerCase();
+    }
+    if (dto.phone !== undefined) {
+      const digits = dto.phone.replace(/\D/g, '');
+      const normalized =
+        digits.length === 12 && digits.startsWith('91')
+          ? digits.slice(2)
+          : digits;
+      if (/^[6-9]\d{9}$/.test(normalized)) {
+        school.phone = normalized;
+      }
+    }
+    if (dto.address !== undefined && dto.address.trim()) {
+      school.address = {
+        ...school.address,
+        line1: dto.address.trim().slice(0, 200),
+      };
+    }
+
+    await school.save();
+
+    const settings = await this.settingsModel
+      .findOneAndUpdate(
+        { schoolId },
+        {
+          $set: {
+            ...(dto.principalName !== undefined
+              ? { principalName: dto.principalName.trim() }
+              : {}),
+            ...(dto.website !== undefined
+              ? { website: dto.website.trim() }
+              : {}),
+            ...(dto.address !== undefined
+              ? { addressText: dto.address.trim() }
+              : {}),
+          },
+        },
+        { upsert: true, new: true },
+      )
+      .exec();
+
+    await this.logActivity(
+      schoolId,
+      'Profile Updated',
+      'School profile information was updated.',
+      'update',
+      'check',
+    );
+
+    return {
+      schoolName: school.name,
+      schoolCode: school.code,
+      principalName: settings.principalName,
+      address: this.formatAddress(school, settings.addressText),
+      email: school.email,
+      phone: school.phone ?? '',
+      website: settings.website,
+    };
+  }
+
+  async updatePreferences(user: AuthUser, dto: UpdateSchoolPreferencesDto) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const update: Record<string, unknown> = {};
+    if (dto.notifications !== undefined) {
+      update.notifications = dto.notifications;
+    }
+    if (dto.twoFactorEnabled !== undefined) {
+      update.twoFactorEnabled = dto.twoFactorEnabled;
+    }
+
+    const settings = await this.settingsModel
+      .findOneAndUpdate({ schoolId }, { $set: update }, { upsert: true, new: true })
+      .exec();
+
+    if (dto.notifications !== undefined) {
+      await this.logActivity(
+        schoolId,
+        'Notification Preferences Updated',
+        'Notification settings were modified.',
+        'update',
+        'bell',
+      );
+    }
+    if (dto.twoFactorEnabled !== undefined) {
+      await this.logActivity(
+        schoolId,
+        dto.twoFactorEnabled
+          ? 'Two-Factor Authentication Enabled'
+          : 'Two-Factor Authentication Disabled',
+        'Security settings were updated.',
+        'update',
+        'lock',
+      );
+    }
+
+    return {
+      notifications: settings.notifications,
+      twoFactorEnabled: settings.twoFactorEnabled,
+    };
+  }
+
+  private serializeStudent(s: SchoolAdminStudentDocument) {
+    const initials = (s.studentName || 'ST')
+      .split(/\s+/)
+      .map((part) => part[0] ?? '')
+      .join('')
+      .slice(0, 2)
+      .toUpperCase();
+
+    return {
+      id: s.id,
+      name: s.studentName,
+      studentName: s.studentName,
+      gender: s.gender,
+      dob: s.dob,
+      admissionNo: s.admissionNo,
+      rollNumber: s.rollNumber,
+      bloodGroup: s.bloodGroup,
+      aadharNumber: s.aadharNumber,
+      phone: s.phone,
+      email: s.email,
+      className: s.className,
+      section: s.section,
+      academicYear: s.academicYear,
+      guardianName: s.guardianName,
+      relationship: s.relationship,
+      guardianPhone: s.guardianPhone,
+      guardianEmail: s.guardianEmail,
+      address: s.address,
+      previousSchool: s.previousSchool,
+      transportRequired: s.transportRequired,
+      medicalCondition: s.medicalCondition,
+      status: s.status,
+      avatarBg: 'bg-[#E8F0FE] text-[#1A73E8]',
+      initials: initials || 'ST',
+      isRegistered: s.isRegistered,
+    };
+  }
+
+  private serializeExam(e: SchoolAdminExamDocument) {
+    return {
+      id: e.id,
+      examName: e.examName,
+      examCode: e.examCode,
+      subject: e.subject,
+      classes: e.classes,
+      classSelectionType: e.classSelectionType,
+      selectedClasses: e.selectedClasses,
+      examDate: e.examDate,
+      duration: e.duration,
+      startTime: e.startTime,
+      endTime: e.endTime,
+      schedule: e.schedule,
+      regStartDate: e.regStartDate,
+      regEndDate: e.regEndDate,
+      registrationEnds: e.registrationEnds,
+      maxParticipants: e.maxParticipants,
+      examFee: e.examFee,
+      lateFee: e.lateFee,
+      instructions: e.instructions,
+      examPattern: e.examPattern,
+      daysLeft: e.registrationEnds ? 'Open' : '-',
+      status: e.status,
+    };
+  }
+}
