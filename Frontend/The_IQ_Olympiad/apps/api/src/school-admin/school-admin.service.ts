@@ -1,4 +1,5 @@
 import {
+  BadRequestException,
   ForbiddenException,
   Injectable,
   NotFoundException,
@@ -7,6 +8,21 @@ import { InjectModel } from '@nestjs/mongoose';
 import { Model, Types } from 'mongoose';
 
 import type { AuthUser } from '../common/decorators/current-user.decorator.js';
+import { ExamAttemptStatus } from '../common/enums/exam-attempt-status.enum.js';
+import { OlympiadRegistrationStatus } from '../common/enums/olympiad-registration-status.enum.js';
+import {
+  ExamAttempt,
+  type ExamAttemptDocument,
+} from '../exam-attempts/schemas/exam-attempt.schema.js';
+import { Exam, type ExamDocument } from '../exams/schemas/exam.schema.js';
+import {
+  Olympiad,
+  type OlympiadDocument,
+} from '../olympiads/schemas/olympiad.schema.js';
+import {
+  OlympiadRegistration,
+  type OlympiadRegistrationDocument,
+} from '../registrations/schemas/olympiad-registration.schema.js';
 import {
   DemoExamResult,
   type DemoExamResultDocument,
@@ -46,6 +62,175 @@ import {
   type SchoolAdminStudentDocument,
 } from './schemas/school-student.schema.js';
 
+const CLASS_NUMBERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] as const;
+const ROMAN_CLASSES = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+
+function classOrdinal(classNumber: number): string {
+  const mod100 = classNumber % 100;
+  const suffix =
+    mod100 >= 11 && mod100 <= 13
+      ? 'th'
+      : classNumber % 10 === 1
+        ? 'st'
+        : classNumber % 10 === 2
+          ? 'nd'
+          : classNumber % 10 === 3
+            ? 'rd'
+            : 'th';
+  return `${classNumber}${suffix}`;
+}
+
+const PERFORMANCE_SUBJECTS = ['math', 'science', 'cognitive'] as const;
+type PerformanceSubject = (typeof PERFORMANCE_SUBJECTS)[number];
+
+/**
+ * Same exam records the student portal loads and the super-admin cognitive
+ * papers are released into. Mathematics and Science are matched by title or
+ * key; English is no longer a performance subject. Every other student exam,
+ * including the live Cognitive abilities paper, counts as cognitive.
+ */
+function performanceSubject(
+  examKey?: string | null,
+  examTitle?: string | null,
+): PerformanceSubject | null {
+  const blob = `${examKey ?? ''} ${examTitle ?? ''}`.toLowerCase();
+  if (blob.includes('math')) return 'math';
+  if (blob.includes('science') || blob.includes('nso')) return 'science';
+  if (blob.includes('english') || blob.includes('ieo')) return null;
+  return 'cognitive';
+}
+
+function examTitleFromAttempt(examId: unknown): string | null {
+  if (examId && typeof examId === 'object' && 'title' in examId) {
+    const title = (examId as { title?: unknown }).title;
+    return typeof title === 'string' ? title : null;
+  }
+  return null;
+}
+
+function emptySubjectBuckets() {
+  return {
+    math: { appeared: 0, qualified: 0, scoreSum: 0 },
+    science: { appeared: 0, qualified: 0, scoreSum: 0 },
+    cognitive: { appeared: 0, qualified: 0, scoreSum: 0 },
+  };
+}
+
+/** Maps stored class labels (1, 1st, Class 10, CLASS_10, V, XII) to 1–12. */
+function classNumberFromLabel(raw: string | null | undefined): number | null {
+  if (!raw?.trim()) return null;
+  const stripped = raw.trim().toUpperCase().replace(/^CLASS[\s_-]*/, '');
+  const numberMatch = stripped.match(/^(\d{1,2})/);
+  if (numberMatch) {
+    const classNumber = Number(numberMatch[1]);
+    return classNumber >= 1 && classNumber <= 12 ? classNumber : null;
+  }
+  const letters = stripped.replace(/[^A-Z]/g, '');
+  const romanIndex = ROMAN_CLASSES.indexOf(letters);
+  return romanIndex >= 0 ? romanIndex + 1 : null;
+}
+
+/** Indian school year: 1 April through 31 March. Returns null for a bad YYYY-YY value. */
+function academicYearWindow(
+  year: string,
+): { start: Date; end: Date } | null {
+  const match = /^(\d{4})-(\d{2})$/.exec(year.trim());
+  if (!match) return null;
+  const startYear = Number(match[1]);
+  const endShort = Number(match[2]);
+  if ((startYear + 1) % 100 !== endShort) return null;
+  return {
+    start: new Date(startYear, 3, 1),
+    end: new Date(startYear + 1, 3, 1),
+  };
+}
+
+function timestampInWindow(
+  value: Date | string | undefined | null,
+  window: { start: Date; end: Date } | null,
+): boolean {
+  if (!window) return true;
+  if (!value) return false;
+  const time = new Date(value).getTime();
+  if (Number.isNaN(time)) return false;
+  return time >= window.start.getTime() && time < window.end.getTime();
+}
+
+function recordInAcademicYear(
+  academicYear: string | undefined | null,
+  createdAt: Date | undefined | null,
+  year: string | undefined,
+  window: { start: Date; end: Date } | null,
+): boolean {
+  if (!year || !window) return true;
+  const stored = academicYear?.trim();
+  if (stored) return stored === year;
+  return timestampInWindow(createdAt, window);
+}
+
+function academicYearFromDate(date: Date): string {
+  const startYear = date.getMonth() >= 3 ? date.getFullYear() : date.getFullYear() - 1;
+  return `${startYear}-${String((startYear + 1) % 100).padStart(2, '0')}`;
+}
+
+function resolveAcademicYear(
+  stored: string | undefined | null,
+  date: Date | null,
+): string {
+  const trimmed = stored?.trim() ?? '';
+  if (/^\d{4}-\d{2}$/.test(trimmed)) return trimmed;
+  return date ? academicYearFromDate(date) : '';
+}
+
+function displayClassName(raw: string | null | undefined): string {
+  const classNumber = classNumberFromLabel(raw);
+  return classNumber ? `${classOrdinal(classNumber)} Class` : raw?.trim() ?? '';
+}
+
+function formatDay(date: Date): string {
+  return date.toLocaleDateString('en-GB');
+}
+
+function registrationStatusLabel(status: string | undefined | null): string {
+  switch ((status ?? '').trim()) {
+    case OlympiadRegistrationStatus.PENDING:
+    case 'Pending':
+      return 'Pending';
+    case OlympiadRegistrationStatus.CANCELLED:
+    case OlympiadRegistrationStatus.REJECTED:
+    case 'Cancelled':
+      return 'Cancelled';
+    case 'Closed':
+      return 'Closed';
+    default:
+      return 'Registered';
+  }
+}
+
+function parseLooseDate(value: string | Date | undefined | null): Date | null {
+  if (!value) return null;
+  if (value instanceof Date) {
+    return Number.isNaN(value.getTime()) ? null : value;
+  }
+  const trimmed = value.trim();
+  if (!trimmed || trimmed === '-') return null;
+  const iso = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (iso) {
+    return new Date(Number(iso[1]), Number(iso[2]) - 1, Number(iso[3]));
+  }
+  const dayMonthYear = trimmed.match(/^(\d{1,2})[/. -](\d{1,2})[/. -](\d{4})/);
+  if (dayMonthYear) {
+    return new Date(
+      Number(dayMonthYear[3]),
+      Number(dayMonthYear[2]) - 1,
+      Number(dayMonthYear[1]),
+    );
+  }
+  if (!/\d{4}/.test(trimmed)) return null;
+  const parsed = new Date(trimmed);
+  return Number.isNaN(parsed.getTime()) ? null : parsed;
+}
+
 @Injectable()
 export class SchoolAdminService {
   constructor(
@@ -55,6 +240,14 @@ export class SchoolAdminService {
     private readonly studentProfileModel: Model<StudentProfileDocument>,
     @InjectModel(DemoExamResult.name)
     private readonly demoExamResultModel: Model<DemoExamResultDocument>,
+    @InjectModel(ExamAttempt.name)
+    private readonly examAttemptModel: Model<ExamAttemptDocument>,
+    @InjectModel(Exam.name)
+    private readonly officialExamModel: Model<ExamDocument>,
+    @InjectModel(Olympiad.name)
+    private readonly olympiadModel: Model<OlympiadDocument>,
+    @InjectModel(OlympiadRegistration.name)
+    private readonly olympiadRegistrationModel: Model<OlympiadRegistrationDocument>,
     @InjectModel(SchoolAdminStudent.name)
     private readonly studentModel: Model<SchoolAdminStudentDocument>,
     @InjectModel(SchoolAdminExam.name)
@@ -116,23 +309,34 @@ export class SchoolAdminService {
     return parts.join(', ');
   }
 
-  async getDashboard(user: AuthUser) {
+  async getDashboard(user: AuthUser, academicYear?: string) {
     const school = await this.resolveSchool(user);
     const schoolId = school._id as Types.ObjectId;
+    const requestedYear = academicYear?.trim();
+    const yearWindow = requestedYear ? academicYearWindow(requestedYear) : null;
+    if (requestedYear && !yearWindow) {
+      throw new BadRequestException('academicYear must look like 2026-27');
+    }
 
     const [
-      schoolAdminStudentsCount,
-      schoolAdminRegisteredCount,
-      profileStudentsCount,
+      schoolStudents,
+      profileDocs,
       pendingRegistrations,
       rejectedRegistrations,
       exams,
       activities,
       settings,
     ] = await Promise.all([
-      this.studentModel.countDocuments({ schoolId }).exec(),
-      this.studentModel.countDocuments({ schoolId, isRegistered: true }).exec(),
-      this.studentProfileModel.countDocuments({ schoolId }).exec(),
+      this.studentModel
+        .find({ schoolId })
+        .select({ className: 1, isRegistered: 1, academicYear: 1, createdAt: 1 })
+        .lean()
+        .exec(),
+      this.studentProfileModel
+        .find({ schoolId })
+        .select({ academicClass: 1, userId: 1, academicYear: 1, createdAt: 1 })
+        .lean()
+        .exec(),
       this.registrationModel
         .countDocuments({ schoolId, status: 'Pending' })
         .exec(),
@@ -148,15 +352,42 @@ export class SchoolAdminService {
       this.settingsModel.findOne({ schoolId }).exec(),
     ]);
 
-    const totalStudents = schoolAdminStudentsCount + profileStudentsCount;
-    const registeredStudents = schoolAdminRegisteredCount + profileStudentsCount;
+    const studentsInYear = schoolStudents.filter((student) =>
+      recordInAcademicYear(
+        student.academicYear,
+        (student as { createdAt?: Date }).createdAt,
+        requestedYear,
+        yearWindow,
+      ),
+    );
+    const profileClassDocs = profileDocs.filter((profile) =>
+      recordInAcademicYear(
+        profile.academicYear,
+        (profile as { createdAt?: Date }).createdAt,
+        requestedYear,
+        yearWindow,
+      ),
+    );
+    const registeredClassDocs = studentsInYear.filter(
+      (student) => student.isRegistered,
+    );
+
+    const totalStudents = studentsInYear.length + profileClassDocs.length;
+    const registeredStudents = registeredClassDocs.length + profileClassDocs.length;
 
     const upcomingExams = exams.filter(
       (e) => e.status === 'Open' || e.status === 'Upcoming',
     );
-    const completedExamsCount = exams.filter(
-      (e) => e.status === 'Completed',
-    ).length;
+    const completedExamsCount = exams.filter((exam) => {
+      if (exam.status !== 'Completed') return false;
+      if (!yearWindow) return true;
+      const examDate = parseLooseDate(exam.examDate);
+      if (examDate) return timestampInWindow(examDate, yearWindow);
+      return timestampInWindow(
+        (exam as unknown as { createdAt?: Date }).createdAt,
+        yearWindow,
+      );
+    }).length;
 
     const registeredPercentage =
       totalStudents > 0
@@ -170,6 +401,230 @@ export class SchoolAdminService {
       totalStudents > 0
         ? Math.round((rejectedRegistrations / totalStudents) * 100)
         : 0;
+
+    const registeredCounts = CLASS_NUMBERS.map(() => 0);
+    for (const student of registeredClassDocs) {
+      const classNumber = classNumberFromLabel(student.className);
+      if (classNumber) registeredCounts[classNumber - 1] += 1;
+    }
+    for (const profile of profileClassDocs) {
+      const classNumber = classNumberFromLabel(profile.academicClass);
+      if (classNumber) registeredCounts[classNumber - 1] += 1;
+    }
+    const registeredByClass = CLASS_NUMBERS.map((classNumber, index) => ({
+      classNumber,
+      label: classOrdinal(classNumber),
+      registeredStudents: registeredCounts[index],
+    }));
+
+    const classByUserId = new Map<string, number>();
+    const classByProfileId = new Map<string, number>();
+    const userKeyByProfileId = new Map<string, string>();
+    const profileUserIds: Types.ObjectId[] = [];
+    const profileIds: Types.ObjectId[] = [];
+    for (const profile of profileClassDocs) {
+      const profileId = profile._id as Types.ObjectId;
+      profileIds.push(profileId);
+      const classNumber = classNumberFromLabel(profile.academicClass);
+      if (classNumber) classByProfileId.set(String(profileId), classNumber);
+      if (profile.userId) {
+        profileUserIds.push(profile.userId as Types.ObjectId);
+        userKeyByProfileId.set(String(profileId), String(profile.userId));
+        if (classNumber) classByUserId.set(String(profile.userId), classNumber);
+      } else {
+        userKeyByProfileId.set(String(profileId), String(profileId));
+      }
+    }
+
+    const [examResults, officialAttempts] = await Promise.all([
+      profileUserIds.length
+        ? this.demoExamResultModel
+            .find({ userId: { $in: profileUserIds } })
+            .sort({ submittedAt: -1 })
+            .select({
+              userId: 1,
+              totalScore: 1,
+              totalMarks: 1,
+              examKey: 1,
+              examTitle: 1,
+              submittedAt: 1,
+            })
+            .lean()
+            .exec()
+        : Promise.resolve([]),
+      profileIds.length
+        ? this.examAttemptModel
+            .find({
+              studentId: { $in: profileIds },
+              status: {
+                $in: [ExamAttemptStatus.SUBMITTED, ExamAttemptStatus.EVALUATED],
+              },
+            })
+            .populate({ path: 'examId', select: 'title' })
+            .select({
+              studentId: 1,
+              totalScore: 1,
+              totalMarks: 1,
+              submittedAt: 1,
+              evaluatedAt: 1,
+              examId: 1,
+            })
+            .lean()
+            .exec()
+        : Promise.resolve([]),
+    ]);
+
+    const resultsForYear = yearWindow
+      ? examResults.filter((result) =>
+          timestampInWindow(result.submittedAt, yearWindow),
+        )
+      : examResults;
+    const attemptsForYear = yearWindow
+      ? officialAttempts.filter((attempt) =>
+          timestampInWindow(
+            attempt.submittedAt ?? attempt.evaluatedAt,
+            yearWindow,
+          ),
+        )
+      : officialAttempts;
+
+    const latestScoreByUser = new Map<string, number>();
+    for (const result of resultsForYear) {
+      const userId = String(result.userId);
+      if (latestScoreByUser.has(userId)) continue;
+      const totalMarks = result.totalMarks || 0;
+      const percentage =
+        totalMarks > 0 ? Math.round((result.totalScore / totalMarks) * 100) : 0;
+      latestScoreByUser.set(userId, percentage);
+    }
+
+    const resultBuckets = CLASS_NUMBERS.map(() => ({
+      appeared: 0,
+      qualified: 0,
+      scoreSum: 0,
+    }));
+    const latestSubjectScore = new Map<
+      string,
+      {
+        percentage: number;
+        at: number;
+        classNumber: number;
+        subject: PerformanceSubject;
+      }
+    >();
+    const considerSubject = (
+      userKey: string,
+      subject: PerformanceSubject,
+      classNumber: number,
+      percentage: number,
+      at: number,
+    ) => {
+      const key = `${userKey}:${subject}`;
+      const current = latestSubjectScore.get(key);
+      if (!current || at >= current.at) {
+        latestSubjectScore.set(key, { percentage, at, classNumber, subject });
+      }
+    };
+
+    for (const result of resultsForYear) {
+      const subject = performanceSubject(result.examKey, result.examTitle);
+      if (!subject) continue;
+      const userId = String(result.userId);
+      const classNumber = classByUserId.get(userId);
+      if (!classNumber) continue;
+      const totalMarks = result.totalMarks || 0;
+      const percentage =
+        totalMarks > 0 ? Math.round((result.totalScore / totalMarks) * 100) : 0;
+      const at = result.submittedAt ? new Date(result.submittedAt).getTime() : 0;
+      considerSubject(userId, subject, classNumber, percentage, at);
+    }
+
+    for (const attempt of attemptsForYear) {
+      const subject = performanceSubject(null, examTitleFromAttempt(attempt.examId));
+      if (!subject) continue;
+      const profileId = String(attempt.studentId);
+      const classNumber = classByProfileId.get(profileId);
+      if (!classNumber) continue;
+      const userKey = userKeyByProfileId.get(profileId) ?? profileId;
+      const totalMarks = attempt.totalMarks || 0;
+      const percentage =
+        totalMarks > 0 ? Math.round((attempt.totalScore / totalMarks) * 100) : 0;
+      const at = new Date(attempt.submittedAt ?? attempt.evaluatedAt ?? 0).getTime();
+      considerSubject(userKey, subject, classNumber, percentage, at);
+    }
+
+    const subjectBuckets = CLASS_NUMBERS.map(() => emptySubjectBuckets());
+    for (const score of latestSubjectScore.values()) {
+      const bucket = subjectBuckets[score.classNumber - 1][score.subject];
+      bucket.appeared += 1;
+      bucket.scoreSum += score.percentage;
+      if (score.percentage >= 40) bucket.qualified += 1;
+    }
+
+    let appeared = 0;
+    let qualified = 0;
+    let scoreSum = 0;
+    for (const [userId, percentage] of latestScoreByUser) {
+      appeared += 1;
+      scoreSum += percentage;
+      if (percentage >= 40) qualified += 1;
+      const classNumber = classByUserId.get(userId);
+      if (!classNumber) continue;
+      const bucket = resultBuckets[classNumber - 1];
+      bucket.appeared += 1;
+      bucket.scoreSum += percentage;
+      if (percentage >= 40) bucket.qualified += 1;
+    }
+
+    const resultsByClass = CLASS_NUMBERS.map((classNumber, index) => {
+      const bucket = resultBuckets[index];
+      return {
+        classNumber,
+        label: classOrdinal(classNumber),
+        appeared: bucket.appeared,
+        qualified: bucket.qualified,
+        averageScore:
+          bucket.appeared > 0 ? Math.round(bucket.scoreSum / bucket.appeared) : 0,
+        passRate:
+          bucket.appeared > 0
+            ? Math.round((bucket.qualified / bucket.appeared) * 100)
+            : 0,
+      };
+    });
+
+    const resultsSummary = {
+      appeared,
+      qualified,
+      passRate: appeared > 0 ? Math.round((qualified / appeared) * 100) : 0,
+      averageScore: appeared > 0 ? Math.round(scoreSum / appeared) : 0,
+    };
+
+    const subjectPerformanceByClass = CLASS_NUMBERS.map((classNumber, index) => {
+      const buckets = subjectBuckets[index];
+      const subjects = {} as Record<
+        PerformanceSubject,
+        { averageScore: number; passRate: number; studentCount: number }
+      >;
+      for (const subject of PERFORMANCE_SUBJECTS) {
+        const bucket = buckets[subject];
+        subjects[subject] = {
+          studentCount: bucket.appeared,
+          averageScore:
+            bucket.appeared > 0
+              ? Math.round(bucket.scoreSum / bucket.appeared)
+              : 0,
+          passRate:
+            bucket.appeared > 0
+              ? Math.round((bucket.qualified / bucket.appeared) * 100)
+              : 0,
+        };
+      }
+      return {
+        classNumber,
+        label: classOrdinal(classNumber),
+        subjects,
+      };
+    });
 
     return {
       school: {
@@ -191,6 +646,10 @@ export class SchoolAdminService {
         upcomingExamsCount: upcomingExams.length,
         completedExamsCount,
       },
+      registeredByClass,
+      resultsByClass,
+      resultsSummary,
+      subjectPerformanceByClass,
       registrationStatus: {
         totalStudents,
         registeredCount: registeredStudents,
@@ -565,29 +1024,237 @@ export class SchoolAdminService {
     const school = await this.resolveSchool(user);
     const schoolId = school._id as Types.ObjectId;
 
-    const [registrations, closedExams] = await Promise.all([
-      this.registrationModel
-        .find({ schoolId })
-        .sort({ createdAt: -1 })
-        .exec(),
-      this.examModel
-        .find({ schoolId, status: 'Closed' })
-        .sort({ createdAt: -1 })
-        .exec(),
+    const [registrations, closedExams, students, profiles, schoolExams] =
+      await Promise.all([
+        this.registrationModel
+          .find({ schoolId })
+          .sort({ createdAt: -1 })
+          .exec(),
+        this.examModel
+          .find({ schoolId, status: 'Closed' })
+          .sort({ createdAt: -1 })
+          .exec(),
+        this.studentModel.find({ schoolId }).exec(),
+        this.studentProfileModel.find({ schoolId }).exec(),
+        this.examModel.find({ schoolId }).exec(),
+      ]);
+
+    const profileIds = profiles.map((profile) => profile._id as Types.ObjectId);
+    const olympiadRegistrations = profileIds.length
+      ? await this.olympiadRegistrationModel
+          .find({ studentId: { $in: profileIds } })
+          .sort({ registeredAt: -1 })
+          .exec()
+      : [];
+    const olympiadIds = [
+      ...new Set(olympiadRegistrations.map((registration) => String(registration.olympiadId))),
+    ].map((id) => new Types.ObjectId(id));
+    const [olympiads, officialExams] = await Promise.all([
+      olympiadIds.length
+        ? this.olympiadModel.find({ _id: { $in: olympiadIds } }).exec()
+        : Promise.resolve([] as OlympiadDocument[]),
+      olympiadIds.length
+        ? this.officialExamModel
+            .find({ olympiadId: { $in: olympiadIds } })
+            .select({ olympiadId: 1, title: 1, startsAt: 1, endsAt: 1 })
+            .exec()
+        : Promise.resolve([] as ExamDocument[]),
     ]);
 
-    return {
-      registrations: registrations.map((r) => ({
-        id: r.id,
-        studentId: r.studentId,
-        studentName: r.studentName,
-        className: r.className,
-        examName: r.examName,
-        schedule: r.schedule,
-        registrationDate: r.registrationDate,
-        status: r.status,
+    const studentById = new Map(
+      students.map((student) => [String(student._id), student]),
+    );
+    const studentByRoll = new Map<string, SchoolAdminStudentDocument>();
+    for (const student of students) {
+      const roll = student.rollNumber?.trim().toLowerCase();
+      const admission = student.admissionNo?.trim().toLowerCase();
+      if (roll) studentByRoll.set(roll, student);
+      if (admission) studentByRoll.set(admission, student);
+    }
+    const profileById = new Map(
+      profiles.map((profile) => [String(profile._id), profile]),
+    );
+    const profileByRoll = new Map<string, StudentProfileDocument>();
+    for (const profile of profiles) {
+      const roll = profile.rollNumber?.trim().toLowerCase();
+      if (roll) profileByRoll.set(roll, profile);
+    }
+    const examById = new Map(schoolExams.map((exam) => [String(exam._id), exam]));
+    const examByName = new Map(
+      schoolExams.map((exam) => [exam.examName.trim().toLowerCase(), exam]),
+    );
+    const olympiadById = new Map(
+      olympiads.map((olympiad) => [String(olympiad._id), olympiad]),
+    );
+    const officialExamsByOlympiad = new Map<string, ExamDocument[]>();
+    for (const exam of officialExams) {
+      const key = String(exam.olympiadId);
+      const list = officialExamsByOlympiad.get(key) ?? [];
+      list.push(exam);
+      officialExamsByOlympiad.set(key, list);
+    }
+
+    const represented = new Set<string>();
+    const rememberStudent = (
+      student?: SchoolAdminStudentDocument,
+      profile?: StudentProfileDocument,
+      roll?: string,
+    ) => {
+      if (student) represented.add(`student:${String(student._id)}`);
+      if (profile) represented.add(`profile:${String(profile._id)}`);
+      const keys = [
+        roll,
+        student?.rollNumber,
+        student?.admissionNo,
+        profile?.rollNumber,
+      ];
+      for (const key of keys) {
+        const normalized = key?.trim().toLowerCase();
+        if (normalized) represented.add(`roll:${normalized}`);
+      }
+    };
+    const alreadyListed = (
+      student?: SchoolAdminStudentDocument,
+      profile?: StudentProfileDocument,
+      roll?: string,
+    ) => {
+      if (student && represented.has(`student:${String(student._id)}`)) return true;
+      if (profile && represented.has(`profile:${String(profile._id)}`)) return true;
+      const normalized = roll?.trim().toLowerCase();
+      return Boolean(normalized && represented.has(`roll:${normalized}`));
+    };
+
+    const rows: Array<{
+      id: string;
+      studentId: string;
+      studentName: string;
+      className: string;
+      section: string;
+      examName: string;
+      examSubject: string;
+      schedule: string;
+      registrationDate: string;
+      academicYear: string;
+      status: string;
+      avatarBg: string;
+    }> = [];
+
+    for (const registration of registrations) {
+      const createdAt = (registration as { createdAt?: Date }).createdAt ?? null;
+      const registeredOn =
+        parseLooseDate(registration.registrationDate) ?? createdAt;
+      const roll = registration.studentId?.trim().toLowerCase();
+      const student = registration.studentRecordId
+        ? studentById.get(String(registration.studentRecordId))
+        : roll
+          ? studentByRoll.get(roll)
+          : undefined;
+      const profile = roll ? profileByRoll.get(roll) : undefined;
+      const exam = registration.examRecordId
+        ? examById.get(String(registration.examRecordId))
+        : examByName.get(registration.examName.trim().toLowerCase());
+      rememberStudent(student, profile, registration.studentId);
+      rows.push({
+        id: registration.id,
+        studentId: registration.studentId || student?.rollNumber || student?.admissionNo || '',
+        studentName: registration.studentName || student?.studentName || profile?.fullName || '',
+        className: displayClassName(
+          registration.className || student?.className || profile?.academicClass,
+        ),
+        section: student?.section?.trim() || profile?.section?.trim() || '',
+        examName: registration.examName,
+        examSubject: exam?.subject ?? '',
+        schedule: registration.schedule?.trim() || exam?.schedule?.trim() || exam?.examDate || '',
+        registrationDate: registeredOn ? formatDay(registeredOn) : registration.registrationDate,
+        academicYear: resolveAcademicYear(
+          student?.academicYear || profile?.academicYear,
+          registeredOn,
+        ),
+        status: registrationStatusLabel(registration.status),
         avatarBg: 'bg-blue-100 text-blue-700',
-      })),
+      });
+    }
+
+    for (const registration of olympiadRegistrations) {
+      const profile = profileById.get(String(registration.studentId));
+      if (!profile) continue;
+      const olympiad = olympiadById.get(String(registration.olympiadId));
+      const papers = officialExamsByOlympiad.get(String(registration.olympiadId)) ?? [];
+      const earliest = [...papers].sort(
+        (left, right) => left.startsAt.getTime() - right.startsAt.getTime(),
+      )[0];
+      const roll = profile.rollNumber?.trim().toLowerCase();
+      const student = roll ? studentByRoll.get(roll) : undefined;
+      const registeredOn = registration.registeredAt ?? (registration as { createdAt?: Date }).createdAt ?? null;
+      rememberStudent(student, profile, profile.rollNumber);
+      rows.push({
+        id: `olympiad-${registration.id}`,
+        studentId: profile.rollNumber?.trim() || student?.rollNumber || profile.id,
+        studentName: profile.fullName || student?.studentName || '',
+        className: displayClassName(profile.academicClass || student?.className),
+        section: profile.section?.trim() || student?.section?.trim() || '',
+        examName: olympiad?.name || earliest?.title || 'Olympiad',
+        examSubject: [olympiad?.name, ...papers.map((paper) => paper.title)]
+          .filter((value): value is string => Boolean(value))
+          .join(' '),
+        schedule: earliest
+          ? `${formatDay(earliest.startsAt)} - ${formatDay(earliest.endsAt)}`
+          : olympiad
+            ? `${formatDay(olympiad.registrationStartsAt)} - ${formatDay(olympiad.registrationEndsAt)}`
+            : '',
+        registrationDate: registeredOn ? formatDay(registeredOn) : '',
+        academicYear: resolveAcademicYear(
+          olympiad?.academicYear || profile.academicYear || student?.academicYear,
+          registeredOn,
+        ),
+        status: registrationStatusLabel(registration.status),
+        avatarBg: 'bg-blue-100 text-blue-700',
+      });
+    }
+
+    for (const student of students) {
+      if (student.isRegistered === false) continue;
+      if (alreadyListed(student, undefined, student.rollNumber || student.admissionNo)) continue;
+      const createdAt = (student as { createdAt?: Date }).createdAt ?? null;
+      rememberStudent(student, undefined, student.rollNumber || student.admissionNo);
+      rows.push({
+        id: `student-${student.id}`,
+        studentId: student.rollNumber || student.admissionNo || student.id,
+        studentName: student.studentName,
+        className: displayClassName(student.className),
+        section: student.section?.trim() || '',
+        examName: '',
+        examSubject: '',
+        schedule: '',
+        registrationDate: createdAt ? formatDay(createdAt) : '',
+        academicYear: resolveAcademicYear(student.academicYear, createdAt),
+        status: 'Registered',
+        avatarBg: 'bg-blue-100 text-blue-700',
+      });
+    }
+
+    for (const profile of profiles) {
+      const roll = profile.rollNumber || '';
+      if (alreadyListed(undefined, profile, roll)) continue;
+      const createdAt = (profile as { createdAt?: Date }).createdAt ?? null;
+      rows.push({
+        id: `profile-${profile.id}`,
+        studentId: roll || profile.id,
+        studentName: profile.fullName,
+        className: displayClassName(profile.academicClass),
+        section: profile.section?.trim() || '',
+        examName: '',
+        examSubject: '',
+        schedule: '',
+        registrationDate: createdAt ? formatDay(createdAt) : '',
+        academicYear: resolveAcademicYear(profile.academicYear, createdAt),
+        status: 'Registered',
+        avatarBg: 'bg-blue-100 text-blue-700',
+      });
+    }
+
+    return {
+      registrations: rows,
       closedExams: closedExams.map((e) => ({
         id: e.id,
         badgeText: e.examCode.slice(0, 4).toUpperCase(),

@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { ArrowLeft, ChevronDown, Menu } from "lucide-react";
-import { getAcademicYearOptions, getCurrentAcademicYear } from "@/lib/academicYear";
+import { getAcademicYearOptions, isAcademicYear } from "@/lib/academicYear";
 import { SchoolProfile } from "../../_types/dashboard";
+import { useDashboardFilters } from "./DashboardFilters";
 
 interface HeaderProps {
   profile: SchoolProfile;
@@ -15,7 +15,8 @@ interface HeaderProps {
 export function Header({ profile, onToggleSidebar, onBack }: HeaderProps) {
   const pathname = usePathname();
   const router = useRouter();
-  const [selectedYear, setSelectedYear] = useState(getCurrentAcademicYear());
+  const { yearChoice, customYear, setYearChoice, setCustomYear } = useDashboardFilters();
+  const customYearInvalid = yearChoice === "custom" && customYear.trim().length > 0 && !isAcademicYear(customYear.trim());
 
   const handleBack = () => {
     if (onBack) {
@@ -107,22 +108,37 @@ export function Header({ profile, onToggleSidebar, onBack }: HeaderProps) {
 
       {/* Right Controls */}
       <div className="flex items-center space-x-4 self-end md:self-auto">
-        <div className="relative">
-          <div className="flex flex-col text-right pr-7">
-            <span className="text-[10px] uppercase font-bold text-slate-400">Academic Year</span>
-            <select
-              value={selectedYear}
-              onChange={(e) => setSelectedYear(e.target.value)}
-              className="appearance-none bg-transparent text-menu font-bold text-slate-800 cursor-pointer focus:outline-none"
-            >
-              {getAcademicYearOptions(selectedYear).map((year) => (
-                <option key={year} value={year}>
-                  {year}
-                </option>
-              ))}
-            </select>
+        <div className="flex items-center gap-2">
+          <div className="relative">
+            <div className="flex flex-col text-right pr-7">
+              <span className="text-[10px] uppercase font-bold text-slate-400">Academic Year</span>
+              <select
+                aria-label="Academic year"
+                value={yearChoice}
+                onChange={(e) => setYearChoice(e.target.value)}
+                className="appearance-none bg-transparent text-menu font-bold text-slate-800 cursor-pointer focus:outline-none"
+              >
+                {getAcademicYearOptions(yearChoice === "custom" ? undefined : yearChoice).map((year) => (
+                  <option key={year} value={year}>
+                    {year}
+                  </option>
+                ))}
+                <option value="custom">Custom</option>
+              </select>
+            </div>
+            <ChevronDown className="w-4 h-4 text-slate-500 absolute right-1 top-1/2 -translate-y-1/2 pointer-events-none" />
           </div>
-          <ChevronDown className="w-4 h-4 text-slate-500 absolute right-1 top-1/2 -translate-y-1/2 pointer-events-none" />
+          {yearChoice === "custom" && (
+            <input
+              aria-label="Custom academic year"
+              value={customYear}
+              onChange={(event) => setCustomYear(event.target.value)}
+              placeholder="2023-24"
+              className={`w-[5.5rem] bg-white border rounded-lg px-2 py-1.5 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-500/20 ${
+                customYearInvalid ? "border-rose-300" : "border-slate-200"
+              }`}
+            />
+          )}
         </div>
 
         {/* Role Indicator */}

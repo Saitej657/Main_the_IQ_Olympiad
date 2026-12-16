@@ -1,5 +1,3 @@
-import { ExamRegistrationRecord, ClosedExamRecord } from "./types";
+import { ExamRegistrationRecord } from "./types";
 
 export const initialExamRegistrations: ExamRegistrationRecord[] = [];
-
-export const initialClosedExamsList: ClosedExamRecord[] = [];

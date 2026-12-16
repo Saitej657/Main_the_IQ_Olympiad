@@ -5,6 +5,7 @@ import {
   Param,
   Patch,
   Post,
+  Query,
 } from '@nestjs/common';
 
 import {
@@ -29,8 +30,11 @@ export class SchoolAdminController {
   constructor(private readonly schoolAdminService: SchoolAdminService) {}
 
   @Get('dashboard')
-  getDashboard(@CurrentUser() user: AuthUser) {
-    return this.schoolAdminService.getDashboard(user);
+  getDashboard(
+    @CurrentUser() user: AuthUser,
+    @Query('academicYear') academicYear?: string,
+  ) {
+    return this.schoolAdminService.getDashboard(user, academicYear);
   }
 
   @Get('students')

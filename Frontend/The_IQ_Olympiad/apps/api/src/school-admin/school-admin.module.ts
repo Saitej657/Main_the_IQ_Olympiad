@@ -1,6 +1,16 @@
 import { Module } from '@nestjs/common';
 import { MongooseModule } from '@nestjs/mongoose';
 
+import {
+  ExamAttempt,
+  ExamAttemptSchema,
+} from '../exam-attempts/schemas/exam-attempt.schema.js';
+import { Exam, ExamSchema } from '../exams/schemas/exam.schema.js';
+import { Olympiad, OlympiadSchema } from '../olympiads/schemas/olympiad.schema.js';
+import {
+  OlympiadRegistration,
+  OlympiadRegistrationSchema,
+} from '../registrations/schemas/olympiad-registration.schema.js';
 import { SchoolMembershipsModule } from '../school-memberships/school-memberships.module.js';
 import {
   DemoExamResult,
@@ -40,6 +50,10 @@ import {
       { name: School.name, schema: SchoolSchema },
       { name: StudentProfile.name, schema: StudentProfileSchema },
       { name: DemoExamResult.name, schema: DemoExamResultSchema },
+      { name: ExamAttempt.name, schema: ExamAttemptSchema },
+      { name: Exam.name, schema: ExamSchema },
+      { name: Olympiad.name, schema: OlympiadSchema },
+      { name: OlympiadRegistration.name, schema: OlympiadRegistrationSchema },
       { name: SchoolAdminStudent.name, schema: SchoolAdminStudentSchema },
       { name: SchoolAdminExam.name, schema: SchoolAdminExamSchema },
       {

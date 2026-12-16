@@ -12,7 +12,7 @@ export interface StatMetric {
 export interface SubjectMetric {
   id: string;
   name: string;
-  iconName: "sigma" | "flask" | "book";
+  iconName: "sigma" | "flask" | "brain";
   iconBgColor: string;
   iconColor: string;
   borderColor: string;
@@ -38,18 +38,6 @@ export interface ActivityItem {
   type: "student" | "approval" | "creation" | "results" | "update";
   iconBgColor: string;
   iconColor: string;
-}
-
-export interface UpcomingExam {
-  id: string;
-  name: string;
-  code: string;
-  examDate: string;
-  duration: string;
-  registeredCount: number;
-  capacityCount: number;
-  status: "Open" | "Upcoming" | "Closed";
-  registrationEndsDate: string;
 }
 
 export interface SchoolProfile {

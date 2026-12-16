@@ -2,9 +2,7 @@ import {
   SchoolProfile,
   StatMetric,
   SubjectMetric,
-  RegistrationStatus,
   ActivityItem,
-  UpcomingExam,
 } from "../_types/dashboard";
 
 export const mockSchoolProfile: SchoolProfile = {
@@ -36,26 +34,6 @@ export const mockStatMetrics: StatMetric[] = [
     iconName: "check-square",
     iconBgColor: "bg-emerald-100/70",
     iconColor: "text-emerald-600",
-  },
-  {
-    id: "pending-registrations",
-    label: "Pending Registrations",
-    value: "0",
-    subtitle: "Need attention",
-    subtitleColor: "text-amber-600 font-medium",
-    iconName: "clock",
-    iconBgColor: "bg-amber-100/70",
-    iconColor: "text-amber-600",
-  },
-  {
-    id: "upcoming-exams",
-    label: "Upcoming Exams",
-    value: "0",
-    subtitle: "In next 30 days",
-    subtitleColor: "text-purple-600 font-medium",
-    iconName: "calendar",
-    iconBgColor: "bg-purple-100/70",
-    iconColor: "text-purple-600",
   },
   {
     id: "exams-completed",
@@ -93,28 +71,16 @@ export const mockSubjectMetrics: SubjectMetric[] = [
     studentCount: 0,
   },
   {
-    id: "english",
-    name: "English",
-    iconName: "book",
-    iconBgColor: "bg-purple-100/80",
-    iconColor: "text-purple-600",
-    borderColor: "border-purple-200/80",
+    id: "cognitive",
+    name: "Cognitive abilities",
+    iconName: "brain",
+    iconBgColor: "bg-indigo-100/80",
+    iconColor: "text-indigo-600",
+    borderColor: "border-indigo-200/80",
     avgScore: "0%",
     passRate: "0%",
     studentCount: 0,
   },
 ];
 
-export const mockRegistrationStatus: RegistrationStatus = {
-  registeredCount: 0,
-  registeredPercentage: 0,
-  pendingCount: 0,
-  pendingPercentage: 0,
-  rejectedCount: 0,
-  rejectedPercentage: 0,
-  totalStudents: 0,
-};
-
 export const mockActivityLogs: ActivityItem[] = [];
-
-export const mockUpcomingExams: UpcomingExam[] = [];

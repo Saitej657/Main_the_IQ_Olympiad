@@ -2,6 +2,7 @@
 
 import { useState, useEffect, ReactNode } from "react";
 import { Sidebar } from "./_components/common/Sidebar";
+import { DashboardFiltersProvider } from "./_components/common/DashboardFilters";
 import { Header } from "./_components/common/Header";
 import { mockSchoolProfile } from "./_data/mockData";
 import { SchoolProfile } from "./_types/dashboard";
@@ -30,6 +31,7 @@ export default function SchoolAdminLayout({ children }: { children: ReactNode })
   }, []);
 
   return (
+    <DashboardFiltersProvider>
     <div className="h-screen bg-[#F7F8FC] flex text-slate-900 font-sans overflow-hidden">
       {/* Sidebar Navigation */}
       <Sidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
@@ -57,5 +59,6 @@ export default function SchoolAdminLayout({ children }: { children: ReactNode })
         />
       )}
     </div>
+    </DashboardFiltersProvider>
   );
 }

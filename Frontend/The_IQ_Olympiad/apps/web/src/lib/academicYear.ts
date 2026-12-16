@@ -19,6 +19,11 @@ export function getCurrentAcademicYear(now = new Date()): string {
   return formatAcademicYear(getCurrentAcademicYearStart(now));
 }
 
+/** Academic year that contains this calendar date (April–March). */
+export function academicYearOfDate(date: Date): string {
+  return formatAcademicYear(getCurrentAcademicYearStart(date));
+}
+
 export function getAcademicYearOptions(extra?: string): string[] {
   const start = getCurrentAcademicYearStart();
   const years = new Set<string>();

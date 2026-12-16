@@ -31,4 +31,4 @@ export interface CompletedExamRecord {
   status: string;
 }
 
-export type ActiveCardType = "all" | "active" | "upcoming" | "completed";
+export type ActiveCardType = "all" | "active" | "completed";

@@ -1,39 +1,40 @@
 "use client";
 
 import React, { useState } from "react";
-import { Sigma, FlaskConical, BookOpen, ChevronDown } from "lucide-react";
+import { Sigma, FlaskConical, Brain, ChevronDown } from "lucide-react";
 import { SubjectMetric } from "../../_types/dashboard";
+import {
+  classNumberFromCustom,
+  classOrdinal,
+  ClassSubjectPerformance,
+  SubjectPerformanceId,
+} from "./classStats";
 
 interface ClassPerformanceProps {
   metrics: SubjectMetric[];
+  subjectPerformance: ClassSubjectPerformance[];
 }
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   sigma: Sigma,
   flask: FlaskConical,
-  book: BookOpen,
+  brain: Brain,
 };
 
-// Class performance data dictionary for dynamic number updates
-const performanceDataMap: Record<
-  string,
-  Record<string, { avgScore: string; passRate: string; studentCount: number }>
-> = {};
+const CLASS_OPTIONS = Array.from({ length: 12 }, (_, index) => `${classOrdinal(index + 1)} Class`);
 
-export function ClassPerformance({ metrics }: ClassPerformanceProps) {
-  const [selectedClass, setSelectedClass] = useState("Class 10");
-  const [selectedExam, setSelectedExam] = useState("All Exams");
+const SUBJECT_IDS = new Set<SubjectPerformanceId>(["math", "science", "cognitive"]);
+
+export function ClassPerformance({ metrics, subjectPerformance }: ClassPerformanceProps) {
+  const [selectedClass, setSelectedClass] = useState(CLASS_OPTIONS[0]);
+  const [customClass, setCustomClass] = useState("");
   const [isUpdating, setIsUpdating] = useState(false);
+  const customClassNumber = classNumberFromCustom(customClass);
+  const customClassInvalid = selectedClass === "custom" && customClass.trim().length > 0 && customClassNumber === null;
 
   const handleClassChange = (val: string) => {
     setIsUpdating(true);
     setSelectedClass(val);
-    setTimeout(() => setIsUpdating(false), 250);
-  };
-
-  const handleExamChange = (val: string) => {
-    setIsUpdating(true);
-    setSelectedExam(val);
     setTimeout(() => setIsUpdating(false), 250);
   };
 
@@ -45,36 +46,38 @@ export function ClassPerformance({ metrics }: ClassPerformanceProps) {
           Class & Subject Performance
         </h2>
         <div className="flex items-center space-x-3">
-          {/* Class Selector (Classes 7 to 12) */}
-          <div className="relative">
-            <select
-              value={selectedClass}
-              onChange={(e) => handleClassChange(e.target.value)}
-              className="appearance-none bg-white border border-slate-200 text-body-sm font-black text-slate-900 py-2 pl-4 pr-8 rounded-xl cursor-pointer hover:border-purple-300 focus:outline-none shadow-2xs"
-            >
-              <option value="Class 7">Class 7</option>
-              <option value="Class 8">Class 8</option>
-              <option value="Class 9">Class 9</option>
-              <option value="Class 10">Class 10</option>
-              <option value="Class 11">Class 11</option>
-              <option value="Class 12">Class 12</option>
-            </select>
-            <ChevronDown className="w-4 h-4 text-slate-700 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none stroke-[2.5]" />
-          </div>
-
-          {/* Exam Selector */}
-          <div className="relative">
-            <select
-              value={selectedExam}
-              onChange={(e) => handleExamChange(e.target.value)}
-              className="appearance-none bg-white border border-slate-200 text-body-sm font-black text-slate-900 py-2 pl-4 pr-8 rounded-xl cursor-pointer hover:border-purple-300 focus:outline-none shadow-2xs"
-            >
-              <option value="All Exams">All Exams</option>
-              <option value="NSO">NSO Only</option>
-              <option value="IMO">IMO Only</option>
-              <option value="Cyber">Cyber Only</option>
-            </select>
-            <ChevronDown className="w-4 h-4 text-slate-700 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none stroke-[2.5]" />
+          <div className="flex items-center gap-2">
+            <div className="relative">
+              <select
+                aria-label="Class"
+                value={selectedClass}
+                onChange={(e) => handleClassChange(e.target.value)}
+                className="appearance-none bg-white border border-slate-200 text-body-sm font-black text-slate-900 py-2 pl-4 pr-8 rounded-xl cursor-pointer hover:border-purple-300 focus:outline-none shadow-2xs"
+              >
+                {CLASS_OPTIONS.map((label) => (
+                  <option key={label} value={label}>
+                    {label}
+                  </option>
+                ))}
+                <option value="custom">Custom</option>
+              </select>
+              <ChevronDown className="w-4 h-4 text-slate-700 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none stroke-[2.5]" />
+            </div>
+            {selectedClass === "custom" && (
+              <input
+                aria-label="Custom class"
+                value={customClass}
+                onChange={(event) => {
+                  setIsUpdating(true);
+                  setCustomClass(event.target.value);
+                  setTimeout(() => setIsUpdating(false), 250);
+                }}
+                placeholder="e.g. 8"
+                className={`w-20 bg-white border rounded-xl px-3 py-2 text-sm font-black text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-500/20 ${
+                  customClassInvalid ? "border-rose-300" : "border-slate-200"
+                }`}
+              />
+            )}
           </div>
         </div>
       </div>
@@ -83,12 +86,26 @@ export function ClassPerformance({ metrics }: ClassPerformanceProps) {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
         {metrics.map((subject) => {
           const Icon = iconMap[subject.iconName] || Sigma;
-          const currentData =
-            performanceDataMap[selectedClass]?.[subject.id] || {
-              avgScore: subject.avgScore,
-              passRate: subject.passRate,
-              studentCount: subject.studentCount,
-            };
+          const classNumber =
+            selectedClass === "custom"
+              ? customClassNumber ?? 0
+              : CLASS_OPTIONS.indexOf(selectedClass) + 1;
+          const classRow = subjectPerformance.find((row) => row.classNumber === classNumber);
+          const live =
+            SUBJECT_IDS.has(subject.id as SubjectPerformanceId) && classRow
+              ? classRow.subjects[subject.id as SubjectPerformanceId]
+              : null;
+          const currentData = live
+            ? {
+                avgScore: `${live.averageScore}%`,
+                passRate: `${live.passRate}%`,
+                studentCount: live.studentCount,
+              }
+            : {
+                avgScore: subject.avgScore,
+                passRate: subject.passRate,
+                studentCount: subject.studentCount,
+              };
 
           return (
             <div
@@ -101,7 +118,7 @@ export function ClassPerformance({ metrics }: ClassPerformanceProps) {
                 >
                   <Icon className={`w-5 h-5 ${subject.iconColor}`} />
                 </div>
-                <h3 className="text-h3 font-black text-slate-900">
+                <h3 className="text-h3 font-black text-slate-900 leading-tight min-w-0">
                   {subject.name}
                 </h3>
               </div>

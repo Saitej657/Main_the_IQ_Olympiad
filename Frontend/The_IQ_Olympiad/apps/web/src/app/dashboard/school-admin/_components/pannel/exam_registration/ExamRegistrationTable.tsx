@@ -1,37 +1,85 @@
 "use client";
 
-import React from "react";
-import { Edit2, Eye, ChevronLeft, ChevronRight } from "lucide-react";
-import { ExamRegistrationRecord, ActiveCardType } from "./types";
+import React, { useEffect, useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ExamFilterChoice, ExamRegistrationRecord, examColumnLabel, sectionColumnLabel } from "./types";
+
+const PAGE_SIZE = 10;
+
+function pageNumbers(current: number, total: number): Array<number | "gap"> {
+  if (total <= 7) return Array.from({ length: Math.max(total, 1) }, (_, index) => index + 1);
+
+  const wanted = new Set<number>([1, total]);
+  for (let page = current - 1; page <= current + 1; page += 1) {
+    if (page >= 1 && page <= total) wanted.add(page);
+  }
+  if (current <= 3) {
+    wanted.add(2);
+    wanted.add(3);
+    wanted.add(4);
+  }
+  if (current >= total - 2) {
+    wanted.add(total - 3);
+    wanted.add(total - 2);
+    wanted.add(total - 1);
+  }
+
+  const sorted = [...wanted].filter((page) => page >= 1 && page <= total).sort((left, right) => left - right);
+  const items: Array<number | "gap"> = [];
+  sorted.forEach((page, index) => {
+    if (index > 0 && page - sorted[index - 1] > 1) items.push("gap");
+    items.push(page);
+  });
+  return items;
+}
 
 interface ExamRegistrationTableProps {
   registrations: ExamRegistrationRecord[];
+  examChoice: ExamFilterChoice;
+  customExam: string;
   currentPage: number;
   setCurrentPage: React.Dispatch<React.SetStateAction<number>>;
-  totalRecordsCount: number;
-  activeCard?: ActiveCardType;
+  emptyMessage?: string;
 }
 
 export function ExamRegistrationTable({
   registrations,
+  examChoice,
+  customExam,
   currentPage,
   setCurrentPage,
-  totalRecordsCount,
-  activeCard,
+  emptyMessage = "No registrations for the selected filters.",
 }: ExamRegistrationTableProps) {
-  const getStatusBadge = (status: string) => {
-    switch (status) {
-      case "Registered":
-        return "bg-emerald-100/80 text-emerald-700";
-      case "Pending":
-        return "bg-amber-100/80 text-amber-700";
-      case "Closed":
-        return "bg-purple-100/90 text-purple-700";
-      case "Cancelled":
-        return "bg-red-100/80 text-red-600";
-      default:
-        return "bg-slate-100 text-slate-700";
+  const pageCount = Math.ceil(registrations.length / PAGE_SIZE);
+  const totalPages = Math.max(pageCount, 1);
+  const page = Math.min(Math.max(currentPage, 1), totalPages);
+  const startIndex = (page - 1) * PAGE_SIZE;
+  const pageRows = registrations.slice(startIndex, startIndex + PAGE_SIZE);
+  const rangeStart = registrations.length === 0 ? 0 : startIndex + 1;
+  const rangeEnd = startIndex + pageRows.length;
+  const [pageDraft, setPageDraft] = useState(pageCount === 0 ? "" : String(page));
+
+  useEffect(() => {
+    if (pageCount > 0 && currentPage !== page) setCurrentPage(page);
+  }, [currentPage, page, pageCount, setCurrentPage]);
+
+  useEffect(() => {
+    setPageDraft(pageCount === 0 ? "" : String(page));
+  }, [page, pageCount]);
+
+  const goToPage = (nextPage: number) => {
+    if (pageCount === 0) return;
+    setCurrentPage(Math.min(Math.max(nextPage, 1), pageCount));
+  };
+
+  const commitPageDraft = () => {
+    if (pageCount === 0) return;
+    const parsed = Number(pageDraft);
+    if (!Number.isInteger(parsed) || parsed < 1) {
+      setPageDraft(String(page));
+      return;
     }
+    goToPage(parsed);
   };
 
   return (
@@ -40,19 +88,28 @@ export function ExamRegistrationTable({
         <table className="w-full text-left border-collapse">
           <thead>
             <tr className="border-b border-slate-200 text-xs sm:text-sm font-semibold text-slate-500 uppercase tracking-wider bg-slate-50/70">
-              <th className="py-4.5 px-6">STUDENT NAME</th>
-              <th className="py-4.5 px-4">STUDENT ID</th>
-              <th className="py-4.5 px-4">CLASS</th>
-              <th className="py-4.5 px-4">EXAM NAME</th>
-              <th className="py-4.5 px-4">SCHEDULE</th>
-              <th className="py-4.5 px-4">REGISTRATION DATE</th>
-              <th className="py-4.5 px-4">STATUS</th>
-              <th className="py-4.5 px-6 text-right">ACTION</th>
+              <th className="py-4.5 px-6">S.No</th>
+              <th className="py-4.5 px-6">Student name</th>
+              <th className="py-4.5 px-4">Roll number</th>
+              <th className="py-4.5 px-4">Class</th>
+              <th className="py-4.5 px-4">Section</th>
+              <th className="py-4.5 px-4">Exam</th>
+              <th className="py-4.5 px-4">Registered on</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100 font-normal text-slate-700">
-            {registrations.map((item) => (
+            {registrations.length === 0 && (
+              <tr>
+                <td colSpan={7} className="px-6 py-12 text-center text-sm sm:text-base font-medium text-slate-500">
+                  {emptyMessage}
+                </td>
+              </tr>
+            )}
+            {pageRows.map((item, index) => (
               <tr key={item.id} className="hover:bg-slate-50/80 transition-colors">
+                <td className="py-4.5 px-6 font-semibold text-slate-500 text-sm sm:text-base tabular-nums">
+                  {startIndex + index + 1}
+                </td>
                 {/* Student Name with Avatar */}
                 <td className="py-4.5 px-6">
                   <div className="flex items-center space-x-3.5">
@@ -79,33 +136,17 @@ export function ExamRegistrationTable({
                 {/* Class */}
                 <td className="py-4.5 px-4 font-normal text-slate-700 text-sm sm:text-base">{item.className}</td>
 
-                {/* Exam Name */}
-                <td className="py-4.5 px-4 font-medium text-slate-900 text-sm sm:text-base">{item.examName}</td>
+                <td className="py-4.5 px-4 font-normal text-slate-700 text-sm sm:text-base">
+                  {sectionColumnLabel(item.section)}
+                </td>
 
-                {/* Schedule */}
-                <td className="py-4.5 px-4 text-slate-600 text-sm sm:text-base font-normal">{item.schedule}</td>
+                {/* Exam Name */}
+                <td className="py-4.5 px-4 font-medium text-slate-900 text-sm sm:text-base">
+                  {examColumnLabel(item.examName, item.examSubject, examChoice, customExam) || "—"}
+                </td>
 
                 {/* Registration Date */}
                 <td className="py-4.5 px-4 text-slate-500 text-sm sm:text-base font-normal">{item.registrationDate}</td>
-
-                {/* Status */}
-                <td className="py-4.5 px-4">
-                  <span className={`inline-flex items-center px-3.5 py-1 rounded-full text-xs sm:text-sm font-medium ${getStatusBadge(item.status)}`}>
-                    {item.status}
-                  </span>
-                </td>
-
-                {/* Action Buttons */}
-                <td className="py-4.5 px-6 text-right">
-                  <div className="flex items-center justify-end space-x-2">
-                    <button className="p-2 text-purple-600 hover:text-purple-900 hover:bg-purple-50 rounded-xl transition-colors cursor-pointer" title="Edit Registration">
-                      <Edit2 className="w-4 h-4" />
-                    </button>
-                    <button className="p-2 text-slate-400 hover:text-slate-600 hover:bg-slate-100 rounded-xl transition-colors cursor-pointer" title="View Details">
-                      <Eye className="w-4 h-4" />
-                    </button>
-                  </div>
-                </td>
               </tr>
             ))}
           </tbody>
@@ -115,50 +156,74 @@ export function ExamRegistrationTable({
       {/* TABLE PAGINATION FOOTER */}
       <div className="p-4.5 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm sm:text-base font-normal text-slate-500">
         <div>
-          Showing {registrations.length === 0 ? 0 : 1} to {registrations.length} of{" "}
+          Showing {rangeStart} to {rangeEnd} of{" "}
           <span className="font-semibold text-purple-700">
-            {totalRecordsCount.toLocaleString()}
+            {registrations.length.toLocaleString()}
           </span>{" "}
-          {activeCard === "pending" ? "pending registrations" : "registrations"}
+          registrations
+          <span className="text-slate-400"> · {PAGE_SIZE} per page</span>
         </div>
 
         <div className="flex items-center space-x-1.5">
           <button
-            onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-            className="w-9 h-9 rounded-xl border border-slate-200 flex items-center justify-center text-slate-500 hover:bg-slate-50 cursor-pointer"
+            type="button"
+            aria-label="Previous page"
+            disabled={page <= 1}
+            onClick={() => goToPage(page - 1)}
+            className="w-9 h-9 rounded-xl border border-slate-200 flex items-center justify-center text-slate-500 hover:bg-slate-50 cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
           >
             <ChevronLeft className="w-4 h-4" />
           </button>
+          {pageNumbers(page, registrations.length === 0 ? 1 : totalPages).map((item, index) =>
+            item === "gap" ? (
+              <span key={`gap-${index}`} className="px-1.5 text-slate-400 font-medium">
+                ...
+              </span>
+            ) : (
+              <button
+                key={item}
+                type="button"
+                aria-label={`Page ${item}`}
+                aria-current={item === page ? "page" : undefined}
+                onClick={() => goToPage(item)}
+                className={`w-9 h-9 rounded-xl font-semibold text-sm sm:text-base flex items-center justify-center cursor-pointer ${
+                  item === page ? "bg-[#6332ec] text-white shadow-xs" : "text-slate-600 hover:bg-slate-50"
+                }`}
+              >
+                {item}
+              </button>
+            ),
+          )}
           <button
-            onClick={() => setCurrentPage(1)}
-            className={`w-9 h-9 rounded-xl font-semibold text-sm sm:text-base flex items-center justify-center cursor-pointer ${
-              currentPage === 1 ? "bg-[#6332ec] text-white shadow-xs" : "text-slate-600 hover:bg-slate-50"
-            }`}
-          >
-            1
-          </button>
-          <button
-            onClick={() => setCurrentPage(2)}
-            className="w-9 h-9 rounded-xl font-medium text-sm sm:text-base text-slate-600 hover:bg-slate-50 flex items-center justify-center cursor-pointer"
-          >
-            2
-          </button>
-          <button
-            onClick={() => setCurrentPage(3)}
-            className="w-9 h-9 rounded-xl font-medium text-sm sm:text-base text-slate-600 hover:bg-slate-50 flex items-center justify-center cursor-pointer"
-          >
-            3
-          </button>
-          <span className="px-1.5 text-slate-400 font-medium">...</span>
-          <button className="w-9 h-9 rounded-xl font-medium text-sm sm:text-base text-slate-600 hover:bg-slate-50 flex items-center justify-center cursor-pointer">
-            {activeCard === "pending" ? "28" : "203"}
-          </button>
-          <button
-            onClick={() => setCurrentPage((p) => p + 1)}
-            className="w-9 h-9 rounded-xl border border-slate-200 flex items-center justify-center text-slate-500 hover:bg-slate-50 cursor-pointer"
+            type="button"
+            aria-label="Next page"
+            disabled={page >= totalPages}
+            onClick={() => goToPage(page + 1)}
+            className="w-9 h-9 rounded-xl border border-slate-200 flex items-center justify-center text-slate-500 hover:bg-slate-50 cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
           >
             <ChevronRight className="w-4 h-4" />
           </button>
+          <label className="inline-flex items-center gap-2 pl-2 text-sm font-medium text-slate-600">
+            <span>Page</span>
+            <input
+              aria-label="Page number"
+              inputMode="numeric"
+              value={pageDraft}
+              disabled={pageCount === 0}
+              onChange={(event) => setPageDraft(event.target.value.replace(/\D/g, ""))}
+              onBlur={commitPageDraft}
+              onKeyDown={(event) => {
+                if (event.key === "Enter") {
+                  event.preventDefault();
+                  commitPageDraft();
+                }
+              }}
+              className="w-14 rounded-xl border border-slate-200 bg-white px-2 py-1.5 text-center text-sm font-semibold text-slate-900 tabular-nums focus:outline-none focus:ring-2 focus:ring-purple-500/20 disabled:bg-slate-50 disabled:text-slate-400"
+            />
+            <span>
+              of <span className="font-semibold text-purple-700">{pageCount}</span>
+            </span>
+          </label>
         </div>
       </div>
     </div>

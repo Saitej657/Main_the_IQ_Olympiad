@@ -25,6 +25,33 @@ export interface SchoolAdminDashboardResponse {
     upcomingExamsCount: number;
     completedExamsCount: number;
   };
+  registeredByClass: Array<{
+    classNumber: number;
+    label: string;
+    registeredStudents: number;
+  }>;
+  resultsByClass: Array<{
+    classNumber: number;
+    label: string;
+    appeared: number;
+    qualified: number;
+    averageScore: number;
+    passRate: number;
+  }>;
+  resultsSummary: {
+    appeared: number;
+    qualified: number;
+    passRate: number;
+    averageScore: number;
+  };
+  subjectPerformanceByClass: Array<{
+    classNumber: number;
+    label: string;
+    subjects: Record<
+      "math" | "science" | "cognitive",
+      { averageScore: number; passRate: number; studentCount: number }
+    >;
+  }>;
   registrationStatus: {
     totalStudents: number;
     registeredCount: number;
@@ -131,8 +158,11 @@ export interface SchoolAdminSettingsResponse {
   }>;
 }
 
-export async function getSchoolAdminDashboard(signal?: AbortSignal) {
-  return apiRequest<SchoolAdminDashboardResponse>("/api/school-admin/dashboard", {
+export async function getSchoolAdminDashboard(signal?: AbortSignal, academicYear?: string) {
+  const query = academicYear
+    ? `?academicYear=${encodeURIComponent(academicYear)}`
+    : "";
+  return apiRequest<SchoolAdminDashboardResponse>(`/api/school-admin/dashboard${query}`, {
     method: "GET",
     token: getSchoolAdminToken(),
     signal,

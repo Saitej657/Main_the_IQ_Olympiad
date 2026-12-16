@@ -105,7 +105,7 @@ export function HelpSupportModal({ isOpen, onClose }: HelpSupportModalProps) {
         stepsList = [
           "Check active Olympiads under Exam Registration",
           "Select student batches and complete fee verification",
-          "Track upcoming exam dates and schedules",
+          "Review exam dates and schedules",
         ];
       } else {
         stepsList = [

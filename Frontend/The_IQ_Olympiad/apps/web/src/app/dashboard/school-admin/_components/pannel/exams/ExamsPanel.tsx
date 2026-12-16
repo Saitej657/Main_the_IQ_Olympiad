@@ -20,17 +20,11 @@ function ExamsContent() {
   const tabParam = searchParams.get("tab") || searchParams.get("status");
 
   const [activeCard, setActiveCard] = useState<ActiveCardType>(
-    tabParam === "upcoming"
-      ? "upcoming"
-      : tabParam === "completed"
-      ? "completed"
-      : "all"
+    tabParam === "completed" ? "completed" : "all"
   );
 
   useEffect(() => {
-    if (tabParam === "upcoming") {
-      setActiveCard("upcoming");
-    } else if (tabParam === "completed") {
+    if (tabParam === "completed") {
       setActiveCard("completed");
     }
   }, [tabParam]);
@@ -157,7 +151,6 @@ function ExamsContent() {
       item.examCode.toLowerCase().includes(searchTerm.toLowerCase());
 
     if (activeCard === "active") return matchesSearch && item.status === "Open";
-    if (activeCard === "upcoming") return matchesSearch && item.status === "Upcoming";
 
     return matchesSearch;
   });
@@ -186,7 +179,6 @@ function ExamsContent() {
         setActiveCard={setActiveCard}
         totalExamsCount={examsList.length + completedExamsList.length}
         activeExamsCount={examsList.filter((e) => e.status === "Open").length}
-        upcomingExamsCount={examsList.filter((e) => e.status === "Upcoming").length}
         completedExamsCount={completedExamsList.length}
       />
 
