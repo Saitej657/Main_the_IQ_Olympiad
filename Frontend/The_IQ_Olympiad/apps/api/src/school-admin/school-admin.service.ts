@@ -18,12 +18,14 @@ import {
   type StudentProfileDocument,
 } from '../students/schemas/student-profile.schema.js';
 import type {
+  BulkCreateSchoolStudentsDto,
   CreateSchoolExamDto,
   CreateSchoolExamRegistrationDto,
   CreateSchoolStudentDto,
   UpdateSchoolExamRegistrationStatusDto,
   UpdateSchoolPreferencesDto,
   UpdateSchoolProfileSettingsDto,
+  UpdateSchoolStudentDto,
 } from './dto/school-admin.dto.js';
 import {
   SchoolAdminActivity,
@@ -302,6 +304,7 @@ export class SchoolAdminService {
         previousSchool: '',
         transportRequired: '',
         medicalCondition: '',
+        hasDevice: '',
         status: 'Active',
         avatarBg: 'bg-[#E8F0FE] text-[#1A73E8]',
         initials: initials || 'ST',
@@ -464,11 +467,11 @@ export class SchoolAdminService {
     };
   }
 
-  async createStudent(user: AuthUser, dto: CreateSchoolStudentDto) {
-    const school = await this.resolveSchool(user);
-    const schoolId = school._id as Types.ObjectId;
-
-    const student = await this.studentModel.create({
+  private mapDtoToStudentDoc(
+    schoolId: Types.ObjectId,
+    dto: CreateSchoolStudentDto,
+  ) {
+    return {
       schoolId,
       studentName: dto.studentName.trim(),
       gender: dto.gender?.trim() ?? '',
@@ -490,9 +493,25 @@ export class SchoolAdminService {
       previousSchool: dto.previousSchool?.trim() ?? '',
       transportRequired: dto.transportRequired?.trim() ?? '',
       medicalCondition: dto.medicalCondition?.trim() ?? '',
+      hasDevice: dto.hasDevice?.trim() ?? '',
+      deviceTypes:
+        dto.hasDevice?.trim() === 'No'
+          ? []
+          : Array.isArray(dto.deviceTypes)
+            ? dto.deviceTypes.map((d) => d.trim()).filter(Boolean)
+            : [],
       status: dto.status?.trim() || 'Active',
       isRegistered: dto.isRegistered ?? true,
-    });
+    };
+  }
+
+  async createStudent(user: AuthUser, dto: CreateSchoolStudentDto) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const student = await this.studentModel.create(
+      this.mapDtoToStudentDoc(schoolId, dto),
+    );
 
     await this.logActivity(
       schoolId,
@@ -503,6 +522,259 @@ export class SchoolAdminService {
     );
 
     return this.serializeStudent(student);
+  }
+
+  async bulkCreateStudents(
+    user: AuthUser,
+    dto: BulkCreateSchoolStudentsDto,
+  ) {
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const existingAdmissions = await this.studentModel
+      .find({ schoolId, admissionNo: { $ne: '' } })
+      .select('admissionNo')
+      .lean()
+      .exec();
+
+    const seenAdmissions = new Set(
+      existingAdmissions
+        .map((s) => s.admissionNo?.trim().toLowerCase())
+        .filter((v): v is string => Boolean(v)),
+    );
+
+    const docs: ReturnType<SchoolAdminService['mapDtoToStudentDoc']>[] = [];
+    const errors: Array<{ row: number; studentName: string; reason: string }> =
+      [];
+
+    dto.students.forEach((item, idx) => {
+      const rowNumber = idx + 1;
+      const name = item.studentName?.trim() ?? '';
+      if (!name) {
+        errors.push({
+          row: rowNumber,
+          studentName: '-',
+          reason: 'Student name is required',
+        });
+        return;
+      }
+
+      const admissionKey = item.admissionNo?.trim().toLowerCase() ?? '';
+      if (admissionKey) {
+        if (seenAdmissions.has(admissionKey)) {
+          errors.push({
+            row: rowNumber,
+            studentName: name,
+            reason: `Duplicate admission number "${item.admissionNo?.trim()}"`,
+          });
+          return;
+        }
+        seenAdmissions.add(admissionKey);
+      }
+
+      docs.push(this.mapDtoToStudentDoc(schoolId, item));
+    });
+
+    const inserted =
+      docs.length > 0
+        ? await this.studentModel.insertMany(docs, { ordered: false })
+        : [];
+
+    if (inserted.length > 0) {
+      await this.logActivity(
+        schoolId,
+        `Bulk uploaded ${inserted.length} student${inserted.length === 1 ? '' : 's'}`,
+        `Imported ${inserted.length} student${inserted.length === 1 ? '' : 's'} via spreadsheet.`,
+        'student',
+        'check',
+      );
+    }
+
+    return {
+      insertedCount: inserted.length,
+      skippedCount: errors.length,
+      students: inserted.map((s) => this.serializeStudent(s)),
+      errors,
+    };
+  }
+
+  async updateStudent(
+    user: AuthUser,
+    id: string,
+    dto: UpdateSchoolStudentDto,
+  ) {
+    if (!Types.ObjectId.isValid(id)) {
+      throw new NotFoundException('Student not found');
+    }
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const student = await this.studentModel
+      .findOne({ _id: id, schoolId })
+      .exec();
+
+    if (student) {
+      const stringFields = [
+        'studentName',
+        'gender',
+        'dob',
+        'admissionNo',
+        'rollNumber',
+        'bloodGroup',
+        'aadharNumber',
+        'phone',
+        'className',
+        'section',
+        'academicYear',
+        'guardianName',
+        'relationship',
+        'guardianPhone',
+        'address',
+        'previousSchool',
+        'transportRequired',
+        'medicalCondition',
+        'hasDevice',
+        'status',
+      ] as const;
+
+      for (const field of stringFields) {
+        const val = dto[field];
+        if (val !== undefined) {
+          student[field] = val.trim();
+        }
+      }
+      if (dto.email !== undefined) {
+        student.email = dto.email.trim().toLowerCase();
+      }
+      if (dto.guardianEmail !== undefined) {
+        student.guardianEmail = dto.guardianEmail.trim().toLowerCase();
+      }
+      if (dto.isRegistered !== undefined) {
+        student.isRegistered = dto.isRegistered;
+      }
+      if (dto.hasDevice?.trim() === 'No') {
+        student.deviceTypes = [];
+      } else if (dto.deviceTypes !== undefined) {
+        student.deviceTypes = dto.deviceTypes.map((d) => d.trim()).filter(Boolean);
+      }
+
+      await student.save();
+      await this.logActivity(
+        schoolId,
+        `Student updated - ${student.studentName}`,
+        `Student ${student.studentName} details were updated.`,
+        'student',
+        'check',
+      );
+      return this.serializeStudent(student);
+    }
+
+    const profile = await this.studentProfileModel
+      .findOne({ _id: id, schoolId })
+      .populate('userId', 'name email phone')
+      .exec();
+    if (!profile) {
+      throw new NotFoundException('Student not found');
+    }
+
+    if (dto.studentName !== undefined && dto.studentName.trim()) {
+      profile.fullName = dto.studentName.trim();
+    }
+    if (dto.dob !== undefined && dto.dob.trim()) {
+      const parsedDob = new Date(dto.dob.trim());
+      if (!Number.isNaN(parsedDob.getTime())) {
+        profile.dateOfBirth = parsedDob;
+      }
+    }
+    if (dto.rollNumber !== undefined) {
+      profile.rollNumber = dto.rollNumber.trim();
+    }
+    if (dto.section !== undefined) {
+      profile.section = dto.section.trim();
+    }
+    if (dto.academicYear !== undefined && /^\d{4}-\d{2}$/.test(dto.academicYear.trim())) {
+      profile.academicYear = dto.academicYear.trim();
+    }
+    if (profile.guardian) {
+      if (dto.guardianName !== undefined && dto.guardianName.trim()) {
+        profile.guardian.name = dto.guardianName.trim();
+      }
+      if (dto.guardianPhone !== undefined && dto.guardianPhone.trim()) {
+        profile.guardian.phone = dto.guardianPhone.trim();
+      }
+      if (dto.guardianEmail !== undefined) {
+        profile.guardian.email = dto.guardianEmail.trim().toLowerCase();
+      }
+    }
+
+    await profile.save();
+    const p: any = profile.toObject();
+    const studentName = p.userId?.name || p.fullName || 'Student';
+    const initials = studentName
+      .split(/\s+/)
+      .map((part: string) => part[0] ?? '')
+      .join('')
+      .slice(0, 2)
+      .toUpperCase();
+
+    return {
+      id: String(p._id),
+      name: studentName,
+      studentName,
+      gender: '',
+      dob: p.dateOfBirth ? new Date(p.dateOfBirth).toISOString().slice(0, 10) : '',
+      admissionNo: `STU-${String(p._id).slice(-6).toUpperCase()}`,
+      rollNumber: p.rollNumber || '-',
+      bloodGroup: '',
+      aadharNumber: '',
+      phone: p.userId?.phone || p.guardian?.phone || '',
+      email: p.userId?.email || '',
+      className: p.academicClass ? `Class ${p.academicClass}` : '',
+      section: p.section || '',
+      academicYear: p.academicYear || '',
+      guardianName: p.guardian?.name || '',
+      relationship: p.guardian?.relation || 'Parent',
+      guardianPhone: p.guardian?.phone || '',
+      guardianEmail: p.guardian?.email || '',
+      address: '',
+      hasDevice: '',
+      status: 'Active',
+      avatarBg: 'bg-[#E8F0FE] text-[#1A73E8]',
+      initials: initials || 'ST',
+      isRegistered: true,
+    };
+  }
+
+  async deleteStudent(user: AuthUser, id: string) {
+    if (!Types.ObjectId.isValid(id)) {
+      throw new NotFoundException('Student not found');
+    }
+    const school = await this.resolveSchool(user);
+    const schoolId = school._id as Types.ObjectId;
+
+    const deleted = await this.studentModel
+      .findOneAndDelete({ _id: id, schoolId })
+      .exec();
+
+    if (deleted) {
+      await this.logActivity(
+        schoolId,
+        `Student deleted - ${deleted.studentName}`,
+        `Student ${deleted.studentName} was removed from the school roster.`,
+        'student',
+        'check',
+      );
+      return { id, deleted: true };
+    }
+
+    const detached = await this.studentProfileModel
+      .updateOne({ _id: id, schoolId }, { $unset: { schoolId: '' } })
+      .exec();
+    if (detached.matchedCount === 0) {
+      throw new NotFoundException('Student not found');
+    }
+
+    return { id, deleted: true };
   }
 
   async listExams(user: AuthUser) {
@@ -867,6 +1139,8 @@ export class SchoolAdminService {
       previousSchool: s.previousSchool,
       transportRequired: s.transportRequired,
       medicalCondition: s.medicalCondition,
+      hasDevice: s.hasDevice,
+      deviceTypes: s.deviceTypes ?? [],
       status: s.status,
       avatarBg: 'bg-[#E8F0FE] text-[#1A73E8]',
       initials: initials || 'ST',

@@ -71,6 +71,12 @@ export class SchoolAdminStudent {
   @Prop({ trim: true, default: '' })
   medicalCondition: string;
 
+  @Prop({ trim: true, default: '' })
+  hasDevice: string;
+
+  @Prop({ type: [String], default: [] })
+  deviceTypes: string[];
+
   @Prop({ trim: true, default: 'Active' })
   status: string;
 

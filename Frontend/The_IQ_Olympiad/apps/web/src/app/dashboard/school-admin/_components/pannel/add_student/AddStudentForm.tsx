@@ -8,31 +8,39 @@ import { AcademicInfoSection } from "./AcademicInfoSection";
 import { GuardianInfoSection } from "./GuardianInfoSection";
 import { AdditionalInfoSection } from "./AdditionalInfoSection";
 
-export function AddStudentForm({ onCancel, onSave }: AddStudentFormProps) {
+export function AddStudentForm({
+  onCancel,
+  onSave,
+  initialData,
+  submitLabel = "Save Student",
+}: AddStudentFormProps) {
   const [formData, setFormData] = useState<StudentFormData>({
-    studentName: "",
-    gender: "Male",
-    dob: "",
-    admissionNo: "",
-    rollNumber: "",
-    bloodGroup: "",
-    aadharNumber: "",
-    phone: "",
-    email: "",
-    className: "",
-    section: "",
-    academicYear: "",
-    guardianName: "",
-    relationship: "",
-    guardianPhone: "",
-    guardianEmail: "",
-    address: "",
-    previousSchool: "",
-    transportRequired: "",
-    medicalCondition: "",
+    studentName: initialData?.studentName ?? "",
+    gender: initialData?.gender || "Male",
+    dob: initialData?.dob ?? "",
+    admissionNo: initialData?.admissionNo ?? "",
+    rollNumber: initialData?.rollNumber ?? "",
+    bloodGroup: initialData?.bloodGroup ?? "",
+    aadharNumber: initialData?.aadharNumber ?? "",
+    phone: initialData?.phone ?? "",
+    email: initialData?.email ?? "",
+    className: initialData?.className ?? "",
+    section: initialData?.section ?? "",
+    academicYear: initialData?.academicYear ?? "",
+    guardianName: initialData?.guardianName ?? "",
+    relationship: initialData?.relationship ?? "",
+    guardianPhone: initialData?.guardianPhone ?? "",
+    guardianEmail: initialData?.guardianEmail ?? "",
+    address: initialData?.address ?? "",
+    hasDevice: initialData?.hasDevice ?? "",
+    deviceTypes: initialData?.deviceTypes ?? [],
+    photoUrl: initialData?.photoUrl,
   });
 
-  const handleChange = (field: keyof StudentFormData, value: string) => {
+  const handleChange = <K extends keyof StudentFormData>(
+    field: K,
+    value: StudentFormData[K]
+  ) => {
     setFormData((prev) => ({ ...prev, [field]: value }));
   };
 
@@ -63,7 +71,7 @@ export function AddStudentForm({ onCancel, onSave }: AddStudentFormProps) {
             className="px-8 py-2.5 bg-[#6B46C1] hover:bg-purple-800 text-white font-bold text-button rounded-full shadow-md shadow-purple-600/20 flex items-center space-x-2 transition-all cursor-pointer"
           >
             <Save className="w-4 h-4" />
-            <span>Save Student</span>
+            <span>{submitLabel}</span>
           </button>
         </div>
       </form>

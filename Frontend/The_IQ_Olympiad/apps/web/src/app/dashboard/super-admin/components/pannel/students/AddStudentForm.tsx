@@ -3,12 +3,21 @@
 import React, { useState } from "react";
 import {
   ArrowLeft,
-  Calendar,
   ChevronDown,
   Upload,
   User,
   Save,
 } from "lucide-react";
+import { CustomSelectField } from "@/components/CustomSelectField";
+import { DeviceAvailabilityField } from "@/components/DeviceAvailabilityField";
+import { BLOOD_GROUP_OPTIONS } from "@/app/dashboard/school-admin/_components/pannel/add_student/options";
+
+const SUPER_ADMIN_SELECT_CLASS =
+  "w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all cursor-pointer";
+const SUPER_ADMIN_INPUT_CLASS =
+  "w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all";
+const SUPER_ADMIN_CHEVRON_CLASS =
+  "w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none";
 
 interface AddStudentFormProps {
   onBack: () => void;
@@ -21,6 +30,7 @@ export function AddStudentForm({ onBack, onSave }: AddStudentFormProps) {
     gender: "Male",
     dob: "",
     admissionNo: "",
+    aadharNumber: "",
     rollNumber: "",
     bloodGroup: "",
     className: "",
@@ -32,9 +42,8 @@ export function AddStudentForm({ onBack, onSave }: AddStudentFormProps) {
     guardianPhone: "",
     guardianEmail: "",
     address: "",
-    previousSchool: "",
-    transportRequired: "",
-    medicalCondition: "",
+    hasDevice: "",
+    deviceTypes: [] as string[],
   });
 
   const [photoPreview, setPhotoPreview] = useState<string | null>(null);
@@ -67,7 +76,10 @@ export function AddStudentForm({ onBack, onSave }: AddStudentFormProps) {
       initials: initials || "ST",
       name: formData.studentName || "New Student",
       regId: formData.admissionNo ? `REG${formData.admissionNo}` : "REG2025" + Math.floor(1000 + Math.random() * 9000),
-      rollNo: formData.rollNumber ? `ROLL${formData.rollNumber}` : "ROLL" + Math.floor(1000 + Math.random() * 9000),
+      rollNo: formData.rollNumber.trim() || undefined,
+      aadharNumber: formData.aadharNumber,
+      hasDevice: formData.hasDevice,
+      deviceTypes: formData.hasDevice === "No" ? [] : formData.deviceTypes,
       className: formData.className || "Class 9",
       schoolName: "Greenfield Public School",
       olympiad: "Math Olympiad",
@@ -150,17 +162,14 @@ export function AddStudentForm({ onBack, onSave }: AddStudentFormProps) {
                   <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
                     Date of Birth <span className="text-purple-600">*</span>
                   </label>
-                  <div className="relative">
-                    <input
-                      type="text"
-                      required
-                      placeholder="dd/mm/yyyy"
-                      value={formData.dob}
-                      onChange={(e) => setFormData({ ...formData, dob: e.target.value })}
-                      className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 pr-10 text-xs sm:text-sm font-semibold text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all"
-                    />
-                    <Calendar className="w-4 h-4 text-purple-600 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-                  </div>
+                  <input
+                    type="date"
+                    required
+                    max={new Date().toISOString().slice(0, 10)}
+                    value={formData.dob}
+                    onChange={(e) => setFormData({ ...formData, dob: e.target.value })}
+                    className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all"
+                  />
                 </div>
               </div>
 
@@ -182,14 +191,18 @@ export function AddStudentForm({ onBack, onSave }: AddStudentFormProps) {
 
                 <div>
                   <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
-                    Roll Number <span className="text-purple-600">*</span>
+                    Aadhar Number <span className="text-purple-600">*</span>
                   </label>
                   <input
                     type="text"
                     required
-                    placeholder="Enter roll number"
-                    value={formData.rollNumber}
-                    onChange={(e) => setFormData({ ...formData, rollNumber: e.target.value })}
+                    inputMode="numeric"
+                    maxLength={12}
+                    pattern="\d{12}"
+                    title="Enter a valid 12-digit Aadhar number"
+                    placeholder="Enter 12-digit Aadhar number"
+                    value={formData.aadharNumber}
+                    onChange={(e) => setFormData({ ...formData, aadharNumber: e.target.value.replace(/\D/g, "").slice(0, 12) })}
                     className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all"
                   />
                 </div>
@@ -198,24 +211,16 @@ export function AddStudentForm({ onBack, onSave }: AddStudentFormProps) {
                   <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
                     Blood Group
                   </label>
-                  <div className="relative">
-                    <select
-                      value={formData.bloodGroup}
-                      onChange={(e) => setFormData({ ...formData, bloodGroup: e.target.value })}
-                      className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all cursor-pointer"
-                    >
-                      <option value="">Select blood group</option>
-                      <option value="A+">A+</option>
-                      <option value="A-">A-</option>
-                      <option value="B+">B+</option>
-                      <option value="B-">B-</option>
-                      <option value="AB+">AB+</option>
-                      <option value="AB-">AB-</option>
-                      <option value="O+">O+</option>
-                      <option value="O-">O-</option>
-                    </select>
-                    <ChevronDown className="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-                  </div>
+                  <CustomSelectField
+                    value={formData.bloodGroup}
+                    onChange={(val) => setFormData({ ...formData, bloodGroup: val })}
+                    options={[...BLOOD_GROUP_OPTIONS]}
+                    placeholder="Select blood group"
+                    customPlaceholder="Enter custom blood group"
+                    selectClassName={SUPER_ADMIN_SELECT_CLASS}
+                    inputClassName={SUPER_ADMIN_INPUT_CLASS}
+                    chevronClassName={SUPER_ADMIN_CHEVRON_CLASS}
+                  />
                 </div>
               </div>
             </div>
@@ -258,67 +263,75 @@ export function AddStudentForm({ onBack, onSave }: AddStudentFormProps) {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
             <div>
               <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
                 Class <span className="text-purple-600">*</span>
               </label>
-              <div className="relative">
-                <select
-                  required
-                  value={formData.className}
-                  onChange={(e) => setFormData({ ...formData, className: e.target.value })}
-                  className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all cursor-pointer"
-                >
-                  <option value="">Select class</option>
-                  {Array.from({ length: 12 }, (_, i) => (
-                    <option key={i + 1} value={`Class ${i + 1}`}>
-                      Class {i + 1}
-                    </option>
-                  ))}
-                </select>
-                <ChevronDown className="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-              </div>
+              <CustomSelectField
+                value={formData.className}
+                onChange={(val) => setFormData({ ...formData, className: val })}
+                options={Array.from({ length: 12 }, (_, i) => `Class ${i + 1}`)}
+                placeholder="Select class"
+                customPlaceholder="Enter custom class"
+                selectClassName={SUPER_ADMIN_SELECT_CLASS}
+                inputClassName={SUPER_ADMIN_INPUT_CLASS}
+                chevronClassName={SUPER_ADMIN_CHEVRON_CLASS}
+                required
+              />
             </div>
 
             <div>
               <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
                 Section <span className="text-purple-600">*</span>
               </label>
-              <div className="relative">
-                <select
-                  required
-                  value={formData.section}
-                  onChange={(e) => setFormData({ ...formData, section: e.target.value })}
-                  className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all cursor-pointer"
-                >
-                  <option value="">Select section</option>
-                  <option value="A">Section A</option>
-                  <option value="B">Section B</option>
-                  <option value="C">Section C</option>
-                  <option value="D">Section D</option>
-                </select>
-                <ChevronDown className="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-              </div>
+              <CustomSelectField
+                value={formData.section}
+                onChange={(val) => setFormData({ ...formData, section: val })}
+                options={[
+                  { value: "A", label: "Section A" },
+                  { value: "B", label: "Section B" },
+                  { value: "C", label: "Section C" },
+                  { value: "D", label: "Section D" },
+                ]}
+                placeholder="Select section"
+                customPlaceholder="Enter custom section"
+                selectClassName={SUPER_ADMIN_SELECT_CLASS}
+                inputClassName={SUPER_ADMIN_INPUT_CLASS}
+                chevronClassName={SUPER_ADMIN_CHEVRON_CLASS}
+                required
+              />
             </div>
 
             <div>
               <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
                 Academic Year <span className="text-purple-600">*</span>
               </label>
-              <div className="relative">
-                <select
-                  required
-                  value={formData.academicYear}
-                  onChange={(e) => setFormData({ ...formData, academicYear: e.target.value })}
-                  className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all cursor-pointer"
-                >
-                  <option value="">Select academic year</option>
-                  <option value="2025 - 2026">2025 - 2026</option>
-                  <option value="2024 - 2025">2024 - 2025</option>
-                </select>
-                <ChevronDown className="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-              </div>
+              <CustomSelectField
+                value={formData.academicYear}
+                onChange={(val) => setFormData({ ...formData, academicYear: val })}
+                options={["2025 - 2026", "2024 - 2025"]}
+                placeholder="Select academic year"
+                customPlaceholder="Enter custom academic year"
+                selectClassName={SUPER_ADMIN_SELECT_CLASS}
+                inputClassName={SUPER_ADMIN_INPUT_CLASS}
+                chevronClassName={SUPER_ADMIN_CHEVRON_CLASS}
+                required
+              />
+            </div>
+
+            <div>
+              <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
+                Roll Number <span className="text-purple-600">*</span>
+              </label>
+              <input
+                type="text"
+                required
+                placeholder="Enter roll number"
+                value={formData.rollNumber}
+                onChange={(e) => setFormData({ ...formData, rollNumber: e.target.value })}
+                className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all"
+              />
             </div>
           </div>
         </div>
@@ -352,21 +365,17 @@ export function AddStudentForm({ onBack, onSave }: AddStudentFormProps) {
                 <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
                   Relationship <span className="text-purple-600">*</span>
                 </label>
-                <div className="relative">
-                  <select
-                    required
-                    value={formData.relationship}
-                    onChange={(e) => setFormData({ ...formData, relationship: e.target.value })}
-                    className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all cursor-pointer"
-                  >
-                    <option value="">Select relationship</option>
-                    <option value="Father">Father</option>
-                    <option value="Mother">Mother</option>
-                    <option value="Guardian">Guardian</option>
-                    <option value="Relative">Relative</option>
-                  </select>
-                  <ChevronDown className="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-                </div>
+                <CustomSelectField
+                  value={formData.relationship}
+                  onChange={(val) => setFormData({ ...formData, relationship: val })}
+                  options={["Father", "Mother", "Guardian", "Relative"]}
+                  placeholder="Select relationship"
+                  customPlaceholder="Enter custom relationship"
+                  selectClassName={SUPER_ADMIN_SELECT_CLASS}
+                  inputClassName={SUPER_ADMIN_INPUT_CLASS}
+                  chevronClassName={SUPER_ADMIN_CHEVRON_CLASS}
+                  required
+                />
               </div>
 
               <div>
@@ -399,7 +408,7 @@ export function AddStudentForm({ onBack, onSave }: AddStudentFormProps) {
             </div>
 
             {/* Row 2 */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
               <div>
                 <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
                   Guardian Email
@@ -438,51 +447,20 @@ export function AddStudentForm({ onBack, onSave }: AddStudentFormProps) {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
-            <div>
-              <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
-                Previous School
-              </label>
-              <input
-                type="text"
-                placeholder="Enter previous school name"
-                value={formData.previousSchool}
-                onChange={(e) => setFormData({ ...formData, previousSchool: e.target.value })}
-                className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all"
-              />
-            </div>
-
-            <div>
-              <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
-                Transport Required
-              </label>
-              <div className="relative">
-                <select
-                  value={formData.transportRequired}
-                  onChange={(e) => setFormData({ ...formData, transportRequired: e.target.value })}
-                  className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all cursor-pointer"
-                >
-                  <option value="">Select option</option>
-                  <option value="Yes">Yes</option>
-                  <option value="No">No</option>
-                </select>
-                <ChevronDown className="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-              </div>
-            </div>
-
-            <div>
-              <label className="block text-xs font-extrabold text-slate-700 mb-1.5">
-                Any Medical Condition
-              </label>
-              <input
-                type="text"
-                placeholder="Enter medical condition (if any)"
-                value={formData.medicalCondition}
-                onChange={(e) => setFormData({ ...formData, medicalCondition: e.target.value })}
-                className="w-full bg-slate-50/80 border border-slate-200/80 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-purple-600/20 focus:border-[#3B1EAE] transition-all"
-              />
-            </div>
-          </div>
+          <DeviceAvailabilityField
+            hasDevice={formData.hasDevice}
+            deviceTypes={formData.deviceTypes}
+            onChangeHasDevice={(val) =>
+              setFormData((prev) => ({
+                ...prev,
+                hasDevice: val,
+                deviceTypes: val === "No" ? [] : prev.deviceTypes,
+              }))
+            }
+            onChangeDeviceTypes={(devices) =>
+              setFormData((prev) => ({ ...prev, deviceTypes: devices }))
+            }
+          />
         </div>
 
         {/* Footer Actions */}

@@ -1,4 +1,5 @@
 import {
+  IsArray,
   IsEmail,
   IsIn,
   IsNotEmpty,
@@ -92,6 +93,21 @@ export class CreateSuperAdminStudentDto {
   @IsString()
   @MaxLength(50)
   rollNo?: string;
+
+  @IsOptional()
+  @IsString()
+  @MaxLength(20)
+  aadharNumber?: string;
+
+  @IsOptional()
+  @IsString()
+  @MaxLength(10)
+  hasDevice?: string;
+
+  @IsOptional()
+  @IsArray()
+  @IsString({ each: true })
+  deviceTypes?: string[];
 
   @IsOptional()
   @IsString()
