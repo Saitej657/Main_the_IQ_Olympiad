@@ -1,12 +1,24 @@
 export interface StudentRecord {
   id: string;
   name: string;
+  gender?: string;
+  dob?: string;
   admissionNo: string;
   rollNumber: string;
+  bloodGroup?: string;
+  aadharNumber?: string;
   className: string;
   section: string;
+  academicYear?: string;
   phone: string;
   email: string;
+  guardianName?: string;
+  relationship?: string;
+  guardianPhone?: string;
+  guardianEmail?: string;
+  address?: string;
+  hasDevice?: string;
+  deviceTypes?: string[];
   status: "Active" | "Inactive" | "Pending";
   avatarBg: string;
   initials: string;
@@ -38,8 +50,7 @@ export interface StudentFormData {
   guardianPhone: string;
   guardianEmail: string;
   address: string;
-  previousSchool: string;
-  transportRequired: string;
-  medicalCondition: string;
+  hasDevice: string;
+  deviceTypes: string[];
   photoUrl?: string;
 }

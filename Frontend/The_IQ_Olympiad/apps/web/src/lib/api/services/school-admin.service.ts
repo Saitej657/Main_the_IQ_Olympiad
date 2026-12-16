@@ -103,6 +103,8 @@ export interface SchoolAdminStudentPayload {
   previousSchool?: string;
   transportRequired?: string;
   medicalCondition?: string;
+  hasDevice?: string;
+  deviceTypes?: string[];
   status?: string;
   isRegistered?: boolean;
 }
@@ -183,6 +185,47 @@ export async function createSchoolAdminStudent(payload: SchoolAdminStudentPayloa
     body: payload,
     token: getSchoolAdminToken(),
   });
+}
+
+export interface BulkCreateSchoolStudentsResponse {
+  insertedCount: number;
+  skippedCount: number;
+  students: Array<Record<string, unknown>>;
+  errors: Array<{ row: number; studentName: string; reason: string }>;
+}
+
+export async function bulkCreateSchoolAdminStudents(
+  students: SchoolAdminStudentPayload[]
+) {
+  return apiRequest<BulkCreateSchoolStudentsResponse>("/api/school-admin/students/bulk", {
+    method: "POST",
+    body: { students },
+    token: getSchoolAdminToken(),
+  });
+}
+
+export async function updateSchoolAdminStudent(
+  id: string,
+  payload: Partial<SchoolAdminStudentPayload>
+) {
+  return apiRequest<Record<string, unknown>>(
+    `/api/school-admin/students/${encodeURIComponent(id)}`,
+    {
+      method: "PATCH",
+      body: payload,
+      token: getSchoolAdminToken(),
+    }
+  );
+}
+
+export async function deleteSchoolAdminStudent(id: string) {
+  return apiRequest<{ id: string; deleted: boolean }>(
+    `/api/school-admin/students/${encodeURIComponent(id)}`,
+    {
+      method: "DELETE",
+      token: getSchoolAdminToken(),
+    }
+  );
 }
 
 export async function listSchoolAdminExams(signal?: AbortSignal) {

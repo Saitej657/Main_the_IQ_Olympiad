@@ -1,6 +1,7 @@
 import {
   Body,
   Controller,
+  Delete,
   Get,
   Param,
   Patch,
@@ -15,12 +16,14 @@ import {
 import { Roles } from '../common/decorators/roles.decorator.js';
 import { UserRole } from '../common/enums/user-role.enum.js';
 import {
+  BulkCreateSchoolStudentsDto,
   CreateSchoolExamDto,
   CreateSchoolExamRegistrationDto,
   CreateSchoolStudentDto,
   UpdateSchoolExamRegistrationStatusDto,
   UpdateSchoolPreferencesDto,
   UpdateSchoolProfileSettingsDto,
+  UpdateSchoolStudentDto,
 } from './dto/school-admin.dto.js';
 import { SchoolAdminService } from './school-admin.service.js';
 
@@ -53,6 +56,31 @@ export class SchoolAdminController {
     @Body() dto: CreateSchoolStudentDto,
   ) {
     return this.schoolAdminService.createStudent(user, dto);
+  }
+
+  @Post('students/bulk')
+  bulkCreateStudents(
+    @CurrentUser() user: AuthUser,
+    @Body() dto: BulkCreateSchoolStudentsDto,
+  ) {
+    return this.schoolAdminService.bulkCreateStudents(user, dto);
+  }
+
+  @Patch('students/:id')
+  updateStudent(
+    @CurrentUser() user: AuthUser,
+    @Param('id') id: string,
+    @Body() dto: UpdateSchoolStudentDto,
+  ) {
+    return this.schoolAdminService.updateStudent(user, id, dto);
+  }
+
+  @Delete('students/:id')
+  deleteStudent(
+    @CurrentUser() user: AuthUser,
+    @Param('id') id: string,
+  ) {
+    return this.schoolAdminService.deleteStudent(user, id);
   }
 
   @Get('exams')

@@ -1,7 +1,9 @@
 "use client";
 
 import React, { useRef, useState } from "react";
-import { ArrowLeft, Calendar, ChevronDown, User, Upload, Trash2 } from "lucide-react";
+import { ArrowLeft, User, Upload, Trash2 } from "lucide-react";
+import { CustomSelectField } from "@/components/CustomSelectField";
+import { BLOOD_GROUP_OPTIONS } from "./options";
 import { SectionProps } from "./types";
 
 export function PersonalInfoSection({ formData, handleChange, onCancel }: SectionProps) {
@@ -66,10 +68,7 @@ export function PersonalInfoSection({ formData, handleChange, onCancel }: Sectio
 
           <div>
             <label className="block text-xs font-bold text-slate-800 mb-2">Date of Birth <span className="text-purple-600">*</span></label>
-            <div className="relative">
-              <input type="text" placeholder="dd/mm/yyyy" value={formData.dob} onChange={(e) => handleChange("dob", e.target.value)} className="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 focus:outline-none pr-10" required />
-              <Calendar className="w-4 h-4 text-purple-600 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
-            </div>
+            <input type="date" max={new Date().toISOString().slice(0, 10)} value={formData.dob} onChange={(e) => handleChange("dob", e.target.value)} className="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-purple-500/20" required />
           </div>
 
           <div>
@@ -78,19 +77,21 @@ export function PersonalInfoSection({ formData, handleChange, onCancel }: Sectio
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-slate-800 mb-2">Roll Number <span className="text-purple-600">*</span></label>
-            <input type="text" placeholder="Enter roll number" value={formData.rollNumber} onChange={(e) => handleChange("rollNumber", e.target.value)} className="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 focus:outline-none" required />
+            <label className="block text-xs font-bold text-slate-800 mb-2">Aadhar Number <span className="text-purple-600">*</span></label>
+            <input type="text" inputMode="numeric" maxLength={12} pattern="\d{12}" title="Enter a valid 12-digit Aadhar number" placeholder="Enter 12-digit Aadhar number" value={formData.aadharNumber} onChange={(e) => handleChange("aadharNumber", e.target.value.replace(/\D/g, "").slice(0, 12))} className="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 focus:outline-none" required />
           </div>
 
           <div>
             <label className="block text-xs font-bold text-slate-800 mb-2">Blood Group</label>
-            <div className="relative">
-              <select value={formData.bloodGroup} onChange={(e) => handleChange("bloodGroup", e.target.value)} className="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 appearance-none focus:outline-none cursor-pointer">
-                <option value="">Select blood group</option>
-                <option value="A+">A+</option><option value="A-">A-</option><option value="B+">B+</option><option value="B-">B-</option><option value="O+">O+</option><option value="O-">O-</option><option value="AB+">AB+</option><option value="AB-">AB-</option>
-              </select>
-              <ChevronDown className="w-4 h-4 text-slate-500 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
-            </div>
+            <CustomSelectField
+              value={formData.bloodGroup}
+              onChange={(val) => handleChange("bloodGroup", val)}
+              options={[...BLOOD_GROUP_OPTIONS]}
+              placeholder="Select blood group"
+              customPlaceholder="Enter custom blood group"
+              selectClassName="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 appearance-none focus:outline-none cursor-pointer"
+              inputClassName="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-purple-500/20"
+            />
           </div>
         </div>
 

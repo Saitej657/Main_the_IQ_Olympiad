@@ -8,6 +8,9 @@ interface StudentStatsCardsProps {
   setActiveCard: (card: ActiveCardType) => void;
   totalCount: number;
   registeredCount: number;
+  classCount: number;
+  classesList: string[];
+  isFiltered: boolean;
 }
 
 export function StudentStatsCards({
@@ -15,7 +18,20 @@ export function StudentStatsCards({
   setActiveCard,
   totalCount,
   registeredCount,
+  classCount,
+  classesList,
+  isFiltered,
 }: StudentStatsCardsProps) {
+  const registeredPct =
+    totalCount > 0 ? ((registeredCount / totalCount) * 100).toFixed(1) : "0.0";
+
+  const classSubtitle =
+    classCount === 0
+      ? "No classes matching filters"
+      : classesList.length <= 4
+      ? `Active: ${classesList.join(", ")}`
+      : `${classesList.slice(0, 3).join(", ")} +${classesList.length - 3} more`;
+
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
       {/* Card 1: Total Students */}
@@ -35,7 +51,9 @@ export function StudentStatsCards({
           <h2 className="text-4xl sm:text-5xl font-bold text-slate-900 tabular-nums tracking-tight mt-0.5">
             {totalCount.toLocaleString()}
           </h2>
-          <p className="text-xs sm:text-sm font-normal text-slate-400 mt-1">All students in school</p>
+          <p className="text-xs sm:text-sm font-normal text-slate-400 mt-1">
+            {isFiltered ? "Matching current filters" : "All students in school"}
+          </p>
         </div>
       </div>
 
@@ -56,19 +74,25 @@ export function StudentStatsCards({
           <h2 className="text-4xl sm:text-5xl font-bold text-slate-900 tabular-nums tracking-tight mt-0.5">
             {registeredCount.toLocaleString()}
           </h2>
-          <p className="text-xs sm:text-sm font-medium text-emerald-600 mt-1">97.3% of total students</p>
+          <p className="text-xs sm:text-sm font-medium text-emerald-600 mt-1">
+            {registeredPct}% of {isFiltered ? "filtered" : "total"} students
+          </p>
         </div>
       </div>
 
-      {/* Card 3: Classes (Static Display Card) */}
+      {/* Card 3: Classes */}
       <div className="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm flex items-center space-x-5">
         <div className="w-16 h-16 rounded-2xl bg-purple-100/90 text-[#6332ec] flex items-center justify-center shrink-0">
           <Calendar className="w-8 h-8 stroke-[2]" />
         </div>
         <div>
           <p className="text-base sm:text-lg font-semibold text-slate-600">Classes</p>
-          <h2 className="text-4xl sm:text-5xl font-bold text-slate-900 tabular-nums tracking-tight mt-0.5">12</h2>
-          <p className="text-xs sm:text-sm font-normal text-slate-400 mt-1">From Class 1 to 12</p>
+          <h2 className="text-4xl sm:text-5xl font-bold text-slate-900 tabular-nums tracking-tight mt-0.5">
+            {classCount.toLocaleString()}
+          </h2>
+          <p className="text-xs sm:text-sm font-normal text-slate-400 mt-1">
+            {classSubtitle}
+          </p>
         </div>
       </div>
     </div>

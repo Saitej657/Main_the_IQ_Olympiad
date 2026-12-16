@@ -1,5 +1,7 @@
 import { Type } from 'class-transformer';
 import {
+  ArrayMaxSize,
+  ArrayMinSize,
   IsArray,
   IsBoolean,
   IsNotEmpty,
@@ -90,6 +92,124 @@ export class CreateSchoolStudentDto {
   @IsOptional()
   @IsString()
   medicalCondition?: string;
+
+  @IsOptional()
+  @IsString()
+  hasDevice?: string;
+
+  @IsOptional()
+  @IsArray()
+  @IsString({ each: true })
+  deviceTypes?: string[];
+
+  @IsOptional()
+  @IsString()
+  status?: string;
+
+  @IsOptional()
+  @IsBoolean()
+  isRegistered?: boolean;
+}
+
+export class BulkCreateSchoolStudentsDto {
+  @IsArray()
+  @ArrayMinSize(1)
+  @ArrayMaxSize(1000)
+  @ValidateNested({ each: true })
+  @Type(() => CreateSchoolStudentDto)
+  students: CreateSchoolStudentDto[];
+}
+
+export class UpdateSchoolStudentDto {
+  @IsOptional()
+  @IsString()
+  @MaxLength(200)
+  studentName?: string;
+
+  @IsOptional()
+  @IsString()
+  gender?: string;
+
+  @IsOptional()
+  @IsString()
+  dob?: string;
+
+  @IsOptional()
+  @IsString()
+  admissionNo?: string;
+
+  @IsOptional()
+  @IsString()
+  rollNumber?: string;
+
+  @IsOptional()
+  @IsString()
+  bloodGroup?: string;
+
+  @IsOptional()
+  @IsString()
+  aadharNumber?: string;
+
+  @IsOptional()
+  @IsString()
+  phone?: string;
+
+  @IsOptional()
+  @IsString()
+  email?: string;
+
+  @IsOptional()
+  @IsString()
+  className?: string;
+
+  @IsOptional()
+  @IsString()
+  section?: string;
+
+  @IsOptional()
+  @IsString()
+  academicYear?: string;
+
+  @IsOptional()
+  @IsString()
+  guardianName?: string;
+
+  @IsOptional()
+  @IsString()
+  relationship?: string;
+
+  @IsOptional()
+  @IsString()
+  guardianPhone?: string;
+
+  @IsOptional()
+  @IsString()
+  guardianEmail?: string;
+
+  @IsOptional()
+  @IsString()
+  address?: string;
+
+  @IsOptional()
+  @IsString()
+  previousSchool?: string;
+
+  @IsOptional()
+  @IsString()
+  transportRequired?: string;
+
+  @IsOptional()
+  @IsString()
+  medicalCondition?: string;
+
+  @IsOptional()
+  @IsString()
+  hasDevice?: string;
+
+  @IsOptional()
+  @IsArray()
+  @IsString({ each: true })
+  deviceTypes?: string[];
 
   @IsOptional()
   @IsString()

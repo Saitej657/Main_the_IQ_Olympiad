@@ -11,6 +11,21 @@ interface StudentTableProps {
   setItemsPerPage: (num: number) => void;
   currentPage: number;
   setCurrentPage: React.Dispatch<React.SetStateAction<number>>;
+  onEditStudent: (student: StudentRecord) => void;
+  onDeleteStudent: (student: StudentRecord) => void;
+}
+
+function getVisiblePages(currentPage: number, totalPages: number): Array<number | "ellipsis"> {
+  if (totalPages <= 5) {
+    return Array.from({ length: totalPages }, (_, i) => i + 1);
+  }
+  if (currentPage <= 3) {
+    return [1, 2, 3, 4, "ellipsis", totalPages];
+  }
+  if (currentPage >= totalPages - 2) {
+    return [1, "ellipsis", totalPages - 3, totalPages - 2, totalPages - 1, totalPages];
+  }
+  return [1, "ellipsis", currentPage - 1, currentPage, currentPage + 1, "ellipsis", totalPages];
 }
 
 export function StudentTable({
@@ -20,7 +35,18 @@ export function StudentTable({
   setItemsPerPage,
   currentPage,
   setCurrentPage,
+  onEditStudent,
+  onDeleteStudent,
 }: StudentTableProps) {
+  const totalCount = students.length;
+  const totalPages = Math.max(1, Math.ceil(totalCount / itemsPerPage));
+  const safePage = Math.min(Math.max(1, currentPage), totalPages);
+  const startIndex = (safePage - 1) * itemsPerPage;
+  const paginatedStudents = students.slice(startIndex, startIndex + itemsPerPage);
+  const showingFrom = totalCount === 0 ? 0 : startIndex + 1;
+  const showingTo = Math.min(startIndex + itemsPerPage, totalCount);
+  const visiblePages = getVisiblePages(safePage, totalPages);
+
   return (
     <div className="bg-white rounded-3xl border border-slate-200/80 shadow-sm overflow-hidden transition-all duration-300">
       <div className="overflow-x-auto">
@@ -40,15 +66,30 @@ export function StudentTable({
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100 font-normal text-slate-700">
-            {students.slice(0, itemsPerPage).map((student) => (
+            {paginatedStudents.length === 0 ? (
+              <tr>
+                <td colSpan={10} className="py-10 px-6 text-center text-sm text-slate-400 font-medium">
+                  No students found
+                </td>
+              </tr>
+            ) : (
+              paginatedStudents.map((student) => (
               <tr key={student.id} className="hover:bg-slate-50/80 transition-colors">
                 <td className="py-4.5 px-6">
                   <div className="flex items-center space-x-3.5">
-                    <img
-                      src={student.avatarUrl}
-                      alt={student.name}
-                      className="w-10 h-10 rounded-full object-cover shadow-xs border border-slate-200 shrink-0"
-                    />
+                    {student.avatarUrl?.trim() ? (
+                      <img
+                        src={student.avatarUrl}
+                        alt={student.name}
+                        className="w-10 h-10 rounded-full object-cover shadow-xs border border-slate-200 shrink-0"
+                      />
+                    ) : (
+                      <div
+                        className={`w-10 h-10 rounded-full flex items-center justify-center font-bold text-xs shadow-xs border border-slate-200 shrink-0 ${student.avatarBg || "bg-[#E8F0FE] text-[#1A73E8]"}`}
+                      >
+                        {student.initials || "ST"}
+                      </div>
+                    )}
                     <span className="font-semibold text-slate-900 text-sm sm:text-base">{student.name}</span>
                   </div>
                 </td>
@@ -76,16 +117,27 @@ export function StudentTable({
                 </td>
                 <td className="py-4.5 px-6 text-right">
                   <div className="flex items-center justify-end space-x-2">
-                    <button className="p-2 text-purple-600 hover:text-purple-900 hover:bg-purple-50 rounded-xl transition-colors cursor-pointer" title="Edit Student">
+                    <button
+                      type="button"
+                      onClick={() => onEditStudent(student)}
+                      className="p-2 text-purple-600 hover:text-purple-900 hover:bg-purple-50 rounded-xl transition-colors cursor-pointer"
+                      title="Edit Student"
+                    >
                       <Edit2 className="w-4 h-4" />
                     </button>
-                    <button className="p-2 text-slate-400 hover:text-slate-600 hover:bg-slate-100 rounded-xl transition-colors cursor-pointer" title="Delete Student">
+                    <button
+                      type="button"
+                      onClick={() => onDeleteStudent(student)}
+                      className="p-2 text-slate-400 hover:text-red-600 hover:bg-red-50 rounded-xl transition-colors cursor-pointer"
+                      title="Delete Student"
+                    >
                       <Trash2 className="w-4 h-4" />
                     </button>
                   </div>
                 </td>
               </tr>
-            ))}
+              ))
+            )}
           </tbody>
         </table>
       </div>
@@ -93,67 +145,76 @@ export function StudentTable({
       {/* TABLE PAGINATION FOOTER */}
       <div className="p-4.5 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm sm:text-base font-normal text-slate-500">
         <div>
-          Showing 1 to {Math.min(itemsPerPage, students.length)} of{" "}
+          Showing {showingFrom} to {showingTo} of{" "}
           <span className="font-semibold text-purple-700">
-            {activeCard === "registered" ? "1,792" : "1,842"}
+            {totalCount.toLocaleString()}
           </span>{" "}
-          {activeCard === "registered" ? "registered students (Alphabetical order)" : "students"}
+          {activeCard === "registered"
+            ? `registered ${totalCount === 1 ? "student" : "students"} (Alphabetical order)`
+            : totalCount === 1
+            ? "student"
+            : "students"}
         </div>
 
         <div className="flex items-center space-x-3">
           <div className="flex items-center space-x-1.5">
             <button
-              onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-              className="w-9 h-9 rounded-xl border border-slate-200 flex items-center justify-center text-slate-500 hover:bg-slate-50 cursor-pointer"
+              type="button"
+              disabled={safePage <= 1}
+              onClick={() => setCurrentPage(Math.max(1, safePage - 1))}
+              className="w-9 h-9 rounded-xl border border-slate-200 flex items-center justify-center text-slate-500 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+              aria-label="Previous page"
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
+
+            {visiblePages.map((page, idx) =>
+              page === "ellipsis" ? (
+                <span key={`ellipsis-${idx}`} className="px-1.5 text-slate-400 font-medium">
+                  ...
+                </span>
+              ) : (
+                <button
+                  key={page}
+                  type="button"
+                  onClick={() => setCurrentPage(page)}
+                  className={`w-9 h-9 rounded-xl font-semibold text-sm sm:text-base flex items-center justify-center cursor-pointer ${
+                    safePage === page
+                      ? "bg-[#6332ec] text-white shadow-xs"
+                      : "text-slate-600 hover:bg-slate-50"
+                  }`}
+                >
+                  {page}
+                </button>
+              )
+            )}
+
             <button
-              onClick={() => setCurrentPage(1)}
-              className={`w-9 h-9 rounded-xl font-semibold text-sm sm:text-base flex items-center justify-center cursor-pointer ${
-                currentPage === 1 ? "bg-[#6332ec] text-white shadow-xs" : "text-slate-600 hover:bg-slate-50"
-              }`}
-            >
-              1
-            </button>
-            <button
-              onClick={() => setCurrentPage(2)}
-              className="w-9 h-9 rounded-xl font-medium text-sm sm:text-base text-slate-600 hover:bg-slate-50 flex items-center justify-center cursor-pointer"
-            >
-              2
-            </button>
-            <button
-              onClick={() => setCurrentPage(3)}
-              className="w-9 h-9 rounded-xl font-medium text-sm sm:text-base text-slate-600 hover:bg-slate-50 flex items-center justify-center cursor-pointer"
-            >
-              3
-            </button>
-            <span className="px-1.5 text-slate-400 font-medium">...</span>
-            <button className="w-9 h-9 rounded-xl font-medium text-sm sm:text-base text-slate-600 hover:bg-slate-50 flex items-center justify-center cursor-pointer">
-              {activeCard === "registered" ? "180" : "231"}
-            </button>
-            <button
-              onClick={() => setCurrentPage((p) => p + 1)}
-              className="w-9 h-9 rounded-xl border border-slate-200 flex items-center justify-center text-slate-500 hover:bg-slate-50 cursor-pointer"
+              type="button"
+              disabled={safePage >= totalPages}
+              onClick={() => setCurrentPage(Math.min(totalPages, safePage + 1))}
+              className="w-9 h-9 rounded-xl border border-slate-200 flex items-center justify-center text-slate-500 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+              aria-label="Next page"
             >
               <ChevronRight className="w-4 h-4" />
             </button>
           </div>
 
-          {activeCard === "registered" && (
-            <div className="relative">
-              <select
-                value={itemsPerPage}
-                onChange={(e) => setItemsPerPage(Number(e.target.value))}
-                className="appearance-none bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-700 py-2 pl-3.5 pr-8 rounded-xl cursor-pointer focus:outline-none"
-              >
-                <option value={10}>10 / page</option>
-                <option value={20}>20 / page</option>
-                <option value={50}>50 / page</option>
-              </select>
-              <ChevronDown className="w-4 h-4 text-slate-500 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-            </div>
-          )}
+          <div className="relative">
+            <select
+              value={itemsPerPage}
+              onChange={(e) => {
+                setItemsPerPage(Number(e.target.value));
+                setCurrentPage(1);
+              }}
+              className="appearance-none bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-700 py-2 pl-3.5 pr-8 rounded-xl cursor-pointer focus:outline-none"
+            >
+              <option value={10}>10 / page</option>
+              <option value={20}>20 / page</option>
+              <option value={50}>50 / page</option>
+            </select>
+            <ChevronDown className="w-4 h-4 text-slate-500 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+          </div>
         </div>
       </div>
     </div>
