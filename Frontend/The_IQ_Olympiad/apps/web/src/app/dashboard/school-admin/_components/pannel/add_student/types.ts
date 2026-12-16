@@ -16,19 +16,23 @@ export interface StudentFormData {
   guardianPhone: string;
   guardianEmail: string;
   address: string;
-  previousSchool: string;
-  transportRequired: string;
-  medicalCondition: string;
+  hasDevice: string;
+  deviceTypes: string[];
   photoUrl?: string;
 }
 
 export interface AddStudentFormProps {
   onCancel: () => void;
   onSave: (newStudentData: StudentFormData) => void;
+  initialData?: Partial<StudentFormData>;
+  submitLabel?: string;
 }
 
 export interface SectionProps {
   formData: StudentFormData;
-  handleChange: (field: keyof StudentFormData, value: string) => void;
+  handleChange: <K extends keyof StudentFormData>(
+    field: K,
+    value: StudentFormData[K]
+  ) => void;
   onCancel?: () => void;
 }

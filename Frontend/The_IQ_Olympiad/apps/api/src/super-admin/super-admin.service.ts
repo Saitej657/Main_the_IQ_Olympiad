@@ -327,6 +327,14 @@ export class SuperAdminService {
       phone: dto.phone?.trim() || '',
       className: dto.className?.trim() || 'Class 8',
       rollNumber: dto.rollNo?.trim() || `ROLL${Date.now().toString().slice(-4)}`,
+      aadharNumber: dto.aadharNumber?.trim() || '',
+      hasDevice: dto.hasDevice?.trim() || '',
+      deviceTypes:
+        dto.hasDevice?.trim() === 'No'
+          ? []
+          : Array.isArray(dto.deviceTypes)
+            ? dto.deviceTypes.map((d) => d.trim()).filter(Boolean)
+            : [],
       admissionNo: dto.regId?.trim() || `REG${Date.now().toString().slice(-6)}`,
       status: dto.status || 'Active',
     });

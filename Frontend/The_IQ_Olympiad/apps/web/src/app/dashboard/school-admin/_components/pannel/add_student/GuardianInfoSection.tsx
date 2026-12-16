@@ -1,6 +1,7 @@
 "use client";
 
-import { ChevronDown } from "lucide-react";
+import { CustomSelectField } from "@/components/CustomSelectField";
+import { RELATIONSHIP_OPTIONS } from "./options";
 import { SectionProps } from "./types";
 
 export function GuardianInfoSection({ formData, handleChange }: SectionProps) {
@@ -29,20 +30,16 @@ export function GuardianInfoSection({ formData, handleChange }: SectionProps) {
           <label className="block text-label font-bold text-slate-800 mb-2">
             Relationship <span className="text-purple-600">*</span>
           </label>
-          <div className="relative">
-            <select
-              value={formData.relationship}
-              onChange={(e) => handleChange("relationship", e.target.value)}
-              className="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-body text-slate-800 appearance-none focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500 transition-all cursor-pointer"
-              required
-            >
-              <option value="">Select relationship</option>
-              <option value="Father">Father</option>
-              <option value="Mother">Mother</option>
-              <option value="Guardian">Guardian</option>
-            </select>
-            <ChevronDown className="w-4 h-4 text-slate-500 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
-          </div>
+          <CustomSelectField
+            value={formData.relationship}
+            onChange={(val) => handleChange("relationship", val)}
+            options={[...RELATIONSHIP_OPTIONS]}
+            placeholder="Select relationship"
+            customPlaceholder="Enter custom relationship"
+            selectClassName="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-body text-slate-800 appearance-none focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500 transition-all cursor-pointer"
+            inputClassName="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-body text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500 transition-all"
+            required
+          />
         </div>
 
         {/* Guardian Phone Number */}
