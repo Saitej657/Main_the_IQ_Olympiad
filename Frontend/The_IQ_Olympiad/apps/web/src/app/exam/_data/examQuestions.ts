@@ -220,8 +220,8 @@ export function buildDemoExamDetails(
     title: payload.title || "The IQ Olympiad",
     category: "Cognitive Abilities Assessment",
     grade: "Classes 7–12",
-    durationMinutes:
-      payload.durationMinutes ?? Math.max(payload.questions.length, 1),
+    // Always 1 minute per question (50 Q → 50 min); ignore stale API duration.
+    durationMinutes: Math.max(payload.questions.length, 1),
     totalMarks: payload.totalMarks,
     passingMarks: Math.floor(payload.totalMarks / 2),
     paperSet,

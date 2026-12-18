@@ -40,6 +40,7 @@ export {
   getDemoExamQuestions,
   getLiveExamQuestions,
   getMyDemoExamResults,
+  recordLiveExamAcknowledgement,
   saveLiveExamAnswers,
   submitDemoExamAnswers,
 } from "./services/questions.service";

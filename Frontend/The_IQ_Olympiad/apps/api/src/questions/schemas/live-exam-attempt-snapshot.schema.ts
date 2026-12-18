@@ -67,6 +67,18 @@ export class LiveExamAttemptSnapshot {
   /** Set when this attempt is submitted; cleared if student starts a new attempt. */
   @Prop({ type: Date })
   submittedAt?: Date;
+
+  /** Student accepted the pre-exam acknowledgement for this attempt. */
+  @Prop({ type: Boolean, default: false })
+  acknowledgementAccepted?: boolean;
+
+  /** When the student accepted the acknowledgement. */
+  @Prop({ type: Date })
+  acknowledgedAt?: Date;
+
+  /** Declaration statements the student agreed to. */
+  @Prop({ type: [String], default: [] })
+  acknowledgementStatements?: string[];
 }
 
 export const LiveExamAttemptSnapshotSchema = SchemaFactory.createForClass(

@@ -1,5 +1,6 @@
 import { Type } from 'class-transformer';
 import {
+  Equals,
   IsArray,
   IsDateString,
   IsEnum,
@@ -237,6 +238,15 @@ export class LiveExamQueryDto {
   @IsString()
   @MaxLength(80)
   examSessionId?: string;
+}
+
+export class RecordLiveExamAcknowledgementDto {
+  @IsString()
+  @MaxLength(80)
+  examSessionId: string;
+
+  @Equals(true)
+  accepted: boolean;
 }
 
 export type DemoExamQuestionsResponse = {

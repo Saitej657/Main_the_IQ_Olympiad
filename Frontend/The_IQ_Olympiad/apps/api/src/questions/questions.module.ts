@@ -13,6 +13,10 @@ import {
   DemoExamResultSchema,
 } from './schemas/demo-exam-result.schema.js';
 import {
+  LiveExamAcknowledgement,
+  LiveExamAcknowledgementSchema,
+} from './schemas/live-exam-acknowledgement.schema.js';
+import {
   LiveExamAttemptSnapshot,
   LiveExamAttemptSnapshotSchema,
 } from './schemas/live-exam-attempt-snapshot.schema.js';
@@ -38,6 +42,10 @@ import { Question, QuestionSchema } from './schemas/question.schema.js';
       { name: QuestionVersion.name, schema: QuestionVersionSchema },
       { name: DemoExamResult.name, schema: DemoExamResultSchema },
       { name: LiveExamAttemptSnapshot.name, schema: LiveExamAttemptSnapshotSchema },
+      {
+        name: LiveExamAcknowledgement.name,
+        schema: LiveExamAcknowledgementSchema,
+      },
       { name: PaperPoolState.name, schema: PaperPoolStateSchema },
       { name: PaperSetAssignment.name, schema: PaperSetAssignmentSchema },
       { name: GeneratedExamPaper.name, schema: GeneratedExamPaperSchema },

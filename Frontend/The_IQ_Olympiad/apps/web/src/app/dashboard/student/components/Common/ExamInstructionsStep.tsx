@@ -9,10 +9,10 @@ import {
 } from "./icons";
 
 interface ExamInstructionsStepProps {
-  onStartExam: () => void;
+  onContinue: () => void;
 }
 
-export function ExamInstructionsStep({ onStartExam }: ExamInstructionsStepProps) {
+export function ExamInstructionsStep({ onContinue }: ExamInstructionsStepProps) {
   const instructions = [
     {
       id: 1,
@@ -160,11 +160,10 @@ export function ExamInstructionsStep({ onStartExam }: ExamInstructionsStepProps)
 
         <button
           type="button"
-          onClick={onStartExam}
+          onClick={onContinue}
           className="w-full max-w-full py-2.5 sm:py-3 px-3 rounded-xl bg-gradient-to-r from-violet-600 via-indigo-600 to-purple-600 text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md shadow-violet-600/25 hover:brightness-105 active:scale-[0.99] transition-all cursor-pointer box-border"
         >
-          <span>▶</span>
-          <span>Start Exam</span>
+          <span>Continue</span>
         </button>
       </div>
     </div>

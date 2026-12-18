@@ -1,11 +1,14 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import { useRouter } from "next/navigation";
+import { ApiError, recordLiveExamAcknowledgement } from "@/lib/api";
+import { getAccessToken } from "@/lib/auth/token-storage";
 import { StudentPanelChrome } from "../Common/StudentPanelChrome";
 import { Sidebar } from "../Common/Sidebar";
 import { HeaderBar } from "../Common/HeaderBar";
 import { ExamInstructionsStep } from "../Common/ExamInstructionsStep";
+import { ExamAcknowledgementStep } from "../Common/ExamAcknowledgementStep";
 
 interface MyExamsPanelProps {
   activeTab?: string;
@@ -16,13 +19,39 @@ interface MyExamsPanelProps {
 
 export default function MyExamsPanel({ activeTab = "exams", onSelectTab, examId = "68d123abc" }: MyExamsPanelProps) {
   const router = useRouter();
+  const [step, setStep] = useState<"instructions" | "acknowledgement">("instructions");
+  const [isStarting, setIsStarting] = useState(false);
+  const [startError, setStartError] = useState<string | null>(null);
 
-  const handleStartExam = () => {
-    const examUrl = `/exam/${examId}`;
-    if (typeof window !== "undefined") {
-      window.open(examUrl, "_blank");
-    } else {
-      router.push(examUrl);
+  const handleStartExam = async () => {
+    if (isStarting) return;
+    setIsStarting(true);
+    setStartError(null);
+
+    try {
+      const token = getAccessToken("student");
+      if (!token) {
+        throw new Error("Please log in as a student before starting the exam.");
+      }
+
+      await recordLiveExamAcknowledgement(examId, token);
+
+      const examUrl = `/exam/${examId}`;
+      if (typeof window !== "undefined") {
+        window.open(examUrl, "_blank");
+      } else {
+        router.push(examUrl);
+      }
+    } catch (error) {
+      if (error instanceof ApiError) {
+        setStartError(error.message);
+      } else if (error instanceof Error) {
+        setStartError(error.message);
+      } else {
+        setStartError("Could not record your acknowledgement. Please try again.");
+      }
+    } finally {
+      setIsStarting(false);
     }
   };
 
@@ -36,7 +65,21 @@ export default function MyExamsPanel({ activeTab = "exams", onSelectTab, examId 
             <HeaderBar student={student} onSelectTab={onSelectTab} />
 
             <main className="flex-1 p-2.5 sm:p-3 md:p-4 flex flex-col min-w-0 max-w-full overflow-x-hidden box-border">
-              <ExamInstructionsStep onStartExam={handleStartExam} />
+              {step === "instructions" ? (
+                <ExamInstructionsStep onContinue={() => setStep("acknowledgement")} />
+              ) : (
+                <ExamAcknowledgementStep
+                  onBack={() => {
+                    setStartError(null);
+                    setStep("instructions");
+                  }}
+                  onStartExam={() => {
+                    void handleStartExam();
+                  }}
+                  isStarting={isStarting}
+                  startError={startError}
+                />
+              )}
             </main>
           </div>
         </div>

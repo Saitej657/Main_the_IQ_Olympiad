@@ -114,6 +114,24 @@ export async function getLiveExamQuestions(
   });
 }
 
+export async function recordLiveExamAcknowledgement(
+  examSessionId: string,
+  token: string
+): Promise<{ examSessionId: string; accepted: true; acknowledgedAt: string }> {
+  return apiRequest<{
+    examSessionId: string;
+    accepted: true;
+    acknowledgedAt: string;
+  }>("/api/questions/live/acknowledgement", {
+    method: "POST",
+    token,
+    body: {
+      examSessionId,
+      accepted: true,
+    },
+  });
+}
+
 export async function saveLiveExamAnswers(
   attemptSnapshotId: string,
   answers: DemoExamAnswerPayload[],

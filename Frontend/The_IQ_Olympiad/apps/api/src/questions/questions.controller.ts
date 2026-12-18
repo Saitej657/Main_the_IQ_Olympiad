@@ -20,6 +20,7 @@ import {
   ListApprovedQuestionsQueryDto,
   ListQuestionsQueryDto,
   LiveExamQueryDto,
+  RecordLiveExamAcknowledgementDto,
   SaveLiveExamAnswersDto,
   SubmitDemoExamAnswersDto,
   UpdateQuestionDto,
@@ -80,6 +81,19 @@ export class QuestionsController {
       user,
       query.examSessionId,
     );
+  }
+
+  /**
+   * Records the student's pre-exam declaration against this exam session.
+   * Copied onto the live attempt when the exam screen loads.
+   */
+  @Roles(UserRole.STUDENT)
+  @Post('live/acknowledgement')
+  recordLiveExamAcknowledgement(
+    @CurrentUser() user: AuthUser,
+    @Body() dto: RecordLiveExamAcknowledgementDto,
+  ) {
+    return this.questionsService.recordLiveExamAcknowledgement(user, dto);
   }
 
   /**

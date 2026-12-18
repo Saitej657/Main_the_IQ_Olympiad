@@ -127,6 +127,7 @@ describe('QuestionsService', () => {
       { findOne: vi.fn(), findOneAndUpdate: vi.fn() } as never,
       { findOne: vi.fn(), create: vi.fn() } as never,
       studentsService as never,
+      { findOne: vi.fn(), findOneAndUpdate: vi.fn(), save: vi.fn() } as never,
     );
   });
 

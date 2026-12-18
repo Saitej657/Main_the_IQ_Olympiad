@@ -32,6 +32,7 @@ import type {
   ListQuestionsQueryDto,
   QuestionGenerationDto,
   QuestionOptionDto,
+  RecordLiveExamAcknowledgementDto,
   SaveLiveExamAnswersDto,
   StoredDemoExamResultSummary,
   StudentQuestionResponse,
@@ -43,6 +44,11 @@ import {
   DemoExamResult,
   type DemoExamResultDocument,
 } from './schemas/demo-exam-result.schema.js';
+import {
+  LiveExamAcknowledgement,
+  type LiveExamAcknowledgementDocument,
+  EXAM_ACKNOWLEDGEMENT_STATEMENTS,
+} from './schemas/live-exam-acknowledgement.schema.js';
 import {
   LiveExamAttemptSnapshot,
   type LiveExamAttemptSnapshotDocument,
@@ -131,6 +137,8 @@ export class QuestionsService {
     @InjectModel(PaperSetAssignment.name)
     private readonly paperSetAssignmentModel: Model<PaperSetAssignmentDocument>,
     private readonly studentsService: StudentsService,
+    @InjectModel(LiveExamAcknowledgement.name)
+    private readonly liveExamAcknowledgementModel: Model<LiveExamAcknowledgementDocument>,
   ) {}
 
   /**
@@ -294,6 +302,7 @@ export class QuestionsService {
       totalQuestions: questions.length,
       totalMarks: questions.reduce((sum, question) => sum + question.marks, 0),
       marksPerQuestion,
+      durationMinutes: Math.max(questions.length, 1),
       examSource: 'demo',
       questions,
     };
@@ -359,20 +368,23 @@ export class QuestionsService {
       );
     }
 
-    const durationMinutes =
-      paper.durationMinutes && paper.durationMinutes > 0
-        ? paper.durationMinutes
-        : paper.questionIds.length;
+    // Olympiad rule: 1 minute per question (50 Q → 50 min). Ignore stale
+    // paper.durationMinutes values (e.g. 40) that previously shortened the timer.
+    const durationMinutes = Math.max(paper.questionIds.length, 1);
 
-    const snapshot = await this.getOrCreateLiveSnapshot({
-      userId: user.userId,
-      poolId: pool.poolId,
-      examSessionId: sessionId,
-      aiPaperId: paper.aiPaperId,
-      setIndex: assignment.setIndex,
-      masterQuestionIds: paper.questionIds,
-      durationMinutes,
-    });
+    const snapshot = await this.stampAcknowledgementOnAttempt(
+      await this.getOrCreateLiveSnapshot({
+        userId: user.userId,
+        poolId: pool.poolId,
+        examSessionId: sessionId,
+        aiPaperId: paper.aiPaperId,
+        setIndex: assignment.setIndex,
+        masterQuestionIds: paper.questionIds,
+        durationMinutes,
+      }),
+      user.userId,
+      sessionId,
+    );
 
     const questions = this.sortDemoQuestions(
       await this.loadQuestionsByOrderedIds(paper.questionIds),
@@ -398,7 +410,7 @@ export class QuestionsService {
         0,
       ),
       marksPerQuestion,
-      durationMinutes,
+      durationMinutes: Math.max(studentQuestions.length, 1),
       examSource: 'live',
       poolId: pool.poolId,
       attemptSnapshotId: snapshot._id.toString(),
@@ -408,6 +420,120 @@ export class QuestionsService {
       savedAnswers: snapshot.savedAnswers ?? {},
       questions: studentQuestions,
     };
+  }
+
+  /**
+   * Save the student's declaration before the exam screen opens, and copy it
+   * onto any live attempt already created for this session.
+   */
+  async recordLiveExamAcknowledgement(
+    user: AuthUser,
+    dto: RecordLiveExamAcknowledgementDto,
+  ): Promise<{
+    examSessionId: string;
+    accepted: true;
+    acknowledgedAt: string;
+  }> {
+    const examSessionId = dto.examSessionId.trim();
+    if (!examSessionId) {
+      throw new BadRequestException('examSessionId is required');
+    }
+    if (dto.accepted !== true) {
+      throw new BadRequestException(
+        'You must accept the examination declaration before starting.',
+      );
+    }
+
+    const now = new Date();
+    const userId = new Types.ObjectId(user.userId);
+    const statements = [...EXAM_ACKNOWLEDGEMENT_STATEMENTS];
+
+    await this.liveExamAcknowledgementModel
+      .findOneAndUpdate(
+        { userId, examSessionId },
+        {
+          $set: {
+            userId,
+            examSessionId,
+            accepted: true,
+            acknowledgedAt: now,
+            statements,
+          },
+        },
+        { upsert: true, new: true },
+      )
+      .exec();
+
+    await this.liveExamAttemptSnapshotModel
+      .updateMany(
+        { userId, examSessionId },
+        {
+          $set: {
+            acknowledgementAccepted: true,
+            acknowledgedAt: now,
+            acknowledgementStatements: statements,
+          },
+        },
+      )
+      .exec();
+
+    return {
+      examSessionId,
+      accepted: true,
+      acknowledgedAt: now.toISOString(),
+    };
+  }
+
+  /**
+   * Copy a previously saved declaration onto the live attempt snapshot.
+   */
+  private async stampAcknowledgementOnAttempt(
+    snapshot: LiveExamAttemptSnapshotDocument,
+    userId: string,
+    examSessionId: string,
+  ): Promise<LiveExamAttemptSnapshotDocument> {
+    if (!examSessionId || !this.liveExamAcknowledgementModel) {
+      return snapshot;
+    }
+
+    try {
+      const acknowledgement = await this.liveExamAcknowledgementModel
+        .findOne({
+          userId: new Types.ObjectId(userId),
+          examSessionId,
+          accepted: true,
+        })
+        .exec();
+      if (!acknowledgement) {
+        return snapshot;
+      }
+
+      const updated = await this.liveExamAttemptSnapshotModel
+        .findByIdAndUpdate(
+          snapshot._id,
+          {
+            $set: {
+              acknowledgementAccepted: true,
+              acknowledgedAt: acknowledgement.acknowledgedAt,
+              acknowledgementStatements: acknowledgement.statements,
+            },
+          },
+          { new: true },
+        )
+        .exec();
+
+      if (
+        updated &&
+        acknowledgement.attemptSnapshotId?.toString() !== updated._id.toString()
+      ) {
+        acknowledgement.attemptSnapshotId = updated._id;
+        await acknowledgement.save();
+      }
+
+      return updated ?? snapshot;
+    } catch {
+      return snapshot;
+    }
   }
 
   /**
@@ -698,33 +824,24 @@ export class QuestionsService {
       })
       .exec();
     if (existing) {
-      // If previously submitted, missing server-side timer, or already expired, start a fresh window.
-      const isExpired =
-        existing.expiresAt instanceof Date &&
-        existing.expiresAt.getTime() <= now.getTime();
-      if (
-        existing.submittedAt ||
-        !existing.startedAt ||
-        !existing.expiresAt ||
-        isExpired
-      ) {
-        const refreshed = await this.liveExamAttemptSnapshotModel
-          .findOneAndUpdate(
-            { _id: existing._id },
-            {
-              $set: {
-                startedAt: now,
-                expiresAt: new Date(now.getTime() + durationMs),
-                savedAnswers: {},
-              },
-              $unset: { submittedAt: '' },
+      // Always give a fresh full timer when the student starts/re-enters the exam
+      // (50 Q → 50 min). Do not continue from a previously stopped clock.
+      const refreshed = await this.liveExamAttemptSnapshotModel
+        .findOneAndUpdate(
+          { _id: existing._id },
+          {
+            $set: {
+              startedAt: now,
+              expiresAt: new Date(now.getTime() + durationMs),
+              savedAnswers: {},
             },
-            { new: true },
-          )
-          .exec();
-        if (refreshed) {
-          return refreshed;
-        }
+            $unset: { submittedAt: '' },
+          },
+          { new: true },
+        )
+        .exec();
+      if (refreshed) {
+        return refreshed;
       }
       return existing;
     }

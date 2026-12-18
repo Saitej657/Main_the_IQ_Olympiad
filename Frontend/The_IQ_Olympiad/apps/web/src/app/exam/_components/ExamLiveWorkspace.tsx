@@ -43,6 +43,8 @@ export function ExamLiveWorkspace({
   const OVERALL_TOTAL_SECONDS = TOTAL_QUESTIONS * SECONDS_PER_QUESTION; // 50 * 60 = 3000s
   const progressStorageKey = `iqo_exam_progress:${exam.id}:${exam.attemptSnapshotId ?? exam.paperSet}`;
 
+  // Every Start Exam begins at 00 elapsed / full duration (50 Q → 50:00).
+  // Do not resume a previous attempt's stopped clock when the student returns.
   const restoredProgress = useRef<{
     selectedAnswers: Record<string, string>;
     currentQIndex: number;
@@ -51,69 +53,18 @@ export function ExamLiveWorkspace({
   } | null>(null);
 
   if (restoredProgress.current === null && typeof window !== "undefined") {
-    const navEntry = window.performance?.getEntriesByType?.("navigation")?.[0] as
-      | PerformanceNavigationTiming
-      | undefined;
-    const isPageReload = navEntry?.type === "reload";
-
-    if (isPageReload) {
-      try {
-        const raw = window.localStorage.getItem(progressStorageKey);
-        if (raw) {
-          const parsed = JSON.parse(raw) as Partial<{
-            selectedAnswers: Record<string, string>;
-            currentQIndex: number;
-            examStartedAt: number;
-            questionStartedAt: number;
-          }>;
-          const now = Date.now();
-          const examStartedAt =
-            typeof parsed.examStartedAt === "number" && parsed.examStartedAt > 0
-              ? parsed.examStartedAt
-              : now;
-          const currentQIndex =
-            typeof parsed.currentQIndex === "number" &&
-            parsed.currentQIndex >= 0 &&
-            parsed.currentQIndex < TOTAL_QUESTIONS
-              ? parsed.currentQIndex
-              : 0;
-          const questionStartedAt =
-            typeof parsed.questionStartedAt === "number" &&
-            parsed.questionStartedAt > 0
-              ? parsed.questionStartedAt
-              : now;
-          restoredProgress.current = {
-            selectedAnswers:
-              parsed.selectedAnswers && typeof parsed.selectedAnswers === "object"
-                ? parsed.selectedAnswers
-                : {},
-            currentQIndex,
-            examStartedAt,
-            questionStartedAt,
-          };
-        }
-      } catch {
-        // ignore corrupted storage
-      }
-    } else {
-      // Fresh entry (e.g., returned via Back button and clicked Start Exam again):
-      // always start cleanly from Part A, Question 1.
-      try {
-        window.localStorage.removeItem(progressStorageKey);
-      } catch {
-        // ignore
-      }
+    try {
+      window.localStorage.removeItem(progressStorageKey);
+    } catch {
+      // ignore
     }
-
-    if (restoredProgress.current === null) {
-      const now = Date.now();
-      restoredProgress.current = {
-        selectedAnswers: {},
-        currentQIndex: 0,
-        examStartedAt: now,
-        questionStartedAt: now,
-      };
-    }
+    const now = Date.now();
+    restoredProgress.current = {
+      selectedAnswers: {},
+      currentQIndex: 0,
+      examStartedAt: now,
+      questionStartedAt: now,
+    };
   }
 
   const initialProgress = restoredProgress.current ?? {
@@ -123,51 +74,14 @@ export function ExamLiveWorkspace({
     questionStartedAt: Date.now(),
   };
 
-  // Hydrate server-side saved answers (cross-device / cross-browser recovery).
-  const serverSavedMap: Record<string, string> = {};
-  if (exam.savedAnswers) {
-    for (const [qId, opts] of Object.entries(exam.savedAnswers)) {
-      if (Array.isArray(opts) && opts[0]) {
-        serverSavedMap[qId] = opts[0];
-      }
-    }
-  }
-  const mergedInitialAnswers: Record<string, string> = {
-    ...serverSavedMap,
-    ...initialProgress.selectedAnswers,
-  };
-
-  // Compute clock-skew-safe overall remaining seconds from server expiresAt when available.
-  const serverRemainingSeconds = (() => {
-    if (!exam.expiresAt) return null;
-    const expiresMs = Date.parse(exam.expiresAt);
-    const serverNowMs = exam.serverNow ? Date.parse(exam.serverNow) : Date.now();
-    if (!Number.isFinite(expiresMs) || !Number.isFinite(serverNowMs)) return null;
-    return Math.max(0, Math.floor((expiresMs - serverNowMs) / 1000));
-  })();
-
-  const effectiveOverallTotalSeconds =
-    serverRemainingSeconds !== null ? serverRemainingSeconds : OVERALL_TOTAL_SECONDS;
-
-  const [currentQIndex, setCurrentQIndex] = useState(initialProgress.currentQIndex);
-  const [questionTimeLeft, setQuestionTimeLeft] = useState(() =>
-    Math.max(
-      0,
-      SECONDS_PER_QUESTION -
-        Math.floor((Date.now() - initialProgress.questionStartedAt) / 1000),
-    ),
-  );
-  const [overallSecondsRemaining, setOverallSecondsRemaining] = useState(() =>
-    serverRemainingSeconds !== null
-      ? serverRemainingSeconds
-      : Math.max(
-          0,
-          OVERALL_TOTAL_SECONDS -
-            Math.floor((Date.now() - initialProgress.examStartedAt) / 1000),
-        ),
+  // Always 1 minute × question count (50 Q → 50:00) from a fresh start.
+  const [currentQIndex, setCurrentQIndex] = useState(0);
+  const [questionTimeLeft, setQuestionTimeLeft] = useState(SECONDS_PER_QUESTION);
+  const [overallSecondsRemaining, setOverallSecondsRemaining] = useState(
+    OVERALL_TOTAL_SECONDS,
   );
   const [selectedAnswers, setSelectedAnswers] = useState<Record<string, string>>(
-    mergedInitialAnswers,
+    {},
   );
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmittingResult, setIsSubmittingResult] = useState(false);
@@ -316,7 +230,6 @@ export function ExamLiveWorkspace({
 
   // Single 1-second timer driving both per-question countdown and overall exam deadline
   // (avoids 4x/sec re-renders across 2,000 concurrent browsers).
-  const serverTimerAnchorRef = useRef(Date.now());
   useEffect(() => {
     if (isSubmitted || isTerminated) return;
 
@@ -334,18 +247,11 @@ export function ExamLiveWorkspace({
       const qRemaining = Math.max(0, SECONDS_PER_QUESTION - qElapsed);
       setQuestionTimeLeft((prev) => (prev === qRemaining ? prev : qRemaining));
 
-      const overallRemaining =
-        serverRemainingSeconds !== null
-          ? Math.max(
-              0,
-              effectiveOverallTotalSeconds -
-                Math.floor((now - serverTimerAnchorRef.current) / 1000),
-            )
-          : Math.max(
-              0,
-              OVERALL_TOTAL_SECONDS -
-                Math.floor((now - examStartTimeRef.current) / 1000),
-            );
+      const overallRemaining = Math.max(
+        0,
+        OVERALL_TOTAL_SECONDS -
+          Math.floor((now - examStartTimeRef.current) / 1000),
+      );
       setOverallSecondsRemaining((prev) =>
         prev === overallRemaining ? prev : overallRemaining,
       );
@@ -376,8 +282,6 @@ export function ExamLiveWorkspace({
     TOTAL_QUESTIONS,
     SECONDS_PER_QUESTION,
     OVERALL_TOTAL_SECONDS,
-    serverRemainingSeconds,
-    effectiveOverallTotalSeconds,
   ]);
 
   const selectedAnswersRef = useRef(selectedAnswers);
@@ -1018,29 +922,30 @@ export function ExamLiveWorkspace({
                 Clear Response
               </button>
 
-              <div className="flex items-center gap-2">
-                {currentQIndex < TOTAL_QUESTIONS - 1 && (
-                  <button
-                    type="button"
-                    onClick={handleNextQuestion}
-                    className="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-extrabold transition cursor-pointer shadow-sm"
-                  >
-                    Next →
-                  </button>
-                )}
+              {currentQIndex < TOTAL_QUESTIONS - 1 && (
                 <button
                   type="button"
-                  onClick={() => setShowSubmitConfirm(true)}
-                  className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition cursor-pointer shadow-sm"
+                  onClick={handleNextQuestion}
+                  className="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-extrabold transition cursor-pointer shadow-sm"
                 >
-                  Submit Exam
+                  Next →
                 </button>
-              </div>
+              )}
             </div>
 
             <p className="text-[10px] text-slate-400 font-medium text-right">
               Auto-saved • Advances every 1 min
             </p>
+
+            <div className="pt-4 border-t border-slate-200">
+              <button
+                type="button"
+                onClick={() => setShowSubmitConfirm(true)}
+                className="w-full px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-extrabold transition cursor-pointer shadow-sm"
+              >
+                Submit Exam
+              </button>
+            </div>
           </div>
         ) : (
           <div className="text-center py-12 text-slate-400 text-sm">Loading question...</div>
